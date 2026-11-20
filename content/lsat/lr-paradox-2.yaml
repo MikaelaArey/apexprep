@@ -1,0 +1,607 @@
+# LSAT Logical Reasoning: Paradox questions, part 2. Original items written for ApexPrep.
+# The correct option is listed first; the build shuffles answer order.
+
+- id: lsat-lr-0820
+  type: paradox
+  kps: [kp-lsat-paradox-both]
+  difficulty: 3
+  stimulus: >-
+    A popular brand of running shoe is designed to reduce injuries. Yet
+    runners who wear it suffer more injuries per year, on average, than
+    runners who wear other brands.
+  prompt: Which one of the following, if true, most helps to resolve the apparent discrepancy?
+  options:
+    - text: Runners who wear the shoe tend to run far more miles each year than other runners.
+      correct: true
+      why: More miles means more exposure, so injuries per year can be higher even if injuries per mile are lower.
+    - text: The shoe costs more than most other brands, and it is sold mainly through specialty running stores rather than general sporting-goods shops.
+      trap: true_irrelevant
+      why: Price and distribution don't explain the injury rate.
+    - text: The shoe was designed with the help of sports doctors.
+      trap: deepens
+      why: Expert design makes higher injuries more puzzling.
+    - text: Most running injuries affect the knees.
+      trap: true_irrelevant
+      why: Where injuries occur doesn't explain the difference.
+    - text: Runners who wear the shoe are younger, on average, than other runners.
+      trap: deepens
+      why: Younger runners are usually less injury-prone, so this makes the data harder to explain.
+  tldr: Wearers run more, so they have more chances to get hurt.
+  steps:
+    - label: Puzzle
+      body: An injury-reducing shoe, yet more injuries.
+    - label: Resolve
+      body: The comparison is per year, not per mile.
+  takeaway: Rates per person can mislead when exposure differs; check the denominator.
+
+- id: lsat-lr-0821
+  type: paradox
+  kps: [kp-lsat-paradox-groups]
+  difficulty: 4
+  stimulus: >-
+    In Westport, the number of people employed has risen every month for a
+    year. Yet the city's unemployment rate has also risen over the same
+    period.
+  prompt: Which one of the following, if true, most helps to explain these facts?
+  options:
+    - text: Many people who had stopped looking for work started looking again over the year.
+      correct: true
+      why: New job seekers swell the count of unemployed people even as more people find jobs.
+    - text: Most new jobs in Westport were in the service industry, especially in restaurants and hotels near the newly renovated waterfront.
+      trap: true_irrelevant
+      why: The kind of jobs doesn't explain the rising rate.
+    - text: Some workers in Westport hold more than one job.
+      trap: too_weak
+      why: Multiple jobs doesn't explain why the rate rose.
+    - text: Several large employers left Westport last year.
+      trap: too_weak
+      why: Departures would reduce employment, but employment rose.
+    - text: Unemployment rates in nearby cities fell over the year.
+      trap: irrelevant_comparison
+      why: Other cities don't explain Westport's figures.
+  tldr: The labor force grew faster than employment.
+  steps:
+    - label: Puzzle
+      body: More people employed, yet a higher unemployment rate.
+    - label: Resolve
+      body: The rate counts job seekers; more seekers can raise it.
+  takeaway: A rate can rise while its numerator falls behind a growing denominator.
+  siblings: [lsat-lr-0815]
+
+- id: lsat-lr-0822
+  type: paradox
+  kps: [kp-lsat-paradox-both]
+  difficulty: 3
+  stimulus: >-
+    The lake's water level dropped by several feet this summer, even though
+    rainfall in the region was above average.
+  prompt: Which one of the following, if true, most helps to explain the drop in the lake's water level?
+  options:
+    - text: A nearby city began drawing much more water from the lake this summer for its growing population.
+      correct: true
+      why: Heavy withdrawals can outpace extra rain, lowering the level.
+    - text: Rainfall was also above average in the region last summer, when the lake's level rose by several inches.
+      trap: deepens
+      why: This makes this summer's drop more surprising.
+    - text: The lake is popular with boaters.
+      trap: out_of_scope
+      why: Boating doesn't lower water levels.
+    - text: The lake is fed mainly by rain.
+      trap: deepens
+      why: If rain feeds the lake, above-average rain should raise it.
+    - text: Several new fish species were found in the lake this summer.
+      trap: out_of_scope
+      why: Fish don't explain the water level.
+  tldr: More water was taken out than the extra rain put in.
+  steps:
+    - label: Puzzle
+      body: More rain, lower lake.
+    - label: Resolve
+      body: An outflow increased.
+  takeaway: When an input rises but the level falls, look for a larger rise in outputs.
+  siblings: [lsat-lr-0818]
+
+- id: lsat-lr-0823
+  type: paradox
+  kps: [kp-lsat-paradox-groups]
+  difficulty: 4
+  stimulus: >-
+    A survey found that people who own cookbooks cook at home less often than
+    people who don't own any. This is surprising, since cookbooks are meant to
+    help people cook.
+  prompt: Which one of the following, if true, most helps to explain the survey's finding?
+  options:
+    - text: Cookbooks are often bought as gifts or for display by people who seldom cook.
+      correct: true
+      why: If owners often don't cook, owning cookbooks wouldn't track cooking more.
+    - text: Many people who cook at home every day find recipes online, using cooking websites and video channels instead of books.
+      trap: half_right
+      why: This explains why frequent cooks might not own cookbooks, but it doesn't explain why owners cook less.
+    - text: Cookbooks have become more expensive in recent years.
+      trap: true_irrelevant
+      why: Price doesn't explain the finding.
+    - text: People who cook at home every day often own many kitchen tools.
+      trap: true_irrelevant
+      why: Kitchen tools aren't cookbooks.
+    - text: People who own cookbooks are more likely to describe themselves as good cooks.
+      trap: deepens
+      why: Confident cooks should cook more often.
+  tldr: Many cookbook owners aren't regular cooks to begin with.
+  steps:
+    - label: Puzzle
+      body: Cookbook owners cook less.
+    - label: Resolve
+      body: Owning a cookbook doesn't mean you bought it to cook.
+  takeaway: A puzzling correlation often dissolves once you see who belongs to the group.
+
+- id: lsat-lr-0824
+  type: paradox
+  kps: [kp-lsat-paradox-both]
+  difficulty: 5
+  stimulus: >-
+    Researchers expected that adding a predator fish to a lake would reduce
+    the population of the small fish it eats. Instead, five years later, the
+    small fish were more numerous than before.
+  prompt: Which one of the following, if true, most helps to explain this result?
+  options:
+    - text: The predator also eats a larger fish that had preyed far more heavily on the small fish.
+      correct: true
+      why: By removing a bigger threat to the small fish, the predator helped them overall.
+    - text: The predator fish grow slowly and live for many years, and they rarely reproduce until they are several years old.
+      trap: too_weak
+      why: Slow growth might limit the predator's effect, but it doesn't explain an increase in small fish.
+    - text: The small fish are popular with anglers.
+      trap: true_irrelevant
+      why: Anglers would reduce, not increase, the small fish.
+    - text: The lake's water temperature rose slightly over the five years.
+      trap: too_weak
+      why: A slight change doesn't clearly explain the increase.
+    - text: The predator fish eat more small fish in summer than in winter.
+      trap: true_irrelevant
+      why: Seasonal patterns don't explain the overall increase.
+  tldr: The predator removed a worse predator of the small fish.
+  steps:
+    - label: Puzzle
+      body: A new predator, yet more prey.
+    - label: Resolve
+      body: The predator's other effects helped the prey.
+  takeaway: In ecosystems, indirect effects can outweigh direct ones.
+  siblings: [lsat-lr-0814]
+
+- id: lsat-lr-0825
+  type: paradox
+  kps: [kp-lsat-paradox-groups]
+  difficulty: 3
+  stimulus: >-
+    Ferrin County's schools have the highest average test scores in the state.
+    Yet a recent study found that Ferrin's schools add less to students'
+    learning each year than the average school in the state.
+  prompt: Which one of the following, if true, most helps to explain these findings?
+  options:
+    - text: Ferrin's students start school far ahead of most students in the state.
+      correct: true
+      why: Students who start far ahead can post the highest scores even while gaining less each year.
+    - text: Ferrin County spends more per student than any other county in the state, mostly on newer buildings and technology.
+      trap: deepens
+      why: More spending makes slower learning gains more puzzling.
+    - text: Ferrin's teachers are among the most experienced in the state.
+      trap: deepens
+      why: Experienced teachers should, if anything, add more learning.
+    - text: The state changed its tests last year.
+      trap: doesnt_differentiate
+      why: A test change affects every county.
+    - text: Some Ferrin students attend private tutoring.
+      trap: wrong_direction
+      why: Tutoring would add learning, making the low gains harder to explain.
+  tldr: High starting levels explain high scores with smaller gains.
+  steps:
+    - label: Puzzle
+      body: Highest scores but smaller gains.
+    - label: Resolve
+      body: Levels versus growth; they started high.
+  takeaway: Distinguish level from change; a high level can coexist with slow growth.
+  siblings: [lsat-lr-0802]
+
+- id: lsat-lr-0826
+  type: paradox
+  kps: [kp-lsat-paradox-both]
+  difficulty: 2
+  stimulus: >-
+    Last winter was unusually mild, yet the town spent more on clearing snow
+    from its roads than in any previous winter.
+  prompt: Which one of the following, if true, most helps to explain the town's spending?
+  options:
+    - text: Nearly all of last winter's snow fell in a few huge storms that required expensive emergency crews.
+      correct: true
+      why: A mild winter can still bring costly storms that drive up spending.
+    - text: The town bought new snowplows two winters ago, and it has been training its drivers to use them since then.
+      trap: too_weak
+      why: An earlier purchase doesn't explain record spending last winter.
+    - text: Temperatures last winter rarely fell below freezing.
+      trap: deepens
+      why: This reinforces how mild the winter was.
+    - text: Neighboring towns spent less on snow removal last winter.
+      trap: deepens
+      why: Lower spending elsewhere makes the town's spending stand out.
+    - text: The town's population grew slightly last year.
+      trap: too_weak
+      why: Slight growth wouldn't explain record spending.
+  tldr: A few big storms can be costly even in a mild winter.
+  steps:
+    - label: Puzzle
+      body: A mild winter, record snow-clearing costs.
+    - label: Resolve
+      body: Mild on average doesn't rule out costly storms.
+  takeaway: An average condition can hide extreme events.
+  siblings: [lsat-lr-0822]
+
+- id: lsat-lr-0827
+  type: paradox
+  kps: [kp-lsat-paradox-groups]
+  difficulty: 4
+  stimulus: >-
+    A regional airline's on-time arrival rate improved this year, but the
+    number of passenger complaints about delays rose.
+  prompt: Which one of the following, if true, most helps to resolve the apparent discrepancy?
+  options:
+    - text: The airline carried many more passengers this year, so more people were on the few flights that ran late.
+      correct: true
+      why: With more passengers, fewer late flights can still affect more people and draw more complaints.
+    - text: The airline's on-time rate is still lower than those of the other airlines serving the region, according to government figures.
+      trap: true_irrelevant
+      why: Comparisons with other airlines don't explain the rise in complaints.
+    - text: The airline improved its baggage handling this year.
+      trap: out_of_scope
+      why: Baggage doesn't explain complaints about delays.
+    - text: Most of the airline's flights are short.
+      trap: true_irrelevant
+      why: Flight length doesn't explain the pattern.
+    - text: The airline made it harder to file complaints this year.
+      trap: deepens
+      why: Harder filing should reduce complaints.
+  tldr: More passengers meant more people on late flights.
+  steps:
+    - label: Puzzle
+      body: Better on-time rate, more delay complaints.
+    - label: Resolve
+      body: A rate can improve while the absolute number affected rises.
+  takeaway: Rates and totals can move in opposite directions.
+  siblings: [lsat-lr-0821]
+
+- id: lsat-lr-0828
+  type: paradox
+  kps: [kp-lsat-paradox-both]
+  difficulty: 3
+  stimulus: >-
+    Desert tortoises in the region live where there is almost no standing water
+    for most of the year. Yet the tortoises rarely become dehydrated.
+  prompt: Which one of the following, if true, most helps to explain how the tortoises avoid dehydration?
+  options:
+    - text: The tortoises store large amounts of water in their bladders and get water from the plants they eat.
+      correct: true
+      why: Stored water and water from food explain how they stay hydrated without standing water.
+    - text: The region's temperatures often exceed 100 degrees in summer, and the ground can be much hotter than the air.
+      trap: deepens
+      why: Heat makes avoiding dehydration harder to explain.
+    - text: Desert tortoises are protected by law in the region.
+      trap: out_of_scope
+      why: Legal protection doesn't explain their hydration.
+    - text: Some desert tortoises live more than fifty years.
+      trap: true_irrelevant
+      why: Lifespan doesn't explain hydration.
+    - text: The tortoises are most active in the early morning.
+      trap: too_weak
+      why: Timing might reduce water loss a little but doesn't explain where their water comes from.
+  tldr: Stored water and water from food keep them hydrated.
+  steps:
+    - label: Puzzle
+      body: No standing water, yet no dehydration.
+    - label: Resolve
+      body: They get or keep water another way.
+  takeaway: If an expected need isn't met in the obvious way, look for another source.
+  siblings: [lsat-lr-0816]
+
+- id: lsat-lr-0829
+  type: paradox
+  kps: [kp-lsat-paradox-groups]
+  difficulty: 5
+  stimulus: >-
+    The share of the country's adults who smoke has fallen steadily for thirty
+    years. Yet the number of deaths each year from smoking-related lung cancer
+    is higher now than it was thirty years ago.
+  prompt: Which one of the following, if true, most helps to explain these facts?
+  options:
+    - text: Lung cancer usually appears decades after smoking starts, and the population has grown and aged.
+      correct: true
+      why: Today's deaths reflect past smoking, and a larger, older population means more deaths despite a lower smoking rate.
+    - text: Treatments for lung cancer have improved over the past thirty years, and patients now live longer after diagnosis than they once did.
+      trap: deepens
+      why: Better treatment should lower deaths.
+    - text: Cigarettes today contain less tar than cigarettes did thirty years ago.
+      trap: deepens
+      why: Less harmful cigarettes should reduce deaths.
+    - text: The share of adults who smoke has fallen faster among men than among women.
+      trap: too_weak
+      why: A difference between men and women doesn't explain the rise in total deaths.
+    - text: Public health campaigns against smoking have become more common.
+      trap: true_irrelevant
+      why: This might explain fewer smokers but not more deaths.
+  tldr: Deaths lag smoking by decades, and there are more older people.
+  steps:
+    - label: Puzzle
+      body: A lower smoking rate, more smoking deaths.
+    - label: Resolve
+      body: Time lag plus a bigger, older population.
+  takeaway: Lagged effects and changing population size can make rates and counts diverge.
+  siblings: [lsat-lr-0812]
+
+- id: lsat-lr-0830
+  type: paradox
+  kps: [kp-lsat-paradox-both]
+  difficulty: 3
+  stimulus: >-
+    A new vaccine is highly effective at preventing a certain flu. Yet in a
+    town where most residents received it, more vaccinated than unvaccinated
+    people caught the flu this year.
+  prompt: Which one of the following, if true, most helps to resolve the apparent discrepancy?
+  options:
+    - text: Vaccinated people far outnumbered unvaccinated people in the town.
+      correct: true
+      why: A small share of a large vaccinated group can outnumber a larger share of a small unvaccinated group.
+    - text: The vaccine was given free of charge to every resident who asked for it, at clinics set up in schools and libraries.
+      trap: true_irrelevant
+      why: Cost and access don't explain the case numbers.
+    - text: Some residents who received the vaccine had side effects.
+      trap: true_irrelevant
+      why: Side effects don't explain infections.
+    - text: The flu was less common in the town than in previous years.
+      trap: too_weak
+      why: An overall decline doesn't explain the comparison.
+    - text: Unvaccinated residents were more likely to see a doctor when sick.
+      trap: deepens
+      why: More detection among unvaccinated people should raise their recorded count.
+  tldr: Most residents were vaccinated, so even a small rate gives a big count.
+  steps:
+    - label: Puzzle
+      body: An effective vaccine, yet more vaccinated cases.
+    - label: Resolve
+      body: Compare rates, not counts.
+  takeaway: Counts reflect group size; effectiveness is about rates.
+  siblings: [lsat-lr-0820]
+
+- id: lsat-lr-0831
+  type: paradox
+  kps: [kp-lsat-paradox-groups]
+  difficulty: 4
+  stimulus: >-
+    Over the past decade, the average price of new cars has risen faster than
+    inflation. Yet car buyers today spend a smaller share of their income on
+    cars than buyers did a decade ago.
+  prompt: Which one of the following, if true, most helps to explain these facts?
+  options:
+    - text: Cars last longer now, so people buy new ones less often.
+      correct: true
+      why: Buying less often lowers total spending on cars even as each car costs more.
+    - text: Most new cars today include safety features that used to be optional, such as backup cameras and automatic emergency braking.
+      trap: true_irrelevant
+      why: This might explain higher prices but not lower spending.
+    - text: Used-car prices have also risen faster than inflation.
+      trap: deepens
+      why: Higher used-car prices would make spending on cars even higher.
+    - text: The number of car models on the market has grown.
+      trap: true_irrelevant
+      why: More models doesn't explain spending.
+    - text: Car buyers' incomes have risen more slowly than inflation.
+      trap: deepens
+      why: Slower income growth would raise the share spent on cars.
+  tldr: People replace cars less often.
+  steps:
+    - label: Puzzle
+      body: Pricier cars, smaller share of income.
+    - label: Resolve
+      body: Fewer purchases over time.
+  takeaway: Total spending depends on frequency as well as price.
+  siblings: [lsat-lr-0827]
+
+- id: lsat-lr-0832
+  type: paradox
+  kps: [kp-lsat-paradox-both]
+  difficulty: 4
+  stimulus: >-
+    In laboratory tests, a new fertilizer greatly increased the growth of
+    tomato plants. But farmers who used it in their fields saw no increase in
+    their tomato harvests.
+  prompt: Which one of the following, if true, most helps to resolve the apparent discrepancy?
+  options:
+    - text: The lab plants grew in nutrient-poor soil, while farm soils already had all the nutrients the fertilizer adds.
+      correct: true
+      why: The fertilizer helps only where nutrients are lacking, which was true in the lab but not on the farms.
+    - text: The fertilizer is more expensive than most other fertilizers, and farmers must apply it twice as often during the growing season.
+      trap: out_of_scope
+      why: Cost and frequency don't explain the lack of effect.
+    - text: The farmers grew several varieties of tomato.
+      trap: too_weak
+      why: Variety alone doesn't explain why there was no effect.
+    - text: The laboratory tests were repeated several times with the same results.
+      trap: deepens
+      why: Repeated lab success makes the farm result more puzzling.
+    - text: Tomato prices fell during the season.
+      trap: out_of_scope
+      why: Prices don't affect harvest size.
+  tldr: The fertilizer only helps nutrient-poor soil.
+  steps:
+    - label: Puzzle
+      body: Worked in the lab, not on farms.
+    - label: Resolve
+      body: A condition present in the lab was missing on the farms.
+  takeaway: Lab-to-field puzzles are often explained by a difference in conditions.
+  siblings: [lsat-lr-0826]
+
+- id: lsat-lr-0833
+  type: paradox
+  kps: [kp-lsat-paradox-groups]
+  difficulty: 3
+  stimulus: >-
+    Among the students at a university, those who live on campus earn higher
+    grades than those who live off campus. Yet when the university required
+    all first-year students to live on campus, first-year grades did not
+    improve.
+  prompt: Which one of the following, if true, most helps to explain this?
+  options:
+    - text: Before the rule, the on-campus students were mostly those who could afford it and had more time to study.
+      correct: true
+      why: The grade gap reflected who chose to live on campus, not the effect of living there.
+    - text: Off-campus students at the university commute an average of forty minutes each way, often on crowded buses.
+      trap: deepens
+      why: Long commutes suggest living on campus should help.
+    - text: The university built new dormitories to house the first-year students.
+      trap: out_of_scope
+      why: New dorms don't explain why grades didn't improve.
+    - text: First-year students take mostly introductory courses.
+      trap: true_irrelevant
+      why: Course type doesn't explain the pattern.
+    - text: Students who live on campus participate in more clubs.
+      trap: too_weak
+      why: Club participation doesn't explain why the requirement had no effect.
+  tldr: The earlier gap reflected who chose to live on campus.
+  steps:
+    - label: Puzzle
+      body: On-campus students do better, but requiring it didn't help.
+    - label: Resolve
+      body: Self-selection explains the original gap.
+  takeaway: A difference between groups that chose differently may disappear when the choice is removed.
+  siblings: [lsat-lr-0819]
+
+- id: lsat-lr-0834
+  type: paradox
+  kps: [kp-lsat-paradox-both]
+  difficulty: 2
+  stimulus: >-
+    The store cut its prices on winter coats by half, yet it sold fewer coats
+    than it did the month before the sale.
+  prompt: Which one of the following, if true, most helps to explain the drop in sales?
+  options:
+    - text: The sale began in early spring, when few people want winter coats.
+      correct: true
+      why: Low seasonal demand can outweigh the effect of lower prices.
+    - text: The store's competitors charged full price for winter coats that month, and some advertised new styles.
+      trap: deepens
+      why: Higher competitor prices should help the store sell more.
+    - text: The store advertised the sale in local newspapers.
+      trap: deepens
+      why: Advertising should raise sales.
+    - text: The coats on sale were made of high-quality wool.
+      trap: deepens
+      why: Quality should make the coats more appealing.
+    - text: The store also sells summer clothing.
+      trap: true_irrelevant
+      why: Other products don't explain coat sales.
+  tldr: Spring demand for winter coats is low.
+  steps:
+    - label: Puzzle
+      body: Half price, fewer sales.
+    - label: Resolve
+      body: Demand fell for another reason.
+  takeaway: A price change can be swamped by a change in demand.
+  siblings: [lsat-lr-0805]
+
+- id: lsat-lr-0835
+  type: paradox
+  kps: [kp-lsat-paradox-groups]
+  difficulty: 4
+  stimulus: >-
+    Most of the region's wolves were relocated to a nature reserve. Ranchers
+    expected their losses of sheep to wolves to fall sharply. Instead, the
+    ranchers' losses stayed about the same.
+  prompt: Which one of the following, if true, most helps to explain why the losses didn't fall?
+  options:
+    - text: Nearly all the sheep killed had been killed by a few wolf packs that weren't relocated.
+      correct: true
+      why: If the packs doing the killing stayed, removing the others wouldn't reduce losses.
+    - text: The nature reserve is far from the region's ranches, and the relocated wolves have not been seen near the ranches since the move.
+      trap: deepens
+      why: This makes it even more puzzling that losses stayed the same.
+    - text: Wolves sometimes kill deer and elk as well as sheep.
+      trap: true_irrelevant
+      why: Their other prey doesn't explain sheep losses.
+    - text: Ranchers in other regions have also lost sheep to wolves.
+      trap: irrelevant_comparison
+      why: Other regions don't explain this one.
+    - text: The number of sheep in the region stayed about the same.
+      trap: deepens
+      why: A stable flock size removes one possible explanation, deepening the puzzle.
+  tldr: The wolves doing the killing weren't the ones relocated.
+  steps:
+    - label: Puzzle
+      body: Most wolves moved, yet losses unchanged.
+    - label: Resolve
+      body: The ones that remained caused the losses.
+  takeaway: Removing most of a group won't help if the remainder causes most of the effect.
+  siblings: [lsat-lr-0833]
+
+- id: lsat-lr-0836
+  type: paradox
+  kps: [kp-lsat-paradox-both]
+  difficulty: 4
+  stimulus: >-
+    Electric cars produce no exhaust. Yet a study found that in the country of
+    Dalmar, switching from a gasoline car to an electric car does little to
+    reduce a driver's contribution to air pollution.
+  prompt: Which one of the following, if true, most helps to explain the study's finding?
+  options:
+    - text: Most of Dalmar's electricity comes from coal plants that emit heavy air pollution.
+      correct: true
+      why: Charging the car shifts pollution to power plants, so total pollution barely drops.
+    - text: Electric cars in Dalmar cost more than gasoline cars, even after the government rebate that most buyers receive.
+      trap: out_of_scope
+      why: Price doesn't bear on pollution.
+    - text: Electric cars are quieter than gasoline cars.
+      trap: out_of_scope
+      why: Noise isn't air pollution.
+    - text: Few drivers in Dalmar own electric cars.
+      trap: true_irrelevant
+      why: How many own them doesn't explain each switch's effect.
+    - text: Gasoline cars in Dalmar must meet strict emission standards.
+      trap: too_weak
+      why: Cleaner gasoline cars narrow the gap somewhat, but don't explain why electric cars help so little.
+  tldr: The pollution moves to coal-fired power plants.
+  steps:
+    - label: Puzzle
+      body: No exhaust, yet little pollution benefit.
+    - label: Resolve
+      body: The pollution comes from making the electricity.
+  takeaway: Look for where an effect is displaced rather than eliminated.
+  siblings: [lsat-lr-0832]
+
+- id: lsat-lr-0837
+  type: paradox
+  kps: [kp-lsat-paradox-groups]
+  difficulty: 3
+  stimulus: >-
+    Each of the company's three regional offices reported higher profits this
+    year than last year. Yet the company's total profit fell.
+  prompt: Which one of the following, if true, most helps to resolve the apparent discrepancy?
+  options:
+    - text: The company's head office, not part of any region, ran up much larger losses this year.
+      correct: true
+      why: Losses outside the regional offices can outweigh their gains.
+    - text: The regional offices' profits rose by different amounts, with the largest gain in the western office.
+      trap: too_weak
+      why: Uneven gains are still gains and don't explain a total loss.
+    - text: The company plans to open a fourth regional office next year.
+      trap: out_of_scope
+      why: Future plans don't explain this year's results.
+    - text: Each regional office hired more employees this year.
+      trap: true_irrelevant
+      why: Hiring is already reflected in each office's profit.
+    - text: Profits rose at most of the company's competitors.
+      trap: irrelevant_comparison
+      why: Competitors' results don't explain this.
+  tldr: Losses outside the regions pulled the total down.
+  steps:
+    - label: Puzzle
+      body: Every region up, total down.
+    - label: Resolve
+      body: Some part of the company isn't in the regions.
+  takeaway: If every listed part rose but the whole fell, something outside the list fell.
+  siblings: [lsat-lr-0835]

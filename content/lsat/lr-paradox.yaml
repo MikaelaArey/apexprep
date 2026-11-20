@@ -1,0 +1,674 @@
+# LSAT Logical Reasoning: Paradox (resolve the discrepancy) questions. Original items written for ApexPrep.
+# The correct option is listed first; the build shuffles answer order.
+
+- id: lsat-lr-0800
+  type: paradox
+  kps: [kp-lsat-paradox-both]
+  difficulty: 2
+  stimulus: >-
+    The town installed brighter streetlights on Elm Avenue to reduce
+    nighttime crime there. Yet in the year after the new lights went up,
+    reported crimes on Elm Avenue increased.
+  prompt: Which one of the following, if true, most helps to resolve the apparent discrepancy described above?
+  options:
+    - text: With better lighting, residents could see crimes they'd have missed before and reported more of them.
+      correct: true
+      why: More crimes were reported, not necessarily committed, so the lights could still have reduced crime.
+    - text: Crime on most other streets in the town remained about the same during that year, according to police records.
+      trap: deepens
+      why: If crime was stable elsewhere, the rise on Elm Avenue looks even more puzzling.
+    - text: The new streetlights use less electricity than the old ones.
+      trap: out_of_scope
+      why: Energy use doesn't explain the crime figures.
+    - text: Some residents of Elm Avenue said the new lights were too bright.
+      trap: true_irrelevant
+      why: Complaints about brightness don't explain more reported crime.
+    - text: Brighter streetlights have reduced crime in many other towns.
+      trap: deepens
+      why: This makes the result on Elm Avenue harder to explain.
+  tldr: Better visibility raised reporting, not necessarily crime.
+  steps:
+    - label: Puzzle
+      body: Brighter lights should cut crime, but reported crime rose.
+    - label: Resolve
+      body: Find a reason both facts can be true at once.
+  takeaway: A rise in reported events can reflect better detection rather than more events.
+
+- id: lsat-lr-0801
+  type: paradox
+  kps: [kp-lsat-paradox-both]
+  difficulty: 3
+  stimulus: >-
+    Over the past decade, the average amount of time patients spend in the
+    hospital after surgery has dropped sharply. Yet over the same period, the
+    average hospital bill for surgical patients has risen.
+  prompt: Which one of the following, if true, most helps to explain the facts described above?
+  options:
+    - text: The cost of surgical procedures and equipment has risen faster than shorter stays have saved.
+      correct: true
+      why: Higher costs of the surgery itself can outweigh the savings from shorter stays.
+    - text: Patients prefer to recover at home rather than in the hospital, and most say they recover more comfortably there.
+      trap: true_irrelevant
+      why: This might explain shorter stays but not higher bills.
+    - text: The number of surgeons in the country has increased.
+      trap: out_of_scope
+      why: More surgeons doesn't explain higher bills per patient.
+    - text: Hospital stays after surgery are shorter in some countries than in others.
+      trap: irrelevant_comparison
+      why: Comparisons between countries don't explain this trend.
+    - text: The daily cost of a hospital stay has fallen over the decade.
+      trap: deepens
+      why: Cheaper days plus fewer days should lower bills, deepening the puzzle.
+  tldr: Pricier procedures outweigh the savings from shorter stays.
+  steps:
+    - label: Puzzle
+      body: Shorter stays but higher bills.
+    - label: Resolve
+      body: Some other part of the bill must have risen.
+  takeaway: When a total rises while one part falls, look for another part that grew.
+
+- id: lsat-lr-0802
+  type: paradox
+  kps: [kp-lsat-paradox-groups]
+  difficulty: 3
+  stimulus: >-
+    In a study, children who attended preschool scored higher on reading tests
+    in first grade than children who did not. But by fifth grade, the two
+    groups' reading scores were the same.
+  prompt: Which one of the following, if true, most helps to explain the study's results?
+  options:
+    - text: The schools gave extra reading help to children who started first grade behind, until they caught up.
+      correct: true
+      why: Catch-up help explains why an early gap could close by fifth grade.
+    - text: The children who attended preschool came from families with higher average incomes than the other children in the study.
+      trap: deepens
+      why: A lasting advantage like income would make the gap more likely to persist.
+    - text: Some children in the study moved to different schools between first and fifth grade.
+      trap: too_weak
+      why: Some moving doesn't explain why the groups converged.
+    - text: Reading tests in fifth grade are longer than those in first grade.
+      trap: true_irrelevant
+      why: Test length doesn't explain the closing gap.
+    - text: Children who attended preschool also scored higher in math in first grade.
+      trap: true_irrelevant
+      why: Math scores don't explain the reading pattern.
+  tldr: Catch-up help closed the gap.
+  steps:
+    - label: Puzzle
+      body: An early advantage disappeared.
+    - label: Resolve
+      body: Something helped the other group catch up.
+  takeaway: When a group difference vanishes, look for something that changed one group later.
+
+- id: lsat-lr-0803
+  type: paradox
+  kps: [kp-lsat-paradox-both]
+  difficulty: 3
+  stimulus: >-
+    Fewer people visited the city's art museum this year than last year. Yet
+    the museum's revenue from ticket sales was higher this year.
+  prompt: Which one of the following, if true, most helps to resolve the apparent discrepancy?
+  options:
+    - text: The museum raised its ticket price at the start of the year.
+      correct: true
+      why: Higher prices can raise revenue even with fewer visitors.
+    - text: The museum opened a new gift shop this year, which sold more items than the old one.
+      trap: out_of_scope
+      why: Gift-shop sales aren't ticket revenue.
+    - text: Attendance at other museums in the city also fell.
+      trap: true_irrelevant
+      why: A city-wide decline doesn't explain higher ticket revenue.
+    - text: More of this year's visitors used free passes than last year's visitors did, mostly through a new program for local schools.
+      trap: deepens
+      why: More free visits would lower ticket revenue, deepening the puzzle.
+    - text: The museum was closed for two weeks for repairs last year.
+      trap: deepens
+      why: A closure last year would make this year's lower attendance even more surprising.
+  tldr: Higher prices, fewer visitors, more revenue.
+  steps:
+    - label: Puzzle
+      body: Fewer visitors, more ticket revenue.
+    - label: Resolve
+      body: Revenue per visitor rose.
+  takeaway: Revenue equals price times quantity; a change in price can resolve a quantity puzzle.
+
+- id: lsat-lr-0804
+  type: paradox
+  kps: [kp-lsat-paradox-groups]
+  difficulty: 4
+  stimulus: >-
+    In a certain city, people who live near the main highway have higher rates
+    of asthma than people elsewhere in the city. Yet air-quality monitors show
+    that pollution levels near the highway are no higher than in the rest of
+    the city.
+  prompt: Which one of the following, if true, most helps to explain this?
+  options:
+    - text: The monitors sit on rooftops, while the worst highway exhaust stays near the ground, where people breathe.
+      correct: true
+      why: The monitors would miss the pollution residents actually breathe, so both facts can hold.
+    - text: Asthma rates in the city have been rising for several years, especially among children and older adults.
+      trap: true_irrelevant
+      why: A citywide trend doesn't explain the difference near the highway.
+    - text: The city plans to add more air-quality monitors next year.
+      trap: out_of_scope
+      why: Future monitors don't explain current data.
+    - text: People who live near the highway visit doctors as often as other residents do.
+      trap: deepens
+      why: Equal doctor visits rule out a detection difference, leaving the puzzle intact.
+    - text: Air pollution is known to worsen asthma.
+      trap: restates_premise
+      why: This is the background assumption that creates the puzzle.
+  tldr: The monitors miss ground-level exhaust.
+  steps:
+    - label: Puzzle
+      body: More asthma near the highway but no more measured pollution.
+    - label: Resolve
+      body: The measurements may not capture what residents breathe.
+  takeaway: A discrepancy can come from a measurement that doesn't measure the right thing.
+  siblings: [lsat-lr-0802]
+
+- id: lsat-lr-0805
+  type: paradox
+  kps: [kp-lsat-paradox-both]
+  difficulty: 2
+  stimulus: >-
+    Although the bakery sold more loaves of bread this month than last month,
+    its profit on bread was lower this month.
+  prompt: Which one of the following, if true, most helps to explain this?
+  options:
+    - text: The price of flour rose sharply this month, while the bakery's bread prices stayed the same.
+      correct: true
+      why: Higher costs at the same price mean less profit per loaf, which can outweigh higher sales.
+    - text: The bakery introduced a new kind of bread this month.
+      trap: too_weak
+      why: A new bread alone doesn't explain lower profit.
+    - text: The bakery's sales of pastries also rose this month, helped by a promotion it ran in the local newspaper.
+      trap: out_of_scope
+      why: Pastry sales don't explain bread profit.
+    - text: The bakery raised its bread prices this month.
+      trap: deepens
+      why: Higher prices with more sales would raise profit.
+    - text: Several other bakeries in town closed last month.
+      trap: true_irrelevant
+      why: This might explain more sales but not lower profit.
+  tldr: Costs rose, so each loaf earned less.
+  steps:
+    - label: Puzzle
+      body: More loaves sold, less profit.
+    - label: Resolve
+      body: Profit per loaf fell.
+  takeaway: Profit = revenue − cost; a cost increase can resolve a sales-versus-profit puzzle.
+  siblings: [lsat-lr-0801]
+
+- id: lsat-lr-0806
+  type: paradox
+  kps: [kp-lsat-paradox-groups, kp-lsat-numbers-proportions]
+  difficulty: 4
+  stimulus: >-
+    Among drivers in the country, those who wear seat belts are involved in
+    more accidents per mile driven than those who don't. Yet traffic-safety
+    experts insist that wearing a seat belt makes drivers safer.
+  prompt: Which one of the following, if true, most helps to resolve the apparent conflict?
+  options:
+    - text: Seat belts don't prevent accidents but greatly reduce the chance that a driver in one is seriously hurt.
+      correct: true
+      why: >-
+        "Safer" can mean fewer injuries, not fewer accidents, so both claims can be true.
+    - text: Most drivers in the country wear seat belts, and the share of those who do has been rising for twenty years.
+      trap: true_irrelevant
+      why: How common seat belts are doesn't explain the accident rate difference.
+    - text: Drivers who don't wear seat belts are more likely to speed.
+      trap: deepens
+      why: Speeding should mean more accidents for non-wearers, making the data more puzzling.
+    - text: Traffic-safety experts usually wear seat belts themselves.
+      trap: out_of_scope
+      why: The experts' habits don't resolve the conflict.
+    - text: Seat belts are more comfortable than they used to be.
+      trap: out_of_scope
+      why: Comfort is irrelevant to the conflict.
+  tldr: Seat belts reduce injuries, not accidents.
+  steps:
+    - label: Puzzle
+      body: Belt wearers have more accidents, but belts make them safer.
+    - label: Resolve
+      body: Safety can mean surviving accidents, not avoiding them.
+  takeaway: Look for a shift between two measures (accidents versus injuries) that dissolves the conflict.
+  siblings: [lsat-lr-0804]
+
+- id: lsat-lr-0807
+  type: paradox
+  kps: [kp-lsat-paradox-both]
+  difficulty: 3
+  stimulus: >-
+    A drug company's new allergy medicine was more effective than its older
+    one in clinical trials, and it costs the same. Yet in its first year, the
+    new medicine sold far less than the older one.
+  prompt: Which one of the following, if true, most helps to explain the new medicine's low sales?
+  options:
+    - text: The new medicine required a prescription, while the old one was sold over the counter.
+      correct: true
+      why: Needing a doctor's visit is a real barrier that can depress sales despite better results.
+    - text: The new medicine was tested on more patients than the old medicine had been, in trials conducted at several dozen hospitals.
+      trap: deepens
+      why: More extensive testing would, if anything, make the new medicine more attractive.
+    - text: Allergy season was unusually mild that year.
+      trap: doesnt_differentiate
+      why: A mild season would reduce sales of both medicines, not just the new one.
+    - text: Doctors who tried the new medicine generally praised it.
+      trap: deepens
+      why: Praise should increase sales.
+    - text: The company spent more on advertising the new medicine than the old one.
+      trap: deepens
+      why: More advertising should raise the new medicine's sales.
+  tldr: A prescription requirement limited sales.
+  steps:
+    - label: Puzzle
+      body: Better, same price, yet sold less.
+    - label: Resolve
+      body: Find a barrier that affects only the new medicine.
+  takeaway: The resolving fact must affect one side differently; a factor hitting both sides doesn't explain a difference.
+
+- id: lsat-lr-0808
+  type: paradox
+  kps: [kp-lsat-paradox-groups]
+  difficulty: 4
+  stimulus: >-
+    In a survey, most residents of the county said that crime in the county
+    had increased over the past five years. But according to police records,
+    the county's crime rate fell during that period.
+  prompt: Which one of the following, if true, most helps to resolve the apparent discrepancy?
+  options:
+    - text: News coverage of crime in the county rose sharply over the five years.
+      correct: true
+      why: More coverage can make people think crime is rising even when it's falling.
+    - text: The county's population grew by 10 percent over the five years.
+      trap: too_weak
+      why: The crime rate already accounts for population, so this doesn't explain the views.
+    - text: Police records in the county are generally considered accurate by independent auditors who review them each year.
+      trap: deepens
+      why: Reliable records make the residents' belief harder to explain.
+    - text: Most residents of the county had not personally been victims of crime.
+      trap: too_weak
+      why: This hints their beliefs come from elsewhere but doesn't explain why they think crime rose.
+    - text: Crime rates fell in most neighboring counties as well.
+      trap: true_irrelevant
+      why: Regional trends don't explain residents' mistaken belief.
+  tldr: More news coverage fed a belief that crime was rising.
+  steps:
+    - label: Puzzle
+      body: Residents think crime rose; records show it fell.
+    - label: Resolve
+      body: Explain why perception diverged from reality.
+  takeaway: Perception-versus-reality puzzles are resolved by what shapes perception.
+
+- id: lsat-lr-0809
+  type: paradox
+  kps: [kp-lsat-paradox-both]
+  difficulty: 3
+  stimulus: >-
+    Hummingbirds have very high metabolic rates and must feed almost
+    constantly during the day. Yet they survive cold nights without eating
+    for many hours.
+  prompt: Which one of the following, if true, most helps to explain how hummingbirds survive the night?
+  options:
+    - text: At night, hummingbirds enter a sleep-like state that lowers their body temperature and metabolism.
+      correct: true
+      why: Lowering metabolism at night cuts their energy needs, so they can go hours without food.
+    - text: Hummingbirds feed mostly on flower nectar, which is high in sugar and which they can digest in less than an hour.
+      trap: true_irrelevant
+      why: Their diet doesn't explain how they last the night.
+    - text: Hummingbirds can fly backward.
+      trap: out_of_scope
+      why: Flight ability is irrelevant.
+    - text: Hummingbirds lose heat rapidly because of their small size.
+      trap: deepens
+      why: Rapid heat loss would make surviving cold nights harder.
+    - text: Some hummingbird species migrate long distances.
+      trap: out_of_scope
+      why: Migration doesn't explain overnight survival.
+  tldr: They slow their metabolism at night.
+  steps:
+    - label: Puzzle
+      body: Constant feeding needed, yet long fasts at night.
+    - label: Resolve
+      body: Their needs must drop at night.
+  takeaway: Resolve "needs X constantly, yet survives without X" by showing the need changes.
+
+- id: lsat-lr-0810
+  type: paradox
+  kps: [kp-lsat-paradox-groups, kp-lsat-numbers-proportions]
+  difficulty: 5
+  stimulus: >-
+    Hospital A has a higher overall death rate for surgical patients than
+    Hospital B. Yet for every type of surgery the two hospitals perform,
+    Hospital A's death rate is lower than Hospital B's.
+  prompt: Which one of the following, if true, most helps to explain these facts?
+  options:
+    - text: A much larger share of Hospital A's surgeries are high-risk operations with high death rates everywhere.
+      correct: true
+      why: If A does mostly risky surgeries, its overall rate can be higher even though it does better on each type.
+    - text: Hospital B performs more surgeries in total than Hospital A, partly because it has two more operating rooms.
+      trap: too_weak
+      why: Total volume alone doesn't explain the reversal.
+    - text: Hospital A's surgeons have more years of experience than Hospital B's.
+      trap: true_irrelevant
+      why: This might explain A's better rates by type, but not its higher overall rate.
+    - text: Both hospitals perform the same mix of surgeries.
+      trap: deepens
+      why: With the same mix, A's lower rate on each type would give it a lower overall rate.
+    - text: Hospital B is located in a larger city than Hospital A.
+      trap: out_of_scope
+      why: Location doesn't explain the statistical pattern.
+  tldr: A's case mix is weighted toward high-risk surgeries.
+  steps:
+    - label: Puzzle
+      body: A is better on every type but worse overall.
+    - label: Resolve
+      body: The overall rate depends on the mix of surgery types.
+  takeaway: An average can reverse a pattern that holds within every subgroup when the groups have different mixes.
+  siblings: [lsat-lr-0806]
+
+- id: lsat-lr-0811
+  type: paradox
+  kps: [kp-lsat-paradox-both]
+  difficulty: 2
+  stimulus: >-
+    The new highway was built to cut travel time between the two cities.
+    Commuters report that the trip takes just as long as it did before the
+    highway opened.
+  prompt: Which one of the following, if true, most helps to explain the commuters' reports?
+  options:
+    - text: The new highway drew so many more drivers that it's now as congested as the old route was.
+      correct: true
+      why: New traffic filled the added capacity, so travel time didn't improve.
+    - text: The new highway is shorter than the old route.
+      trap: deepens
+      why: A shorter route should cut travel time.
+    - text: The highway cost more to build than planners expected, partly because of unexpected delays in buying land along the route.
+      trap: out_of_scope
+      why: Construction cost doesn't explain travel time.
+    - text: Some commuters take the train between the two cities.
+      trap: true_irrelevant
+      why: Train riders don't explain highway travel times.
+    - text: The speed limit on the new highway is higher than on the old route.
+      trap: deepens
+      why: A higher limit should shorten trips.
+  tldr: New drivers filled the new road.
+  steps:
+    - label: Puzzle
+      body: A faster road, but trips take as long.
+    - label: Resolve
+      body: Something offset the gain.
+  takeaway: Plans often fail because people respond to them; look for that response.
+  siblings: [lsat-lr-0800]
+
+- id: lsat-lr-0812
+  type: paradox
+  kps: [kp-lsat-paradox-groups]
+  difficulty: 4
+  stimulus: >-
+    In the country of Veland, women now earn the majority of university
+    degrees. Yet women hold only a small share of the senior positions in
+    Veland's largest companies.
+  prompt: Which one of the following, if true, most helps to explain these facts?
+  options:
+    - text: Senior executives at large companies usually began their careers about thirty years ago, when far fewer women earned degrees.
+      correct: true
+      why: Today's executives come from an older cohort, so recent degree trends haven't reached senior levels yet.
+    - text: Women in Veland are more likely than men to earn degrees in the humanities.
+      trap: too_weak
+      why: A difference in field might matter a little, but it doesn't explain the size of the gap.
+    - text: Most large companies in Veland require senior executives to have university degrees.
+      trap: deepens
+      why: If degrees are required and women earn most of them, the gap becomes more puzzling.
+    - text: The number of large companies in Veland has grown over the past decade, mainly in technology and finance.
+      trap: true_irrelevant
+      why: Growth in companies doesn't explain who holds senior positions.
+    - text: Women in Veland earn degrees at the same rate as women in neighboring countries.
+      trap: irrelevant_comparison
+      why: Comparisons with other countries don't explain the gap.
+  tldr: Executives come from older cohorts, when fewer women had degrees.
+  steps:
+    - label: Puzzle
+      body: Women earn most degrees but hold few senior jobs.
+    - label: Resolve
+      body: Senior jobs reflect the past, not current graduation rates.
+  takeaway: Time lags can resolve a mismatch between current inputs and current outcomes.
+
+- id: lsat-lr-0813
+  type: paradox
+  kps: [kp-lsat-paradox-both]
+  difficulty: 3
+  stimulus: >-
+    Studies show that people who exercise regularly sleep better than people
+    who don't. Yet in a study where sedentary adults began exercising, many
+    reported sleeping worse during the first few weeks.
+  prompt: Which one of the following, if true, most helps to reconcile these findings?
+  options:
+    - text: Starting a new exercise routine often causes muscle soreness that disturbs sleep for a few weeks.
+      correct: true
+      why: Short-term soreness explains worse sleep early, consistent with better sleep over time.
+    - text: Some regular exercisers have trouble sleeping, though usually because of stress at work rather than anything related to exercise.
+      trap: too_weak
+      why: Exceptions among regular exercisers don't explain the new exercisers' worse sleep.
+    - text: People who exercise regularly tend to eat healthier diets.
+      trap: true_irrelevant
+      why: Diet doesn't explain worse sleep among beginners.
+    - text: The study participants exercised in the morning.
+      trap: too_weak
+      why: Timing alone doesn't explain the temporary worsening.
+    - text: Sleep quality generally declines with age.
+      trap: true_irrelevant
+      why: Aging doesn't explain a few weeks of worse sleep.
+  tldr: Early soreness disrupts sleep before the benefits arrive.
+  steps:
+    - label: Puzzle
+      body: Exercise helps sleep, but beginners slept worse.
+    - label: Resolve
+      body: A short-term cost that fades.
+  takeaway: Short-term and long-term effects can point in opposite directions.
+
+- id: lsat-lr-0814
+  type: paradox
+  kps: [kp-lsat-paradox-both]
+  difficulty: 4
+  stimulus: >-
+    To protect a rare wildflower, a park banned hikers from the meadow where it
+    grows. Within five years, the wildflower had nearly vanished from the
+    meadow.
+  prompt: Which one of the following, if true, most helps to explain the wildflower's decline?
+  options:
+    - text: Hikers had kept the meadow's trails open, and without them, taller shrubs spread and shaded out the flower.
+      correct: true
+      why: The ban removed a disturbance the flower depended on, so it declined despite protection.
+    - text: The wildflower also grows in several other parks in the region, though in much smaller numbers than it did in this meadow.
+      trap: true_irrelevant
+      why: Its presence elsewhere doesn't explain its decline here.
+    - text: Some hikers ignored the ban and entered the meadow anyway.
+      trap: too_weak
+      why: A few trespassers likely wouldn't cause a near disappearance, especially if hikers weren't the main threat.
+    - text: The park put up signs explaining why the meadow was closed.
+      trap: out_of_scope
+      why: Signs don't explain the decline.
+    - text: Hikers had sometimes picked the wildflower before the ban.
+      trap: deepens
+      why: This makes the ban look helpful, deepening the puzzle.
+  tldr: Hikers had been holding back the shrubs that crowded the flower out.
+  steps:
+    - label: Puzzle
+      body: The protection was followed by decline.
+    - label: Resolve
+      body: The thing removed was secretly helping.
+  takeaway: When removing a supposed threat backfires, look for a hidden benefit that threat provided.
+  siblings: [lsat-lr-0811]
+
+- id: lsat-lr-0815
+  type: paradox
+  kps: [kp-lsat-paradox-groups]
+  difficulty: 3
+  stimulus: >-
+    Average incomes in the town of Millbrook rose by 15 percent last year. Yet
+    the incomes of most Millbrook residents did not rise at all.
+  prompt: Which one of the following, if true, most helps to explain these facts?
+  options:
+    - text: A few very wealthy families moved to Millbrook last year.
+      correct: true
+      why: A few high earners can raise the average while most residents' incomes stay flat.
+    - text: Prices in Millbrook rose by about 3 percent last year, mostly because of higher housing and food costs.
+      trap: true_irrelevant
+      why: Inflation doesn't explain the gap between average and typical income.
+    - text: Most Millbrook residents work in the town.
+      trap: true_irrelevant
+      why: Where they work doesn't explain the statistics.
+    - text: Several residents of Millbrook retired last year.
+      trap: wrong_direction
+      why: Retirement usually lowers incomes, which wouldn't raise the average.
+    - text: Average incomes rose in nearby towns as well.
+      trap: irrelevant_comparison
+      why: Other towns don't explain Millbrook's pattern.
+  tldr: A few high earners can pull up an average.
+  steps:
+    - label: Puzzle
+      body: Average rose; most incomes didn't.
+    - label: Resolve
+      body: A few large values moved the average.
+  takeaway: An average can change without most individuals changing.
+  siblings: [lsat-lr-0810]
+
+- id: lsat-lr-0816
+  type: paradox
+  kps: [kp-lsat-paradox-both]
+  difficulty: 3
+  stimulus: >-
+    Because its city is far from any ocean, the aquarium has always relied on
+    shipments of seawater. Last year it stopped buying seawater, yet its
+    saltwater tanks remain healthy.
+  prompt: Which one of the following, if true, most helps to explain how the tanks remain healthy?
+  options:
+    - text: The aquarium now makes its own seawater by mixing purified water with sea salts.
+      correct: true
+      why: Making seawater on site means it no longer needs shipments.
+    - text: Shipping seawater had become expensive, especially after fuel prices rose sharply over the previous two years.
+      trap: true_irrelevant
+      why: This explains why it stopped buying, not how the tanks stay healthy.
+    - text: Several freshwater species were added to the aquarium last year.
+      trap: out_of_scope
+      why: Freshwater additions don't explain the saltwater tanks.
+    - text: Saltwater fish can be harmed by sudden changes in water chemistry.
+      trap: deepens
+      why: This makes stopping shipments seem riskier.
+    - text: The aquarium's attendance rose last year.
+      trap: out_of_scope
+      why: Attendance doesn't explain healthy tanks.
+  tldr: It now makes its own seawater.
+  steps:
+    - label: Puzzle
+      body: No seawater purchases, yet healthy saltwater tanks.
+    - label: Resolve
+      body: Another source of seawater.
+  takeaway: If something stops but its effect continues, look for a substitute source.
+
+- id: lsat-lr-0817
+  type: paradox
+  kps: [kp-lsat-paradox-groups]
+  difficulty: 4
+  stimulus: >-
+    Patients treated at the clinic with the new therapy for back pain report
+    much less pain afterward than patients given the standard therapy. Yet the
+    clinic's doctors, who examined both groups, found no difference in the
+    patients' physical condition.
+  prompt: Which one of the following, if true, most helps to explain these findings?
+  options:
+    - text: The new therapy calms the nerves that carry pain signals without changing the physical source of the pain.
+      correct: true
+      why: Less pain with the same physical condition fits a therapy that acts on pain signals.
+    - text: Patients given the new therapy were examined by more of the clinic's doctors than patients given the standard therapy were.
+      trap: too_weak
+      why: More examiners doesn't explain why reported pain and physical condition diverge.
+    - text: Back pain is one of the most common reasons people visit doctors.
+      trap: true_irrelevant
+      why: Prevalence doesn't explain the findings.
+    - text: The new therapy is more expensive than the standard therapy.
+      trap: out_of_scope
+      why: Cost doesn't explain the difference.
+    - text: Patients given the new therapy had more severe physical damage before treatment.
+      trap: deepens
+      why: More damage would make lower reported pain more surprising.
+  tldr: The therapy reduces pain signals without healing the cause.
+  steps:
+    - label: Puzzle
+      body: Less pain, same physical condition.
+    - label: Resolve
+      body: Pain can change without the condition changing.
+  takeaway: Two measures can diverge when a treatment affects one and not the other.
+  siblings: [lsat-lr-0804]
+
+- id: lsat-lr-0818
+  type: paradox
+  kps: [kp-lsat-paradox-both]
+  difficulty: 4
+  stimulus: >-
+    Since the city began charging a fee for each bag of household trash
+    collected, the total weight of trash collected has fallen by 30 percent.
+    Yet city officials report that the amount of trash residents produce has
+    not decreased.
+  prompt: Which one of the following, if true, most helps to resolve the apparent discrepancy?
+  options:
+    - text: Many residents now take their trash to dumpsters at nearby businesses or dump it illegally to avoid the fee.
+      correct: true
+      why: Trash that bypasses collection lowers the collected weight without lowering production.
+    - text: The fee was set at a level the city's residents could easily afford, according to a study the city commissioned.
+      trap: too_weak
+      why: Affordability doesn't explain where the uncollected trash went.
+    - text: Residents now recycle more of their waste, which the city doesn't count as trash.
+      trap: half_right
+      why: More recycling could explain the drop in collected trash, but officials say trash produced didn't fall, which recycling would lower.
+    - text: Neighboring cities have no trash fees.
+      trap: too_weak
+      why: This hints at an outlet but doesn't say residents use it.
+    - text: The city's population grew slightly over the period.
+      trap: deepens
+      why: More people should mean more trash collected.
+  tldr: Trash is being disposed of in other ways.
+  steps:
+    - label: Puzzle
+      body: Less trash collected, same trash produced.
+    - label: Resolve
+      body: The trash is going somewhere else.
+  takeaway: If an amount produced is constant but the amount measured falls, the rest is going elsewhere.
+  siblings: [lsat-lr-0816]
+
+- id: lsat-lr-0819
+  type: paradox
+  kps: [kp-lsat-paradox-groups]
+  difficulty: 3
+  stimulus: >-
+    Among the employees of a large company, those who work from home report
+    higher job satisfaction than those who work in the office. Yet when the
+    company allowed more employees to work from home, overall job satisfaction
+    did not rise.
+  prompt: Which one of the following, if true, most helps to explain this?
+  options:
+    - text: Those who first chose to work from home had jobs that suited it, unlike most of the employees who later switched.
+      correct: true
+      why: The original group's satisfaction reflected a good fit that the later switchers lacked.
+    - text: Employees who work from home save time and money on commuting, and many say they use the extra time to exercise.
+      trap: deepens
+      why: These benefits should raise satisfaction for new home workers.
+    - text: The company's office building was recently renovated, and office employees now have more natural light and quiet space.
+      trap: too_weak
+      why: A nicer office might help a little but doesn't explain why the switchers weren't happier.
+    - text: Job satisfaction varies from year to year.
+      trap: too_weak
+      why: Random variation doesn't explain the specific pattern.
+    - text: Most companies in the industry allow some work from home.
+      trap: irrelevant_comparison
+      why: Industry practice doesn't explain this result.
+  tldr: The early home workers were a self-selected, well-suited group.
+  steps:
+    - label: Puzzle
+      body: Home workers are happier, but expanding home work didn't raise satisfaction.
+    - label: Resolve
+      body: The original group differed from the new one.
+  takeaway: A benefit seen in a self-selected group may not carry over to others.
+  siblings: [lsat-lr-0812]
