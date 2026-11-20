@@ -1,7 +1,7 @@
 {
  "exam": "LSAT",
- "version": "d0845bca3b8d",
- "generatedAt": "2026-11-20T03:29:34.123Z",
+ "version": "d16bd19017e6",
+ "generatedAt": "2026-11-20T03:33:24.344Z",
  "items": [
   {
    "id": "lsat-lr-0325",
@@ -48766,7 +48766,7 @@
    ],
    "difficulty": 2,
    "rating": 2.76,
-   "rank": 24,
+   "rank": 29,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -48835,7 +48835,7 @@
    ],
    "difficulty": 3,
    "rating": 3.4,
-   "rank": 50,
+   "rank": 70,
    "targetSec": 78,
    "prompt": "The author mentions a tenant who stays on after a lease expires primarily in order to",
    "options": [
@@ -48971,9 +48971,9 @@
    "knowledgePoints": [
     "kp-rc-analogy"
    ],
-   "difficulty": 4,
+   "difficulty": 3,
    "rating": 3.83,
-   "rank": 74,
+   "rank": 98,
    "targetSec": 78,
    "prompt": "The justification based on the owner's conduct (paragraph 2) would most clearly support awarding title to the possessor in which one of the following cases?",
    "options": [
@@ -49040,9 +49040,9 @@
    "knowledgePoints": [
     "kp-rc-extreme-language"
    ],
-   "difficulty": 2,
+   "difficulty": 1,
    "rating": 2.75,
-   "rank": 22,
+   "rank": 27,
    "targetSec": 78,
    "prompt": "The author's attitude toward the reliance account (paragraph 4) can most accurately be described as",
    "options": [
@@ -49111,7 +49111,7 @@
    ],
    "difficulty": 3,
    "rating": 3.55,
-   "rank": 59,
+   "rank": 82,
    "targetSec": 78,
    "prompt": "The author would most likely agree with which one of the following statements?",
    "options": [
@@ -49180,7 +49180,7 @@
    ],
    "difficulty": 2,
    "rating": 3.12,
-   "rank": 37,
+   "rank": 53,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately describes the organization of the passage?",
    "options": [
@@ -49249,7 +49249,7 @@
    ],
    "difficulty": 1,
    "rating": 2.72,
-   "rank": 20,
+   "rank": 25,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -49318,7 +49318,7 @@
    ],
    "difficulty": 2,
    "rating": 3.35,
-   "rank": 40,
+   "rank": 56,
    "targetSec": 78,
    "prompt": "The author mentions that Wegener was a meteorologist primarily in order to",
    "options": [
@@ -49387,7 +49387,7 @@
    ],
    "difficulty": 1,
    "rating": 2.7,
-   "rank": 17,
+   "rank": 22,
    "targetSec": 78,
    "prompt": "The author's attitude toward the geologists who rejected Wegener's hypothesis is best described as",
    "options": [
@@ -49525,7 +49525,7 @@
    ],
    "difficulty": 3,
    "rating": 3.55,
-   "rank": 58,
+   "rank": 81,
    "targetSec": 78,
    "prompt": "The passage most strongly supports which one of the following statements?",
    "options": [
@@ -49592,9 +49592,9 @@
    "knowledgePoints": [
     "kp-rc-analogy"
    ],
-   "difficulty": 4,
+   "difficulty": 3,
    "rating": 3.86,
-   "rank": 75,
+   "rank": 99,
    "targetSec": 78,
    "prompt": "Which one of the following is most analogous to the history of Wegener's hypothesis as the author describes it?",
    "options": [
@@ -49663,7 +49663,7 @@
    ],
    "difficulty": 3,
    "rating": 3.57,
-   "rank": 63,
+   "rank": 86,
    "targetSec": 78,
    "prompt": "The author would be most likely to endorse which one of the following principles?",
    "options": [
@@ -49732,7 +49732,7 @@
    ],
    "difficulty": 1,
    "rating": 2.68,
-   "rank": 15,
+   "rank": 20,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -49801,7 +49801,7 @@
    ],
    "difficulty": 1,
    "rating": 2.25,
-   "rank": 11,
+   "rank": 15,
    "targetSec": 78,
    "prompt": "According to the passage, Parry argued that a system of fixed epithets would be",
    "options": [
@@ -49870,7 +49870,7 @@
    ],
    "difficulty": 2,
    "rating": 3.35,
-   "rank": 43,
+   "rank": 61,
    "targetSec": 78,
    "prompt": "The author describes singers who insisted that a song was the same \"word for word\" primarily in order to",
    "options": [
@@ -49939,7 +49939,7 @@
    ],
    "difficulty": 3,
    "rating": 3.55,
-   "rank": 62,
+   "rank": 85,
    "targetSec": 78,
    "prompt": "The critics mentioned in paragraph 4 would be most likely to agree with which one of the following?",
    "options": [
@@ -50006,9 +50006,9 @@
    "knowledgePoints": [
     "kp-rc-extreme-language"
    ],
-   "difficulty": 2,
+   "difficulty": 1,
    "rating": 2.75,
-   "rank": 21,
+   "rank": 26,
    "targetSec": 78,
    "prompt": "The author's attitude toward Parry's theory can most accurately be described as",
    "options": [
@@ -50075,9 +50075,9 @@
    "knowledgePoints": [
     "kp-rc-analogy"
    ],
-   "difficulty": 4,
+   "difficulty": 3,
    "rating": 3.79,
-   "rank": 71,
+   "rank": 95,
    "targetSec": 78,
    "prompt": "Which one of the following best exemplifies the kind of skill that the last sentence of the passage attributes to a poet in an oral tradition?",
    "options": [
@@ -50146,7 +50146,7 @@
    ],
    "difficulty": 3,
    "rating": 3.65,
-   "rank": 67,
+   "rank": 90,
    "targetSec": 78,
    "prompt": "As used in the last sentence of the passage, \"different demands\" refers most directly to",
    "options": [
@@ -50215,7 +50215,7 @@
    ],
    "difficulty": 2,
    "rating": 3.37,
-   "rank": 44,
+   "rank": 62,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately describes the relationship between the two passages?",
    "options": [
@@ -50284,7 +50284,7 @@
    ],
    "difficulty": 3,
    "rating": 3.65,
-   "rank": 65,
+   "rank": 88,
    "targetSec": 78,
    "prompt": "The authors of both passages would most likely agree that",
    "options": [
@@ -50353,7 +50353,7 @@
    ],
    "difficulty": 3,
    "rating": 3.7,
-   "rank": 68,
+   "rank": 91,
    "targetSec": 78,
    "prompt": "The author of passage B would most likely respond to the claim in passage A that nudges \"preserve freedom\" by arguing that",
    "options": [
@@ -50491,7 +50491,7 @@
    ],
    "difficulty": 3,
    "rating": 3.55,
-   "rank": 60,
+   "rank": 83,
    "targetSec": 78,
    "prompt": "Passage B suggests that a worker with high-interest debts who is automatically enrolled in a retirement plan",
    "options": [
@@ -50560,7 +50560,7 @@
    ],
    "difficulty": 3,
    "rating": 3.4,
-   "rank": 46,
+   "rank": 66,
    "targetSec": 78,
    "prompt": "In passage B, the reference to a law that requires saving serves mainly to",
    "options": [
@@ -50627,9 +50627,9 @@
    "knowledgePoints": [
     "kp-rc-extreme-language"
    ],
-   "difficulty": 2,
+   "difficulty": 1,
    "rating": 2.75,
-   "rank": 23,
+   "rank": 28,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately describes the attitude of the author of passage A toward nudges?",
    "options": [
@@ -50698,7 +50698,7 @@
    ],
    "difficulty": 2,
    "rating": 3.12,
-   "rank": 38,
+   "rank": 54,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -50836,7 +50836,7 @@
    ],
    "difficulty": 2,
    "rating": 3.4,
-   "rank": 45,
+   "rank": 64,
    "targetSec": 78,
    "prompt": "The author mentions a jury \"moved by prejudice\" primarily in order to",
    "options": [
@@ -50905,7 +50905,7 @@
    ],
    "difficulty": 3,
    "rating": 3.6,
-   "rank": 64,
+   "rank": 87,
    "targetSec": 78,
    "prompt": "It can be inferred from the passage that courts' unease with nullification is based mainly on concern for",
    "options": [
@@ -50975,7 +50975,7 @@
    ],
    "difficulty": 2,
    "rating": 3.1,
-   "rank": 30,
+   "rank": 41,
    "targetSec": 78,
    "prompt": "The author's attitude toward jury nullification is best described as",
    "options": [
@@ -51044,7 +51044,7 @@
    ],
    "difficulty": 5,
    "rating": 4.2,
-   "rank": 93,
+   "rank": 129,
    "targetSec": 78,
    "prompt": "Which one of the following situations is most analogous to the \"uneasy compromise\" described in the last paragraph?",
    "options": [
@@ -51114,7 +51114,7 @@
    ],
    "difficulty": 4,
    "rating": 3.95,
-   "rank": 87,
+   "rank": 117,
    "targetSec": 78,
    "prompt": "The defenders of nullification described in the passage would be most likely to agree with which one of the following?",
    "options": [
@@ -51183,7 +51183,7 @@
    ],
    "difficulty": 1,
    "rating": 2.7,
-   "rank": 18,
+   "rank": 23,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -51321,7 +51321,7 @@
    ],
    "difficulty": 3,
    "rating": 3.4,
-   "rank": 47,
+   "rank": 67,
    "targetSec": 78,
    "prompt": "The author mentions that lions hunt mostly at dusk and at night in order to",
    "options": [
@@ -51390,7 +51390,7 @@
    ],
    "difficulty": 4,
    "rating": 3.95,
-   "rank": 85,
+   "rank": 115,
    "targetSec": 78,
    "prompt": "The passage suggests that selection would be most likely to favor stripes in a population of zebras that",
    "options": [
@@ -51460,7 +51460,7 @@
    ],
    "difficulty": 4,
    "rating": 3.9,
-   "rank": 78,
+   "rank": 105,
    "targetSec": 78,
    "prompt": "The author would be most likely to agree with which one of the following statements?",
    "options": [
@@ -51529,7 +51529,7 @@
    ],
    "difficulty": 3,
    "rating": 3.45,
-   "rank": 56,
+   "rank": 78,
    "targetSec": 78,
    "prompt": "Which one of the following best describes the organization of the passage?",
    "options": [
@@ -51598,7 +51598,7 @@
    ],
    "difficulty": 5,
    "rating": 4.46,
-   "rank": 98,
+   "rank": 136,
    "targetSec": 78,
    "prompt": "Which one of the following findings, if true, would most strengthen the insect hypothesis as presented in the passage?",
    "options": [
@@ -51667,7 +51667,7 @@
    ],
    "difficulty": 3,
    "rating": 3.75,
-   "rank": 69,
+   "rank": 92,
    "targetSec": 78,
    "prompt": "The authors of the two passages would most likely disagree over whether",
    "options": [
@@ -51734,9 +51734,9 @@
    "knowledgePoints": [
     "kp-rc-comparative"
    ],
-   "difficulty": 4,
+   "difficulty": 3,
    "rating": 3.8,
-   "rank": 72,
+   "rank": 96,
    "targetSec": 78,
    "prompt": "Both passages accept which one of the following?",
    "options": [
@@ -51805,7 +51805,7 @@
    ],
    "difficulty": 3,
    "rating": 3.4,
-   "rank": 48,
+   "rank": 68,
    "targetSec": 78,
    "prompt": "In passage A, the remark that the visitors' objection \"mistakes familiarity for authenticity\" serves to",
    "options": [
@@ -51874,7 +51874,7 @@
    ],
    "difficulty": 4,
    "rating": 4.05,
-   "rank": 90,
+   "rank": 122,
    "targetSec": 78,
    "prompt": "The author of passage B would most likely respond to passage A's claim that cleaning recovers \"the surface the artist intended\" by pointing out that",
    "options": [
@@ -51943,7 +51943,7 @@
    ],
    "difficulty": 2,
    "rating": 3.1,
-   "rank": 35,
+   "rank": 49,
    "targetSec": 78,
    "prompt": "The attitude of the author of passage B toward thorough cleaning is best described as",
    "options": [
@@ -52013,7 +52013,7 @@
    ],
    "difficulty": 4,
    "rating": 4,
-   "rank": 88,
+   "rank": 120,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately describes how the two passages relate?",
    "options": [
@@ -52083,7 +52083,7 @@
    ],
    "difficulty": 5,
    "rating": 4.47,
-   "rank": 99,
+   "rank": 138,
    "targetSec": 78,
    "prompt": "Which one of the following practices would the author of passage B be most likely to endorse?",
    "options": [
@@ -52152,7 +52152,7 @@
    ],
    "difficulty": 2,
    "rating": 3.1,
-   "rank": 33,
+   "rank": 47,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately states the main point of the passage?",
    "options": [
@@ -52221,7 +52221,7 @@
    ],
    "difficulty": 1,
    "rating": 2.25,
-   "rank": 12,
+   "rank": 16,
    "targetSec": 78,
    "prompt": "According to the passage, high courts tend to overrule earlier decisions when the earlier decision",
    "options": [
@@ -52290,7 +52290,7 @@
    ],
    "difficulty": 3,
    "rating": 3.4,
-   "rank": 54,
+   "rank": 74,
    "targetSec": 78,
    "prompt": "The author's statement that legal questions reaching high courts \"are usually hard ones on which thoughtful people differ\" functions primarily to",
    "options": [
@@ -52359,7 +52359,7 @@
    ],
    "difficulty": 4,
    "rating": 3.9,
-   "rank": 83,
+   "rank": 112,
    "targetSec": 78,
    "prompt": "It can be inferred from the passage that the author would regard which one of the following as the weakest reason for overruling a precedent?",
    "options": [
@@ -52428,7 +52428,7 @@
    ],
    "difficulty": 2,
    "rating": 3.1,
-   "rank": 32,
+   "rank": 46,
    "targetSec": 78,
    "prompt": "The author's attitude toward the doctrine of precedent is best described as",
    "options": [
@@ -52495,9 +52495,9 @@
    "knowledgePoints": [
     "kp-rc-analogy"
    ],
-   "difficulty": 5,
+   "difficulty": 4,
    "rating": 4.15,
-   "rank": 91,
+   "rank": 127,
    "targetSec": 78,
    "prompt": "Which one of the following is most analogous to the view of precedent described in the last paragraph?",
    "options": [
@@ -52567,7 +52567,7 @@
    ],
    "difficulty": 4,
    "rating": 3.9,
-   "rank": 79,
+   "rank": 106,
    "targetSec": 78,
    "prompt": "The passage suggests that the author would most likely agree that the reliance precedent protects",
    "options": [
@@ -52636,7 +52636,7 @@
    ],
    "difficulty": 2,
    "rating": 3.05,
-   "rank": 28,
+   "rank": 37,
    "targetSec": 78,
    "prompt": "The primary purpose of the passage is to",
    "options": [
@@ -52774,7 +52774,7 @@
    ],
    "difficulty": 3,
    "rating": 3.4,
-   "rank": 52,
+   "rank": 72,
    "targetSec": 78,
    "prompt": "The author says the social-norms explanation \"moves the puzzle back a step\" in order to suggest that it",
    "options": [
@@ -52843,7 +52843,7 @@
    ],
    "difficulty": 4,
    "rating": 3.9,
-   "rank": 82,
+   "rank": 111,
    "targetSec": 78,
    "prompt": "Which one of the following findings would the author most likely regard as consistent with the combined account in the last paragraph?",
    "options": [
@@ -52913,7 +52913,7 @@
    ],
    "difficulty": 4,
    "rating": 3.9,
-   "rank": 80,
+   "rank": 108,
    "targetSec": 78,
    "prompt": "The passage suggests that the economists described in the first paragraph regard tipping as puzzling because",
    "options": [
@@ -52981,9 +52981,9 @@
     "kp-rc-function",
     "kp-rc-structure"
    ],
-   "difficulty": 4,
+   "difficulty": 3,
    "rating": 3.8,
-   "rank": 73,
+   "rank": 97,
    "targetSec": 78,
    "prompt": "In the last paragraph, the author's treatment of the weak link between tips and service quality serves to",
    "options": [
@@ -53052,7 +53052,7 @@
    ],
    "difficulty": 5,
    "rating": 4.45,
-   "rank": 97,
+   "rank": 134,
    "targetSec": 78,
    "prompt": "Which one of the following, if true, would most weaken the monitoring explanation as it is presented in the third paragraph?",
    "options": [
@@ -53121,7 +53121,7 @@
    ],
    "difficulty": 2,
    "rating": 3.05,
-   "rank": 29,
+   "rank": 39,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -53190,7 +53190,7 @@
    ],
    "difficulty": 1,
    "rating": 2.3,
-   "rank": 13,
+   "rank": 18,
    "targetSec": 78,
    "prompt": "According to the passage, in a mycorrhizal association the plant provides the fungus with",
    "options": [
@@ -53259,7 +53259,7 @@
    ],
    "difficulty": 3,
    "rating": 3.4,
-   "rank": 51,
+   "rank": 71,
    "targetSec": 78,
    "prompt": "The author mentions that \"some of the tracer may have traveled through soil\" primarily in order to",
    "options": [
@@ -53328,7 +53328,7 @@
    ],
    "difficulty": 2,
    "rating": 3.1,
-   "rank": 34,
+   "rank": 48,
    "targetSec": 78,
    "prompt": "The author's attitude toward the popular account of \"mother trees\" is best described as",
    "options": [
@@ -53398,7 +53398,7 @@
    ],
    "difficulty": 4,
    "rating": 3.9,
-   "rank": 77,
+   "rank": 104,
    "targetSec": 78,
    "prompt": "The author would be most likely to agree with which one of the following?",
    "options": [
@@ -53467,7 +53467,7 @@
    ],
    "difficulty": 2,
    "rating": 3.35,
-   "rank": 41,
+   "rank": 57,
    "targetSec": 78,
    "prompt": "Which one of the following best describes the function of the last paragraph?",
    "options": [
@@ -53536,7 +53536,7 @@
    ],
    "difficulty": 5,
    "rating": 4.51,
-   "rank": 100,
+   "rank": 142,
    "targetSec": 78,
    "prompt": "The author's criticism of public discussion of fungal networks is most similar to which one of the following criticisms?",
    "options": [
@@ -53605,7 +53605,7 @@
    ],
    "difficulty": 2,
    "rating": 3.01,
-   "rank": 27,
+   "rank": 33,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -53674,7 +53674,7 @@
    ],
    "difficulty": 1,
    "rating": 2.2,
-   "rank": 8,
+   "rank": 11,
    "targetSec": 78,
    "prompt": "According to the passage, ease of recall is a rough guide to how often events occur because",
    "options": [
@@ -53743,7 +53743,7 @@
    ],
    "difficulty": 3,
    "rating": 3.4,
-   "rank": 49,
+   "rank": 69,
    "targetSec": 78,
    "prompt": "The discussion of a driver and a passenger in the third paragraph serves primarily to",
    "options": [
@@ -53812,7 +53812,7 @@
    ],
    "difficulty": 4,
    "rating": 3.9,
-   "rank": 81,
+   "rank": 109,
    "targetSec": 78,
    "prompt": "The passage suggests that a public campaign publishing accurate statistics about air travel would most likely",
    "options": [
@@ -53880,9 +53880,9 @@
     "kp-rc-inference",
     "kp-rc-viewpoints"
    ],
-   "difficulty": 4,
+   "difficulty": 3,
    "rating": 3.9,
-   "rank": 76,
+   "rank": 100,
    "targetSec": 78,
    "prompt": "The researchers mentioned in the third paragraph would most likely agree that",
    "options": [
@@ -53951,7 +53951,7 @@
    ],
    "difficulty": 2,
    "rating": 3.1,
-   "rank": 36,
+   "rank": 52,
    "targetSec": 78,
    "prompt": "The author's attitude toward the view that misjudged risks are \"simple failures of reasoning\" is best described as",
    "options": [
@@ -54020,7 +54020,7 @@
    ],
    "difficulty": 5,
    "rating": 4.55,
-   "rank": 101,
+   "rank": 143,
    "targetSec": 78,
    "prompt": "Which one of the following is most analogous to the policy concern described in the last paragraph?",
    "options": [
@@ -54089,7 +54089,7 @@
    ],
    "difficulty": 2,
    "rating": 3,
-   "rank": 26,
+   "rank": 32,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -54158,7 +54158,7 @@
    ],
    "difficulty": 1,
    "rating": 2.2,
-   "rank": 9,
+   "rank": 13,
    "targetSec": 78,
    "prompt": "According to the passage, a fluent translation tends to smooth away which one of the following features of the original?",
    "options": [
@@ -54228,7 +54228,7 @@
    ],
    "difficulty": 3,
    "rating": 3.45,
-   "rank": 55,
+   "rank": 75,
    "targetSec": 78,
    "prompt": "The third paragraph functions primarily to",
    "options": [
@@ -54297,7 +54297,7 @@
    ],
    "difficulty": 4,
    "rating": 3.95,
-   "rank": 84,
+   "rank": 114,
    "targetSec": 78,
    "prompt": "The critics described in the third paragraph would most likely object to a translation that",
    "options": [
@@ -54366,7 +54366,7 @@
    ],
    "difficulty": 2,
    "rating": 3.1,
-   "rank": 31,
+   "rank": 42,
    "targetSec": 78,
    "prompt": "The author's attitude toward Venuti's argument is best described as",
    "options": [
@@ -54435,7 +54435,7 @@
    ],
    "difficulty": 5,
    "rating": 4.2,
-   "rank": 94,
+   "rank": 130,
    "targetSec": 78,
    "prompt": "Which one of the following practices is most consistent with the approach the author attributes to \"the best translators\"?",
    "options": [
@@ -54505,7 +54505,7 @@
    ],
    "difficulty": 5,
    "rating": 4.25,
-   "rank": 95,
+   "rank": 131,
    "targetSec": 78,
    "prompt": "Which one of the following can most reasonably be inferred from the passage?",
    "options": [
@@ -54574,7 +54574,7 @@
    ],
    "difficulty": 3,
    "rating": 3.75,
-   "rank": 70,
+   "rank": 93,
    "targetSec": 78,
    "prompt": "The authors of the two passages would most likely disagree about whether",
    "options": [
@@ -54641,9 +54641,9 @@
    "knowledgePoints": [
     "kp-rc-comparative"
    ],
-   "difficulty": 5,
+   "difficulty": 4,
    "rating": 4.15,
-   "rank": 92,
+   "rank": 128,
    "targetSec": 78,
    "prompt": "Which one of the following is a claim made in passage A that the author of passage B would most likely challenge?",
    "options": [
@@ -54712,7 +54712,7 @@
    ],
    "difficulty": 2,
    "rating": 3.35,
-   "rank": 42,
+   "rank": 59,
    "targetSec": 78,
    "prompt": "In passage B, the reference to a defendant \"with a reasonable chance of acquittal\" serves to",
    "options": [
@@ -54782,7 +54782,7 @@
    ],
    "difficulty": 4,
    "rating": 4.05,
-   "rank": 89,
+   "rank": 121,
    "targetSec": 78,
    "prompt": "Which one of the following best describes the relationship between the two passages?",
    "options": [
@@ -54851,7 +54851,7 @@
    ],
    "difficulty": 4,
    "rating": 3.95,
-   "rank": 86,
+   "rank": 116,
    "targetSec": 78,
    "prompt": "The author of passage B would be most likely to agree that the problem plea bargaining \"has hidden\" is",
    "options": [
@@ -54921,7 +54921,7 @@
    ],
    "difficulty": 2,
    "rating": 3.2,
-   "rank": 39,
+   "rank": 55,
    "targetSec": 78,
    "prompt": "The attitude of the author of passage A toward plea bargaining is best described as",
    "options": [
@@ -54991,7 +54991,7 @@
    ],
    "difficulty": 5,
    "rating": 4.45,
-   "rank": 96,
+   "rank": 133,
    "targetSec": 78,
    "prompt": "Which one of the following, if true, would most strengthen the argument in passage B?",
    "options": [
@@ -55047,6 +55047,2913 @@
    "status": "review"
   },
   {
+   "id": "lsat-rc-0102",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p16",
+   "position": 1,
+   "type": "rc_main_point",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-main-point"
+   ],
+   "difficulty": 2,
+   "rating": 3.04,
+   "rank": 36,
+   "targetSec": 78,
+   "prompt": "Which one of the following most accurately expresses the main point of the passage?",
+   "options": [
+    {
+     "id": "A",
+     "text": "The deuterium ratio is useless for studying water's origins.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The ratio is the key evidence."
+    },
+    {
+     "id": "B",
+     "text": "Comets delivered nearly all of Earth's water, as their abundant ice and frequent impacts on the early Earth would lead one to expect.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Comet measurements cut against this."
+    },
+    {
+     "id": "C",
+     "text": "Chemical evidence now favors asteroids as the main source of Earth's water, though other sources may have contributed.",
+     "correct": true,
+     "trap": null,
+     "why": "The passage traces the shift toward asteroids and ends by allowing more than one source."
+    },
+    {
+     "id": "D",
+     "text": "Earth's water was all present from the planet's formation.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "This is a minority possibility the passage mentions for part of the water."
+    },
+    {
+     "id": "E",
+     "text": "A spacecraft visited a comet in 2014.",
+     "correct": false,
+     "trap": "too_narrow",
+     "why": "This is one detail."
+    }
+   ],
+   "tldr": "Asteroids are favored; the question stays open.",
+   "steps": [
+    {
+     "label": "Map",
+     "body": "P1 puzzle; P2 method; P3 evidence; P4 qualified conclusion."
+    },
+    {
+     "label": "Main point",
+     "body": "Asteroids favored, other sources possible."
+    }
+   ],
+   "takeaway": "Keep the qualification when the passage ends on one.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0103",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p16",
+   "position": 2,
+   "type": "rc_detail",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-detail"
+   ],
+   "difficulty": 1,
+   "rating": 2.2,
+   "rank": 9,
+   "targetSec": 78,
+   "prompt": "According to the passage, scientists use the ratio of deuterium to ordinary hydrogen because",
+   "options": [
+    {
+     "id": "A",
+     "text": "water from different regions of the early solar system seems to carry different ratios",
+     "correct": true,
+     "trap": null,
+     "why": "P2 says a match would therefore suggest a common origin."
+    },
+    {
+     "id": "B",
+     "text": "deuterium causes water to freeze",
+     "correct": false,
+     "trap": "not_present",
+     "why": "No such property is mentioned."
+    },
+    {
+     "id": "C",
+     "text": "the ratio is easy to measure on comets",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Ease of measurement isn't given as the reason."
+    },
+    {
+     "id": "D",
+     "text": "deuterium is more abundant than ordinary hydrogen, especially in the outer solar system where comets form",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Abundance isn't claimed."
+    },
+    {
+     "id": "E",
+     "text": "meteorites contain no deuterium",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Meteorites' water was measured and matched closely."
+    }
+   ],
+   "tldr": "The ratio differs by region of origin.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P2."
+    },
+    {
+     "label": "Match",
+     "body": "Different regions, different ratios."
+    }
+   ],
+   "takeaway": "Find the sentence that explains why the method works.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0104",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p16",
+   "position": 3,
+   "type": "rc_function",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-function"
+   ],
+   "difficulty": 2,
+   "rating": 3.4,
+   "rank": 63,
+   "targetSec": 78,
+   "prompt": "The author mentions that \"comets vary\" primarily in order to",
+   "options": [
+    {
+     "id": "A",
+     "text": "explain why the comet findings don't fully rule out comets as a source",
+     "correct": true,
+     "trap": null,
+     "why": "Some comets have ratios closer to Earth's, so the matter isn't settled."
+    },
+    {
+     "id": "B",
+     "text": "describe how comets form in the outer solar system, far from the heat of the young Sun",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Formation isn't described."
+    },
+    {
+     "id": "C",
+     "text": "support the view that water was present from the start",
+     "correct": false,
+     "trap": "distortion",
+     "why": "That's a separate point in P4."
+    },
+    {
+     "id": "D",
+     "text": "argue that comets delivered most of Earth's water after all",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author still says asteroids likely contributed the largest share."
+    },
+    {
+     "id": "E",
+     "text": "show that the spacecraft's measurements were mistaken",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The measurements aren't questioned."
+    }
+   ],
+   "tldr": "Some comets might still contribute.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P4, after \"have not settled the matter.\""
+    },
+    {
+     "label": "Role",
+     "body": "A reason for caution."
+    }
+   ],
+   "takeaway": "Points after \"not settled\" are reasons for caution.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0105",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p16",
+   "position": 4,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference"
+   ],
+   "difficulty": 4,
+   "rating": 3.95,
+   "rank": 118,
+   "targetSec": 78,
+   "prompt": "It can be inferred from the passage that if most of Earth's water had come from comets like those measured,",
+   "options": [
+    {
+     "id": "A",
+     "text": "Earth would have formed farther from the Sun",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Earth's position isn't tied to the source of its water."
+    },
+    {
+     "id": "B",
+     "text": "the deuterium ratio would be useless",
+     "correct": false,
+     "trap": "distortion",
+     "why": "The ratio would still be informative."
+    },
+    {
+     "id": "C",
+     "text": "Earth would have much less water than it does now, since comets are smaller than asteroids",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The passage doesn't compare sizes or amounts."
+    },
+    {
+     "id": "D",
+     "text": "the oceans' deuterium ratio would probably be higher than it is",
+     "correct": true,
+     "trap": null,
+     "why": "The measured comets have higher ratios, so comet-derived oceans would likely share them."
+    },
+    {
+     "id": "E",
+     "text": "meteorites would contain no water",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Meteorites' water is independent of Earth's source."
+    }
+   ],
+   "tldr": "Oceans would look more like comets.",
+   "steps": [
+    {
+     "label": "Logic",
+     "body": "Matching ratios suggest a common origin."
+    },
+    {
+     "label": "Apply",
+     "body": "Comet-sourced oceans would carry a comet-like ratio."
+    }
+   ],
+   "takeaway": "Counterfactual inferences apply the passage's method to a hypothetical.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0106",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p16",
+   "position": 5,
+   "type": "rc_function",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-structure"
+   ],
+   "difficulty": 3,
+   "rating": 3.52,
+   "rank": 80,
+   "targetSec": 78,
+   "prompt": "Which one of the following best describes the organization of the passage?",
+   "options": [
+    {
+     "id": "A",
+     "text": "A history of space exploration is recounted.",
+     "correct": false,
+     "trap": "too_narrow",
+     "why": "Only one mission is mentioned."
+    },
+    {
+     "id": "B",
+     "text": "A puzzle is posed, a method for resolving it is described, evidence is reported, and a tentative conclusion is drawn.",
+     "correct": true,
+     "trap": null,
+     "why": "This tracks P1 through P4."
+    },
+    {
+     "id": "C",
+     "text": "Two theories are described, and both are rejected in favor of a new theory the author proposes.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The author doesn't reject both or propose a new theory."
+    },
+    {
+     "id": "D",
+     "text": "A theory is presented and then defended against every objection that has been raised against it over the past several decades.",
+     "correct": false,
+     "trap": "distortion",
+     "why": "The passage reports a shift in evidence and leaves objections open."
+    },
+    {
+     "id": "E",
+     "text": "An experiment is proposed for future research.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "No experiment is proposed."
+    }
+   ],
+   "tldr": "Puzzle, method, evidence, tentative answer.",
+   "steps": [
+    {
+     "label": "Map",
+     "body": "P1 through P4."
+    },
+    {
+     "label": "Check",
+     "body": "The description must fit the tentative ending."
+    }
+   ],
+   "takeaway": "Structure answers must fit every paragraph.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0107",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p16",
+   "position": 6,
+   "type": "rc_attitude",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-tone"
+   ],
+   "difficulty": 2,
+   "rating": 3.05,
+   "rank": 38,
+   "targetSec": 78,
+   "prompt": "The author's attitude toward the asteroid explanation is best described as",
+   "options": [
+    {
+     "id": "A",
+     "text": "dismissive",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "The author favors it."
+    },
+    {
+     "id": "B",
+     "text": "certain that it is correct and that further measurements of comets are unnecessary",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author says the matter isn't settled."
+    },
+    {
+     "id": "C",
+     "text": "hostile",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "No hostility appears."
+    },
+    {
+     "id": "D",
+     "text": "confused",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The author is clear."
+    },
+    {
+     "id": "E",
+     "text": "favorable but cautious",
+     "correct": true,
+     "trap": null,
+     "why": "The author says it likely contributed most but that the matter isn't settled."
+    }
+   ],
+   "tldr": "Favorable, cautious.",
+   "steps": [
+    {
+     "label": "Evidence",
+     "body": "Shifted opinion... not settled... largest share."
+    },
+    {
+     "label": "Tone",
+     "body": "Cautious favor."
+    }
+   ],
+   "takeaway": "\"Likeliest\" and \"may be\" signal cautious favor.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0108",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p16",
+   "position": 7,
+   "type": "rc_application",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-strengthen"
+   ],
+   "difficulty": 5,
+   "rating": 4.45,
+   "rank": 135,
+   "targetSec": 78,
+   "prompt": "Which one of the following findings would most strengthen the view, mentioned in the last paragraph, that some of Earth's water was present from the start?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Several more comets have been measured, and all have ratios well above that of Earth's oceans.",
+     "correct": false,
+     "trap": "true_irrelevant",
+     "why": "This bears on comets, not on whether water was present from the start."
+    },
+    {
+     "id": "B",
+     "text": "Very old rocks from deep inside Earth hold water with a ratio unlike that of any comet or asteroid measured so far.",
+     "correct": true,
+     "trap": null,
+     "why": "Water distinct from both delivery sources and locked in old deep rock suggests an original store."
+    },
+    {
+     "id": "C",
+     "text": "Earth formed farther from the Sun than once thought.",
+     "correct": false,
+     "trap": "too_weak",
+     "why": "This might make original water more plausible but doesn't directly show it survived."
+    },
+    {
+     "id": "D",
+     "text": "Meteorites from asteroids match Earth's ratio exactly.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "This supports delivery by asteroids instead."
+    },
+    {
+     "id": "E",
+     "text": "Comets are mostly made of dust.",
+     "correct": false,
+     "trap": "true_irrelevant",
+     "why": "This doesn't bear on original water."
+    }
+   ],
+   "tldr": "Distinct, ancient, deep water points to an original source.",
+   "steps": [
+    {
+     "label": "View",
+     "body": "Some water survived from formation."
+    },
+    {
+     "label": "Strengthen",
+     "body": "Find water that fits neither delivery source and is old and deep."
+    }
+   ],
+   "takeaway": "Strengthen a minority view with evidence its rivals can't explain.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0109",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p17",
+   "position": 1,
+   "type": "rc_main_point",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-main-point"
+   ],
+   "difficulty": 2,
+   "rating": 3,
+   "rank": 31,
+   "targetSec": 78,
+   "prompt": "The passage is primarily concerned with",
+   "options": [
+    {
+     "id": "A",
+     "text": "showing how a disputed study helped make natural experiments a standard tool in economics",
+     "correct": true,
+     "trap": null,
+     "why": "The passage describes the method, the study and its contested result, and the method's lasting influence."
+    },
+    {
+     "id": "B",
+     "text": "criticizing the critics of the New Jersey study",
+     "correct": false,
+     "trap": "distortion",
+     "why": "The passage reports criticism without attacking it."
+    },
+    {
+     "id": "C",
+     "text": "proving that raising the minimum wage never reduces employment in any region or industry",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The passage says later studies conflict and doesn't settle the question."
+    },
+    {
+     "id": "D",
+     "text": "explaining why fast-food restaurants pay low wages",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Wage levels aren't explained."
+    },
+    {
+     "id": "E",
+     "text": "arguing that economists should run randomized experiments on policies",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The passage says they usually can't."
+    }
+   ],
+   "tldr": "A contested study that changed the method.",
+   "steps": [
+    {
+     "label": "Map",
+     "body": "P1 obstacle; P2 natural experiment; P3 result and challenge; P4 lasting impact."
+    },
+    {
+     "label": "Concern",
+     "body": "The method's influence."
+    }
+   ],
+   "takeaway": "The passage's concern is often what its last paragraph emphasizes.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0110",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p17",
+   "position": 2,
+   "type": "rc_detail",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-detail"
+   ],
+   "difficulty": 1,
+   "rating": 2.2,
+   "rank": 12,
+   "targetSec": 78,
+   "prompt": "According to the passage, the researchers believed the New Jersey and Pennsylvania restaurants could be compared because",
+   "options": [
+    {
+     "id": "A",
+     "text": "the critics agreed they were comparable",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Critics argued they were less comparable than they seemed."
+    },
+    {
+     "id": "B",
+     "text": "both states had raised their minimum wages by the same amount during the period of the study",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Only New Jersey raised its wage."
+    },
+    {
+     "id": "C",
+     "text": "Pennsylvania had higher employment",
+     "correct": false,
+     "trap": "not_present",
+     "why": "This isn't given as a reason."
+    },
+    {
+     "id": "D",
+     "text": "they were similar and subject to the same regional economy",
+     "correct": true,
+     "trap": null,
+     "why": "P2 gives this reason."
+    },
+    {
+     "id": "E",
+     "text": "the restaurants were chosen at random",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The passage says random assignment wasn't possible."
+    }
+   ],
+   "tldr": "Similar restaurants, same regional economy.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P2, last sentence."
+    },
+    {
+     "label": "Match",
+     "body": "The stated reason."
+    }
+   ],
+   "takeaway": "Find the exact \"because\" in the passage.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0111",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p17",
+   "position": 3,
+   "type": "rc_function",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-function"
+   ],
+   "difficulty": 3,
+   "rating": 3.45,
+   "rank": 76,
+   "targetSec": 78,
+   "prompt": "The first paragraph functions primarily to",
+   "options": [
+    {
+     "id": "A",
+     "text": "criticize economists for avoiding experiments",
+     "correct": false,
+     "trap": "distortion",
+     "why": "The passage says experiments usually aren't possible."
+    },
+    {
+     "id": "B",
+     "text": "summarize the findings of the New Jersey study",
+     "correct": false,
+     "trap": "distortion",
+     "why": "Those come in P3."
+    },
+    {
+     "id": "C",
+     "text": "explain the problem that natural experiments are meant to solve",
+     "correct": true,
+     "trap": null,
+     "why": "It describes why economists can't easily isolate a policy's effects."
+    },
+    {
+     "id": "D",
+     "text": "introduce the critics of natural experiments",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Critics appear in P3."
+    },
+    {
+     "id": "E",
+     "text": "argue that the minimum wage should be raised, since simple comparisons understate its benefits to workers",
+     "correct": false,
+     "trap": "not_present",
+     "why": "No policy position is taken."
+    }
+   ],
+   "tldr": "It sets up the problem.",
+   "steps": [
+    {
+     "label": "P1",
+     "body": "Experiments are impossible; simple comparisons mislead."
+    },
+    {
+     "label": "Role",
+     "body": "The problem the method addresses."
+    }
+   ],
+   "takeaway": "Opening paragraphs often state the problem the rest of the passage addresses.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0112",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p17",
+   "position": 4,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference"
+   ],
+   "difficulty": 4,
+   "rating": 3.95,
+   "rank": 119,
+   "targetSec": 78,
+   "prompt": "Which one of the following criticisms would most directly challenge the reasoning of the New Jersey study as described in the passage?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Something other than the wage law changed in New Jersey's economy but not Pennsylvania's during the study.",
+     "correct": true,
+     "trap": null,
+     "why": "The study relies on the regions sharing everything except the wage change."
+    },
+    {
+     "id": "B",
+     "text": "The researchers had previously written about the minimum wage, though their earlier work reached mixed conclusions.",
+     "correct": false,
+     "trap": "out_of_scope",
+     "why": "Their prior work doesn't bear on the comparison's validity."
+    },
+    {
+     "id": "C",
+     "text": "Fast-food restaurants employ many young workers.",
+     "correct": false,
+     "trap": "true_irrelevant",
+     "why": "This applies to both regions equally."
+    },
+    {
+     "id": "D",
+     "text": "The study was conducted in the 1990s.",
+     "correct": false,
+     "trap": "true_irrelevant",
+     "why": "The date doesn't affect the logic."
+    },
+    {
+     "id": "E",
+     "text": "Some restaurants in both states closed during the study.",
+     "correct": false,
+     "trap": "doesnt_differentiate",
+     "why": "Closures in both don't distinguish the regions."
+    }
+   ],
+   "tldr": "A difference besides the wage law.",
+   "steps": [
+    {
+     "label": "Assumption",
+     "body": "The regions differed only in the wage change."
+    },
+    {
+     "label": "Challenge",
+     "body": "Another difference."
+    }
+   ],
+   "takeaway": "Natural experiments are challenged by showing the groups differ in another way.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0113",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p17",
+   "position": 5,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference",
+    "kp-rc-viewpoints"
+   ],
+   "difficulty": 4,
+   "rating": 3.93,
+   "rank": 113,
+   "targetSec": 78,
+   "prompt": "The author would most likely agree with which one of the following?",
+   "options": [
+    {
+     "id": "A",
+     "text": "A research method can be valuable even if the first study using it reaches a disputed result.",
+     "correct": true,
+     "trap": null,
+     "why": "P4 says a method's value doesn't depend on whether its first results are confirmed."
+    },
+    {
+     "id": "B",
+     "text": "The critics of the New Jersey study were acting in bad faith.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The author doesn't question the critics' motives."
+    },
+    {
+     "id": "C",
+     "text": "Economists should stop studying the minimum wage.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The author makes no such suggestion."
+    },
+    {
+     "id": "D",
+     "text": "The New Jersey study settled the debate over the minimum wage, and later studies have added little to what it showed.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Later studies reached conflicting conclusions."
+    },
+    {
+     "id": "E",
+     "text": "Natural experiments are always better than randomized experiments.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author presents them as a response to the lack of experiments."
+    }
+   ],
+   "tldr": "Methods matter beyond their first results.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P4, last sentence."
+    },
+    {
+     "label": "Match",
+     "body": "Value lies in settling disagreements."
+    }
+   ],
+   "takeaway": "Final sentences often state the author's general view.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0114",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p17",
+   "position": 6,
+   "type": "rc_attitude",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-tone"
+   ],
+   "difficulty": 2,
+   "rating": 3.1,
+   "rank": 44,
+   "targetSec": 78,
+   "prompt": "The author's attitude toward the natural-experiment approach is best described as",
+   "options": [
+    {
+     "id": "A",
+     "text": "hostile toward economists who use it",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "No hostility is shown."
+    },
+    {
+     "id": "B",
+     "text": "appreciative of its contribution to economic research",
+     "correct": true,
+     "trap": null,
+     "why": "The author says it changed how economists work and made researchers more careful."
+    },
+    {
+     "id": "C",
+     "text": "neutral and uninterested",
+     "correct": false,
+     "trap": "distortion",
+     "why": "The author evaluates it positively."
+    },
+    {
+     "id": "D",
+     "text": "doubtful that it has any value, given that its best-known result has been disputed",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "The author says its value doesn't depend on that."
+    },
+    {
+     "id": "E",
+     "text": "certain that it always gives correct results",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author acknowledges disputes."
+    }
+   ],
+   "tldr": "Appreciative.",
+   "steps": [
+    {
+     "label": "Evidence",
+     "body": "\"Changed how economists work\"; \"more careful.\""
+    },
+    {
+     "label": "Tone",
+     "body": "Appreciative."
+    }
+   ],
+   "takeaway": "Praise for a method's influence signals approval of the method.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0115",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p17",
+   "position": 7,
+   "type": "rc_application",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-analogy"
+   ],
+   "difficulty": 5,
+   "rating": 4.5,
+   "rank": 141,
+   "targetSec": 78,
+   "prompt": "Which one of the following studies would best fit the definition of a natural experiment given in the passage?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Randomly assigning scholarships to students",
+     "correct": false,
+     "trap": "distortion",
+     "why": "This is a randomized experiment, not a natural one."
+    },
+    {
+     "id": "B",
+     "text": "Comparing students just above and just below a test-score cutoff for a scholarship, assigned by the cutoff alone",
+     "correct": true,
+     "trap": null,
+     "why": "Students on either side of the cutoff are similar, and the scholarship is assigned for reasons unrelated to later outcomes."
+    },
+    {
+     "id": "C",
+     "text": "Comparing students who chose to apply for a scholarship with students who didn't, using their grades from the following year",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "Self-selection means the groups may differ in many ways."
+    },
+    {
+     "id": "D",
+     "text": "Surveying scholarship winners about their satisfaction",
+     "correct": false,
+     "trap": "not_present",
+     "why": "There's no comparison group."
+    },
+    {
+     "id": "E",
+     "text": "Comparing scholarship winners in different decades",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "Different decades differ in many ways."
+    }
+   ],
+   "tldr": "An assignment rule unrelated to outcomes, near the cutoff.",
+   "steps": [
+    {
+     "label": "Definition",
+     "body": "Exposure differs for reasons unrelated to the outcome."
+    },
+    {
+     "label": "Match",
+     "body": "A sharp cutoff between similar students."
+    }
+   ],
+   "takeaway": "Natural experiments use \"as if random\" assignment created by circumstances.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0116",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p18",
+   "position": 1,
+   "type": "rc_main_point",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-main-point"
+   ],
+   "difficulty": 2,
+   "rating": 3.05,
+   "rank": 40,
+   "targetSec": 78,
+   "prompt": "Which one of the following most accurately expresses the main point of the passage?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Printed broadsides were the true source of folk music, and oral tradition played almost no role in how songs spread.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author says the line was blurred, not that oral tradition didn't matter."
+    },
+    {
+     "id": "B",
+     "text": "The collectors' work was worthless because it distorted folk tradition beyond recognition.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The author says the work wasn't worthless."
+    },
+    {
+     "id": "C",
+     "text": "National folk music should not be taught in schools.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The author makes no recommendation about schools."
+    },
+    {
+     "id": "D",
+     "text": "Elderly singers in remote villages remembered songs most accurately.",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "That's the collectors' assumption."
+    },
+    {
+     "id": "E",
+     "text": "Folk-song collections are valuable, but they reflect their collectors' ideals and should be read with that in mind.",
+     "correct": true,
+     "trap": null,
+     "why": "The passage credits the collections and warns that they record the collectors' choices."
+    }
+   ],
+   "tldr": "Valuable records of choices, not transparent windows.",
+   "steps": [
+    {
+     "label": "Map",
+     "body": "P1 approach; P2 critique; P3 consequences; P4 value with caution."
+    },
+    {
+     "label": "Main point",
+     "body": "P4's balanced verdict."
+    }
+   ],
+   "takeaway": "\"None of this means... But...\" often states the main point.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0117",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p18",
+   "position": 2,
+   "type": "rc_detail",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-detail"
+   ],
+   "difficulty": 1,
+   "rating": 2.2,
+   "rank": 8,
+   "targetSec": 78,
+   "prompt": "According to the passage, the collectors tended to exclude songs that",
+   "options": [
+    {
+     "id": "A",
+     "text": "showed signs of urban or commercial influence",
+     "correct": true,
+     "trap": null,
+     "why": "P1 says such songs were often left out."
+    },
+    {
+     "id": "B",
+     "text": "were very old",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Age of the songs isn't a stated criterion."
+    },
+    {
+     "id": "C",
+     "text": "had no printed versions",
+     "correct": false,
+     "trap": "reversal",
+     "why": "They favored songs without printed influence."
+    },
+    {
+     "id": "D",
+     "text": "were popular in schools",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Schools used collections later."
+    },
+    {
+     "id": "E",
+     "text": "were sung by elderly people living in remote villages, far from towns",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Collectors sought out such singers."
+    }
+   ],
+   "tldr": "Urban or commercial influence.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P1, last sentence."
+    },
+    {
+     "label": "Match",
+     "body": "The excluded category."
+    }
+   ],
+   "takeaway": "Watch for answers that reverse what was included and excluded.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0118",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p18",
+   "position": 3,
+   "type": "rc_function",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-function"
+   ],
+   "difficulty": 3,
+   "rating": 3.4,
+   "rank": 65,
+   "targetSec": 78,
+   "prompt": "The mention of \"cheap printed broadsides\" in the second paragraph serves to",
+   "options": [
+    {
+     "id": "A",
+     "text": "explain why the collectors' notes on singers remain valuable to scholars today",
+     "correct": false,
+     "trap": "distortion",
+     "why": "That point comes in P4."
+    },
+    {
+     "id": "B",
+     "text": "argue that printed songs were better than oral ones",
+     "correct": false,
+     "trap": "not_present",
+     "why": "No comparison of quality is made."
+    },
+    {
+     "id": "C",
+     "text": "describe how schools taught folk songs",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Schools come in P3."
+    },
+    {
+     "id": "D",
+     "text": "support the collectors' view of authenticity",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "It undercuts their view."
+    },
+    {
+     "id": "E",
+     "text": "show that songs villagers sang had often circulated in print",
+     "correct": true,
+     "trap": null,
+     "why": "It supports the claim that oral and printed traditions overlapped."
+    }
+   ],
+   "tldr": "Evidence that print and oral traditions mixed.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P2, after \"never as sharp as the collectors supposed.\""
+    },
+    {
+     "label": "Role",
+     "body": "Supporting evidence."
+    }
+   ],
+   "takeaway": "Specific examples usually support the claim just before them.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0119",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p18",
+   "position": 4,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference"
+   ],
+   "difficulty": 4,
+   "rating": 3.9,
+   "rank": 110,
+   "targetSec": 78,
+   "prompt": "The passage suggests that the \"new\" tradition described in the third paragraph was new because it",
+   "options": [
+    {
+     "id": "A",
+     "text": "consisted of songs composed by the collectors themselves, which they presented as traditional",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Nothing says the collectors composed songs."
+    },
+    {
+     "id": "B",
+     "text": "was shaped by the collectors' selections rather than by everything people had actually sung",
+     "correct": true,
+     "trap": null,
+     "why": "The collections defined national folk music through the collectors' choices."
+    },
+    {
+     "id": "C",
+     "text": "included only urban songs",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Urban songs were often excluded."
+    },
+    {
+     "id": "D",
+     "text": "was performed only by elderly singers",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Performers of the new tradition aren't described that way."
+    },
+    {
+     "id": "E",
+     "text": "was spread by radio",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Radio isn't mentioned."
+    }
+   ],
+   "tldr": "Built from the collectors' choices.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P3, last sentence."
+    },
+    {
+     "label": "Infer",
+     "body": "Selection made it new."
+    }
+   ],
+   "takeaway": "Ironic claims (\"helped to create a new one\") are explained in the sentence itself.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0120",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p18",
+   "position": 5,
+   "type": "rc_attitude",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-tone"
+   ],
+   "difficulty": 2,
+   "rating": 3.1,
+   "rank": 45,
+   "targetSec": 78,
+   "prompt": "The author's attitude toward the folk-song collectors is best described as",
+   "options": [
+    {
+     "id": "A",
+     "text": "contemptuous",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author says their work wasn't worthless."
+    },
+    {
+     "id": "B",
+     "text": "indifferent",
+     "correct": false,
+     "trap": "distortion",
+     "why": "The author evaluates them carefully."
+    },
+    {
+     "id": "C",
+     "text": "amused",
+     "correct": false,
+     "trap": "not_present",
+     "why": "No amusement is expressed."
+    },
+    {
+     "id": "D",
+     "text": "wholly admiring, regarding their collections as accurate records of the musical life of their time",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The author says the collections aren't transparent windows."
+    },
+    {
+     "id": "E",
+     "text": "critical of their assumptions but appreciative of what they preserved",
+     "correct": true,
+     "trap": null,
+     "why": "The author questions their approach yet credits their transcriptions and notes."
+    }
+   ],
+   "tldr": "Critical yet appreciative.",
+   "steps": [
+    {
+     "label": "Evidence",
+     "body": "P2 critique; P4 credit."
+    },
+    {
+     "label": "Tone",
+     "body": "Mixed."
+    }
+   ],
+   "takeaway": "Mixed-attitude answers need both halves supported.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0121",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p18",
+   "position": 6,
+   "type": "rc_application",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-analogy"
+   ],
+   "difficulty": 4,
+   "rating": 4.14,
+   "rank": 126,
+   "targetSec": 78,
+   "prompt": "Which one of the following is most analogous to the author's view of how the collections should be read?",
+   "options": [
+    {
+     "id": "A",
+     "text": "A historian buys tools for a private collection.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Collecting isn't the point."
+    },
+    {
+     "id": "B",
+     "text": "A historian studies only tools made in cities.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "This doesn't match reading a source critically."
+    },
+    {
+     "id": "C",
+     "text": "A historian refuses to use museum collections at all.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author says the collections are valuable."
+    },
+    {
+     "id": "D",
+     "text": "A historian treats a museum's collection as a complete record of every tool people used, since curators collected widely.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "This treats the collection as a transparent window."
+    },
+    {
+     "id": "E",
+     "text": "A historian treats a museum's collection of old tools as evidence of what its curators valued, as well as of how people worked.",
+     "correct": true,
+     "trap": null,
+     "why": "Like the collections, the museum reflects curators' choices and isn't a neutral sample of the past."
+    }
+   ],
+   "tldr": "A record of what someone chose to keep.",
+   "steps": [
+    {
+     "label": "View",
+     "body": "Valuable, but shaped by selection."
+    },
+    {
+     "label": "Match",
+     "body": "Read the collection as curators' choices too."
+    }
+   ],
+   "takeaway": "Match the reading strategy, not the topic.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0122",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p18",
+   "position": 7,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference",
+    "kp-rc-viewpoints"
+   ],
+   "difficulty": 5,
+   "rating": 4.3,
+   "rank": 132,
+   "targetSec": 78,
+   "prompt": "The later scholars described in the second paragraph would be most likely to agree that",
+   "options": [
+    {
+     "id": "A",
+     "text": "folk music no longer exists",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Nothing suggests this."
+    },
+    {
+     "id": "B",
+     "text": "a folk song's having appeared in print doesn't make it any less part of folk tradition",
+     "correct": true,
+     "trap": null,
+     "why": "They argue that singers learned freely from printed sources and that excluding such songs distorted the picture."
+    },
+    {
+     "id": "C",
+     "text": "elderly singers were unreliable",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The scholars don't criticize the singers."
+    },
+    {
+     "id": "D",
+     "text": "only songs passed down orally deserve to be called folk songs, since print fixes a song in one version",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "This is closer to the collectors' view."
+    },
+    {
+     "id": "E",
+     "text": "the collectors fabricated the songs in their collections",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The scholars criticize selection, not fabrication."
+    }
+   ],
+   "tldr": "Print and oral traditions are both part of folk tradition.",
+   "steps": [
+    {
+     "label": "Scholars' point",
+     "body": "The oral/print line was blurry; exclusion distorted."
+    },
+    {
+     "label": "Infer",
+     "body": "Printed songs belong too."
+    }
+   ],
+   "takeaway": "Inferring a group's view: extend its criticism to the obvious general claim.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0123",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p19",
+   "position": 1,
+   "type": "rc_comparative",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-comparative"
+   ],
+   "difficulty": 3,
+   "rating": 3.76,
+   "rank": 94,
+   "targetSec": 78,
+   "prompt": "The authors of the two passages would most likely disagree about whether",
+   "options": [
+    {
+     "id": "A",
+     "text": "courts should never weigh privacy against public interest",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Passage B says courts have traditionally done so."
+    },
+    {
+     "id": "B",
+     "text": "newspapers should destroy their archives, so that old stories can no longer be found by anyone who searches for them",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Neither passage proposes this."
+    },
+    {
+     "id": "C",
+     "text": "letting people ask search engines to remove links is, on balance, a good policy",
+     "correct": true,
+     "trap": null,
+     "why": "Passage A defends the ruling; passage B warns it may become quiet censorship."
+    },
+    {
+     "id": "D",
+     "text": "some old information about people can be found easily online",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "Passage B's concern assumes such information is findable."
+    },
+    {
+     "id": "E",
+     "text": "the 2014 ruling was issued by Europe's highest court",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "Passage B doesn't dispute the ruling's source."
+    }
+   ],
+   "tldr": "Good policy or quiet censorship?",
+   "steps": [
+    {
+     "label": "Passage A",
+     "body": "It restores the ability to move past mistakes."
+    },
+    {
+     "label": "Passage B",
+     "body": "It gives companies private power over what's findable."
+    }
+   ],
+   "takeaway": "The disagreement is usually over each passage's overall verdict.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0124",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p19",
+   "position": 2,
+   "type": "rc_comparative",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-comparative"
+   ],
+   "difficulty": 4,
+   "rating": 4.05,
+   "rank": 123,
+   "targetSec": 78,
+   "prompt": "The author of passage B would most likely respond to passage A's claim that removing links \"does not destroy the underlying information\" by arguing that",
+   "options": [
+    {
+     "id": "A",
+     "text": "making information hard to find can still limit the public's access in ways that deserve open scrutiny",
+     "correct": true,
+     "trap": null,
+     "why": "Passage B's concern is about who decides what the public may easily find, not about destruction."
+    },
+    {
+     "id": "B",
+     "text": "old information is never relevant",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "Passage B worries relevant information may be hidden."
+    },
+    {
+     "id": "C",
+     "text": "search companies always refuse delisting requests",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Passage B says companies have incentives to grant them."
+    },
+    {
+     "id": "D",
+     "text": "newspapers should be required to delete old stories",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Passage B proposes nothing like this."
+    },
+    {
+     "id": "E",
+     "text": "the underlying information is usually destroyed when links are removed, since publishers delete stories that no longer appear in search results",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Passage B doesn't claim destruction."
+    }
+   ],
+   "tldr": "Hidden isn't harmless.",
+   "steps": [
+    {
+     "label": "Passage A's claim",
+     "body": "Nothing is destroyed."
+    },
+    {
+     "label": "Passage B's reply",
+     "body": "Who decides what's easily found still matters."
+    }
+   ],
+   "takeaway": "Predict replies from the second author's main worry.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0125",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p19",
+   "position": 3,
+   "type": "rc_function",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-function"
+   ],
+   "difficulty": 2,
+   "rating": 3.35,
+   "rank": 58,
+   "targetSec": 78,
+   "prompt": "In passage A, the reference to newspapers that \"yellowed in archives\" serves to",
+   "options": [
+    {
+     "id": "A",
+     "text": "argue that newspapers are less reliable than search engines, because they can't be corrected once printed",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Reliability isn't compared."
+    },
+    {
+     "id": "B",
+     "text": "describe how old information used to fade from easy view",
+     "correct": true,
+     "trap": null,
+     "why": "It contrasts the past, when old stories were hard to find, with the internet's permanence."
+    },
+    {
+     "id": "C",
+     "text": "support passage B's concern about censorship",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "It supports passage A's view."
+    },
+    {
+     "id": "D",
+     "text": "show that the ruling requires newspapers to delete stories",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The ruling concerns search links, not newspapers."
+    },
+    {
+     "id": "E",
+     "text": "criticize the 2014 ruling",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "Passage A supports the ruling."
+    }
+   ],
+   "tldr": "The past used to fade naturally.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "Passage A, middle."
+    },
+    {
+     "label": "Role",
+     "body": "A contrast with the present."
+    }
+   ],
+   "takeaway": "Images of \"how things used to be\" usually set up a contrast.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0126",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p19",
+   "position": 4,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference",
+    "kp-rc-comparative"
+   ],
+   "difficulty": 4,
+   "rating": 4.1,
+   "rank": 125,
+   "targetSec": 78,
+   "prompt": "Which one of the following is a concern raised in passage B but not addressed in passage A?",
+   "options": [
+    {
+     "id": "A",
+     "text": "the people who might want delisted information have no voice in the decision",
+     "correct": true,
+     "trap": null,
+     "why": "Passage B raises this; passage A doesn't discuss who decides or who is absent."
+    },
+    {
+     "id": "B",
+     "text": "old information can follow people for the rest of their lives, affecting their chances with employers",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "Passage A raises this, and passage B doesn't."
+    },
+    {
+     "id": "C",
+     "text": "search engines make information easy to find",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "Both passages assume this."
+    },
+    {
+     "id": "D",
+     "text": "courts issued the ruling in 2014",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "Passage A states this."
+    },
+    {
+     "id": "E",
+     "text": "some information about people is inaccurate",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "Passage A mentions inaccurate information."
+    }
+   ],
+   "tldr": "The absent public.",
+   "steps": [
+    {
+     "label": "Passage B",
+     "body": "Private decisions; incentives to grant; no one argues for access."
+    },
+    {
+     "label": "Passage A",
+     "body": "Silent on who decides."
+    }
+   ],
+   "takeaway": "\"Raised in one but not the other\" needs a check of both passages.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0127",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p19",
+   "position": 5,
+   "type": "rc_attitude",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-tone",
+    "kp-rc-comparative"
+   ],
+   "difficulty": 2,
+   "rating": 3.1,
+   "rank": 43,
+   "targetSec": 78,
+   "prompt": "The author of passage B regards the delisting right with",
+   "options": [
+    {
+     "id": "A",
+     "text": "approval tempered by doubts about cost",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Cost isn't discussed."
+    },
+    {
+     "id": "B",
+     "text": "enthusiasm for its protection of privacy, which passage B regards as long overdue in the internet age",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "Passage B is critical."
+    },
+    {
+     "id": "C",
+     "text": "concern about who decides and how",
+     "correct": true,
+     "trap": null,
+     "why": "Passage B worries about private judgment, incentives and absent parties."
+    },
+    {
+     "id": "D",
+     "text": "contempt for European courts",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "Passage B doesn't attack the courts."
+    },
+    {
+     "id": "E",
+     "text": "complete indifference",
+     "correct": false,
+     "trap": "distortion",
+     "why": "Passage B argues a clear position."
+    }
+   ],
+   "tldr": "Concerned.",
+   "steps": [
+    {
+     "label": "Evidence",
+     "body": "\"Difficult and largely private judgment\"; \"quieter... censorship.\""
+    },
+    {
+     "label": "Tone",
+     "body": "Concern."
+    }
+   ],
+   "takeaway": "Critical but measured language signals concern, not contempt.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0128",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p19",
+   "position": 6,
+   "type": "rc_application",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-analogy",
+    "kp-rc-comparative"
+   ],
+   "difficulty": 5,
+   "rating": 4.46,
+   "rank": 137,
+   "targetSec": 78,
+   "prompt": "Which one of the following situations would the author of passage B find most similar to the concern raised about delisting?",
+   "options": [
+    {
+     "id": "A",
+     "text": "A court holds a public hearing before deciding whether to seal old records, letting both sides argue the matter.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "Open proceedings are what passage B prefers."
+    },
+    {
+     "id": "B",
+     "text": "A government publishes all its records online.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "This expands access."
+    },
+    {
+     "id": "C",
+     "text": "A newspaper corrects an inaccurate story.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Correction isn't private delisting."
+    },
+    {
+     "id": "D",
+     "text": "A library lets a private vendor quietly remove books from its catalog whenever someone complains, with no public review.",
+     "correct": true,
+     "trap": null,
+     "why": "As with delisting, a private party decides what's easily found, with incentives to remove and no one arguing against it."
+    },
+    {
+     "id": "E",
+     "text": "A person asks a friend not to repeat a story.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "This involves no institution controlling public access."
+    }
+   ],
+   "tldr": "Private, one-sided removal from public view.",
+   "steps": [
+    {
+     "label": "Concern",
+     "body": "Private decision, incentive to grant, absent public."
+    },
+    {
+     "label": "Match",
+     "body": "A vendor removing catalog entries on complaint."
+    }
+   ],
+   "takeaway": "Match all the features of the concern, not just \"removal.\"",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0129",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p19",
+   "position": 7,
+   "type": "rc_comparative",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-comparative",
+    "kp-rc-structure"
+   ],
+   "difficulty": 4,
+   "rating": 4.06,
+   "rank": 124,
+   "targetSec": 78,
+   "prompt": "Which one of the following best describes how the two passages relate?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Passage A defends a policy by its benefit to individuals, and passage B questions it by its effect on how decisions are made.",
+     "correct": true,
+     "trap": null,
+     "why": "Passage A focuses on people moving past mistakes; passage B on private judgment and censorship."
+    },
+    {
+     "id": "B",
+     "text": "The passages discuss unrelated topics.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Both discuss the same right."
+    },
+    {
+     "id": "C",
+     "text": "Both passages oppose the policy.",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "Passage A supports it."
+    },
+    {
+     "id": "D",
+     "text": "Passage B offers evidence that the policy has worked well.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "Passage B is critical."
+    },
+    {
+     "id": "E",
+     "text": "Passage A reports a ruling, and passage B reports a later ruling that overturned it in the European courts.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Passage B reports no later ruling."
+    }
+   ],
+   "tldr": "Individual benefit versus process concern.",
+   "steps": [
+    {
+     "label": "Passage A",
+     "body": "The individual's benefit."
+    },
+    {
+     "label": "Passage B",
+     "body": "Who decides, and how."
+    }
+   ],
+   "takeaway": "Comparative passages often evaluate the same policy along different dimensions.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0130",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p20",
+   "position": 1,
+   "type": "rc_main_point",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-main-point"
+   ],
+   "difficulty": 2,
+   "rating": 3.03,
+   "rank": 35,
+   "targetSec": 78,
+   "prompt": "Which one of the following most accurately expresses the main point of the passage?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Sleep improves performance on every kind of task.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The benefit varies with the task."
+    },
+    {
+     "id": "B",
+     "text": "Brain activity during learning can reappear during sleep.",
+     "correct": false,
+     "trap": "too_narrow",
+     "why": "This is one finding."
+    },
+    {
+     "id": "C",
+     "text": "Sleep seems to help memory both by shielding it from interference and by actively strengthening it.",
+     "correct": true,
+     "trap": null,
+     "why": "The passage builds to the emerging view that both factors matter."
+    },
+    {
+     "id": "D",
+     "text": "The benefit of sleep for memory is entirely due to avoiding interference, since sleepers encounter no new information.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "Studies controlling for interference still find a benefit."
+    },
+    {
+     "id": "E",
+     "text": "Sleep is simply rest, during which the brain switches off and recovers from the day.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The passage says this picture was overturned."
+    }
+   ],
+   "tldr": "Both protection and active strengthening.",
+   "steps": [
+    {
+     "label": "Map",
+     "body": "P1 old view; P2 evidence; P3 complications; P4 resolution."
+    },
+    {
+     "label": "Main point",
+     "body": "Both factors matter."
+    }
+   ],
+   "takeaway": "Passages that raise a complication often end with a combined view.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0131",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p20",
+   "position": 2,
+   "type": "rc_detail",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-detail"
+   ],
+   "difficulty": 1,
+   "rating": 2.25,
+   "rank": 17,
+   "targetSec": 78,
+   "prompt": "According to the passage, researchers have tried to separate the effects of sleep from those of interference by",
+   "options": [
+    {
+     "id": "A",
+     "text": "keeping awake participants in quiet rest",
+     "correct": true,
+     "trap": null,
+     "why": "P4 gives this example."
+    },
+    {
+     "id": "B",
+     "text": "using only finger-movement tasks",
+     "correct": false,
+     "trap": "distortion",
+     "why": "Finger tasks are one example of what's learned."
+    },
+    {
+     "id": "C",
+     "text": "preventing sleepers from dreaming",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Dreaming isn't mentioned."
+    },
+    {
+     "id": "D",
+     "text": "recording brain activity during waking hours",
+     "correct": false,
+     "trap": "not_present",
+     "why": "This isn't the method for equating interference."
+    },
+    {
+     "id": "E",
+     "text": "testing participants before they learn the task, and comparing those scores with the scores after sleep",
+     "correct": false,
+     "trap": "not_present",
+     "why": "No such method is described."
+    }
+   ],
+   "tldr": "Quiet rest for the awake group.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P4, first sentence."
+    },
+    {
+     "label": "Match",
+     "body": "Quiet rest."
+    }
+   ],
+   "takeaway": "Detail questions often use different wording from the passage.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0132",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p20",
+   "position": 3,
+   "type": "rc_function",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-function"
+   ],
+   "difficulty": 3,
+   "rating": 3.45,
+   "rank": 77,
+   "targetSec": 78,
+   "prompt": "The third paragraph functions primarily to",
+   "options": [
+    {
+     "id": "A",
+     "text": "raise a possible alternative explanation for the sleep advantage",
+     "correct": true,
+     "trap": null,
+     "why": "It suggests the benefit might come from avoiding interference rather than from sleep itself."
+    },
+    {
+     "id": "B",
+     "text": "recount the history of sleep research",
+     "correct": false,
+     "trap": "not_present",
+     "why": "History is P1's topic."
+    },
+    {
+     "id": "C",
+     "text": "summarize the emerging view",
+     "correct": false,
+     "trap": "distortion",
+     "why": "That's in P4."
+    },
+    {
+     "id": "D",
+     "text": "reject the idea that sleep affects memory at all, given that recent studies have found smaller effects",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "It complicates the findings without rejecting them."
+    },
+    {
+     "id": "E",
+     "text": "describe how sleep experiments are conducted",
+     "correct": false,
+     "trap": "distortion",
+     "why": "That's in P2."
+    }
+   ],
+   "tldr": "Interference as an alternative explanation.",
+   "steps": [
+    {
+     "label": "Signal",
+     "body": "The findings are not without complications."
+    },
+    {
+     "label": "Role",
+     "body": "An alternative explanation."
+    }
+   ],
+   "takeaway": "\"Complications\" paragraphs introduce alternatives or limits.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0133",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p20",
+   "position": 4,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference"
+   ],
+   "difficulty": 4,
+   "rating": 3.9,
+   "rank": 102,
+   "targetSec": 78,
+   "prompt": "The passage suggests that if sleep helped memory only by preventing interference, then",
+   "options": [
+    {
+     "id": "A",
+     "text": "sleep would help only finger-movement tasks",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Task type isn't tied to this hypothesis."
+    },
+    {
+     "id": "B",
+     "text": "people who slept would always do worse than people who stayed awake and kept busy",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Sleepers would still avoid interference."
+    },
+    {
+     "id": "C",
+     "text": "brain activity would never replay during sleep",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Replay could happen whether or not it helps."
+    },
+    {
+     "id": "D",
+     "text": "memories would be stored only in temporary form",
+     "correct": false,
+     "trap": "not_present",
+     "why": "This doesn't follow."
+    },
+    {
+     "id": "E",
+     "text": "awake people kept in quiet rest would do about as well as people who slept",
+     "correct": true,
+     "trap": null,
+     "why": "Quiet rest removes most new information, so without an active role for sleep the groups would perform alike."
+    }
+   ],
+   "tldr": "Quiet rest would match sleep.",
+   "steps": [
+    {
+     "label": "Hypothesis",
+     "body": "Sleep helps only by preventing interference."
+    },
+    {
+     "label": "Prediction",
+     "body": "Equal interference, equal performance."
+    }
+   ],
+   "takeaway": "Derive what a hypothesis predicts, then compare it with the results described.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0134",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p20",
+   "position": 5,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference",
+    "kp-rc-extreme-language"
+   ],
+   "difficulty": 4,
+   "rating": 3.9,
+   "rank": 103,
+   "targetSec": 78,
+   "prompt": "Which one of the following statements is most strongly supported by the passage?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Quiet rest is better for memory than sleep.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Sleep still shows an advantage."
+    },
+    {
+     "id": "B",
+     "text": "Sleep is harmful to memory for some tasks.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The passage says the advantage varies, not that sleep harms."
+    },
+    {
+     "id": "C",
+     "text": "Earlier studies of sleep and memory were fraudulent, which is why later studies found smaller effects.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "Smaller effects don't imply fraud."
+    },
+    {
+     "id": "D",
+     "text": "Part of sleep's apparent benefit in some earlier studies may have come from reduced interference.",
+     "correct": true,
+     "trap": null,
+     "why": "Controlled studies still find a benefit but often a smaller one, suggesting interference explained part of it."
+    },
+    {
+     "id": "E",
+     "text": "Replay during sleep has been proven to cause memory transfer.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "Researchers \"believe\" this; it isn't called proven."
+    }
+   ],
+   "tldr": "Some of the effect was interference.",
+   "steps": [
+    {
+     "label": "Evidence",
+     "body": "Controlling interference shrinks the advantage."
+    },
+    {
+     "label": "Infer",
+     "body": "Interference explained part of it."
+    }
+   ],
+   "takeaway": "A smaller effect after a control suggests the control removed part of the cause.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0135",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p20",
+   "position": 6,
+   "type": "rc_attitude",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-tone"
+   ],
+   "difficulty": 2,
+   "rating": 3.1,
+   "rank": 50,
+   "targetSec": 78,
+   "prompt": "The author's attitude toward the view that sleep actively strengthens memories is best described as",
+   "options": [
+    {
+     "id": "A",
+     "text": "indifferent",
+     "correct": false,
+     "trap": "distortion",
+     "why": "The author takes a position."
+    },
+    {
+     "id": "B",
+     "text": "hostile",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "No hostility appears."
+    },
+    {
+     "id": "C",
+     "text": "dismissive, since the author regards all the benefit as an effect of avoiding interference",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The author accepts an active role."
+    },
+    {
+     "id": "D",
+     "text": "certain beyond doubt",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author notes debates and smaller effects."
+    },
+    {
+     "id": "E",
+     "text": "cautiously accepting",
+     "correct": true,
+     "trap": null,
+     "why": "The author reports supporting evidence and complications, then endorses the emerging combined view."
+    }
+   ],
+   "tldr": "Cautious acceptance.",
+   "steps": [
+    {
+     "label": "Evidence",
+     "body": "The emerging view is that both factors matter."
+    },
+    {
+     "label": "Tone",
+     "body": "Cautious acceptance."
+    }
+   ],
+   "takeaway": "\"Emerging view\" signals tentative endorsement.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0136",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p20",
+   "position": 7,
+   "type": "rc_application",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-strengthen"
+   ],
+   "difficulty": 5,
+   "rating": 4.48,
+   "rank": 140,
+   "targetSec": 78,
+   "prompt": "Which one of the following findings would most support the claim that sleep does \"something more active\" than prevent interference?",
+   "options": [
+    {
+     "id": "A",
+     "text": "People forget more as time passes.",
+     "correct": false,
+     "trap": "true_irrelevant",
+     "why": "General forgetting doesn't isolate sleep's role."
+    },
+    {
+     "id": "B",
+     "text": "Some people sleep more than others.",
+     "correct": false,
+     "trap": "true_irrelevant",
+     "why": "Sleep duration alone doesn't address the claim."
+    },
+    {
+     "id": "C",
+     "text": "Brain activity is lower during sleep than during waking.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "This would fit the old \"switched off\" view."
+    },
+    {
+     "id": "D",
+     "text": "People who learn a task and then sleep do better than people kept in quiet rest, and the gain grows with replay during sleep.",
+     "correct": true,
+     "trap": null,
+     "why": "The advantage persists with interference equated and tracks a specific sleep process."
+    },
+    {
+     "id": "E",
+     "text": "People who stay awake and busy after learning perform worse than people kept in quiet rest, especially on word-pair tasks.",
+     "correct": false,
+     "trap": "too_weak",
+     "why": "This shows interference matters but says nothing about sleep's active role."
+    }
+   ],
+   "tldr": "A sleep advantage that tracks replay.",
+   "steps": [
+    {
+     "label": "Claim",
+     "body": "Sleep actively strengthens memory."
+    },
+    {
+     "label": "Strengthen",
+     "body": "An advantage beyond quiet rest, linked to a sleep process."
+    }
+   ],
+   "takeaway": "Support an \"active\" mechanism with an effect that tracks that mechanism.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0137",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p21",
+   "position": 1,
+   "type": "rc_main_point",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-main-point"
+   ],
+   "difficulty": 2,
+   "rating": 3.02,
+   "rank": 34,
+   "targetSec": 78,
+   "prompt": "Which one of the following most accurately expresses the main point of the passage?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Parents who teach children a dominant language are making a mistake.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The author presents the choice as understandable."
+    },
+    {
+     "id": "B",
+     "text": "Many languages face extinction through speakers' choices, and while their loss is real, revival depends on communities wanting to use them.",
+     "correct": true,
+     "trap": null,
+     "why": "The passage explains why languages decline, why the loss matters, and what revival requires."
+    },
+    {
+     "id": "C",
+     "text": "Languages disappear mainly because their speakers die out, often through disease or forced relocation.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The passage says this is rare."
+    },
+    {
+     "id": "D",
+     "text": "Recordings and dictionaries are enough to save endangered languages.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The passage says they can't make a language living."
+    },
+    {
+     "id": "E",
+     "text": "There are about seven thousand languages in the world.",
+     "correct": false,
+     "trap": "too_narrow",
+     "why": "This is background."
+    }
+   ],
+   "tldr": "Decline through choice; revival through choice.",
+   "steps": [
+    {
+     "label": "Map",
+     "body": "P1 scale; P2 cause; P3 why it matters; P4 revival's condition."
+    },
+    {
+     "label": "Main point",
+     "body": "Combine cause, cost and condition."
+    }
+   ],
+   "takeaway": "Main points of explanatory passages often trace cause, consequence and remedy.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0138",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p21",
+   "position": 2,
+   "type": "rc_detail",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-detail"
+   ],
+   "difficulty": 1,
+   "rating": 2.2,
+   "rank": 10,
+   "targetSec": 78,
+   "prompt": "According to the passage, the surest sign that a language is endangered is that",
+   "options": [
+    {
+     "id": "A",
+     "text": "it has no written form",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Writing isn't mentioned as the sign."
+    },
+    {
+     "id": "B",
+     "text": "children are no longer learning it",
+     "correct": true,
+     "trap": null,
+     "why": "P1 calls this the surest sign."
+    },
+    {
+     "id": "C",
+     "text": "it has fewer than a thousand speakers, most of whom live in a single region",
+     "correct": false,
+     "trap": "not_present",
+     "why": "No such threshold is given."
+    },
+    {
+     "id": "D",
+     "text": "it is spoken only in cities",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Location isn't the sign."
+    },
+    {
+     "id": "E",
+     "text": "linguists have recorded it",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Recording isn't a sign of endangerment."
+    }
+   ],
+   "tldr": "Children don't learn it.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P1, last sentence."
+    },
+    {
+     "label": "Match",
+     "body": "Children no longer learning."
+    }
+   ],
+   "takeaway": "Superlatives (\"surest sign\") point to a specific line.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0139",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p21",
+   "position": 3,
+   "type": "rc_function",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-function",
+    "kp-rc-viewpoints"
+   ],
+   "difficulty": 2,
+   "rating": 3.35,
+   "rank": 60,
+   "targetSec": 78,
+   "prompt": "The author's remark that the shift \"can feel less like a loss than a sensible choice\" serves to",
+   "options": [
+    {
+     "id": "A",
+     "text": "present the speakers' perspective on giving up a language",
+     "correct": true,
+     "trap": null,
+     "why": "It describes how the shift looks from inside the community."
+    },
+    {
+     "id": "B",
+     "text": "criticize parents for abandoning their language",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "The remark is sympathetic."
+    },
+    {
+     "id": "C",
+     "text": "argue that language loss is not a real loss, as the linguists who document endangered languages mistakenly believe",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The next paragraph says the losses are real."
+    },
+    {
+     "id": "D",
+     "text": "show that revival efforts usually fail",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Revival is discussed in P4."
+    },
+    {
+     "id": "E",
+     "text": "explain how linguists document languages",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Documentation comes later."
+    }
+   ],
+   "tldr": "The view from inside the community.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "End of P2."
+    },
+    {
+     "label": "Role",
+     "body": "The speakers' perspective, before the linguists' view."
+    }
+   ],
+   "takeaway": "Watch for whose perspective a sentence presents.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0140",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p21",
+   "position": 4,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference"
+   ],
+   "difficulty": 4,
+   "rating": 3.9,
+   "rank": 107,
+   "targetSec": 78,
+   "prompt": "It can be inferred from the passage that a language would most likely survive if",
+   "options": [
+    {
+     "id": "A",
+     "text": "it was spoken by elderly people only",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "That's a stage of decline."
+    },
+    {
+     "id": "B",
+     "text": "the government required its use",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "The passage favors community-driven efforts over burdens imposed from outside."
+    },
+    {
+     "id": "C",
+     "text": "linguists produced a complete dictionary and many hours of recordings of its last fluent speakers",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The passage says these preserve form but not life."
+    },
+    {
+     "id": "D",
+     "text": "its community valued using it in daily life and passed it to children",
+     "correct": true,
+     "trap": null,
+     "why": "Survival requires people choosing to use it, and children learning it."
+    },
+    {
+     "id": "E",
+     "text": "its speakers moved to a city",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Moving isn't linked to survival."
+    }
+   ],
+   "tldr": "Valued, used and taught.",
+   "steps": [
+    {
+     "label": "Combine",
+     "body": "P1 children as the key; P4 choice and pride."
+    },
+    {
+     "label": "Infer",
+     "body": "A community that uses it and teaches it."
+    }
+   ],
+   "takeaway": "Combine conditions from different paragraphs when inferring.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0141",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p21",
+   "position": 5,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference",
+    "kp-rc-viewpoints"
+   ],
+   "difficulty": 4,
+   "rating": 3.9,
+   "rank": 101,
+   "targetSec": 78,
+   "prompt": "The linguists described in the third paragraph would most likely agree that",
+   "options": [
+    {
+     "id": "A",
+     "text": "all languages encode the same knowledge",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "They stress distinctive knowledge."
+    },
+    {
+     "id": "B",
+     "text": "communities should be forced to keep speaking their languages, even when parents would prefer otherwise",
+     "correct": false,
+     "trap": "not_present",
+     "why": "They argue the loss is real but don't call for force."
+    },
+    {
+     "id": "C",
+     "text": "language shift is never a sensible choice",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "They don't deny that the choice can be sensible for families."
+    },
+    {
+     "id": "D",
+     "text": "dominant languages are inferior",
+     "correct": false,
+     "trap": "not_present",
+     "why": "No such claim is made."
+    },
+    {
+     "id": "E",
+     "text": "losing a language can mean losing knowledge found nowhere else",
+     "correct": true,
+     "trap": null,
+     "why": "They say each language encodes knowledge that may exist nowhere else."
+    }
+   ],
+   "tldr": "Each language carries unique knowledge.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P3."
+    },
+    {
+     "label": "Match",
+     "body": "Knowledge that may exist nowhere else."
+    }
+   ],
+   "takeaway": "Stick to what a group actually argues.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0142",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p21",
+   "position": 6,
+   "type": "rc_attitude",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-tone"
+   ],
+   "difficulty": 2,
+   "rating": 3.1,
+   "rank": 51,
+   "targetSec": 78,
+   "prompt": "The author's attitude toward families who shift to a dominant language is best described as",
+   "options": [
+    {
+     "id": "A",
+     "text": "indifferent",
+     "correct": false,
+     "trap": "distortion",
+     "why": "The author describes their reasons with sympathy."
+    },
+    {
+     "id": "B",
+     "text": "envious",
+     "correct": false,
+     "trap": "not_present",
+     "why": "No envy is expressed."
+    },
+    {
+     "id": "C",
+     "text": "mocking",
+     "correct": false,
+     "trap": "not_present",
+     "why": "No mockery appears."
+    },
+    {
+     "id": "D",
+     "text": "disapproving, because they are responsible for the loss of knowledge that their languages carried",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "The author doesn't blame them."
+    },
+    {
+     "id": "E",
+     "text": "understanding",
+     "correct": true,
+     "trap": null,
+     "why": "The author calls the shift practical and sensible from inside the community."
+    }
+   ],
+   "tldr": "Understanding.",
+   "steps": [
+    {
+     "label": "Evidence",
+     "body": "\"Practical reasons\"; \"a sensible choice.\""
+    },
+    {
+     "label": "Tone",
+     "body": "Sympathetic understanding."
+    }
+   ],
+   "takeaway": "Authors can call a loss real and still sympathize with those who chose it.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0143",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p21",
+   "position": 7,
+   "type": "rc_application",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-analogy"
+   ],
+   "difficulty": 5,
+   "rating": 4.47,
+   "rank": 139,
+   "targetSec": 78,
+   "prompt": "Which one of the following is most analogous to the \"basic difficulty\" of revival described in the last paragraph?",
+   "options": [
+    {
+     "id": "A",
+     "text": "A craft disappears because its materials run out.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "The difficulty is about choice, not materials."
+    },
+    {
+     "id": "B",
+     "text": "A museum displays a craft's tools, and visitors enjoy them, though few know how the tools were once used.",
+     "correct": false,
+     "trap": "too_weak",
+     "why": "This lacks the point that survival depends on people choosing to practice."
+    },
+    {
+     "id": "C",
+     "text": "A government bans a traditional craft.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "This involves force, not voluntary use."
+    },
+    {
+     "id": "D",
+     "text": "A craft becomes popular after being featured on television.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "This describes revival, not the difficulty."
+    },
+    {
+     "id": "E",
+     "text": "A museum can preserve a traditional craft's tools and instructions, but the craft lives only if people choose to practice it.",
+     "correct": true,
+     "trap": null,
+     "why": "Like recordings of a language, preserved tools keep the form without making the practice living."
+    }
+   ],
+   "tldr": "Preserving form isn't keeping it alive.",
+   "steps": [
+    {
+     "label": "Difficulty",
+     "body": "Records can't make a language a living medium."
+    },
+    {
+     "label": "Match",
+     "body": "Preserved tools can't keep a craft alive."
+    }
+   ],
+   "takeaway": "Analogy answers match the logic of \"preservation versus life.\"",
+   "siblings": [],
+   "status": "review"
+  },
+  {
    "id": "lsat-rc-0001",
    "version": 1,
    "exam": "LSAT",
@@ -55060,7 +57967,7 @@
    ],
    "difficulty": 2,
    "rating": 2.78,
-   "rank": 25,
+   "rank": 30,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -55133,7 +58040,7 @@
    ],
    "difficulty": 3,
    "rating": 3.4,
-   "rank": 53,
+   "rank": 73,
    "targetSec": 78,
    "prompt": "The author mentions that many supposedly settled phrases \"had in fact been litigated repeatedly\" (second paragraph) primarily in order to",
    "options": [
@@ -55202,7 +58109,7 @@
    ],
    "difficulty": 1,
    "rating": 2.7,
-   "rank": 19,
+   "rank": 24,
    "targetSec": 78,
    "prompt": "The author's attitude toward the critics described in the third paragraph can most accurately be described as",
    "options": [
@@ -55340,7 +58247,7 @@
    ],
    "difficulty": 3,
    "rating": 3.65,
-   "rank": 66,
+   "rank": 89,
    "targetSec": 78,
    "prompt": "The author would be most likely to agree with which one of the following statements?",
    "options": [
@@ -55413,7 +58320,7 @@
    ],
    "difficulty": 1,
    "rating": 2.67,
-   "rank": 14,
+   "rank": 19,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -55482,7 +58389,7 @@
    ],
    "difficulty": 3,
    "rating": 3.45,
-   "rank": 57,
+   "rank": 79,
    "targetSec": 78,
    "prompt": "The author mentions that birds' orientation is disrupted by weak radio-frequency noise primarily in order to",
    "options": [
@@ -55551,7 +58458,7 @@
    ],
    "difficulty": 1,
    "rating": 2.25,
-   "rank": 10,
+   "rank": 14,
    "targetSec": 78,
    "prompt": "According to the passage, skeptics of the light-sensitive-protein hypothesis point out that",
    "options": [
@@ -55620,7 +58527,7 @@
    ],
    "difficulty": 3,
    "rating": 3.55,
-   "rank": 61,
+   "rank": 84,
    "targetSec": 78,
    "prompt": "The passage most strongly suggests that the researchers who suspect a role for iron-containing structures would agree that",
    "options": [
@@ -55689,7 +58596,7 @@
    ],
    "difficulty": 1,
    "rating": 2.7,
-   "rank": 16,
+   "rank": 21,
    "targetSec": 78,
    "prompt": "The author's attitude toward the light-sensitive-protein hypothesis can most accurately be described as",
    "options": [
@@ -56045,6 +58952,144 @@
     "lsat-rc-0099",
     "lsat-rc-0100",
     "lsat-rc-0101"
+   ]
+  },
+  {
+   "id": "lsat-rc-p16",
+   "exam": "LSAT",
+   "section": "RC",
+   "title": "Where the oceans came from",
+   "domain": "natural science",
+   "paragraphs": [
+    "Earth formed close enough to the Sun that much of its original water should have been driven off by heat. Yet water covers most of its surface. Planetary scientists have therefore long suspected that a large share of Earth's water arrived later, delivered by objects from the colder outer regions of the solar system, where water ice was abundant.",
+    "Two candidates have dominated the discussion: comets and certain asteroids. To decide between them, scientists compare the chemistry of their water with that of Earth's oceans. A useful measure is the ratio of deuterium, a heavy form of hydrogen, to ordinary hydrogen. Water from different regions of the early solar system appears to carry different ratios, so a match would suggest a common origin.",
+    "For a time, comets seemed a natural answer, since they are rich in ice. But measurements of several comets, including one visited by a spacecraft in 2014, found deuterium ratios well above that of Earth's oceans. Meanwhile, water locked in minerals within certain asteroids, sampled through meteorites that fell to Earth, has been found to match Earth's ratio more closely.",
+    "These findings have shifted opinion toward asteroids, but they have not settled the matter. Comets vary, and a few measured comets have ratios closer to Earth's. Some researchers also argue that part of Earth's water may have been present from the start, held in rock that survived the heat of the young planet. The likeliest answer may be that Earth's oceans have more than one source, with asteroids contributing the largest share."
+   ],
+   "mini": false,
+   "itemIds": [
+    "lsat-rc-0102",
+    "lsat-rc-0103",
+    "lsat-rc-0104",
+    "lsat-rc-0105",
+    "lsat-rc-0106",
+    "lsat-rc-0107",
+    "lsat-rc-0108"
+   ]
+  },
+  {
+   "id": "lsat-rc-p17",
+   "exam": "LSAT",
+   "section": "RC",
+   "title": "Experiments without a laboratory",
+   "domain": "social science",
+   "paragraphs": [
+    "Economists who want to know how a policy affects people face a basic obstacle: they usually cannot run experiments. A researcher cannot raise the minimum wage in some towns and not others, chosen at random, to see what happens to employment. And simple comparisons are often misleading, because places that adopt a policy may differ in many ways from places that do not.",
+    "One response has been to look for natural experiments, situations in which a policy change affects some people and not others for reasons unrelated to the outcome being studied. In a well-known study from the 1990s, two economists compared fast-food restaurants in New Jersey, which had just raised its minimum wage, with restaurants in a neighboring part of Pennsylvania, which had not. Because the restaurants were similar and subject to the same regional economy, the researchers argued that differences in employment afterward could be attributed to the wage change.",
+    "The study found no loss of jobs in New Jersey relative to Pennsylvania, a result that contradicted the standard prediction that higher wages reduce employment. It was challenged at once. Critics questioned the reliability of the survey data and argued that the two regions were less comparable than they seemed. Later studies using other data reached conflicting conclusions.",
+    "Whatever its final verdict on the minimum wage, the controversy changed how economists work. The approach of finding comparison groups that differ mainly in their exposure to a policy is now standard, and the debate it provoked has made researchers more careful to test whether their comparison groups are truly alike. A method's value does not depend on whether its first results are confirmed, but on whether it makes disagreements about evidence easier to settle."
+   ],
+   "mini": false,
+   "itemIds": [
+    "lsat-rc-0109",
+    "lsat-rc-0110",
+    "lsat-rc-0111",
+    "lsat-rc-0112",
+    "lsat-rc-0113",
+    "lsat-rc-0114",
+    "lsat-rc-0115"
+   ]
+  },
+  {
+   "id": "lsat-rc-p18",
+   "exam": "LSAT",
+   "section": "RC",
+   "title": "The authentic folk song",
+   "domain": "humanities",
+   "paragraphs": [
+    "Collectors of folk songs in the nineteenth and early twentieth centuries often went in search of what they called authentic tradition. They sought out elderly singers in remote villages, believing that songs passed down orally, untouched by printed sheet music or the commercial stage, preserved the true voice of the people. Songs that showed signs of urban or commercial influence were often left out of their collections.",
+    "Later scholars have questioned this approach on several grounds. The line between oral and printed tradition was never as sharp as the collectors supposed. Many songs that villagers sang had circulated as cheap printed broadsides, and singers learned freely from whatever sources came their way. By excluding songs that showed such influence, collectors produced a picture of folk tradition shaped as much by their own ideals as by what people actually sang.",
+    "The collectors' preferences also had consequences beyond scholarship. Their published collections were used in schools and concerts, and the songs they selected came to define what counted as national folk music. In this way, the search for an unchanging tradition helped to create a new one, built from the collectors' choices.",
+    "None of this means the collectors' work was worthless. Their transcriptions preserved hundreds of songs that would otherwise have been lost, and their notes on singers and performances remain valuable. But their collections must be read as records of what particular people chose to preserve, not as transparent windows onto the musical life of the past."
+   ],
+   "mini": false,
+   "itemIds": [
+    "lsat-rc-0116",
+    "lsat-rc-0117",
+    "lsat-rc-0118",
+    "lsat-rc-0119",
+    "lsat-rc-0120",
+    "lsat-rc-0121",
+    "lsat-rc-0122"
+   ]
+  },
+  {
+   "id": "lsat-rc-p19",
+   "exam": "LSAT",
+   "section": "RC",
+   "title": "A right to be forgotten",
+   "domain": "law",
+   "paragraphs": [
+    "Passage A",
+    "In 2014, Europe's highest court ruled that people may, in some circumstances, ask search engines to remove links to information about them that is inaccurate, outdated or no longer relevant. The ruling recognizes something the internet has nearly erased: the ability of people to move past their mistakes. A minor debt from decades ago or a dismissed accusation once faded from public memory as newspapers yellowed in archives. Now it can follow a person forever, surfacing whenever an employer or neighbor types a name. Allowing such links to be removed does not destroy the underlying information; it simply makes the past harder to stumble upon, as it used to be.",
+    "Passage B",
+    "A right to have information delisted sounds modest, but it hands search companies a difficult and largely private judgment about what the public may easily find. Deciding whether information is \"no longer relevant\" requires weighing a person's privacy against the public's interest in knowing, a balance courts have traditionally struck in open proceedings. When a company makes the decision instead, it has every incentive to grant requests rather than risk penalties, and the people who might want the information are not there to argue for it. The result may be a quieter, less visible kind of censorship."
+   ],
+   "mini": false,
+   "itemIds": [
+    "lsat-rc-0123",
+    "lsat-rc-0124",
+    "lsat-rc-0125",
+    "lsat-rc-0126",
+    "lsat-rc-0127",
+    "lsat-rc-0128",
+    "lsat-rc-0129"
+   ]
+  },
+  {
+   "id": "lsat-rc-p20",
+   "exam": "LSAT",
+   "section": "RC",
+   "title": "What sleep does for memory",
+   "domain": "natural science",
+   "paragraphs": [
+    "For much of the twentieth century, sleep was thought of mainly as rest, a period when the brain switched off. Research over recent decades has overturned that picture. During sleep, the brain is busy, and much of its activity appears to involve memory.",
+    "In a typical experiment, participants learn a task, such as a list of word pairs or a sequence of finger movements, and are tested later. Those who sleep between learning and testing usually perform better than those who stay awake for the same length of time. Recordings of brain activity during sleep have shown that patterns of activity seen during learning can reappear, as though the brain were replaying the day's experiences. Many researchers believe this replay helps transfer memories from temporary storage into more lasting form.",
+    "The findings are not without complications. The advantage of sleep varies with the kind of task, and some studies have found smaller effects than earlier ones. Researchers have also debated how much of the benefit comes from sleep itself and how much from simply avoiding the interference of new experiences while awake. A person who sleeps after learning encounters no new information for hours, while a person who stays awake keeps taking in more.",
+    "Studies that address this question have tried to equate the amount of new information each group encounters, for example by keeping awake participants in quiet rest. Many still find an advantage for sleep, though often a smaller one. The emerging view is that both factors matter: sleep protects memories from interference and also does something more active to strengthen them."
+   ],
+   "mini": false,
+   "itemIds": [
+    "lsat-rc-0130",
+    "lsat-rc-0131",
+    "lsat-rc-0132",
+    "lsat-rc-0133",
+    "lsat-rc-0134",
+    "lsat-rc-0135",
+    "lsat-rc-0136"
+   ]
+  },
+  {
+   "id": "lsat-rc-p21",
+   "exam": "LSAT",
+   "section": "RC",
+   "title": "When languages fall silent",
+   "domain": "social science",
+   "paragraphs": [
+    "Linguists estimate that roughly seven thousand languages are spoken in the world today, and that a large share of them, by many estimates nearly half, may have no native speakers by the end of this century. Most endangered languages are spoken by small communities, and many are no longer being learned by children, the surest sign that a language is in danger.",
+    "Languages rarely disappear because their speakers die out. More often, speakers shift to a dominant language, usually for practical reasons. Parents who want their children to succeed in school and find work may speak to them in the language of the wider economy. Within a few generations, the old language may be spoken only by the elderly. Seen from inside the community, the shift can feel less like a loss than a sensible choice.",
+    "Linguists who work to document and revive endangered languages argue that the losses are real nonetheless. Each language encodes knowledge that may exist nowhere else, from names for local plants and their uses to distinctive ways of expressing time, space and relationships. When a language disappears, much of this knowledge disappears with it, and scholars lose evidence about the range of forms human language can take.",
+    "Revival efforts face a basic difficulty: a language survives only if people choose to use it. Recordings and dictionaries can preserve a language's form, but they cannot make it a living medium of daily life. The most successful revival efforts have been those driven by communities themselves, in which speaking the language becomes a source of pride and identity rather than a burden imposed from outside."
+   ],
+   "mini": false,
+   "itemIds": [
+    "lsat-rc-0137",
+    "lsat-rc-0138",
+    "lsat-rc-0139",
+    "lsat-rc-0140",
+    "lsat-rc-0141",
+    "lsat-rc-0142",
+    "lsat-rc-0143"
    ]
   },
   {

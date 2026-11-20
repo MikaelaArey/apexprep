@@ -1,0 +1,723 @@
+# LSAT Reading Comprehension: original passages for ApexPrep. Not official LSAC content.
+# The correct option is listed first; the build shuffles answer order.
+
+- passage:
+    id: lsat-rc-p16
+    title: Where the oceans came from
+    domain: natural science
+    paragraphs:
+      - >-
+        Earth formed close enough to the Sun that much of its original water
+        should have been driven off by heat. Yet water covers most of its
+        surface. Planetary scientists have therefore long suspected that a
+        large share of Earth's water arrived later, delivered by objects from
+        the colder outer regions of the solar system, where water ice was
+        abundant.
+      - >-
+        Two candidates have dominated the discussion: comets and certain
+        asteroids. To decide between them, scientists compare the chemistry of
+        their water with that of Earth's oceans. A useful measure is the ratio
+        of deuterium, a heavy form of hydrogen, to ordinary hydrogen. Water
+        from different regions of the early solar system appears to carry
+        different ratios, so a match would suggest a common origin.
+      - >-
+        For a time, comets seemed a natural answer, since they are rich in ice.
+        But measurements of several comets, including one visited by a
+        spacecraft in 2014, found deuterium ratios well above that of Earth's
+        oceans. Meanwhile, water locked in minerals within certain asteroids,
+        sampled through meteorites that fell to Earth, has been found to match
+        Earth's ratio more closely.
+      - >-
+        These findings have shifted opinion toward asteroids, but they have
+        not settled the matter. Comets vary, and a few measured comets have
+        ratios closer to Earth's. Some researchers also argue that part of
+        Earth's water may have been present from the start, held in rock that
+        survived the heat of the young planet. The likeliest answer may be that
+        Earth's oceans have more than one source, with asteroids contributing
+        the largest share.
+  items:
+    - id: lsat-rc-0102
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: Which one of the following most accurately expresses the main point of the passage?
+      options:
+        - text: Chemical evidence now favors asteroids as the main source of Earth's water, though other sources may have contributed.
+          correct: true
+          why: The passage traces the shift toward asteroids and ends by allowing more than one source.
+        - text: Comets delivered nearly all of Earth's water, as their abundant ice and frequent impacts on the early Earth would lead one to expect.
+          trap: contradicts
+          why: Comet measurements cut against this.
+        - text: Earth's water was all present from the planet's formation.
+          trap: too_strong
+          why: This is a minority possibility the passage mentions for part of the water.
+        - text: The deuterium ratio is useless for studying water's origins.
+          trap: contradicts
+          why: The ratio is the key evidence.
+        - text: A spacecraft visited a comet in 2014.
+          trap: too_narrow
+          why: This is one detail.
+      tldr: Asteroids are favored; the question stays open.
+      steps:
+        - label: Map
+          body: P1 puzzle; P2 method; P3 evidence; P4 qualified conclusion.
+        - label: Main point
+          body: Asteroids favored, other sources possible.
+      takeaway: Keep the qualification when the passage ends on one.
+
+    - id: lsat-rc-0103
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, scientists use the ratio of deuterium to ordinary hydrogen because
+      options:
+        - text: water from different regions of the early solar system seems to carry different ratios
+          correct: true
+          why: P2 says a match would therefore suggest a common origin.
+        - text: deuterium is more abundant than ordinary hydrogen, especially in the outer solar system where comets form
+          trap: not_present
+          why: Abundance isn't claimed.
+        - text: the ratio is easy to measure on comets
+          trap: not_present
+          why: Ease of measurement isn't given as the reason.
+        - text: deuterium causes water to freeze
+          trap: not_present
+          why: No such property is mentioned.
+        - text: meteorites contain no deuterium
+          trap: contradicts
+          why: Meteorites' water was measured and matched closely.
+      tldr: The ratio differs by region of origin.
+      steps:
+        - label: Locate
+          body: P2.
+        - label: Match
+          body: Different regions, different ratios.
+      takeaway: Find the sentence that explains why the method works.
+
+    - id: lsat-rc-0104
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The author mentions that "comets vary" primarily in order to
+      options:
+        - text: explain why the comet findings don't fully rule out comets as a source
+          correct: true
+          why: Some comets have ratios closer to Earth's, so the matter isn't settled.
+        - text: argue that comets delivered most of Earth's water after all
+          trap: too_strong
+          why: The author still says asteroids likely contributed the largest share.
+        - text: show that the spacecraft's measurements were mistaken
+          trap: not_present
+          why: The measurements aren't questioned.
+        - text: describe how comets form in the outer solar system, far from the heat of the young Sun
+          trap: not_present
+          why: Formation isn't described.
+        - text: support the view that water was present from the start
+          trap: distortion
+          why: That's a separate point in P4.
+      tldr: Some comets might still contribute.
+      steps:
+        - label: Locate
+          body: P4, after "have not settled the matter."
+        - label: Role
+          body: A reason for caution.
+      takeaway: Points after "not settled" are reasons for caution.
+
+    - id: lsat-rc-0105
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: It can be inferred from the passage that if most of Earth's water had come from comets like those measured,
+      options:
+        - text: the oceans' deuterium ratio would probably be higher than it is
+          correct: true
+          why: The measured comets have higher ratios, so comet-derived oceans would likely share them.
+        - text: Earth would have much less water than it does now, since comets are smaller than asteroids
+          trap: not_present
+          why: The passage doesn't compare sizes or amounts.
+        - text: meteorites would contain no water
+          trap: not_present
+          why: Meteorites' water is independent of Earth's source.
+        - text: Earth would have formed farther from the Sun
+          trap: not_present
+          why: Earth's position isn't tied to the source of its water.
+        - text: the deuterium ratio would be useless
+          trap: distortion
+          why: The ratio would still be informative.
+      tldr: Oceans would look more like comets.
+      steps:
+        - label: Logic
+          body: Matching ratios suggest a common origin.
+        - label: Apply
+          body: Comet-sourced oceans would carry a comet-like ratio.
+      takeaway: Counterfactual inferences apply the passage's method to a hypothetical.
+
+    - id: lsat-rc-0106
+      type: rc_function
+      kps: [kp-rc-structure]
+      difficulty: 3
+      prompt: Which one of the following best describes the organization of the passage?
+      options:
+        - text: A puzzle is posed, a method for resolving it is described, evidence is reported, and a tentative conclusion is drawn.
+          correct: true
+          why: This tracks P1 through P4.
+        - text: Two theories are described, and both are rejected in favor of a new theory the author proposes.
+          trap: not_present
+          why: The author doesn't reject both or propose a new theory.
+        - text: A theory is presented and then defended against every objection that has been raised against it over the past several decades.
+          trap: distortion
+          why: The passage reports a shift in evidence and leaves objections open.
+        - text: A history of space exploration is recounted.
+          trap: too_narrow
+          why: Only one mission is mentioned.
+        - text: An experiment is proposed for future research.
+          trap: not_present
+          why: No experiment is proposed.
+      tldr: Puzzle, method, evidence, tentative answer.
+      steps:
+        - label: Map
+          body: P1 through P4.
+        - label: Check
+          body: The description must fit the tentative ending.
+      takeaway: Structure answers must fit every paragraph.
+
+    - id: lsat-rc-0107
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The author's attitude toward the asteroid explanation is best described as
+      options:
+        - text: favorable but cautious
+          correct: true
+          why: The author says it likely contributed most but that the matter isn't settled.
+        - text: certain that it is correct and that further measurements of comets are unnecessary
+          trap: too_strong
+          why: The author says the matter isn't settled.
+        - text: dismissive
+          trap: wrong_direction
+          why: The author favors it.
+        - text: hostile
+          trap: wrong_direction
+          why: No hostility appears.
+        - text: confused
+          trap: not_present
+          why: The author is clear.
+      tldr: Favorable, cautious.
+      steps:
+        - label: Evidence
+          body: "Shifted opinion... not settled... largest share."
+        - label: Tone
+          body: Cautious favor.
+      takeaway: >-
+        "Likeliest" and "may be" signal cautious favor.
+
+    - id: lsat-rc-0108
+      type: rc_application
+      kps: [kp-rc-strengthen]
+      difficulty: 5
+      prompt: Which one of the following findings would most strengthen the view, mentioned in the last paragraph, that some of Earth's water was present from the start?
+      options:
+        - text: Very old rocks from deep inside Earth hold water with a ratio unlike that of any comet or asteroid measured so far.
+          correct: true
+          why: Water distinct from both delivery sources and locked in old deep rock suggests an original store.
+        - text: Several more comets have been measured, and all have ratios well above that of Earth's oceans.
+          trap: true_irrelevant
+          why: This bears on comets, not on whether water was present from the start.
+        - text: Meteorites from asteroids match Earth's ratio exactly.
+          trap: wrong_direction
+          why: This supports delivery by asteroids instead.
+        - text: Earth formed farther from the Sun than once thought.
+          trap: too_weak
+          why: This might make original water more plausible but doesn't directly show it survived.
+        - text: Comets are mostly made of dust.
+          trap: true_irrelevant
+          why: This doesn't bear on original water.
+      tldr: Distinct, ancient, deep water points to an original source.
+      steps:
+        - label: View
+          body: Some water survived from formation.
+        - label: Strengthen
+          body: Find water that fits neither delivery source and is old and deep.
+      takeaway: Strengthen a minority view with evidence its rivals can't explain.
+
+- passage:
+    id: lsat-rc-p17
+    title: Experiments without a laboratory
+    domain: social science
+    paragraphs:
+      - >-
+        Economists who want to know how a policy affects people face a basic
+        obstacle: they usually cannot run experiments. A researcher cannot
+        raise the minimum wage in some towns and not others, chosen at random,
+        to see what happens to employment. And simple comparisons are often
+        misleading, because places that adopt a policy may differ in many ways
+        from places that do not.
+      - >-
+        One response has been to look for natural experiments, situations in
+        which a policy change affects some people and not others for reasons
+        unrelated to the outcome being studied. In a well-known study from the
+        1990s, two economists compared fast-food restaurants in New Jersey,
+        which had just raised its minimum wage, with restaurants in a
+        neighboring part of Pennsylvania, which had not. Because the
+        restaurants were similar and subject to the same regional economy, the
+        researchers argued that differences in employment afterward could be
+        attributed to the wage change.
+      - >-
+        The study found no loss of jobs in New Jersey relative to
+        Pennsylvania, a result that contradicted the standard prediction that
+        higher wages reduce employment. It was challenged at once. Critics
+        questioned the reliability of the survey data and argued that the two
+        regions were less comparable than they seemed. Later studies using
+        other data reached conflicting conclusions.
+      - >-
+        Whatever its final verdict on the minimum wage, the controversy changed
+        how economists work. The approach of finding comparison groups that
+        differ mainly in their exposure to a policy is now standard, and the
+        debate it provoked has made researchers more careful to test whether
+        their comparison groups are truly alike. A method's value does not
+        depend on whether its first results are confirmed, but on whether it
+        makes disagreements about evidence easier to settle.
+  items:
+    - id: lsat-rc-0109
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: The passage is primarily concerned with
+      options:
+        - text: showing how a disputed study helped make natural experiments a standard tool in economics
+          correct: true
+          why: The passage describes the method, the study and its contested result, and the method's lasting influence.
+        - text: proving that raising the minimum wage never reduces employment in any region or industry
+          trap: too_strong
+          why: The passage says later studies conflict and doesn't settle the question.
+        - text: arguing that economists should run randomized experiments on policies
+          trap: contradicts
+          why: The passage says they usually can't.
+        - text: criticizing the critics of the New Jersey study
+          trap: distortion
+          why: The passage reports criticism without attacking it.
+        - text: explaining why fast-food restaurants pay low wages
+          trap: not_present
+          why: Wage levels aren't explained.
+      tldr: A contested study that changed the method.
+      steps:
+        - label: Map
+          body: P1 obstacle; P2 natural experiment; P3 result and challenge; P4 lasting impact.
+        - label: Concern
+          body: The method's influence.
+      takeaway: The passage's concern is often what its last paragraph emphasizes.
+
+    - id: lsat-rc-0110
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, the researchers believed the New Jersey and Pennsylvania restaurants could be compared because
+      options:
+        - text: they were similar and subject to the same regional economy
+          correct: true
+          why: P2 gives this reason.
+        - text: both states had raised their minimum wages by the same amount during the period of the study
+          trap: contradicts
+          why: Only New Jersey raised its wage.
+        - text: the restaurants were chosen at random
+          trap: contradicts
+          why: The passage says random assignment wasn't possible.
+        - text: Pennsylvania had higher employment
+          trap: not_present
+          why: This isn't given as a reason.
+        - text: the critics agreed they were comparable
+          trap: contradicts
+          why: Critics argued they were less comparable than they seemed.
+      tldr: Similar restaurants, same regional economy.
+      steps:
+        - label: Locate
+          body: P2, last sentence.
+        - label: Match
+          body: The stated reason.
+      takeaway: Find the exact "because" in the passage.
+
+    - id: lsat-rc-0111
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The first paragraph functions primarily to
+      options:
+        - text: explain the problem that natural experiments are meant to solve
+          correct: true
+          why: It describes why economists can't easily isolate a policy's effects.
+        - text: argue that the minimum wage should be raised, since simple comparisons understate its benefits to workers
+          trap: not_present
+          why: No policy position is taken.
+        - text: summarize the findings of the New Jersey study
+          trap: distortion
+          why: Those come in P3.
+        - text: criticize economists for avoiding experiments
+          trap: distortion
+          why: The passage says experiments usually aren't possible.
+        - text: introduce the critics of natural experiments
+          trap: not_present
+          why: Critics appear in P3.
+      tldr: It sets up the problem.
+      steps:
+        - label: P1
+          body: Experiments are impossible; simple comparisons mislead.
+        - label: Role
+          body: The problem the method addresses.
+      takeaway: Opening paragraphs often state the problem the rest of the passage addresses.
+
+    - id: lsat-rc-0112
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: Which one of the following criticisms would most directly challenge the reasoning of the New Jersey study as described in the passage?
+      options:
+        - text: Something other than the wage law changed in New Jersey's economy but not Pennsylvania's during the study.
+          correct: true
+          why: The study relies on the regions sharing everything except the wage change.
+        - text: The researchers had previously written about the minimum wage, though their earlier work reached mixed conclusions.
+          trap: out_of_scope
+          why: Their prior work doesn't bear on the comparison's validity.
+        - text: Fast-food restaurants employ many young workers.
+          trap: true_irrelevant
+          why: This applies to both regions equally.
+        - text: The study was conducted in the 1990s.
+          trap: true_irrelevant
+          why: The date doesn't affect the logic.
+        - text: Some restaurants in both states closed during the study.
+          trap: doesnt_differentiate
+          why: Closures in both don't distinguish the regions.
+      tldr: A difference besides the wage law.
+      steps:
+        - label: Assumption
+          body: The regions differed only in the wage change.
+        - label: Challenge
+          body: Another difference.
+      takeaway: Natural experiments are challenged by showing the groups differ in another way.
+
+    - id: lsat-rc-0113
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-viewpoints]
+      difficulty: 4
+      prompt: The author would most likely agree with which one of the following?
+      options:
+        - text: A research method can be valuable even if the first study using it reaches a disputed result.
+          correct: true
+          why: P4 says a method's value doesn't depend on whether its first results are confirmed.
+        - text: The New Jersey study settled the debate over the minimum wage, and later studies have added little to what it showed.
+          trap: contradicts
+          why: Later studies reached conflicting conclusions.
+        - text: Natural experiments are always better than randomized experiments.
+          trap: too_strong
+          why: The author presents them as a response to the lack of experiments.
+        - text: The critics of the New Jersey study were acting in bad faith.
+          trap: not_present
+          why: The author doesn't question the critics' motives.
+        - text: Economists should stop studying the minimum wage.
+          trap: not_present
+          why: The author makes no such suggestion.
+      tldr: Methods matter beyond their first results.
+      steps:
+        - label: Locate
+          body: P4, last sentence.
+        - label: Match
+          body: Value lies in settling disagreements.
+      takeaway: Final sentences often state the author's general view.
+
+    - id: lsat-rc-0114
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The author's attitude toward the natural-experiment approach is best described as
+      options:
+        - text: appreciative of its contribution to economic research
+          correct: true
+          why: The author says it changed how economists work and made researchers more careful.
+        - text: doubtful that it has any value, given that its best-known result has been disputed
+          trap: wrong_direction
+          why: The author says its value doesn't depend on that.
+        - text: neutral and uninterested
+          trap: distortion
+          why: The author evaluates it positively.
+        - text: hostile toward economists who use it
+          trap: wrong_direction
+          why: No hostility is shown.
+        - text: certain that it always gives correct results
+          trap: too_strong
+          why: The author acknowledges disputes.
+      tldr: Appreciative.
+      steps:
+        - label: Evidence
+          body: >-
+            "Changed how economists work"; "more careful."
+        - label: Tone
+          body: Appreciative.
+      takeaway: Praise for a method's influence signals approval of the method.
+
+    - id: lsat-rc-0115
+      type: rc_application
+      kps: [kp-rc-analogy]
+      difficulty: 5
+      prompt: Which one of the following studies would best fit the definition of a natural experiment given in the passage?
+      options:
+        - text: Comparing students just above and just below a test-score cutoff for a scholarship, assigned by the cutoff alone
+          correct: true
+          why: Students on either side of the cutoff are similar, and the scholarship is assigned for reasons unrelated to later outcomes.
+        - text: Comparing students who chose to apply for a scholarship with students who didn't, using their grades from the following year
+          trap: wrong_direction
+          why: Self-selection means the groups may differ in many ways.
+        - text: Surveying scholarship winners about their satisfaction
+          trap: not_present
+          why: There's no comparison group.
+        - text: Randomly assigning scholarships to students
+          trap: distortion
+          why: This is a randomized experiment, not a natural one.
+        - text: Comparing scholarship winners in different decades
+          trap: wrong_direction
+          why: Different decades differ in many ways.
+      tldr: An assignment rule unrelated to outcomes, near the cutoff.
+      steps:
+        - label: Definition
+          body: Exposure differs for reasons unrelated to the outcome.
+        - label: Match
+          body: A sharp cutoff between similar students.
+      takeaway: Natural experiments use "as if random" assignment created by circumstances.
+
+- passage:
+    id: lsat-rc-p18
+    title: The authentic folk song
+    domain: humanities
+    paragraphs:
+      - >-
+        Collectors of folk songs in the nineteenth and early twentieth
+        centuries often went in search of what they called authentic
+        tradition. They sought out elderly singers in remote villages,
+        believing that songs passed down orally, untouched by printed sheet
+        music or the commercial stage, preserved the true voice of the people.
+        Songs that showed signs of urban or commercial influence were often
+        left out of their collections.
+      - >-
+        Later scholars have questioned this approach on several grounds. The
+        line between oral and printed tradition was never as sharp as the
+        collectors supposed. Many songs that villagers sang had circulated as
+        cheap printed broadsides, and singers learned freely from whatever
+        sources came their way. By excluding songs that showed such influence,
+        collectors produced a picture of folk tradition shaped as much by their
+        own ideals as by what people actually sang.
+      - >-
+        The collectors' preferences also had consequences beyond scholarship.
+        Their published collections were used in schools and concerts, and the
+        songs they selected came to define what counted as national folk music.
+        In this way, the search for an unchanging tradition helped to create a
+        new one, built from the collectors' choices.
+      - >-
+        None of this means the collectors' work was worthless. Their
+        transcriptions preserved hundreds of songs that would otherwise have
+        been lost, and their notes on singers and performances remain valuable.
+        But their collections must be read as records of what particular people
+        chose to preserve, not as transparent windows onto the musical life of
+        the past.
+  items:
+    - id: lsat-rc-0116
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: Which one of the following most accurately expresses the main point of the passage?
+      options:
+        - text: Folk-song collections are valuable, but they reflect their collectors' ideals and should be read with that in mind.
+          correct: true
+          why: The passage credits the collections and warns that they record the collectors' choices.
+        - text: The collectors' work was worthless because it distorted folk tradition beyond recognition.
+          trap: contradicts
+          why: The author says the work wasn't worthless.
+        - text: Printed broadsides were the true source of folk music, and oral tradition played almost no role in how songs spread.
+          trap: too_strong
+          why: The author says the line was blurred, not that oral tradition didn't matter.
+        - text: Elderly singers in remote villages remembered songs most accurately.
+          trap: wrong_viewpoint
+          why: That's the collectors' assumption.
+        - text: National folk music should not be taught in schools.
+          trap: not_present
+          why: The author makes no recommendation about schools.
+      tldr: Valuable records of choices, not transparent windows.
+      steps:
+        - label: Map
+          body: P1 approach; P2 critique; P3 consequences; P4 value with caution.
+        - label: Main point
+          body: P4's balanced verdict.
+      takeaway: >-
+        "None of this means... But..." often states the main point.
+
+    - id: lsat-rc-0117
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, the collectors tended to exclude songs that
+      options:
+        - text: showed signs of urban or commercial influence
+          correct: true
+          why: P1 says such songs were often left out.
+        - text: were sung by elderly people living in remote villages, far from towns
+          trap: contradicts
+          why: Collectors sought out such singers.
+        - text: were very old
+          trap: not_present
+          why: Age of the songs isn't a stated criterion.
+        - text: had no printed versions
+          trap: reversal
+          why: They favored songs without printed influence.
+        - text: were popular in schools
+          trap: not_present
+          why: Schools used collections later.
+      tldr: Urban or commercial influence.
+      steps:
+        - label: Locate
+          body: P1, last sentence.
+        - label: Match
+          body: The excluded category.
+      takeaway: Watch for answers that reverse what was included and excluded.
+
+    - id: lsat-rc-0118
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The mention of "cheap printed broadsides" in the second paragraph serves to
+      options:
+        - text: show that songs villagers sang had often circulated in print
+          correct: true
+          why: It supports the claim that oral and printed traditions overlapped.
+        - text: explain why the collectors' notes on singers remain valuable to scholars today
+          trap: distortion
+          why: That point comes in P4.
+        - text: argue that printed songs were better than oral ones
+          trap: not_present
+          why: No comparison of quality is made.
+        - text: describe how schools taught folk songs
+          trap: not_present
+          why: Schools come in P3.
+        - text: support the collectors' view of authenticity
+          trap: wrong_direction
+          why: It undercuts their view.
+      tldr: Evidence that print and oral traditions mixed.
+      steps:
+        - label: Locate
+          body: P2, after "never as sharp as the collectors supposed."
+        - label: Role
+          body: Supporting evidence.
+      takeaway: Specific examples usually support the claim just before them.
+
+    - id: lsat-rc-0119
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: The passage suggests that the "new" tradition described in the third paragraph was new because it
+      options:
+        - text: was shaped by the collectors' selections rather than by everything people had actually sung
+          correct: true
+          why: The collections defined national folk music through the collectors' choices.
+        - text: consisted of songs composed by the collectors themselves, which they presented as traditional
+          trap: not_present
+          why: Nothing says the collectors composed songs.
+        - text: was spread by radio
+          trap: not_present
+          why: Radio isn't mentioned.
+        - text: included only urban songs
+          trap: contradicts
+          why: Urban songs were often excluded.
+        - text: was performed only by elderly singers
+          trap: not_present
+          why: Performers of the new tradition aren't described that way.
+      tldr: Built from the collectors' choices.
+      steps:
+        - label: Locate
+          body: P3, last sentence.
+        - label: Infer
+          body: Selection made it new.
+      takeaway: Ironic claims ("helped to create a new one") are explained in the sentence itself.
+
+    - id: lsat-rc-0120
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The author's attitude toward the folk-song collectors is best described as
+      options:
+        - text: critical of their assumptions but appreciative of what they preserved
+          correct: true
+          why: The author questions their approach yet credits their transcriptions and notes.
+        - text: wholly admiring, regarding their collections as accurate records of the musical life of their time
+          trap: contradicts
+          why: The author says the collections aren't transparent windows.
+        - text: contemptuous
+          trap: too_strong
+          why: The author says their work wasn't worthless.
+        - text: indifferent
+          trap: distortion
+          why: The author evaluates them carefully.
+        - text: amused
+          trap: not_present
+          why: No amusement is expressed.
+      tldr: Critical yet appreciative.
+      steps:
+        - label: Evidence
+          body: P2 critique; P4 credit.
+        - label: Tone
+          body: Mixed.
+      takeaway: Mixed-attitude answers need both halves supported.
+
+    - id: lsat-rc-0121
+      type: rc_application
+      kps: [kp-rc-analogy]
+      difficulty: 4
+      prompt: Which one of the following is most analogous to the author's view of how the collections should be read?
+      options:
+        - text: A historian treats a museum's collection of old tools as evidence of what its curators valued, as well as of how people worked.
+          correct: true
+          why: Like the collections, the museum reflects curators' choices and isn't a neutral sample of the past.
+        - text: A historian treats a museum's collection as a complete record of every tool people used, since curators collected widely.
+          trap: wrong_direction
+          why: This treats the collection as a transparent window.
+        - text: A historian refuses to use museum collections at all.
+          trap: too_strong
+          why: The author says the collections are valuable.
+        - text: A historian buys tools for a private collection.
+          trap: not_present
+          why: Collecting isn't the point.
+        - text: A historian studies only tools made in cities.
+          trap: not_present
+          why: This doesn't match reading a source critically.
+      tldr: A record of what someone chose to keep.
+      steps:
+        - label: View
+          body: Valuable, but shaped by selection.
+        - label: Match
+          body: Read the collection as curators' choices too.
+      takeaway: Match the reading strategy, not the topic.
+
+    - id: lsat-rc-0122
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-viewpoints]
+      difficulty: 5
+      prompt: The later scholars described in the second paragraph would be most likely to agree that
+      options:
+        - text: a folk song's having appeared in print doesn't make it any less part of folk tradition
+          correct: true
+          why: They argue that singers learned freely from printed sources and that excluding such songs distorted the picture.
+        - text: only songs passed down orally deserve to be called folk songs, since print fixes a song in one version
+          trap: wrong_viewpoint
+          why: This is closer to the collectors' view.
+        - text: the collectors fabricated the songs in their collections
+          trap: not_present
+          why: The scholars criticize selection, not fabrication.
+        - text: elderly singers were unreliable
+          trap: not_present
+          why: The scholars don't criticize the singers.
+        - text: folk music no longer exists
+          trap: not_present
+          why: Nothing suggests this.
+      tldr: Print and oral traditions are both part of folk tradition.
+      steps:
+        - label: Scholars' point
+          body: The oral/print line was blurry; exclusion distorted.
+        - label: Infer
+          body: Printed songs belong too.
+      takeaway: >-
+        Inferring a group's view: extend its criticism to the obvious general claim.
