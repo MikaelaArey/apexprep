@@ -1,0 +1,719 @@
+# LSAT Reading Comprehension: original passages for ApexPrep. Not official LSAC content.
+# The correct option is listed first; the build shuffles answer order.
+
+- passage:
+    id: lsat-rc-p28
+    title: What counts as public use
+    domain: law
+    paragraphs:
+      - >-
+        The Fifth Amendment to the United States Constitution allows the
+        government to take private property only for "public use" and only with
+        just compensation. For much of American history, public use was
+        understood to cover projects such as roads, schools and military bases,
+        which the public would own or use directly. Over time, courts came to
+        read the phrase more broadly, to include the clearing of urban areas
+        that were judged to be blighted.
+      - >-
+        In 2005, the Supreme Court went further. In Kelo v. City of New London,
+        it held, by a vote of five to four, that a city could take homes that
+        were not blighted and transfer the land to private developers as part
+        of a plan to revitalize a struggling local economy. The majority
+        reasoned that promoting economic development is a traditional and
+        accepted function of government, and that courts should defer to local
+        officials' judgments about what will benefit the public.
+      - >-
+        The decision provoked a strong reaction. Critics argued that if
+        economic development counts as public use, almost any taking could be
+        justified, since nearly any new business promises more jobs or tax
+        revenue than an ordinary home. They warned that the burden would fall
+        most heavily on people with the least political influence, whose
+        property is cheapest to acquire. Within a few years, a large majority
+        of states had passed laws restricting the use of eminent domain for
+        economic development.
+      - >-
+        The episode illustrates a recurring feature of constitutional law. The
+        Court's interpretation set a floor, not a ceiling: it held only that the
+        federal Constitution did not forbid such takings. States remained free
+        to offer their citizens more protection, and many chose to do so. The
+        public reaction thus accomplished through state legislatures what the
+        dissenting justices had been unable to accomplish in court.
+  items:
+    - id: lsat-rc-0186
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: Which one of the following most accurately expresses the main point of the passage?
+      options:
+        - text: After the Court read public use to include economic development, states used their freedom to add protections the ruling didn't require.
+          correct: true
+          why: The passage describes the ruling, the reaction and how states went beyond the federal floor.
+        - text: The Supreme Court was wrong to decide Kelo as it did, and its decision should be overturned at the earliest opportunity.
+          trap: not_present
+          why: The author doesn't argue that the decision was wrong.
+        - text: Public use has always meant projects the public owns directly.
+          trap: contradicts
+          why: The passage says courts came to read it more broadly.
+        - text: Economic development is not a function of government.
+          trap: contradicts
+          why: The majority called it a traditional function, and the author doesn't dispute this.
+        - text: The vote in Kelo was five to four.
+          trap: too_narrow
+          why: This is a detail.
+      tldr: A federal floor, raised by the states.
+      steps:
+        - label: Map
+          body: P1 history; P2 ruling; P3 reaction; P4 floor, not ceiling.
+        - label: Main point
+          body: The states' response within the federal framework.
+      takeaway: >-
+        "The episode illustrates" often introduces the main point.
+
+    - id: lsat-rc-0187
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, the majority in Kelo reasoned that
+      options:
+        - text: courts should defer to local officials' judgments about what benefits the public
+          correct: true
+          why: P2 states this as part of the majority's reasoning.
+        - text: the homes in question were blighted and needed to be cleared to protect the health of nearby residents
+          trap: contradicts
+          why: The homes were not blighted.
+        - text: states should restrict eminent domain
+          trap: not_present
+          why: That came later from state legislatures.
+        - text: the property owners deserved no compensation
+          trap: contradicts
+          why: The Fifth Amendment requires just compensation.
+        - text: economic development is never a public use
+          trap: contradicts
+          why: The majority held the opposite.
+      tldr: Defer to local officials.
+      steps:
+        - label: Locate
+          body: P2, last sentence.
+        - label: Match
+          body: Deference to local judgment.
+      takeaway: Distinguish the majority's reasoning from the critics'.
+
+    - id: lsat-rc-0188
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The author's mention of "people with the least political influence" serves to
+      options:
+        - text: describe a concern about who would bear the burden of broad takings
+          correct: true
+          why: Critics warned that the burden would fall on those whose property is cheapest to acquire.
+        - text: explain why the majority deferred to local officials, who represent residents of every income level
+          trap: distortion
+          why: This is the critics' concern, not the majority's reasoning.
+        - text: show that the dissenting justices were influential
+          trap: not_present
+          why: The justices' influence isn't discussed here.
+        - text: argue that blighted areas should not be cleared
+          trap: not_present
+          why: Blight clearance isn't the point here.
+        - text: describe the property owners in Kelo
+          trap: distortion
+          why: The critics speak generally.
+      tldr: Who pays the price.
+      steps:
+        - label: Locate
+          body: P3, the critics' warnings.
+        - label: Role
+          body: A distributional concern.
+      takeaway: Attribute concerns to the group that raised them.
+
+    - id: lsat-rc-0189
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: It can be inferred from the passage that the state laws passed after Kelo
+      options:
+        - text: gave property owners more protection than the federal Constitution, as the Court had read it, required
+          correct: true
+          why: P4 says the ruling set a floor and states chose to offer more protection.
+        - text: were struck down by the Supreme Court because they conflicted with its ruling in Kelo
+          trap: contradicts
+          why: The passage says states remained free to offer more protection.
+        - text: required cities to take more homes
+          trap: wrong_direction
+          why: The laws restricted takings.
+        - text: abolished eminent domain entirely
+          trap: too_strong
+          why: They restricted its use for economic development.
+        - text: were passed before Kelo
+          trap: contradicts
+          why: They came within a few years after.
+      tldr: More protection than the floor.
+      steps:
+        - label: Locate
+          body: P4.
+        - label: Infer
+          body: Above the federal floor.
+      takeaway: >-
+        "Floor, not a ceiling" means others may go further.
+
+    - id: lsat-rc-0190
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-viewpoints]
+      difficulty: 4
+      prompt: The critics described in the third paragraph would most likely agree that
+      options:
+        - text: treating economic development as public use leaves few takings that couldn't be justified
+          correct: true
+          why: They argue almost any taking could be justified under that reading.
+        - text: blighted areas should never be cleared, because doing so always harms the people who live there
+          trap: not_present
+          why: The critics' objection concerns non-blighted property.
+        - text: just compensation is unnecessary
+          trap: not_present
+          why: Compensation isn't disputed.
+        - text: courts should always defer to local officials
+          trap: wrong_viewpoint
+          why: That's the majority's view.
+        - text: economic development benefits everyone equally
+          trap: contradicts
+          why: They worry the burden falls unequally.
+      tldr: Almost anything could qualify.
+      steps:
+        - label: Locate
+          body: P3, the critics' first argument.
+        - label: Match
+          body: Few limits remain.
+      takeaway: Paraphrase the group's strongest stated claim.
+
+    - id: lsat-rc-0191
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The author's attitude toward the Kelo decision is best described as
+      options:
+        - text: largely neutral, focused on explaining the decision and its aftermath
+          correct: true
+          why: The author reports the majority's reasoning and the critics' views without taking a side.
+        - text: strongly supportive, regarding it as a wise decision that has helped struggling cities recover economically
+          trap: not_present
+          why: No such endorsement appears.
+        - text: strongly opposed
+          trap: not_present
+          why: The author doesn't condemn it.
+        - text: confused
+          trap: not_present
+          why: The author explains it clearly.
+        - text: mocking
+          trap: not_present
+          why: No mockery appears.
+      tldr: Neutral explainer.
+      steps:
+        - label: Evidence
+          body: Reports both sides; draws a structural lesson.
+        - label: Tone
+          body: Neutral.
+      takeaway: A passage that ends with a structural lesson is often neutral on the merits.
+
+    - id: lsat-rc-0192
+      type: rc_application
+      kps: [kp-rc-analogy]
+      difficulty: 5
+      prompt: Which one of the following is most analogous to the relationship between the Kelo ruling and the later state laws?
+      options:
+        - text: A national rule sets a minimum wage, and several regions choose to require employers to pay more.
+          correct: true
+          why: Like the Kelo floor, a national minimum leaves regions free to offer more protection.
+        - text: A national rule sets a maximum speed, and a region raises its own limit above that maximum.
+          trap: wrong_direction
+          why: This describes exceeding a ceiling, which the floor idea doesn't allow.
+        - text: A region asks the national government to change its rule.
+          trap: not_present
+          why: The states acted on their own, not by petition.
+        - text: A national court strikes down a regional law.
+          trap: wrong_direction
+          why: The states' laws stood.
+        - text: Regions ignore a national rule entirely.
+          trap: wrong_direction
+          why: The states acted within the federal framework.
+      tldr: A minimum others may exceed.
+      steps:
+        - label: Relationship
+          body: The federal floor; the states add protection.
+        - label: Match
+          body: National minimum wage, higher regional wages.
+      takeaway: Match "floor, not ceiling" with a minimum others can raise.
+
+- passage:
+    id: lsat-rc-p29
+    title: A transplant from the gut
+    domain: natural science
+    paragraphs:
+      - >-
+        The human gut is home to trillions of bacteria, collectively known as
+        the gut microbiome. Far from being mere passengers, many of these
+        bacteria help digest food, produce vitamins and keep harmful microbes
+        in check. When the balance of the community is disturbed, illness can
+        follow.
+      - >-
+        One striking example involves Clostridioides difficile, a bacterium
+        that can cause severe and sometimes fatal intestinal infections. It
+        often takes hold after a course of antibiotics has killed off many of
+        the gut's other bacteria. Treating the infection with more antibiotics
+        works in many cases, but some patients suffer repeated relapses, as the
+        drugs again clear away the bacteria that might otherwise compete with
+        C. difficile.
+      - >-
+        For such patients, doctors have turned to an unusual treatment: fecal
+        microbiota transplantation, in which stool from a healthy donor is
+        introduced into the patient's gut. The idea is to restore a diverse
+        bacterial community that can crowd out C. difficile. In clinical trials,
+        the treatment has cured recurrent infections at high rates, often
+        outperforming further rounds of antibiotics.
+      - >-
+        The success has prompted hopes that similar transplants might treat
+        other conditions linked to the microbiome, from inflammatory bowel
+        disease to obesity. Results so far have been far less consistent. One
+        reason may be that recurrent C. difficile infection is unusually simple:
+        it involves a single invading microbe that a healthy community can
+        outcompete. Conditions with many interacting causes may not respond to
+        the same approach, and donor stool can carry risks of its own, including
+        the transfer of unrecognized harmful microbes.
+  items:
+    - id: lsat-rc-0193
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: Which one of the following most accurately expresses the main point of the passage?
+      options:
+        - text: Fecal transplants work well against recurrent C. difficile, but that success may not carry over to more complex conditions.
+          correct: true
+          why: The passage explains the treatment's success and why it may not generalize.
+        - text: Fecal transplants should replace antibiotics for all infections, since they restore the gut's natural balance.
+          trap: too_strong
+          why: The passage limits its success to one condition.
+        - text: The gut microbiome has no effect on health.
+          trap: contradicts
+          why: The passage says imbalance can cause illness.
+        - text: Antibiotics never cure C. difficile.
+          trap: contradicts
+          why: They work in many cases.
+        - text: The gut contains trillions of bacteria.
+          trap: too_narrow
+          why: This is background.
+      tldr: Great for one infection, uncertain beyond it.
+      steps:
+        - label: Map
+          body: P1 microbiome; P2 the problem; P3 the treatment; P4 limits.
+        - label: Main point
+          body: Success plus limits.
+      takeaway: Keep both the success and the caution.
+
+    - id: lsat-rc-0194
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, C. difficile often takes hold after
+      options:
+        - text: antibiotics have killed off many of the gut's other bacteria
+          correct: true
+          why: P2 states this.
+        - text: a patient receives a fecal transplant from a donor whose stool contains unrecognized harmful microbes
+          trap: not_present
+          why: The passage describes transplant risks generally, not as the usual cause.
+        - text: a patient eats spoiled food
+          trap: not_present
+          why: Food isn't mentioned.
+        - text: the gut's bacteria become too diverse
+          trap: wrong_direction
+          why: Loss of bacteria, not excess diversity, opens the door.
+        - text: a patient's vitamin levels fall
+          trap: not_present
+          why: Vitamins aren't the trigger.
+      tldr: After antibiotics clear the competition.
+      steps:
+        - label: Locate
+          body: P2, second sentence.
+        - label: Match
+          body: Antibiotics kill other bacteria.
+      takeaway: Cause details are usually stated plainly.
+
+    - id: lsat-rc-0195
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The author describes recurrent C. difficile infection as "unusually simple" in order to
+      options:
+        - text: suggest why fecal transplants may work for it but not for conditions with many causes
+          correct: true
+          why: A single invader can be outcompeted; complex conditions may not respond the same way.
+        - text: argue that it is a mild illness that rarely requires treatment
+          trap: contradicts
+          why: The passage calls it severe and sometimes fatal.
+        - text: explain how antibiotics work
+          trap: not_present
+          why: Antibiotic mechanisms aren't explained here.
+        - text: show that obesity is caused by a single microbe
+          trap: contradicts
+          why: The author contrasts it with conditions with many causes.
+        - text: criticize clinical trials
+          trap: not_present
+          why: Trials aren't criticized.
+      tldr: One invader, easily outcompeted.
+      steps:
+        - label: Locate
+          body: P4, "One reason may be..."
+        - label: Role
+          body: An explanation for inconsistent results.
+      takeaway: >-
+        "One reason may be" introduces the author's tentative explanation.
+
+    - id: lsat-rc-0196
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: The passage suggests that further rounds of antibiotics can fail to stop recurrent C. difficile because they
+      options:
+        - text: keep clearing away bacteria that could otherwise compete with it
+          correct: true
+          why: P2 says the drugs again clear away potential competitors.
+        - text: make C. difficile resistant to every antibiotic, so that no drug can affect it at all
+          trap: too_strong
+          why: Resistance isn't mentioned.
+        - text: are too expensive to continue
+          trap: not_present
+          why: Cost isn't discussed.
+        - text: kill the patient's donor bacteria
+          trap: distortion
+          why: Donor bacteria come from transplants, not from the antibiotic treatment.
+        - text: cure the infection permanently
+          trap: contradicts
+          why: The point is that relapses occur.
+      tldr: They wipe out the competition again.
+      steps:
+        - label: Locate
+          body: P2, last sentence.
+        - label: Match
+          body: Competitors cleared again.
+      takeaway: Inferences often restate a mechanism the passage describes.
+
+    - id: lsat-rc-0197
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-extreme-language]
+      difficulty: 4
+      prompt: The author would most likely agree with which one of the following?
+      options:
+        - text: A treatment that works for one microbiome-related condition won't necessarily work for others.
+          correct: true
+          why: P4 says results for other conditions have been far less consistent.
+        - text: Fecal transplants carry no risks, since the stool comes from healthy donors who have been carefully screened
+          trap: contradicts
+          why: The author notes risks.
+        - text: Obesity will soon be cured by fecal transplants.
+          trap: too_strong
+          why: Results are inconsistent.
+        - text: Clinical trials of fecal transplants were poorly designed.
+          trap: not_present
+          why: The trials aren't criticized.
+        - text: The microbiome is too complex to study.
+          trap: too_strong
+          why: The author describes research findings.
+      tldr: Success doesn't automatically generalize.
+      steps:
+        - label: Locate
+          body: P4.
+        - label: Match
+          body: Less consistent elsewhere.
+      takeaway: Pick the answer that matches the author's caution.
+
+    - id: lsat-rc-0198
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The author's attitude toward hopes of using fecal transplants for many conditions is best described as
+      options:
+        - text: cautious
+          correct: true
+          why: The author notes inconsistent results, a possible reason and risks.
+        - text: enthusiastic, given the treatment's high cure rates for recurrent C. difficile in clinical trials
+          trap: wrong_direction
+          why: The author tempers the hopes.
+        - text: contemptuous
+          trap: too_strong
+          why: No contempt is expressed.
+        - text: indifferent
+          trap: distortion
+          why: The author discusses the hopes seriously.
+        - text: certain they are mistaken
+          trap: too_strong
+          why: The author says "may not respond."
+      tldr: Cautious.
+      steps:
+        - label: Evidence
+          body: >-
+            "Far less consistent"; "may not respond"; "risks of its own."
+        - label: Tone
+          body: Caution.
+      takeaway: Hedged language like "may not" signals caution, not rejection.
+
+    - id: lsat-rc-0199
+      type: rc_application
+      kps: [kp-rc-strengthen]
+      difficulty: 5
+      prompt: Which one of the following findings would most support the author's explanation for why fecal transplants have worked less consistently for other conditions?
+      options:
+        - text: Transplants have worked best for those other conditions in patients whose illness is driven mainly by a single harmful microbe.
+          correct: true
+          why: Success tracking single-microbe cases supports the idea that simplicity explains the C. difficile result.
+        - text: Fecal transplants cost less than many other treatments, though they require careful screening of each donor.
+          trap: out_of_scope
+          why: Cost doesn't bear on the explanation.
+        - text: Some patients prefer antibiotics to transplants.
+          trap: out_of_scope
+          why: Preferences don't test the explanation.
+        - text: C. difficile infections are becoming more common.
+          trap: true_irrelevant
+          why: Prevalence doesn't test why other conditions respond less.
+        - text: Donors vary in the bacteria their stool contains.
+          trap: too_weak
+          why: This might matter, but it doesn't support the single-microbe explanation.
+      tldr: Success where a single microbe drives disease.
+      steps:
+        - label: Explanation
+          body: Simple, single-invader conditions respond; complex ones may not.
+        - label: Strengthen
+          body: Show success follows that line.
+      takeaway: Strengthen an explanation by showing its key factor predicts the outcomes.
+
+- passage:
+    id: lsat-rc-p30
+    title: Should the treasures go home?
+    domain: humanities
+    paragraphs:
+      - Passage A
+      - >-
+        Many of the world's great museums hold objects taken from other
+        countries during periods of conquest or colonial rule. When the people
+        whose ancestors made these objects ask for them back, museums often
+        reply that they are better able to preserve the objects, or that
+        displaying them in a major museum allows millions of visitors from
+        around the world to see them. But neither reply addresses the central
+        issue, which is how the objects were acquired. An object taken by force
+        does not become the rightful property of its holder simply because the
+        holder cares for it well. Return should be the default, with exceptions
+        only where returning an object would truly endanger it.
+      - Passage B
+      - >-
+        Debates over returning museum objects are often framed as simple
+        questions of ownership, but the facts are rarely simple. Many objects
+        changed hands several times, through purchase, gift and inheritance as
+        well as theft, and the states that now request them did not exist when
+        the objects were made. Deciding who has the best claim requires
+        historical investigation case by case. Museums should certainly return
+        objects that were plainly stolen, but a blanket presumption in favor of
+        return risks substituting a slogan for the careful judgment each case
+        requires.
+  items:
+    - id: lsat-rc-0200
+      type: rc_comparative
+      kps: [kp-rc-comparative]
+      difficulty: 3
+      prompt: The authors of the two passages would most likely disagree about whether
+      options:
+        - text: return should be the default for objects taken from other countries
+          correct: true
+          why: Passage A says return should be the default; passage B warns against a blanket presumption.
+        - text: plainly stolen objects should be returned
+          trap: wrong_viewpoint
+          why: Passage B agrees they should.
+        - text: museums care for objects well
+          trap: not_present
+          why: Neither disputes this directly.
+        - text: millions of people visit major museums every year, many of them from other countries
+          trap: not_present
+          why: Neither disputes this.
+        - text: objects should be destroyed if their ownership is unclear
+          trap: not_present
+          why: Neither suggests this.
+      tldr: Default return or case-by-case?
+      steps:
+        - label: Passage A
+          body: Return by default.
+        - label: Passage B
+          body: Judge each case.
+      takeaway: Look for the claim one passage asserts and the other explicitly resists.
+
+    - id: lsat-rc-0201
+      type: rc_comparative
+      kps: [kp-rc-comparative]
+      difficulty: 3
+      prompt: Both authors would most likely agree that
+      options:
+        - text: objects that were plainly stolen should be returned
+          correct: true
+          why: Passage A favors return of objects taken by force; passage B says plainly stolen objects should be returned.
+        - text: museums' ability to preserve objects justifies keeping them, at least until the requesting country can show it will care for them
+          trap: wrong_viewpoint
+          why: Passage A rejects this reply.
+        - text: ownership questions are always simple
+          trap: contradicts
+          why: Passage B says they're rarely simple.
+        - text: states that request objects existed when the objects were made
+          trap: contradicts
+          why: Passage B says many didn't.
+        - text: no object should ever be returned
+          trap: contradicts
+          why: Both support some returns.
+      tldr: Stolen objects go back.
+      steps:
+        - label: Passage A
+          body: Taken by force, return.
+        - label: Passage B
+          body: Plainly stolen, return.
+      takeaway: Agreement often lies in the clearest cases.
+
+    - id: lsat-rc-0202
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: In passage A, the statement that an object "does not become the rightful property of its holder simply because the holder cares for it well" serves to
+      options:
+        - text: reject a common justification museums give for keeping objects
+          correct: true
+          why: It answers the museums' reply about preservation.
+        - text: praise museums for caring for objects well, even when the objects were acquired by force
+          trap: wrong_direction
+          why: The sentence denies that care confers ownership.
+        - text: argue that objects should be destroyed
+          trap: not_present
+          why: Nothing suggests this.
+        - text: describe how objects were acquired
+          trap: distortion
+          why: It addresses the justification, not the history.
+        - text: support passage B's view
+          trap: wrong_direction
+          why: It supports passage A's argument.
+      tldr: Care doesn't confer ownership.
+      steps:
+        - label: Locate
+          body: Passage A, after the museums' replies.
+        - label: Role
+          body: A rebuttal.
+      takeaway: Statements after "But neither reply addresses..." are rebuttals.
+
+    - id: lsat-rc-0203
+      type: rc_comparative
+      kps: [kp-rc-comparative]
+      difficulty: 4
+      prompt: The author of passage B would most likely object to passage A's proposal on the grounds that it
+      options:
+        - text: replaces case-by-case historical judgment with a general rule
+          correct: true
+          why: Passage B warns that a blanket presumption substitutes a slogan for careful judgment.
+        - text: requires museums to keep objects they acquired by theft, even when the theft is well documented
+          trap: contradicts
+          why: Passage A favors return.
+        - text: ignores museums' ability to preserve objects
+          trap: wrong_viewpoint
+          why: Passage B doesn't make the preservation argument.
+        - text: allows too many exceptions
+          trap: not_present
+          why: Passage B doesn't object to exceptions.
+        - text: is too expensive
+          trap: not_present
+          why: Cost isn't discussed.
+      tldr: A rule where judgment is needed.
+      steps:
+        - label: Passage A
+          body: Default return.
+        - label: Passage B's objection
+          body: A slogan in place of judgment.
+      takeaway: Predict objections from the second author's stated concern.
+
+    - id: lsat-rc-0204
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-comparative]
+      difficulty: 4
+      prompt: Passage B suggests that deciding who has the best claim to an object can be difficult because
+      options:
+        - text: an object may have changed hands several times through different kinds of transfers
+          correct: true
+          why: Passage B says many objects passed through purchase, gift, inheritance and theft.
+        - text: museums refuse to share their records with researchers, which makes the history of objects impossible to trace
+          trap: not_present
+          why: Records aren't mentioned.
+        - text: no objects were ever stolen
+          trap: contradicts
+          why: Passage B mentions theft.
+        - text: all objects were made in modern states
+          trap: contradicts
+          why: Passage B says the states didn't exist then.
+        - text: visitors want to see the objects
+          trap: not_present
+          why: Visitors aren't in passage B.
+      tldr: Complex chains of transfer.
+      steps:
+        - label: Locate
+          body: Passage B, second sentence.
+        - label: Match
+          body: Several kinds of transfer.
+      takeaway: >-
+        "Because" questions point to the reason the passage gives.
+
+    - id: lsat-rc-0205
+      type: rc_attitude
+      kps: [kp-rc-tone, kp-rc-comparative]
+      difficulty: 3
+      prompt: The author of passage A regards museums' usual replies to requests for return as
+      options:
+        - text: beside the point
+          correct: true
+          why: Passage A says neither reply addresses the central issue of acquisition.
+        - text: persuasive, though in need of better evidence about how well museums actually care for objects
+          trap: wrong_direction
+          why: Passage A rejects the replies.
+        - text: dishonest
+          trap: too_strong
+          why: Passage A calls them irrelevant, not dishonest.
+        - text: amusing
+          trap: not_present
+          why: No amusement appears.
+        - text: unanswerable
+          trap: wrong_direction
+          why: Passage A answers them.
+      tldr: They miss the central issue.
+      steps:
+        - label: Evidence
+          body: "Neither reply addresses the central issue."
+        - label: Tone
+          body: Dismissive of their relevance.
+      takeaway: Calling an argument irrelevant is different from calling it dishonest.
+
+    - id: lsat-rc-0206
+      type: rc_application
+      kps: [kp-rc-analogy, kp-rc-comparative]
+      difficulty: 5
+      prompt: Which one of the following principles would the author of passage B be most likely to endorse?
+      options:
+        - text: Disputed claims to property should be settled by examining each case's history, not by a presumption favoring one side.
+          correct: true
+          why: Passage B calls for case-by-case historical investigation rather than a blanket rule.
+        - text: Property should always stay with whoever holds it now, since current holders have invested in caring for it.
+          trap: wrong_direction
+          why: Passage B supports returning plainly stolen objects.
+        - text: Property taken by force should be returned in every case, whatever the risk to it.
+          trap: too_strong
+          why: Passage B prefers judgment to blanket rules.
+        - text: Museums should never acquire new objects.
+          trap: not_present
+          why: Acquisitions aren't discussed.
+        - text: Ownership disputes should be settled by majority vote.
+          trap: not_present
+          why: Voting isn't suggested.
+      tldr: Case by case, no presumption.
+      steps:
+        - label: Passage B's view
+          body: Investigate each case; return the plainly stolen.
+        - label: Match
+          body: History over presumption.
+      takeaway: Principles in comparative passages should match one author's method, not just conclusion.

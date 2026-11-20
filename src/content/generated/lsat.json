@@ -1,7 +1,7 @@
 {
  "exam": "LSAT",
- "version": "6aff6aaf2168",
- "generatedAt": "2026-11-20T03:37:05.455Z",
+ "version": "3c484a947e2e",
+ "generatedAt": "2026-11-20T03:40:51.253Z",
  "items": [
   {
    "id": "lsat-lr-0325",
@@ -48766,7 +48766,7 @@
    ],
    "difficulty": 1,
    "rating": 2.76,
-   "rank": 34,
+   "rank": 39,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -48835,7 +48835,7 @@
    ],
    "difficulty": 3,
    "rating": 3.4,
-   "rank": 88,
+   "rank": 106,
    "targetSec": 78,
    "prompt": "The author mentions a tenant who stays on after a lease expires primarily in order to",
    "options": [
@@ -48973,7 +48973,7 @@
    ],
    "difficulty": 3,
    "rating": 3.83,
-   "rank": 125,
+   "rank": 149,
    "targetSec": 78,
    "prompt": "The justification based on the owner's conduct (paragraph 2) would most clearly support awarding title to the possessor in which one of the following cases?",
    "options": [
@@ -49042,7 +49042,7 @@
    ],
    "difficulty": 1,
    "rating": 2.75,
-   "rank": 32,
+   "rank": 37,
    "targetSec": 78,
    "prompt": "The author's attitude toward the reliance account (paragraph 4) can most accurately be described as",
    "options": [
@@ -49111,7 +49111,7 @@
    ],
    "difficulty": 3,
    "rating": 3.55,
-   "rank": 103,
+   "rank": 125,
    "targetSec": 78,
    "prompt": "The author would most likely agree with which one of the following statements?",
    "options": [
@@ -49180,7 +49180,7 @@
    ],
    "difficulty": 2,
    "rating": 3.12,
-   "rank": 67,
+   "rank": 83,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately describes the organization of the passage?",
    "options": [
@@ -49249,7 +49249,7 @@
    ],
    "difficulty": 1,
    "rating": 2.72,
-   "rank": 30,
+   "rank": 35,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -49318,7 +49318,7 @@
    ],
    "difficulty": 2,
    "rating": 3.35,
-   "rank": 73,
+   "rank": 89,
    "targetSec": 78,
    "prompt": "The author mentions that Wegener was a meteorologist primarily in order to",
    "options": [
@@ -49387,7 +49387,7 @@
    ],
    "difficulty": 1,
    "rating": 2.7,
-   "rank": 27,
+   "rank": 32,
    "targetSec": 78,
    "prompt": "The author's attitude toward the geologists who rejected Wegener's hypothesis is best described as",
    "options": [
@@ -49525,7 +49525,7 @@
    ],
    "difficulty": 3,
    "rating": 3.55,
-   "rank": 102,
+   "rank": 124,
    "targetSec": 78,
    "prompt": "The passage most strongly supports which one of the following statements?",
    "options": [
@@ -49594,7 +49594,7 @@
    ],
    "difficulty": 3,
    "rating": 3.86,
-   "rank": 126,
+   "rank": 150,
    "targetSec": 78,
    "prompt": "Which one of the following is most analogous to the history of Wegener's hypothesis as the author describes it?",
    "options": [
@@ -49663,7 +49663,7 @@
    ],
    "difficulty": 3,
    "rating": 3.57,
-   "rank": 107,
+   "rank": 129,
    "targetSec": 78,
    "prompt": "The author would be most likely to endorse which one of the following principles?",
    "options": [
@@ -49732,7 +49732,7 @@
    ],
    "difficulty": 1,
    "rating": 2.68,
-   "rank": 25,
+   "rank": 30,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -49801,7 +49801,7 @@
    ],
    "difficulty": 1,
    "rating": 2.25,
-   "rank": 19,
+   "rank": 24,
    "targetSec": 78,
    "prompt": "According to the passage, Parry argued that a system of fixed epithets would be",
    "options": [
@@ -49870,7 +49870,7 @@
    ],
    "difficulty": 2,
    "rating": 3.35,
-   "rank": 78,
+   "rank": 95,
    "targetSec": 78,
    "prompt": "The author describes singers who insisted that a song was the same \"word for word\" primarily in order to",
    "options": [
@@ -49939,7 +49939,7 @@
    ],
    "difficulty": 3,
    "rating": 3.55,
-   "rank": 106,
+   "rank": 128,
    "targetSec": 78,
    "prompt": "The critics mentioned in paragraph 4 would be most likely to agree with which one of the following?",
    "options": [
@@ -50008,7 +50008,7 @@
    ],
    "difficulty": 1,
    "rating": 2.75,
-   "rank": 31,
+   "rank": 36,
    "targetSec": 78,
    "prompt": "The author's attitude toward Parry's theory can most accurately be described as",
    "options": [
@@ -50077,7 +50077,7 @@
    ],
    "difficulty": 3,
    "rating": 3.79,
-   "rank": 120,
+   "rank": 144,
    "targetSec": 78,
    "prompt": "Which one of the following best exemplifies the kind of skill that the last sentence of the passage attributes to a poet in an oral tradition?",
    "options": [
@@ -50146,7 +50146,7 @@
    ],
    "difficulty": 3,
    "rating": 3.65,
-   "rank": 111,
+   "rank": 133,
    "targetSec": 78,
    "prompt": "As used in the last sentence of the passage, \"different demands\" refers most directly to",
    "options": [
@@ -50215,7 +50215,7 @@
    ],
    "difficulty": 2,
    "rating": 3.37,
-   "rank": 79,
+   "rank": 96,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately describes the relationship between the two passages?",
    "options": [
@@ -50284,7 +50284,7 @@
    ],
    "difficulty": 3,
    "rating": 3.65,
-   "rank": 109,
+   "rank": 131,
    "targetSec": 78,
    "prompt": "The authors of both passages would most likely agree that",
    "options": [
@@ -50353,7 +50353,7 @@
    ],
    "difficulty": 3,
    "rating": 3.7,
-   "rank": 113,
+   "rank": 137,
    "targetSec": 78,
    "prompt": "The author of passage B would most likely respond to the claim in passage A that nudges \"preserve freedom\" by arguing that",
    "options": [
@@ -50491,7 +50491,7 @@
    ],
    "difficulty": 3,
    "rating": 3.55,
-   "rank": 104,
+   "rank": 126,
    "targetSec": 78,
    "prompt": "Passage B suggests that a worker with high-interest debts who is automatically enrolled in a retirement plan",
    "options": [
@@ -50558,9 +50558,9 @@
    "knowledgePoints": [
     "kp-rc-function"
    ],
-   "difficulty": 3,
+   "difficulty": 2,
    "rating": 3.4,
-   "rank": 84,
+   "rank": 102,
    "targetSec": 78,
    "prompt": "In passage B, the reference to a law that requires saving serves mainly to",
    "options": [
@@ -50629,7 +50629,7 @@
    ],
    "difficulty": 1,
    "rating": 2.75,
-   "rank": 33,
+   "rank": 38,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately describes the attitude of the author of passage A toward nudges?",
    "options": [
@@ -50698,7 +50698,7 @@
    ],
    "difficulty": 2,
    "rating": 3.12,
-   "rank": 68,
+   "rank": 84,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -50836,7 +50836,7 @@
    ],
    "difficulty": 2,
    "rating": 3.4,
-   "rank": 82,
+   "rank": 100,
    "targetSec": 78,
    "prompt": "The author mentions a jury \"moved by prejudice\" primarily in order to",
    "options": [
@@ -50905,7 +50905,7 @@
    ],
    "difficulty": 3,
    "rating": 3.6,
-   "rank": 108,
+   "rank": 130,
    "targetSec": 78,
    "prompt": "It can be inferred from the passage that courts' unease with nullification is based mainly on concern for",
    "options": [
@@ -50975,7 +50975,7 @@
    ],
    "difficulty": 2,
    "rating": 3.1,
-   "rank": 54,
+   "rank": 68,
    "targetSec": 78,
    "prompt": "The author's attitude toward jury nullification is best described as",
    "options": [
@@ -51044,7 +51044,7 @@
    ],
    "difficulty": 4,
    "rating": 4.2,
-   "rank": 165,
+   "rank": 201,
    "targetSec": 78,
    "prompt": "Which one of the following situations is most analogous to the \"uneasy compromise\" described in the last paragraph?",
    "options": [
@@ -51114,7 +51114,7 @@
    ],
    "difficulty": 4,
    "rating": 3.95,
-   "rank": 150,
+   "rank": 184,
    "targetSec": 78,
    "prompt": "The defenders of nullification described in the passage would be most likely to agree with which one of the following?",
    "options": [
@@ -51183,7 +51183,7 @@
    ],
    "difficulty": 1,
    "rating": 2.7,
-   "rank": 28,
+   "rank": 33,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -51252,7 +51252,7 @@
    ],
    "difficulty": 1,
    "rating": 2.2,
-   "rank": 9,
+   "rank": 11,
    "targetSec": 78,
    "prompt": "According to the passage, horseflies approaching striped coats were observed to",
    "options": [
@@ -51321,7 +51321,7 @@
    ],
    "difficulty": 3,
    "rating": 3.4,
-   "rank": 85,
+   "rank": 103,
    "targetSec": 78,
    "prompt": "The author mentions that lions hunt mostly at dusk and at night in order to",
    "options": [
@@ -51390,7 +51390,7 @@
    ],
    "difficulty": 4,
    "rating": 3.95,
-   "rank": 148,
+   "rank": 182,
    "targetSec": 78,
    "prompt": "The passage suggests that selection would be most likely to favor stripes in a population of zebras that",
    "options": [
@@ -51460,7 +51460,7 @@
    ],
    "difficulty": 4,
    "rating": 3.9,
-   "rank": 135,
+   "rank": 162,
    "targetSec": 78,
    "prompt": "The author would be most likely to agree with which one of the following statements?",
    "options": [
@@ -51529,7 +51529,7 @@
    ],
    "difficulty": 3,
    "rating": 3.45,
-   "rank": 97,
+   "rank": 117,
    "targetSec": 78,
    "prompt": "Which one of the following best describes the organization of the passage?",
    "options": [
@@ -51598,7 +51598,7 @@
    ],
    "difficulty": 5,
    "rating": 4.46,
-   "rank": 173,
+   "rank": 211,
    "targetSec": 78,
    "prompt": "Which one of the following findings, if true, would most strengthen the insect hypothesis as presented in the passage?",
    "options": [
@@ -51667,7 +51667,7 @@
    ],
    "difficulty": 3,
    "rating": 3.75,
-   "rank": 116,
+   "rank": 140,
    "targetSec": 78,
    "prompt": "The authors of the two passages would most likely disagree over whether",
    "options": [
@@ -51736,7 +51736,7 @@
    ],
    "difficulty": 3,
    "rating": 3.8,
-   "rank": 121,
+   "rank": 145,
    "targetSec": 78,
    "prompt": "Both passages accept which one of the following?",
    "options": [
@@ -51805,7 +51805,7 @@
    ],
    "difficulty": 3,
    "rating": 3.4,
-   "rank": 86,
+   "rank": 104,
    "targetSec": 78,
    "prompt": "In passage A, the remark that the visitors' objection \"mistakes familiarity for authenticity\" serves to",
    "options": [
@@ -51874,7 +51874,7 @@
    ],
    "difficulty": 4,
    "rating": 4.05,
-   "rank": 158,
+   "rank": 194,
    "targetSec": 78,
    "prompt": "The author of passage B would most likely respond to passage A's claim that cleaning recovers \"the surface the artist intended\" by pointing out that",
    "options": [
@@ -51943,7 +51943,7 @@
    ],
    "difficulty": 2,
    "rating": 3.1,
-   "rank": 63,
+   "rank": 78,
    "targetSec": 78,
    "prompt": "The attitude of the author of passage B toward thorough cleaning is best described as",
    "options": [
@@ -52013,7 +52013,7 @@
    ],
    "difficulty": 4,
    "rating": 4,
-   "rank": 155,
+   "rank": 190,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately describes how the two passages relate?",
    "options": [
@@ -52083,7 +52083,7 @@
    ],
    "difficulty": 5,
    "rating": 4.47,
-   "rank": 176,
+   "rank": 214,
    "targetSec": 78,
    "prompt": "Which one of the following practices would the author of passage B be most likely to endorse?",
    "options": [
@@ -52152,7 +52152,7 @@
    ],
    "difficulty": 2,
    "rating": 3.1,
-   "rank": 60,
+   "rank": 74,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately states the main point of the passage?",
    "options": [
@@ -52221,7 +52221,7 @@
    ],
    "difficulty": 1,
    "rating": 2.25,
-   "rank": 20,
+   "rank": 25,
    "targetSec": 78,
    "prompt": "According to the passage, high courts tend to overrule earlier decisions when the earlier decision",
    "options": [
@@ -52290,7 +52290,7 @@
    ],
    "difficulty": 3,
    "rating": 3.4,
-   "rank": 92,
+   "rank": 110,
    "targetSec": 78,
    "prompt": "The author's statement that legal questions reaching high courts \"are usually hard ones on which thoughtful people differ\" functions primarily to",
    "options": [
@@ -52359,7 +52359,7 @@
    ],
    "difficulty": 4,
    "rating": 3.9,
-   "rank": 145,
+   "rank": 177,
    "targetSec": 78,
    "prompt": "It can be inferred from the passage that the author would regard which one of the following as the weakest reason for overruling a precedent?",
    "options": [
@@ -52428,7 +52428,7 @@
    ],
    "difficulty": 2,
    "rating": 3.1,
-   "rank": 59,
+   "rank": 73,
    "targetSec": 78,
    "prompt": "The author's attitude toward the doctrine of precedent is best described as",
    "options": [
@@ -52497,7 +52497,7 @@
    ],
    "difficulty": 4,
    "rating": 4.15,
-   "rank": 163,
+   "rank": 199,
    "targetSec": 78,
    "prompt": "Which one of the following is most analogous to the view of precedent described in the last paragraph?",
    "options": [
@@ -52567,7 +52567,7 @@
    ],
    "difficulty": 4,
    "rating": 3.9,
-   "rank": 136,
+   "rank": 163,
    "targetSec": 78,
    "prompt": "The passage suggests that the author would most likely agree that the reliance precedent protects",
    "options": [
@@ -52636,7 +52636,7 @@
    ],
    "difficulty": 2,
    "rating": 3.05,
-   "rank": 45,
+   "rank": 52,
    "targetSec": 78,
    "prompt": "The primary purpose of the passage is to",
    "options": [
@@ -52774,7 +52774,7 @@
    ],
    "difficulty": 3,
    "rating": 3.4,
-   "rank": 90,
+   "rank": 108,
    "targetSec": 78,
    "prompt": "The author says the social-norms explanation \"moves the puzzle back a step\" in order to suggest that it",
    "options": [
@@ -52843,7 +52843,7 @@
    ],
    "difficulty": 4,
    "rating": 3.9,
-   "rank": 144,
+   "rank": 176,
    "targetSec": 78,
    "prompt": "Which one of the following findings would the author most likely regard as consistent with the combined account in the last paragraph?",
    "options": [
@@ -52913,7 +52913,7 @@
    ],
    "difficulty": 4,
    "rating": 3.9,
-   "rank": 139,
+   "rank": 167,
    "targetSec": 78,
    "prompt": "The passage suggests that the economists described in the first paragraph regard tipping as puzzling because",
    "options": [
@@ -52983,7 +52983,7 @@
    ],
    "difficulty": 3,
    "rating": 3.8,
-   "rank": 124,
+   "rank": 148,
    "targetSec": 78,
    "prompt": "In the last paragraph, the author's treatment of the weak link between tips and service quality serves to",
    "options": [
@@ -53052,7 +53052,7 @@
    ],
    "difficulty": 5,
    "rating": 4.45,
-   "rank": 170,
+   "rank": 207,
    "targetSec": 78,
    "prompt": "Which one of the following, if true, would most weaken the monitoring explanation as it is presented in the third paragraph?",
    "options": [
@@ -53121,7 +53121,7 @@
    ],
    "difficulty": 2,
    "rating": 3.05,
-   "rank": 48,
+   "rank": 56,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -53190,7 +53190,7 @@
    ],
    "difficulty": 1,
    "rating": 2.3,
-   "rank": 23,
+   "rank": 28,
    "targetSec": 78,
    "prompt": "According to the passage, in a mycorrhizal association the plant provides the fungus with",
    "options": [
@@ -53259,7 +53259,7 @@
    ],
    "difficulty": 3,
    "rating": 3.4,
-   "rank": 89,
+   "rank": 107,
    "targetSec": 78,
    "prompt": "The author mentions that \"some of the tracer may have traveled through soil\" primarily in order to",
    "options": [
@@ -53328,7 +53328,7 @@
    ],
    "difficulty": 2,
    "rating": 3.1,
-   "rank": 61,
+   "rank": 75,
    "targetSec": 78,
    "prompt": "The author's attitude toward the popular account of \"mother trees\" is best described as",
    "options": [
@@ -53398,7 +53398,7 @@
    ],
    "difficulty": 4,
    "rating": 3.9,
-   "rank": 134,
+   "rank": 160,
    "targetSec": 78,
    "prompt": "The author would be most likely to agree with which one of the following?",
    "options": [
@@ -53467,7 +53467,7 @@
    ],
    "difficulty": 2,
    "rating": 3.35,
-   "rank": 74,
+   "rank": 90,
    "targetSec": 78,
    "prompt": "Which one of the following best describes the function of the last paragraph?",
    "options": [
@@ -53536,7 +53536,7 @@
    ],
    "difficulty": 5,
    "rating": 4.51,
-   "rank": 181,
+   "rank": 222,
    "targetSec": 78,
    "prompt": "The author's criticism of public discussion of fungal networks is most similar to which one of the following criticisms?",
    "options": [
@@ -53605,7 +53605,7 @@
    ],
    "difficulty": 2,
    "rating": 3.01,
-   "rank": 41,
+   "rank": 48,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -53674,7 +53674,7 @@
    ],
    "difficulty": 1,
    "rating": 2.2,
-   "rank": 13,
+   "rank": 16,
    "targetSec": 78,
    "prompt": "According to the passage, ease of recall is a rough guide to how often events occur because",
    "options": [
@@ -53743,7 +53743,7 @@
    ],
    "difficulty": 3,
    "rating": 3.4,
-   "rank": 87,
+   "rank": 105,
    "targetSec": 78,
    "prompt": "The discussion of a driver and a passenger in the third paragraph serves primarily to",
    "options": [
@@ -53812,7 +53812,7 @@
    ],
    "difficulty": 4,
    "rating": 3.9,
-   "rank": 140,
+   "rank": 168,
    "targetSec": 78,
    "prompt": "The passage suggests that a public campaign publishing accurate statistics about air travel would most likely",
    "options": [
@@ -53882,7 +53882,7 @@
    ],
    "difficulty": 3,
    "rating": 3.9,
-   "rank": 129,
+   "rank": 154,
    "targetSec": 78,
    "prompt": "The researchers mentioned in the third paragraph would most likely agree that",
    "options": [
@@ -53951,7 +53951,7 @@
    ],
    "difficulty": 2,
    "rating": 3.1,
-   "rank": 66,
+   "rank": 82,
    "targetSec": 78,
    "prompt": "The author's attitude toward the view that misjudged risks are \"simple failures of reasoning\" is best described as",
    "options": [
@@ -54020,7 +54020,7 @@
    ],
    "difficulty": 5,
    "rating": 4.55,
-   "rank": 184,
+   "rank": 226,
    "targetSec": 78,
    "prompt": "Which one of the following is most analogous to the policy concern described in the last paragraph?",
    "options": [
@@ -54089,7 +54089,7 @@
    ],
    "difficulty": 1,
    "rating": 3,
-   "rank": 37,
+   "rank": 42,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -54158,7 +54158,7 @@
    ],
    "difficulty": 1,
    "rating": 2.2,
-   "rank": 15,
+   "rank": 18,
    "targetSec": 78,
    "prompt": "According to the passage, a fluent translation tends to smooth away which one of the following features of the original?",
    "options": [
@@ -54228,7 +54228,7 @@
    ],
    "difficulty": 3,
    "rating": 3.45,
-   "rank": 93,
+   "rank": 112,
    "targetSec": 78,
    "prompt": "The third paragraph functions primarily to",
    "options": [
@@ -54297,7 +54297,7 @@
    ],
    "difficulty": 4,
    "rating": 3.95,
-   "rank": 147,
+   "rank": 180,
    "targetSec": 78,
    "prompt": "The critics described in the third paragraph would most likely object to a translation that",
    "options": [
@@ -54366,7 +54366,7 @@
    ],
    "difficulty": 2,
    "rating": 3.1,
-   "rank": 55,
+   "rank": 69,
    "targetSec": 78,
    "prompt": "The author's attitude toward Venuti's argument is best described as",
    "options": [
@@ -54435,7 +54435,7 @@
    ],
    "difficulty": 4,
    "rating": 4.2,
-   "rank": 166,
+   "rank": 202,
    "targetSec": 78,
    "prompt": "Which one of the following practices is most consistent with the approach the author attributes to \"the best translators\"?",
    "options": [
@@ -54503,9 +54503,9 @@
     "kp-rc-inference",
     "kp-rc-extreme-language"
    ],
-   "difficulty": 5,
+   "difficulty": 4,
    "rating": 4.25,
-   "rank": 167,
+   "rank": 203,
    "targetSec": 78,
    "prompt": "Which one of the following can most reasonably be inferred from the passage?",
    "options": [
@@ -54574,7 +54574,7 @@
    ],
    "difficulty": 3,
    "rating": 3.75,
-   "rank": 117,
+   "rank": 141,
    "targetSec": 78,
    "prompt": "The authors of the two passages would most likely disagree about whether",
    "options": [
@@ -54643,7 +54643,7 @@
    ],
    "difficulty": 4,
    "rating": 4.15,
-   "rank": 164,
+   "rank": 200,
    "targetSec": 78,
    "prompt": "Which one of the following is a claim made in passage A that the author of passage B would most likely challenge?",
    "options": [
@@ -54712,7 +54712,7 @@
    ],
    "difficulty": 2,
    "rating": 3.35,
-   "rank": 76,
+   "rank": 93,
    "targetSec": 78,
    "prompt": "In passage B, the reference to a defendant \"with a reasonable chance of acquittal\" serves to",
    "options": [
@@ -54782,7 +54782,7 @@
    ],
    "difficulty": 4,
    "rating": 4.05,
-   "rank": 157,
+   "rank": 192,
    "targetSec": 78,
    "prompt": "Which one of the following best describes the relationship between the two passages?",
    "options": [
@@ -54851,7 +54851,7 @@
    ],
    "difficulty": 4,
    "rating": 3.95,
-   "rank": 149,
+   "rank": 183,
    "targetSec": 78,
    "prompt": "The author of passage B would be most likely to agree that the problem plea bargaining \"has hidden\" is",
    "options": [
@@ -54921,7 +54921,7 @@
    ],
    "difficulty": 2,
    "rating": 3.2,
-   "rank": 71,
+   "rank": 87,
    "targetSec": 78,
    "prompt": "The attitude of the author of passage A toward plea bargaining is best described as",
    "options": [
@@ -54991,7 +54991,7 @@
    ],
    "difficulty": 5,
    "rating": 4.45,
-   "rank": 169,
+   "rank": 205,
    "targetSec": 78,
    "prompt": "Which one of the following, if true, would most strengthen the argument in passage B?",
    "options": [
@@ -55060,7 +55060,7 @@
    ],
    "difficulty": 2,
    "rating": 3.04,
-   "rank": 44,
+   "rank": 51,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -55129,7 +55129,7 @@
    ],
    "difficulty": 1,
    "rating": 2.2,
-   "rank": 11,
+   "rank": 14,
    "targetSec": 78,
    "prompt": "According to the passage, scientists use the ratio of deuterium to ordinary hydrogen because",
    "options": [
@@ -55198,7 +55198,7 @@
    ],
    "difficulty": 2,
    "rating": 3.4,
-   "rank": 80,
+   "rank": 97,
    "targetSec": 78,
    "prompt": "The author mentions that \"comets vary\" primarily in order to",
    "options": [
@@ -55267,7 +55267,7 @@
    ],
    "difficulty": 4,
    "rating": 3.95,
-   "rank": 151,
+   "rank": 185,
    "targetSec": 78,
    "prompt": "It can be inferred from the passage that if most of Earth's water had come from comets like those measured,",
    "options": [
@@ -55336,7 +55336,7 @@
    ],
    "difficulty": 3,
    "rating": 3.52,
-   "rank": 100,
+   "rank": 122,
    "targetSec": 78,
    "prompt": "Which one of the following best describes the organization of the passage?",
    "options": [
@@ -55405,7 +55405,7 @@
    ],
    "difficulty": 2,
    "rating": 3.05,
-   "rank": 47,
+   "rank": 54,
    "targetSec": 78,
    "prompt": "The author's attitude toward the asteroid explanation is best described as",
    "options": [
@@ -55474,7 +55474,7 @@
    ],
    "difficulty": 5,
    "rating": 4.45,
-   "rank": 171,
+   "rank": 209,
    "targetSec": 78,
    "prompt": "Which one of the following findings would most strengthen the view, mentioned in the last paragraph, that some of Earth's water was present from the start?",
    "options": [
@@ -55543,7 +55543,7 @@
    ],
    "difficulty": 1,
    "rating": 3,
-   "rank": 36,
+   "rank": 41,
    "targetSec": 78,
    "prompt": "The passage is primarily concerned with",
    "options": [
@@ -55612,7 +55612,7 @@
    ],
    "difficulty": 1,
    "rating": 2.2,
-   "rank": 14,
+   "rank": 17,
    "targetSec": 78,
    "prompt": "According to the passage, the researchers believed the New Jersey and Pennsylvania restaurants could be compared because",
    "options": [
@@ -55681,7 +55681,7 @@
    ],
    "difficulty": 3,
    "rating": 3.45,
-   "rank": 94,
+   "rank": 113,
    "targetSec": 78,
    "prompt": "The first paragraph functions primarily to",
    "options": [
@@ -55750,7 +55750,7 @@
    ],
    "difficulty": 4,
    "rating": 3.95,
-   "rank": 152,
+   "rank": 186,
    "targetSec": 78,
    "prompt": "Which one of the following criticisms would most directly challenge the reasoning of the New Jersey study as described in the passage?",
    "options": [
@@ -55820,7 +55820,7 @@
    ],
    "difficulty": 4,
    "rating": 3.93,
-   "rank": 146,
+   "rank": 178,
    "targetSec": 78,
    "prompt": "The author would most likely agree with which one of the following?",
    "options": [
@@ -55889,7 +55889,7 @@
    ],
    "difficulty": 2,
    "rating": 3.1,
-   "rank": 57,
+   "rank": 71,
    "targetSec": 78,
    "prompt": "The author's attitude toward the natural-experiment approach is best described as",
    "options": [
@@ -55958,7 +55958,7 @@
    ],
    "difficulty": 5,
    "rating": 4.5,
-   "rank": 179,
+   "rank": 220,
    "targetSec": 78,
    "prompt": "Which one of the following studies would best fit the definition of a natural experiment given in the passage?",
    "options": [
@@ -56027,7 +56027,7 @@
    ],
    "difficulty": 2,
    "rating": 3.05,
-   "rank": 49,
+   "rank": 57,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -56096,7 +56096,7 @@
    ],
    "difficulty": 1,
    "rating": 2.2,
-   "rank": 10,
+   "rank": 12,
    "targetSec": 78,
    "prompt": "According to the passage, the collectors tended to exclude songs that",
    "options": [
@@ -56165,7 +56165,7 @@
    ],
    "difficulty": 2,
    "rating": 3.4,
-   "rank": 83,
+   "rank": 101,
    "targetSec": 78,
    "prompt": "The mention of \"cheap printed broadsides\" in the second paragraph serves to",
    "options": [
@@ -56234,7 +56234,7 @@
    ],
    "difficulty": 4,
    "rating": 3.9,
-   "rank": 141,
+   "rank": 169,
    "targetSec": 78,
    "prompt": "The passage suggests that the \"new\" tradition described in the third paragraph was new because it",
    "options": [
@@ -56303,7 +56303,7 @@
    ],
    "difficulty": 2,
    "rating": 3.1,
-   "rank": 58,
+   "rank": 72,
    "targetSec": 78,
    "prompt": "The author's attitude toward the folk-song collectors is best described as",
    "options": [
@@ -56372,7 +56372,7 @@
    ],
    "difficulty": 4,
    "rating": 4.14,
-   "rank": 162,
+   "rank": 198,
    "targetSec": 78,
    "prompt": "Which one of the following is most analogous to the author's view of how the collections should be read?",
    "options": [
@@ -56440,9 +56440,9 @@
     "kp-rc-inference",
     "kp-rc-viewpoints"
    ],
-   "difficulty": 5,
+   "difficulty": 4,
    "rating": 4.3,
-   "rank": 168,
+   "rank": 204,
    "targetSec": 78,
    "prompt": "The later scholars described in the second paragraph would be most likely to agree that",
    "options": [
@@ -56511,7 +56511,7 @@
    ],
    "difficulty": 3,
    "rating": 3.76,
-   "rank": 119,
+   "rank": 143,
    "targetSec": 78,
    "prompt": "The authors of the two passages would most likely disagree about whether",
    "options": [
@@ -56580,7 +56580,7 @@
    ],
    "difficulty": 4,
    "rating": 4.05,
-   "rank": 159,
+   "rank": 195,
    "targetSec": 78,
    "prompt": "The author of passage B would most likely respond to passage A's claim that removing links \"does not destroy the underlying information\" by arguing that",
    "options": [
@@ -56649,7 +56649,7 @@
    ],
    "difficulty": 2,
    "rating": 3.35,
-   "rank": 75,
+   "rank": 91,
    "targetSec": 78,
    "prompt": "In passage A, the reference to newspapers that \"yellowed in archives\" serves to",
    "options": [
@@ -56719,7 +56719,7 @@
    ],
    "difficulty": 4,
    "rating": 4.1,
-   "rank": 161,
+   "rank": 197,
    "targetSec": 78,
    "prompt": "Which one of the following is a concern raised in passage B but not addressed in passage A?",
    "options": [
@@ -56789,7 +56789,7 @@
    ],
    "difficulty": 2,
    "rating": 3.1,
-   "rank": 56,
+   "rank": 70,
    "targetSec": 78,
    "prompt": "The author of passage B regards the delisting right with",
    "options": [
@@ -56859,7 +56859,7 @@
    ],
    "difficulty": 5,
    "rating": 4.46,
-   "rank": 175,
+   "rank": 213,
    "targetSec": 78,
    "prompt": "Which one of the following situations would the author of passage B find most similar to the concern raised about delisting?",
    "options": [
@@ -56929,7 +56929,7 @@
    ],
    "difficulty": 4,
    "rating": 4.06,
-   "rank": 160,
+   "rank": 196,
    "targetSec": 78,
    "prompt": "Which one of the following best describes how the two passages relate?",
    "options": [
@@ -56998,7 +56998,7 @@
    ],
    "difficulty": 2,
    "rating": 3.03,
-   "rank": 43,
+   "rank": 50,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -57067,7 +57067,7 @@
    ],
    "difficulty": 1,
    "rating": 2.25,
-   "rank": 21,
+   "rank": 26,
    "targetSec": 78,
    "prompt": "According to the passage, researchers have tried to separate the effects of sleep from those of interference by",
    "options": [
@@ -57136,7 +57136,7 @@
    ],
    "difficulty": 3,
    "rating": 3.45,
-   "rank": 95,
+   "rank": 114,
    "targetSec": 78,
    "prompt": "The third paragraph functions primarily to",
    "options": [
@@ -57203,9 +57203,9 @@
    "knowledgePoints": [
     "kp-rc-inference"
    ],
-   "difficulty": 4,
+   "difficulty": 3,
    "rating": 3.9,
-   "rank": 132,
+   "rank": 158,
    "targetSec": 78,
    "prompt": "The passage suggests that if sleep helped memory only by preventing interference, then",
    "options": [
@@ -57275,7 +57275,7 @@
    ],
    "difficulty": 4,
    "rating": 3.9,
-   "rank": 133,
+   "rank": 159,
    "targetSec": 78,
    "prompt": "Which one of the following statements is most strongly supported by the passage?",
    "options": [
@@ -57344,7 +57344,7 @@
    ],
    "difficulty": 2,
    "rating": 3.1,
-   "rank": 64,
+   "rank": 79,
    "targetSec": 78,
    "prompt": "The author's attitude toward the view that sleep actively strengthens memories is best described as",
    "options": [
@@ -57413,7 +57413,7 @@
    ],
    "difficulty": 5,
    "rating": 4.48,
-   "rank": 178,
+   "rank": 216,
    "targetSec": 78,
    "prompt": "Which one of the following findings would most support the claim that sleep does \"something more active\" than prevent interference?",
    "options": [
@@ -57482,7 +57482,7 @@
    ],
    "difficulty": 2,
    "rating": 3.02,
-   "rank": 42,
+   "rank": 49,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -57551,7 +57551,7 @@
    ],
    "difficulty": 1,
    "rating": 2.2,
-   "rank": 12,
+   "rank": 15,
    "targetSec": 78,
    "prompt": "According to the passage, the surest sign that a language is endangered is that",
    "options": [
@@ -57621,7 +57621,7 @@
    ],
    "difficulty": 2,
    "rating": 3.35,
-   "rank": 77,
+   "rank": 94,
    "targetSec": 78,
    "prompt": "The author's remark that the shift \"can feel less like a loss than a sensible choice\" serves to",
    "options": [
@@ -57690,7 +57690,7 @@
    ],
    "difficulty": 4,
    "rating": 3.9,
-   "rank": 137,
+   "rank": 164,
    "targetSec": 78,
    "prompt": "It can be inferred from the passage that a language would most likely survive if",
    "options": [
@@ -57758,9 +57758,9 @@
     "kp-rc-inference",
     "kp-rc-viewpoints"
    ],
-   "difficulty": 4,
+   "difficulty": 3,
    "rating": 3.9,
-   "rank": 130,
+   "rank": 155,
    "targetSec": 78,
    "prompt": "The linguists described in the third paragraph would most likely agree that",
    "options": [
@@ -57829,7 +57829,7 @@
    ],
    "difficulty": 2,
    "rating": 3.1,
-   "rank": 65,
+   "rank": 80,
    "targetSec": 78,
    "prompt": "The author's attitude toward families who shift to a dominant language is best described as",
    "options": [
@@ -57898,7 +57898,7 @@
    ],
    "difficulty": 5,
    "rating": 4.47,
-   "rank": 177,
+   "rank": 215,
    "targetSec": 78,
    "prompt": "Which one of the following is most analogous to the \"basic difficulty\" of revival described in the last paragraph?",
    "options": [
@@ -57965,9 +57965,9 @@
    "knowledgePoints": [
     "kp-rc-main-point"
    ],
-   "difficulty": 2,
+   "difficulty": 1,
    "rating": 3,
-   "rank": 38,
+   "rank": 43,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -58036,7 +58036,7 @@
    ],
    "difficulty": 1,
    "rating": 2.25,
-   "rank": 22,
+   "rank": 27,
    "targetSec": 78,
    "prompt": "According to the passage, some early photographers tried to show that their images had been shaped by a human sensibility by",
    "options": [
@@ -58105,7 +58105,7 @@
    ],
    "difficulty": 3,
    "rating": 3.7,
-   "rank": 115,
+   "rank": 139,
    "targetSec": 78,
    "prompt": "The author mentions that painters \"rely on materials whose behavior they cannot fully control\" in order to",
    "options": [
@@ -58174,7 +58174,7 @@
    ],
    "difficulty": 4,
    "rating": 3.9,
-   "rank": 142,
+   "rank": 173,
    "targetSec": 78,
    "prompt": "The early critics described in the first paragraph would most likely have been most persuaded by an argument showing that",
    "options": [
@@ -58243,7 +58243,7 @@
    ],
    "difficulty": 2,
    "rating": 3.1,
-   "rank": 62,
+   "rank": 76,
    "targetSec": 78,
    "prompt": "The author's attitude toward the second group of photographers' response is best described as",
    "options": [
@@ -58312,7 +58312,7 @@
    ],
    "difficulty": 5,
    "rating": 4.46,
-   "rank": 172,
+   "rank": 210,
    "targetSec": 78,
    "prompt": "Which one of the following situations best illustrates the lesson stated in the last paragraph?",
    "options": [
@@ -58381,7 +58381,7 @@
    ],
    "difficulty": 3,
    "rating": 3.8,
-   "rank": 123,
+   "rank": 147,
    "targetSec": 78,
    "prompt": "Which one of the following best describes the role of the third paragraph in the passage?",
    "options": [
@@ -58450,7 +58450,7 @@
    ],
    "difficulty": 2,
    "rating": 3.05,
-   "rank": 50,
+   "rank": 58,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately states the main point of the passage?",
    "options": [
@@ -58519,7 +58519,7 @@
    ],
    "difficulty": 1,
    "rating": 2.25,
-   "rank": 18,
+   "rank": 23,
    "targetSec": 78,
    "prompt": "According to the passage, strict liability has traditionally applied to activities that are",
    "options": [
@@ -58588,7 +58588,7 @@
    ],
    "difficulty": 4,
    "rating": 3.9,
-   "rank": 143,
+   "rank": 174,
    "targetSec": 78,
    "prompt": "According to the economic argument in the passage, a person liable only for careless conduct would have insufficient reason to",
    "options": [
@@ -58657,7 +58657,7 @@
    ],
    "difficulty": 3,
    "rating": 3.45,
-   "rank": 96,
+   "rank": 115,
    "targetSec": 78,
    "prompt": "The last paragraph functions primarily to",
    "options": [
@@ -58726,7 +58726,7 @@
    ],
    "difficulty": 5,
    "rating": 4.53,
-   "rank": 183,
+   "rank": 224,
    "targetSec": 78,
    "prompt": "Which one of the following cases best illustrates the divergence described in the last paragraph?",
    "options": [
@@ -58796,7 +58796,7 @@
    ],
    "difficulty": 4,
    "rating": 4,
-   "rank": 156,
+   "rank": 191,
    "targetSec": 78,
    "prompt": "The fairness justification described in the second paragraph would most strongly support holding a person strictly liable when that person",
    "options": [
@@ -58865,7 +58865,7 @@
    ],
    "difficulty": 2,
    "rating": 3.05,
-   "rank": 51,
+   "rank": 59,
    "targetSec": 78,
    "prompt": "The author's attitude toward the two justifications of strict liability is best described as",
    "options": [
@@ -58932,9 +58932,9 @@
    "knowledgePoints": [
     "kp-rc-main-point"
    ],
-   "difficulty": 2,
+   "difficulty": 1,
    "rating": 3,
-   "rank": 39,
+   "rank": 44,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -59003,7 +59003,7 @@
    ],
    "difficulty": 1,
    "rating": 2.25,
-   "rank": 16,
+   "rank": 19,
    "targetSec": 78,
    "prompt": "According to the passage, birds raised in isolation from adult singers",
    "options": [
@@ -59072,7 +59072,7 @@
    ],
    "difficulty": 3,
    "rating": 3.5,
-   "rank": 99,
+   "rank": 121,
    "targetSec": 78,
    "prompt": "The author compares birdsong dialects to human accents in the third paragraph in order to",
    "options": [
@@ -59141,7 +59141,7 @@
    ],
    "difficulty": 4,
    "rating": 3.9,
-   "rank": 138,
+   "rank": 165,
    "targetSec": 78,
    "prompt": "The passage suggests that the two views of dialects are hard to distinguish mainly because",
    "options": [
@@ -59211,7 +59211,7 @@
    ],
    "difficulty": 3,
    "rating": 3.75,
-   "rank": 118,
+   "rank": 142,
    "targetSec": 78,
    "prompt": "The author's statement that \"such preferences could themselves be learned side effects\" serves to",
    "options": [
@@ -59280,7 +59280,7 @@
    ],
    "difficulty": 2,
    "rating": 3.05,
-   "rank": 53,
+   "rank": 67,
    "targetSec": 78,
    "prompt": "The author's attitude toward the question of whether dialects serve a function is best described as",
    "options": [
@@ -59349,7 +59349,7 @@
    ],
    "difficulty": 5,
    "rating": 4.55,
-   "rank": 185,
+   "rank": 227,
    "targetSec": 78,
    "prompt": "Which one of the following findings would most strongly support the view that dialects serve a function?",
    "options": [
@@ -59418,7 +59418,7 @@
    ],
    "difficulty": 3,
    "rating": 3.8,
-   "rank": 122,
+   "rank": 146,
    "targetSec": 78,
    "prompt": "The authors of the two passages would most likely disagree about whether",
    "options": [
@@ -59487,7 +59487,7 @@
    ],
    "difficulty": 3,
    "rating": 3.7,
-   "rank": 112,
+   "rank": 135,
    "targetSec": 78,
    "prompt": "Both passages acknowledge which one of the following?",
    "options": [
@@ -59556,7 +59556,7 @@
    ],
    "difficulty": 2,
    "rating": 3.35,
-   "rank": 72,
+   "rank": 88,
    "targetSec": 78,
    "prompt": "In passage B, the example of disability support serves to",
    "options": [
@@ -59626,7 +59626,7 @@
    ],
    "difficulty": 4,
    "rating": 3.95,
-   "rank": 153,
+   "rank": 188,
    "targetSec": 78,
    "prompt": "The author of passage B would most likely respond to passage A's claim that a universal payment \"never punishes people for earning more\" by noting that",
    "options": [
@@ -59696,7 +59696,7 @@
    ],
    "difficulty": 2,
    "rating": 3.15,
-   "rank": 69,
+   "rank": 85,
    "targetSec": 78,
    "prompt": "The author of passage B regards targeted welfare programs as",
    "options": [
@@ -59766,7 +59766,7 @@
    ],
    "difficulty": 4,
    "rating": 4,
-   "rank": 154,
+   "rank": 189,
    "targetSec": 78,
    "prompt": "Which one of the following best describes the relationship between the passages?",
    "options": [
@@ -59836,7 +59836,7 @@
    ],
    "difficulty": 5,
    "rating": 4.5,
-   "rank": 180,
+   "rank": 221,
    "targetSec": 78,
    "prompt": "Which one of the following, if true, would most strengthen passage A's argument against the objections in passage B?",
    "options": [
@@ -59905,7 +59905,7 @@
    ],
    "difficulty": 2,
    "rating": 3.05,
-   "rank": 52,
+   "rank": 60,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -60043,7 +60043,7 @@
    ],
    "difficulty": 2,
    "rating": 3.4,
-   "rank": 81,
+   "rank": 98,
    "targetSec": 78,
    "prompt": "The phrase \"double reading\" in the third paragraph refers to",
    "options": [
@@ -60112,7 +60112,7 @@
    ],
    "difficulty": 3,
    "rating": 3.9,
-   "rank": 127,
+   "rank": 151,
    "targetSec": 78,
    "prompt": "The author suggests that reading fiction with unreliable narrators can",
    "options": [
@@ -60182,7 +60182,7 @@
    ],
    "difficulty": 3,
    "rating": 3.7,
-   "rank": 114,
+   "rank": 138,
    "targetSec": 78,
    "prompt": "The author's statement that the objection \"may prove too much\" serves to suggest that",
    "options": [
@@ -60251,7 +60251,7 @@
    ],
    "difficulty": 2,
    "rating": 3.2,
-   "rank": 70,
+   "rank": 86,
    "targetSec": 78,
    "prompt": "The author's attitude toward the concept of the unreliable narrator is best described as",
    "options": [
@@ -60320,7 +60320,7 @@
    ],
    "difficulty": 5,
    "rating": 4.52,
-   "rank": 182,
+   "rank": 223,
    "targetSec": 78,
    "prompt": "Which one of the following narrators would best fit the passage's description of a typical unreliable narrator?",
    "options": [
@@ -60387,9 +60387,9 @@
    "knowledgePoints": [
     "kp-rc-main-point"
    ],
-   "difficulty": 2,
+   "difficulty": 1,
    "rating": 3,
-   "rank": 40,
+   "rank": 45,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -60527,7 +60527,7 @@
    ],
    "difficulty": 3,
    "rating": 3.55,
-   "rank": 101,
+   "rank": 123,
    "targetSec": 78,
    "prompt": "The third paragraph serves primarily to",
    "options": [
@@ -60596,7 +60596,7 @@
    ],
    "difficulty": 3,
    "rating": 3.9,
-   "rank": 128,
+   "rank": 152,
    "targetSec": 78,
    "prompt": "The passage suggests that the 100,000-year cycle is puzzling because",
    "options": [
@@ -60664,9 +60664,9 @@
     "kp-rc-inference",
     "kp-rc-extreme-language"
    ],
-   "difficulty": 4,
+   "difficulty": 3,
    "rating": 3.9,
-   "rank": 131,
+   "rank": 156,
    "targetSec": 78,
    "prompt": "Which one of the following is most strongly supported by the passage?",
    "options": [
@@ -60735,7 +60735,7 @@
    ],
    "difficulty": 2,
    "rating": 3.05,
-   "rank": 46,
+   "rank": 53,
    "targetSec": 78,
    "prompt": "The author's attitude toward Milankovitch's theory is best described as",
    "options": [
@@ -60804,7 +60804,7 @@
    ],
    "difficulty": 5,
    "rating": 4.46,
-   "rank": 174,
+   "rank": 212,
    "targetSec": 78,
    "prompt": "Which one of the following is most analogous to the explanation that most researchers favor for the 100,000-year puzzle?",
    "options": [
@@ -60860,6 +60860,2912 @@
    "status": "review"
   },
   {
+   "id": "lsat-rc-0186",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p28",
+   "position": 1,
+   "type": "rc_main_point",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-main-point"
+   ],
+   "difficulty": 2,
+   "rating": 3.05,
+   "rank": 61,
+   "targetSec": 78,
+   "prompt": "Which one of the following most accurately expresses the main point of the passage?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Economic development is not a function of government.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The majority called it a traditional function, and the author doesn't dispute this."
+    },
+    {
+     "id": "B",
+     "text": "Public use has always meant projects the public owns directly.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The passage says courts came to read it more broadly."
+    },
+    {
+     "id": "C",
+     "text": "The Supreme Court was wrong to decide Kelo as it did, and its decision should be overturned at the earliest opportunity.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The author doesn't argue that the decision was wrong."
+    },
+    {
+     "id": "D",
+     "text": "After the Court read public use to include economic development, states used their freedom to add protections the ruling didn't require.",
+     "correct": true,
+     "trap": null,
+     "why": "The passage describes the ruling, the reaction and how states went beyond the federal floor."
+    },
+    {
+     "id": "E",
+     "text": "The vote in Kelo was five to four.",
+     "correct": false,
+     "trap": "too_narrow",
+     "why": "This is a detail."
+    }
+   ],
+   "tldr": "A federal floor, raised by the states.",
+   "steps": [
+    {
+     "label": "Map",
+     "body": "P1 history; P2 ruling; P3 reaction; P4 floor, not ceiling."
+    },
+    {
+     "label": "Main point",
+     "body": "The states' response within the federal framework."
+    }
+   ],
+   "takeaway": "\"The episode illustrates\" often introduces the main point.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0187",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p28",
+   "position": 2,
+   "type": "rc_detail",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-detail"
+   ],
+   "difficulty": 1,
+   "rating": 2.2,
+   "rank": 9,
+   "targetSec": 78,
+   "prompt": "According to the passage, the majority in Kelo reasoned that",
+   "options": [
+    {
+     "id": "A",
+     "text": "courts should defer to local officials' judgments about what benefits the public",
+     "correct": true,
+     "trap": null,
+     "why": "P2 states this as part of the majority's reasoning."
+    },
+    {
+     "id": "B",
+     "text": "the property owners deserved no compensation",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The Fifth Amendment requires just compensation."
+    },
+    {
+     "id": "C",
+     "text": "economic development is never a public use",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The majority held the opposite."
+    },
+    {
+     "id": "D",
+     "text": "states should restrict eminent domain",
+     "correct": false,
+     "trap": "not_present",
+     "why": "That came later from state legislatures."
+    },
+    {
+     "id": "E",
+     "text": "the homes in question were blighted and needed to be cleared to protect the health of nearby residents",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The homes were not blighted."
+    }
+   ],
+   "tldr": "Defer to local officials.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P2, last sentence."
+    },
+    {
+     "label": "Match",
+     "body": "Deference to local judgment."
+    }
+   ],
+   "takeaway": "Distinguish the majority's reasoning from the critics'.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0188",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p28",
+   "position": 3,
+   "type": "rc_function",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-function"
+   ],
+   "difficulty": 3,
+   "rating": 3.45,
+   "rank": 118,
+   "targetSec": 78,
+   "prompt": "The author's mention of \"people with the least political influence\" serves to",
+   "options": [
+    {
+     "id": "A",
+     "text": "describe the property owners in Kelo",
+     "correct": false,
+     "trap": "distortion",
+     "why": "The critics speak generally."
+    },
+    {
+     "id": "B",
+     "text": "explain why the majority deferred to local officials, who represent residents of every income level",
+     "correct": false,
+     "trap": "distortion",
+     "why": "This is the critics' concern, not the majority's reasoning."
+    },
+    {
+     "id": "C",
+     "text": "argue that blighted areas should not be cleared",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Blight clearance isn't the point here."
+    },
+    {
+     "id": "D",
+     "text": "describe a concern about who would bear the burden of broad takings",
+     "correct": true,
+     "trap": null,
+     "why": "Critics warned that the burden would fall on those whose property is cheapest to acquire."
+    },
+    {
+     "id": "E",
+     "text": "show that the dissenting justices were influential",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The justices' influence isn't discussed here."
+    }
+   ],
+   "tldr": "Who pays the price.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P3, the critics' warnings."
+    },
+    {
+     "label": "Role",
+     "body": "A distributional concern."
+    }
+   ],
+   "takeaway": "Attribute concerns to the group that raised them.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0189",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p28",
+   "position": 4,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference"
+   ],
+   "difficulty": 4,
+   "rating": 3.9,
+   "rank": 161,
+   "targetSec": 78,
+   "prompt": "It can be inferred from the passage that the state laws passed after Kelo",
+   "options": [
+    {
+     "id": "A",
+     "text": "were struck down by the Supreme Court because they conflicted with its ruling in Kelo",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The passage says states remained free to offer more protection."
+    },
+    {
+     "id": "B",
+     "text": "required cities to take more homes",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "The laws restricted takings."
+    },
+    {
+     "id": "C",
+     "text": "were passed before Kelo",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "They came within a few years after."
+    },
+    {
+     "id": "D",
+     "text": "gave property owners more protection than the federal Constitution, as the Court had read it, required",
+     "correct": true,
+     "trap": null,
+     "why": "P4 says the ruling set a floor and states chose to offer more protection."
+    },
+    {
+     "id": "E",
+     "text": "abolished eminent domain entirely",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "They restricted its use for economic development."
+    }
+   ],
+   "tldr": "More protection than the floor.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P4."
+    },
+    {
+     "label": "Infer",
+     "body": "Above the federal floor."
+    }
+   ],
+   "takeaway": "\"Floor, not a ceiling\" means others may go further.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0190",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p28",
+   "position": 5,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference",
+    "kp-rc-viewpoints"
+   ],
+   "difficulty": 4,
+   "rating": 3.95,
+   "rank": 179,
+   "targetSec": 78,
+   "prompt": "The critics described in the third paragraph would most likely agree that",
+   "options": [
+    {
+     "id": "A",
+     "text": "economic development benefits everyone equally",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "They worry the burden falls unequally."
+    },
+    {
+     "id": "B",
+     "text": "courts should always defer to local officials",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "That's the majority's view."
+    },
+    {
+     "id": "C",
+     "text": "blighted areas should never be cleared, because doing so always harms the people who live there",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The critics' objection concerns non-blighted property."
+    },
+    {
+     "id": "D",
+     "text": "just compensation is unnecessary",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Compensation isn't disputed."
+    },
+    {
+     "id": "E",
+     "text": "treating economic development as public use leaves few takings that couldn't be justified",
+     "correct": true,
+     "trap": null,
+     "why": "They argue almost any taking could be justified under that reading."
+    }
+   ],
+   "tldr": "Almost anything could qualify.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P3, the critics' first argument."
+    },
+    {
+     "label": "Match",
+     "body": "Few limits remain."
+    }
+   ],
+   "takeaway": "Paraphrase the group's strongest stated claim.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0191",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p28",
+   "position": 6,
+   "type": "rc_attitude",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-tone"
+   ],
+   "difficulty": 2,
+   "rating": 3.05,
+   "rank": 55,
+   "targetSec": 78,
+   "prompt": "The author's attitude toward the Kelo decision is best described as",
+   "options": [
+    {
+     "id": "A",
+     "text": "strongly opposed",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The author doesn't condemn it."
+    },
+    {
+     "id": "B",
+     "text": "confused",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The author explains it clearly."
+    },
+    {
+     "id": "C",
+     "text": "strongly supportive, regarding it as a wise decision that has helped struggling cities recover economically",
+     "correct": false,
+     "trap": "not_present",
+     "why": "No such endorsement appears."
+    },
+    {
+     "id": "D",
+     "text": "largely neutral, focused on explaining the decision and its aftermath",
+     "correct": true,
+     "trap": null,
+     "why": "The author reports the majority's reasoning and the critics' views without taking a side."
+    },
+    {
+     "id": "E",
+     "text": "mocking",
+     "correct": false,
+     "trap": "not_present",
+     "why": "No mockery appears."
+    }
+   ],
+   "tldr": "Neutral explainer.",
+   "steps": [
+    {
+     "label": "Evidence",
+     "body": "Reports both sides; draws a structural lesson."
+    },
+    {
+     "label": "Tone",
+     "body": "Neutral."
+    }
+   ],
+   "takeaway": "A passage that ends with a structural lesson is often neutral on the merits.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0192",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p28",
+   "position": 7,
+   "type": "rc_application",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-analogy"
+   ],
+   "difficulty": 5,
+   "rating": 4.45,
+   "rank": 206,
+   "targetSec": 78,
+   "prompt": "Which one of the following is most analogous to the relationship between the Kelo ruling and the later state laws?",
+   "options": [
+    {
+     "id": "A",
+     "text": "A national court strikes down a regional law.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "The states' laws stood."
+    },
+    {
+     "id": "B",
+     "text": "A national rule sets a minimum wage, and several regions choose to require employers to pay more.",
+     "correct": true,
+     "trap": null,
+     "why": "Like the Kelo floor, a national minimum leaves regions free to offer more protection."
+    },
+    {
+     "id": "C",
+     "text": "A national rule sets a maximum speed, and a region raises its own limit above that maximum.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "This describes exceeding a ceiling, which the floor idea doesn't allow."
+    },
+    {
+     "id": "D",
+     "text": "Regions ignore a national rule entirely.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "The states acted within the federal framework."
+    },
+    {
+     "id": "E",
+     "text": "A region asks the national government to change its rule.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The states acted on their own, not by petition."
+    }
+   ],
+   "tldr": "A minimum others may exceed.",
+   "steps": [
+    {
+     "label": "Relationship",
+     "body": "The federal floor; the states add protection."
+    },
+    {
+     "label": "Match",
+     "body": "National minimum wage, higher regional wages."
+    }
+   ],
+   "takeaway": "Match \"floor, not ceiling\" with a minimum others can raise.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0193",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p29",
+   "position": 1,
+   "type": "rc_main_point",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-main-point"
+   ],
+   "difficulty": 2,
+   "rating": 3,
+   "rank": 46,
+   "targetSec": 78,
+   "prompt": "Which one of the following most accurately expresses the main point of the passage?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Antibiotics never cure C. difficile.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "They work in many cases."
+    },
+    {
+     "id": "B",
+     "text": "Fecal transplants work well against recurrent C. difficile, but that success may not carry over to more complex conditions.",
+     "correct": true,
+     "trap": null,
+     "why": "The passage explains the treatment's success and why it may not generalize."
+    },
+    {
+     "id": "C",
+     "text": "The gut contains trillions of bacteria.",
+     "correct": false,
+     "trap": "too_narrow",
+     "why": "This is background."
+    },
+    {
+     "id": "D",
+     "text": "The gut microbiome has no effect on health.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The passage says imbalance can cause illness."
+    },
+    {
+     "id": "E",
+     "text": "Fecal transplants should replace antibiotics for all infections, since they restore the gut's natural balance.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The passage limits its success to one condition."
+    }
+   ],
+   "tldr": "Great for one infection, uncertain beyond it.",
+   "steps": [
+    {
+     "label": "Map",
+     "body": "P1 microbiome; P2 the problem; P3 the treatment; P4 limits."
+    },
+    {
+     "label": "Main point",
+     "body": "Success plus limits."
+    }
+   ],
+   "takeaway": "Keep both the success and the caution.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0194",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p29",
+   "position": 2,
+   "type": "rc_detail",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-detail"
+   ],
+   "difficulty": 1,
+   "rating": 2.2,
+   "rank": 10,
+   "targetSec": 78,
+   "prompt": "According to the passage, C. difficile often takes hold after",
+   "options": [
+    {
+     "id": "A",
+     "text": "a patient receives a fecal transplant from a donor whose stool contains unrecognized harmful microbes",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The passage describes transplant risks generally, not as the usual cause."
+    },
+    {
+     "id": "B",
+     "text": "a patient's vitamin levels fall",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Vitamins aren't the trigger."
+    },
+    {
+     "id": "C",
+     "text": "a patient eats spoiled food",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Food isn't mentioned."
+    },
+    {
+     "id": "D",
+     "text": "antibiotics have killed off many of the gut's other bacteria",
+     "correct": true,
+     "trap": null,
+     "why": "P2 states this."
+    },
+    {
+     "id": "E",
+     "text": "the gut's bacteria become too diverse",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "Loss of bacteria, not excess diversity, opens the door."
+    }
+   ],
+   "tldr": "After antibiotics clear the competition.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P2, second sentence."
+    },
+    {
+     "label": "Match",
+     "body": "Antibiotics kill other bacteria."
+    }
+   ],
+   "takeaway": "Cause details are usually stated plainly.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0195",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p29",
+   "position": 3,
+   "type": "rc_function",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-function"
+   ],
+   "difficulty": 2,
+   "rating": 3.35,
+   "rank": 92,
+   "targetSec": 78,
+   "prompt": "The author describes recurrent C. difficile infection as \"unusually simple\" in order to",
+   "options": [
+    {
+     "id": "A",
+     "text": "suggest why fecal transplants may work for it but not for conditions with many causes",
+     "correct": true,
+     "trap": null,
+     "why": "A single invader can be outcompeted; complex conditions may not respond the same way."
+    },
+    {
+     "id": "B",
+     "text": "explain how antibiotics work",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Antibiotic mechanisms aren't explained here."
+    },
+    {
+     "id": "C",
+     "text": "argue that it is a mild illness that rarely requires treatment",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The passage calls it severe and sometimes fatal."
+    },
+    {
+     "id": "D",
+     "text": "criticize clinical trials",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Trials aren't criticized."
+    },
+    {
+     "id": "E",
+     "text": "show that obesity is caused by a single microbe",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The author contrasts it with conditions with many causes."
+    }
+   ],
+   "tldr": "One invader, easily outcompeted.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P4, \"One reason may be...\""
+    },
+    {
+     "label": "Role",
+     "body": "An explanation for inconsistent results."
+    }
+   ],
+   "takeaway": "\"One reason may be\" introduces the author's tentative explanation.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0196",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p29",
+   "position": 4,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference"
+   ],
+   "difficulty": 4,
+   "rating": 3.95,
+   "rank": 181,
+   "targetSec": 78,
+   "prompt": "The passage suggests that further rounds of antibiotics can fail to stop recurrent C. difficile because they",
+   "options": [
+    {
+     "id": "A",
+     "text": "keep clearing away bacteria that could otherwise compete with it",
+     "correct": true,
+     "trap": null,
+     "why": "P2 says the drugs again clear away potential competitors."
+    },
+    {
+     "id": "B",
+     "text": "kill the patient's donor bacteria",
+     "correct": false,
+     "trap": "distortion",
+     "why": "Donor bacteria come from transplants, not from the antibiotic treatment."
+    },
+    {
+     "id": "C",
+     "text": "cure the infection permanently",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The point is that relapses occur."
+    },
+    {
+     "id": "D",
+     "text": "are too expensive to continue",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Cost isn't discussed."
+    },
+    {
+     "id": "E",
+     "text": "make C. difficile resistant to every antibiotic, so that no drug can affect it at all",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "Resistance isn't mentioned."
+    }
+   ],
+   "tldr": "They wipe out the competition again.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P2, last sentence."
+    },
+    {
+     "label": "Match",
+     "body": "Competitors cleared again."
+    }
+   ],
+   "takeaway": "Inferences often restate a mechanism the passage describes.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0197",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p29",
+   "position": 5,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference",
+    "kp-rc-extreme-language"
+   ],
+   "difficulty": 3,
+   "rating": 3.9,
+   "rank": 157,
+   "targetSec": 78,
+   "prompt": "The author would most likely agree with which one of the following?",
+   "options": [
+    {
+     "id": "A",
+     "text": "The microbiome is too complex to study.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author describes research findings."
+    },
+    {
+     "id": "B",
+     "text": "Obesity will soon be cured by fecal transplants.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "Results are inconsistent."
+    },
+    {
+     "id": "C",
+     "text": "Clinical trials of fecal transplants were poorly designed.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The trials aren't criticized."
+    },
+    {
+     "id": "D",
+     "text": "A treatment that works for one microbiome-related condition won't necessarily work for others.",
+     "correct": true,
+     "trap": null,
+     "why": "P4 says results for other conditions have been far less consistent."
+    },
+    {
+     "id": "E",
+     "text": "Fecal transplants carry no risks, since the stool comes from healthy donors who have been carefully screened",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The author notes risks."
+    }
+   ],
+   "tldr": "Success doesn't automatically generalize.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P4."
+    },
+    {
+     "label": "Match",
+     "body": "Less consistent elsewhere."
+    }
+   ],
+   "takeaway": "Pick the answer that matches the author's caution.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0198",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p29",
+   "position": 6,
+   "type": "rc_attitude",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-tone"
+   ],
+   "difficulty": 2,
+   "rating": 3.1,
+   "rank": 81,
+   "targetSec": 78,
+   "prompt": "The author's attitude toward hopes of using fecal transplants for many conditions is best described as",
+   "options": [
+    {
+     "id": "A",
+     "text": "certain they are mistaken",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author says \"may not respond.\""
+    },
+    {
+     "id": "B",
+     "text": "contemptuous",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "No contempt is expressed."
+    },
+    {
+     "id": "C",
+     "text": "cautious",
+     "correct": true,
+     "trap": null,
+     "why": "The author notes inconsistent results, a possible reason and risks."
+    },
+    {
+     "id": "D",
+     "text": "indifferent",
+     "correct": false,
+     "trap": "distortion",
+     "why": "The author discusses the hopes seriously."
+    },
+    {
+     "id": "E",
+     "text": "enthusiastic, given the treatment's high cure rates for recurrent C. difficile in clinical trials",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "The author tempers the hopes."
+    }
+   ],
+   "tldr": "Cautious.",
+   "steps": [
+    {
+     "label": "Evidence",
+     "body": "\"Far less consistent\"; \"may not respond\"; \"risks of its own.\""
+    },
+    {
+     "label": "Tone",
+     "body": "Caution."
+    }
+   ],
+   "takeaway": "Hedged language like \"may not\" signals caution, not rejection.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0199",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p29",
+   "position": 7,
+   "type": "rc_application",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-strengthen"
+   ],
+   "difficulty": 5,
+   "rating": 4.45,
+   "rank": 208,
+   "targetSec": 78,
+   "prompt": "Which one of the following findings would most support the author's explanation for why fecal transplants have worked less consistently for other conditions?",
+   "options": [
+    {
+     "id": "A",
+     "text": "C. difficile infections are becoming more common.",
+     "correct": false,
+     "trap": "true_irrelevant",
+     "why": "Prevalence doesn't test why other conditions respond less."
+    },
+    {
+     "id": "B",
+     "text": "Transplants have worked best for those other conditions in patients whose illness is driven mainly by a single harmful microbe.",
+     "correct": true,
+     "trap": null,
+     "why": "Success tracking single-microbe cases supports the idea that simplicity explains the C. difficile result."
+    },
+    {
+     "id": "C",
+     "text": "Some patients prefer antibiotics to transplants.",
+     "correct": false,
+     "trap": "out_of_scope",
+     "why": "Preferences don't test the explanation."
+    },
+    {
+     "id": "D",
+     "text": "Fecal transplants cost less than many other treatments, though they require careful screening of each donor.",
+     "correct": false,
+     "trap": "out_of_scope",
+     "why": "Cost doesn't bear on the explanation."
+    },
+    {
+     "id": "E",
+     "text": "Donors vary in the bacteria their stool contains.",
+     "correct": false,
+     "trap": "too_weak",
+     "why": "This might matter, but it doesn't support the single-microbe explanation."
+    }
+   ],
+   "tldr": "Success where a single microbe drives disease.",
+   "steps": [
+    {
+     "label": "Explanation",
+     "body": "Simple, single-invader conditions respond; complex ones may not."
+    },
+    {
+     "label": "Strengthen",
+     "body": "Show success follows that line."
+    }
+   ],
+   "takeaway": "Strengthen an explanation by showing its key factor predicts the outcomes.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0200",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p30",
+   "position": 1,
+   "type": "rc_comparative",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-comparative"
+   ],
+   "difficulty": 3,
+   "rating": 3.7,
+   "rank": 136,
+   "targetSec": 78,
+   "prompt": "The authors of the two passages would most likely disagree about whether",
+   "options": [
+    {
+     "id": "A",
+     "text": "return should be the default for objects taken from other countries",
+     "correct": true,
+     "trap": null,
+     "why": "Passage A says return should be the default; passage B warns against a blanket presumption."
+    },
+    {
+     "id": "B",
+     "text": "millions of people visit major museums every year, many of them from other countries",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Neither disputes this."
+    },
+    {
+     "id": "C",
+     "text": "museums care for objects well",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Neither disputes this directly."
+    },
+    {
+     "id": "D",
+     "text": "objects should be destroyed if their ownership is unclear",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Neither suggests this."
+    },
+    {
+     "id": "E",
+     "text": "plainly stolen objects should be returned",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "Passage B agrees they should."
+    }
+   ],
+   "tldr": "Default return or case-by-case?",
+   "steps": [
+    {
+     "label": "Passage A",
+     "body": "Return by default."
+    },
+    {
+     "label": "Passage B",
+     "body": "Judge each case."
+    }
+   ],
+   "takeaway": "Look for the claim one passage asserts and the other explicitly resists.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0201",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p30",
+   "position": 2,
+   "type": "rc_comparative",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-comparative"
+   ],
+   "difficulty": 3,
+   "rating": 3.7,
+   "rank": 134,
+   "targetSec": 78,
+   "prompt": "Both authors would most likely agree that",
+   "options": [
+    {
+     "id": "A",
+     "text": "objects that were plainly stolen should be returned",
+     "correct": true,
+     "trap": null,
+     "why": "Passage A favors return of objects taken by force; passage B says plainly stolen objects should be returned."
+    },
+    {
+     "id": "B",
+     "text": "museums' ability to preserve objects justifies keeping them, at least until the requesting country can show it will care for them",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "Passage A rejects this reply."
+    },
+    {
+     "id": "C",
+     "text": "no object should ever be returned",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Both support some returns."
+    },
+    {
+     "id": "D",
+     "text": "states that request objects existed when the objects were made",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Passage B says many didn't."
+    },
+    {
+     "id": "E",
+     "text": "ownership questions are always simple",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Passage B says they're rarely simple."
+    }
+   ],
+   "tldr": "Stolen objects go back.",
+   "steps": [
+    {
+     "label": "Passage A",
+     "body": "Taken by force, return."
+    },
+    {
+     "label": "Passage B",
+     "body": "Plainly stolen, return."
+    }
+   ],
+   "takeaway": "Agreement often lies in the clearest cases.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0202",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p30",
+   "position": 3,
+   "type": "rc_function",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-function"
+   ],
+   "difficulty": 3,
+   "rating": 3.4,
+   "rank": 111,
+   "targetSec": 78,
+   "prompt": "In passage A, the statement that an object \"does not become the rightful property of its holder simply because the holder cares for it well\" serves to",
+   "options": [
+    {
+     "id": "A",
+     "text": "praise museums for caring for objects well, even when the objects were acquired by force",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "The sentence denies that care confers ownership."
+    },
+    {
+     "id": "B",
+     "text": "support passage B's view",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "It supports passage A's argument."
+    },
+    {
+     "id": "C",
+     "text": "reject a common justification museums give for keeping objects",
+     "correct": true,
+     "trap": null,
+     "why": "It answers the museums' reply about preservation."
+    },
+    {
+     "id": "D",
+     "text": "describe how objects were acquired",
+     "correct": false,
+     "trap": "distortion",
+     "why": "It addresses the justification, not the history."
+    },
+    {
+     "id": "E",
+     "text": "argue that objects should be destroyed",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Nothing suggests this."
+    }
+   ],
+   "tldr": "Care doesn't confer ownership.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "Passage A, after the museums' replies."
+    },
+    {
+     "label": "Role",
+     "body": "A rebuttal."
+    }
+   ],
+   "takeaway": "Statements after \"But neither reply addresses...\" are rebuttals.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0203",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p30",
+   "position": 4,
+   "type": "rc_comparative",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-comparative"
+   ],
+   "difficulty": 4,
+   "rating": 4.05,
+   "rank": 193,
+   "targetSec": 78,
+   "prompt": "The author of passage B would most likely object to passage A's proposal on the grounds that it",
+   "options": [
+    {
+     "id": "A",
+     "text": "is too expensive",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Cost isn't discussed."
+    },
+    {
+     "id": "B",
+     "text": "requires museums to keep objects they acquired by theft, even when the theft is well documented",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Passage A favors return."
+    },
+    {
+     "id": "C",
+     "text": "ignores museums' ability to preserve objects",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "Passage B doesn't make the preservation argument."
+    },
+    {
+     "id": "D",
+     "text": "replaces case-by-case historical judgment with a general rule",
+     "correct": true,
+     "trap": null,
+     "why": "Passage B warns that a blanket presumption substitutes a slogan for careful judgment."
+    },
+    {
+     "id": "E",
+     "text": "allows too many exceptions",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Passage B doesn't object to exceptions."
+    }
+   ],
+   "tldr": "A rule where judgment is needed.",
+   "steps": [
+    {
+     "label": "Passage A",
+     "body": "Default return."
+    },
+    {
+     "label": "Passage B's objection",
+     "body": "A slogan in place of judgment."
+    }
+   ],
+   "takeaway": "Predict objections from the second author's stated concern.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0204",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p30",
+   "position": 5,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference",
+    "kp-rc-comparative"
+   ],
+   "difficulty": 4,
+   "rating": 3.9,
+   "rank": 171,
+   "targetSec": 78,
+   "prompt": "Passage B suggests that deciding who has the best claim to an object can be difficult because",
+   "options": [
+    {
+     "id": "A",
+     "text": "all objects were made in modern states",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Passage B says the states didn't exist then."
+    },
+    {
+     "id": "B",
+     "text": "an object may have changed hands several times through different kinds of transfers",
+     "correct": true,
+     "trap": null,
+     "why": "Passage B says many objects passed through purchase, gift, inheritance and theft."
+    },
+    {
+     "id": "C",
+     "text": "museums refuse to share their records with researchers, which makes the history of objects impossible to trace",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Records aren't mentioned."
+    },
+    {
+     "id": "D",
+     "text": "visitors want to see the objects",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Visitors aren't in passage B."
+    },
+    {
+     "id": "E",
+     "text": "no objects were ever stolen",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Passage B mentions theft."
+    }
+   ],
+   "tldr": "Complex chains of transfer.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "Passage B, second sentence."
+    },
+    {
+     "label": "Match",
+     "body": "Several kinds of transfer."
+    }
+   ],
+   "takeaway": "\"Because\" questions point to the reason the passage gives.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0205",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p30",
+   "position": 6,
+   "type": "rc_attitude",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-tone",
+    "kp-rc-comparative"
+   ],
+   "difficulty": 2,
+   "rating": 3.05,
+   "rank": 62,
+   "targetSec": 78,
+   "prompt": "The author of passage A regards museums' usual replies to requests for return as",
+   "options": [
+    {
+     "id": "A",
+     "text": "dishonest",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "Passage A calls them irrelevant, not dishonest."
+    },
+    {
+     "id": "B",
+     "text": "persuasive, though in need of better evidence about how well museums actually care for objects",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "Passage A rejects the replies."
+    },
+    {
+     "id": "C",
+     "text": "unanswerable",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "Passage A answers them."
+    },
+    {
+     "id": "D",
+     "text": "amusing",
+     "correct": false,
+     "trap": "not_present",
+     "why": "No amusement appears."
+    },
+    {
+     "id": "E",
+     "text": "beside the point",
+     "correct": true,
+     "trap": null,
+     "why": "Passage A says neither reply addresses the central issue of acquisition."
+    }
+   ],
+   "tldr": "They miss the central issue.",
+   "steps": [
+    {
+     "label": "Evidence",
+     "body": "Neither reply addresses the central issue."
+    },
+    {
+     "label": "Tone",
+     "body": "Dismissive of their relevance."
+    }
+   ],
+   "takeaway": "Calling an argument irrelevant is different from calling it dishonest.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0206",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p30",
+   "position": 7,
+   "type": "rc_application",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-analogy",
+    "kp-rc-comparative"
+   ],
+   "difficulty": 5,
+   "rating": 4.49,
+   "rank": 217,
+   "targetSec": 78,
+   "prompt": "Which one of the following principles would the author of passage B be most likely to endorse?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Property taken by force should be returned in every case, whatever the risk to it.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "Passage B prefers judgment to blanket rules."
+    },
+    {
+     "id": "B",
+     "text": "Ownership disputes should be settled by majority vote.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Voting isn't suggested."
+    },
+    {
+     "id": "C",
+     "text": "Property should always stay with whoever holds it now, since current holders have invested in caring for it.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "Passage B supports returning plainly stolen objects."
+    },
+    {
+     "id": "D",
+     "text": "Disputed claims to property should be settled by examining each case's history, not by a presumption favoring one side.",
+     "correct": true,
+     "trap": null,
+     "why": "Passage B calls for case-by-case historical investigation rather than a blanket rule."
+    },
+    {
+     "id": "E",
+     "text": "Museums should never acquire new objects.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Acquisitions aren't discussed."
+    }
+   ],
+   "tldr": "Case by case, no presumption.",
+   "steps": [
+    {
+     "label": "Passage B's view",
+     "body": "Investigate each case; return the plainly stolen."
+    },
+    {
+     "label": "Match",
+     "body": "History over presumption."
+    }
+   ],
+   "takeaway": "Principles in comparative passages should match one author's method, not just conclusion.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0207",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p31",
+   "position": 1,
+   "type": "rc_main_point",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-main-point"
+   ],
+   "difficulty": 2,
+   "rating": 3.05,
+   "rank": 63,
+   "targetSec": 78,
+   "prompt": "Which one of the following most accurately expresses the main point of the passage?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Modern communication has made the location of firms irrelevant, since nearly all work can now be done remotely.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The passage says firms remain concentrated."
+    },
+    {
+     "id": "B",
+     "text": "Inventors cite patents from their own region.",
+     "correct": false,
+     "trap": "too_narrow",
+     "why": "This is evidence for one point."
+    },
+    {
+     "id": "C",
+     "text": "Rent is cheaper in small towns.",
+     "correct": false,
+     "trap": "too_narrow",
+     "why": "This is background."
+    },
+    {
+     "id": "D",
+     "text": "Firms cluster for several advantages, and the spread of knowledge, perhaps the most important, may justify encouraging clusters.",
+     "correct": true,
+     "trap": null,
+     "why": "The passage lists the sources, emphasizes knowledge spillovers and draws a policy implication."
+    },
+    {
+     "id": "E",
+     "text": "Governments should never try to encourage clusters.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The passage suggests why they might."
+    }
+   ],
+   "tldr": "Clustering advantages, especially knowledge, with policy implications.",
+   "steps": [
+    {
+     "label": "Map",
+     "body": "P1 puzzle; P2 three sources; P3 knowledge evidence; P4 implication."
+    },
+    {
+     "label": "Main point",
+     "body": "Sources, emphasis and implication."
+    }
+   ],
+   "takeaway": "Main points of explanatory passages often end with an implication.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0208",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p31",
+   "position": 2,
+   "type": "rc_detail",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-detail"
+   ],
+   "difficulty": 1,
+   "rating": 2.25,
+   "rank": 22,
+   "targetSec": 78,
+   "prompt": "According to the passage, workers in a cluster benefit because they can",
+   "options": [
+    {
+     "id": "A",
+     "text": "avoid paying rent",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Clusters are described as expensive."
+    },
+    {
+     "id": "B",
+     "text": "work entirely from home",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Remote work isn't described as a cluster benefit."
+    },
+    {
+     "id": "C",
+     "text": "change jobs without moving",
+     "correct": true,
+     "trap": null,
+     "why": "P2 says this directly."
+    },
+    {
+     "id": "D",
+     "text": "earn higher wages than workers outside clusters, which more than makes up for the higher rents they pay",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Wages aren't compared."
+    },
+    {
+     "id": "E",
+     "text": "file more patents",
+     "correct": false,
+     "trap": "distortion",
+     "why": "Patents are evidence about knowledge spread, not a worker benefit."
+    }
+   ],
+   "tldr": "Switch jobs without relocating.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P2, the labor pool."
+    },
+    {
+     "label": "Match",
+     "body": "Change jobs without moving."
+    }
+   ],
+   "takeaway": "Detail questions about one group need that group's benefit.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0209",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p31",
+   "position": 3,
+   "type": "rc_function",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-function"
+   ],
+   "difficulty": 2,
+   "rating": 3.4,
+   "rank": 99,
+   "targetSec": 78,
+   "prompt": "The study of patent citations is mentioned primarily in order to",
+   "options": [
+    {
+     "id": "A",
+     "text": "describe how firms share suppliers",
+     "correct": false,
+     "trap": "distortion",
+     "why": "Suppliers are a different source."
+    },
+    {
+     "id": "B",
+     "text": "support the claim that proximity still affects how ideas spread",
+     "correct": true,
+     "trap": null,
+     "why": "Inventors cite local patents more, suggesting nearness matters."
+    },
+    {
+     "id": "C",
+     "text": "argue that patents are unimportant",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Nothing suggests this."
+    },
+    {
+     "id": "D",
+     "text": "show that inventors deliberately ignore patents from other regions, even when those patents are more relevant",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The study shows a tendency, not deliberate ignoring."
+    },
+    {
+     "id": "E",
+     "text": "explain why rent is high in cities",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Rent isn't explained by patents."
+    }
+   ],
+   "tldr": "Evidence that nearness matters for ideas.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P3."
+    },
+    {
+     "label": "Role",
+     "body": "Evidence for knowledge spillovers."
+    }
+   ],
+   "takeaway": "Studies cited in a paragraph usually support its first claim.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0210",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p31",
+   "position": 4,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference"
+   ],
+   "difficulty": 3,
+   "rating": 3.9,
+   "rank": 153,
+   "targetSec": 78,
+   "prompt": "The passage suggests that markets may produce too little clustering because",
+   "options": [
+    {
+     "id": "A",
+     "text": "governments forbid clustering",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Some governments encourage it."
+    },
+    {
+     "id": "B",
+     "text": "firms in clusters pay higher taxes than firms elsewhere, which discourages them from moving there",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Taxes aren't mentioned."
+    },
+    {
+     "id": "C",
+     "text": "firms aren't paid for the knowledge they let spill over to neighbors",
+     "correct": true,
+     "trap": null,
+     "why": "P4 says no firm is paid for spillovers, so firms undervalue joining clusters."
+    },
+    {
+     "id": "D",
+     "text": "clusters have too many suppliers",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Supplier excess isn't suggested."
+    },
+    {
+     "id": "E",
+     "text": "workers dislike cities",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Workers' preferences aren't discussed."
+    }
+   ],
+   "tldr": "Unpaid spillovers.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P4."
+    },
+    {
+     "label": "Infer",
+     "body": "A benefit firms don't capture is undervalued."
+    }
+   ],
+   "takeaway": "Benefits that go unpaid tend to be underprovided.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0211",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p31",
+   "position": 5,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference",
+    "kp-rc-viewpoints"
+   ],
+   "difficulty": 4,
+   "rating": 3.9,
+   "rank": 172,
+   "targetSec": 78,
+   "prompt": "The economists described as considering the spread of knowledge \"the most important\" source would most likely agree that",
+   "options": [
+    {
+     "id": "A",
+     "text": "the ease of long-distance communication hasn't removed the advantages of being near other firms",
+     "correct": true,
+     "trap": null,
+     "why": "They see local idea-sharing as the key advantage despite modern communication."
+    },
+    {
+     "id": "B",
+     "text": "firms should leave cities",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Their view explains why firms stay."
+    },
+    {
+     "id": "C",
+     "text": "shared suppliers matter more than the spread of knowledge, since suppliers' costs are easiest to measure",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "They rank knowledge first."
+    },
+    {
+     "id": "D",
+     "text": "clusters are harmful to the economy",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The passage presents clusters as beneficial."
+    },
+    {
+     "id": "E",
+     "text": "patents are never cited across regions",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "Inventors are more likely to cite local patents, not exclusively."
+    }
+   ],
+   "tldr": "Proximity still matters for ideas.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P3."
+    },
+    {
+     "label": "Infer",
+     "body": "Communication hasn't erased the value of nearness."
+    }
+   ],
+   "takeaway": "Infer a group's view from the evidence they rely on.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0212",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p31",
+   "position": 6,
+   "type": "rc_attitude",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-tone"
+   ],
+   "difficulty": 2,
+   "rating": 3.05,
+   "rank": 65,
+   "targetSec": 78,
+   "prompt": "The author's attitude toward the idea that governments should encourage clusters is best described as",
+   "options": [
+    {
+     "id": "A",
+     "text": "strongly opposed",
+     "correct": false,
+     "trap": "not_present",
+     "why": "No opposition is expressed."
+    },
+    {
+     "id": "B",
+     "text": "strongly supportive, regarding it as the obvious response to the problem of unpaid knowledge spillovers",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author presents it as a possibility."
+    },
+    {
+     "id": "C",
+     "text": "open to it but not committed",
+     "correct": true,
+     "trap": null,
+     "why": "The author says it is \"a possibility\" that \"has led some governments\" to try, without endorsing it."
+    },
+    {
+     "id": "D",
+     "text": "mocking",
+     "correct": false,
+     "trap": "not_present",
+     "why": "No mockery appears."
+    },
+    {
+     "id": "E",
+     "text": "confused",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The author explains the reasoning clearly."
+    }
+   ],
+   "tldr": "Open but uncommitted.",
+   "steps": [
+    {
+     "label": "Evidence",
+     "body": "If this is right... may... a possibility."
+    },
+    {
+     "label": "Tone",
+     "body": "Tentative."
+    }
+   ],
+   "takeaway": "\"If this is right\" and \"may\" signal tentative views.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0213",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p31",
+   "position": 7,
+   "type": "rc_application",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-analogy"
+   ],
+   "difficulty": 5,
+   "rating": 4.54,
+   "rank": 225,
+   "targetSec": 78,
+   "prompt": "Which one of the following is most analogous to the situation described in the last paragraph?",
+   "options": [
+    {
+     "id": "A",
+     "text": "A homeowner who plants a beautiful garden raises the value of nearby homes but isn't paid for it, so gardens may be planted less than would be ideal.",
+     "correct": true,
+     "trap": null,
+     "why": "Like knowledge spillovers, the garden benefits others without payment, leading to underprovision."
+    },
+    {
+     "id": "B",
+     "text": "A homeowner pays a neighbor to mow her lawn.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "The benefit is paid for."
+    },
+    {
+     "id": "C",
+     "text": "A homeowner who builds a fence keeps out a neighbor's dog and pays for the fence entirely, with no benefit to anyone else.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "There's no spillover benefit to others."
+    },
+    {
+     "id": "D",
+     "text": "A homeowner's loud parties annoy the neighbors.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "This is an unpaid cost, not an unpaid benefit."
+    },
+    {
+     "id": "E",
+     "text": "A homeowner sells her house for a profit.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "No unpaid benefit to others is involved."
+    }
+   ],
+   "tldr": "An unpaid benefit to neighbors leads to too little of it.",
+   "steps": [
+    {
+     "label": "Situation",
+     "body": "Spillover benefits not paid, so too little clustering."
+    },
+    {
+     "label": "Match",
+     "body": "A garden that helps neighbors for free."
+    }
+   ],
+   "takeaway": "Match the direction of the spillover: benefit, not cost.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0214",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p32",
+   "position": 1,
+   "type": "rc_main_point",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-main-point"
+   ],
+   "difficulty": 2,
+   "rating": 3.05,
+   "rank": 64,
+   "targetSec": 78,
+   "prompt": "Which one of the following most accurately expresses the main point of the passage?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Oral historians answered doubts about memory by reading recollections critically, as with documents, and by treating distortions as evidence too.",
+     "correct": true,
+     "trap": null,
+     "why": "The passage presents the skeptics' objection and both replies."
+    },
+    {
+     "id": "B",
+     "text": "Oral history is useless because memory is unreliable, especially when interviews are recorded decades after the events.",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "That's the skeptics' view, which is answered."
+    },
+    {
+     "id": "C",
+     "text": "Workers left few written records.",
+     "correct": false,
+     "trap": "too_narrow",
+     "why": "This is background."
+    },
+    {
+     "id": "D",
+     "text": "Oral history began in the nineteenth century.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The passage dates it to the second half of the twentieth century."
+    },
+    {
+     "id": "E",
+     "text": "Written documents are always more reliable than recollections.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Oral historians say documents are also biased."
+    }
+   ],
+   "tldr": "Two replies to the problem of fallible memory.",
+   "steps": [
+    {
+     "label": "Map",
+     "body": "P1 method; P2 objection; P3 first reply; P4 second reply."
+    },
+    {
+     "label": "Main point",
+     "body": "The replies."
+    }
+   ],
+   "takeaway": "When most of a passage answers an objection, the answers are the point.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0215",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p32",
+   "position": 2,
+   "type": "rc_detail",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-detail"
+   ],
+   "difficulty": 1,
+   "rating": 2.2,
+   "rank": 13,
+   "targetSec": 78,
+   "prompt": "According to the passage, practitioners of oral history argued that it",
+   "options": [
+    {
+     "id": "A",
+     "text": "gave voice to people who left few written records",
+     "correct": true,
+     "trap": null,
+     "why": "P1 states this."
+    },
+    {
+     "id": "B",
+     "text": "was useful only for recent events",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Nothing says this."
+    },
+    {
+     "id": "C",
+     "text": "replaced the need for archives",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Nothing says this."
+    },
+    {
+     "id": "D",
+     "text": "was easy to verify",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Verification is described as possible \"where possible.\""
+    },
+    {
+     "id": "E",
+     "text": "was more accurate than any written source, since it came directly from people who lived through events",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Oral historians accepted that memory is fallible."
+    }
+   ],
+   "tldr": "A voice for the undocumented.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P1, second sentence."
+    },
+    {
+     "label": "Match",
+     "body": "Voice to people with few records."
+    }
+   ],
+   "takeaway": "Find the claim attributed to the right group.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0216",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p32",
+   "position": 3,
+   "type": "rc_function",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-function"
+   ],
+   "difficulty": 3,
+   "rating": 3.45,
+   "rank": 116,
+   "targetSec": 78,
+   "prompt": "The third paragraph's reference to written documents serves to",
+   "options": [
+    {
+     "id": "A",
+     "text": "describe how memory works",
+     "correct": false,
+     "trap": "distortion",
+     "why": "Memory's workings are in P2."
+    },
+    {
+     "id": "B",
+     "text": "support the skeptics' view",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "It answers the skeptics."
+    },
+    {
+     "id": "C",
+     "text": "explain how oral history began",
+     "correct": false,
+     "trap": "distortion",
+     "why": "Origins are in P1."
+    },
+    {
+     "id": "D",
+     "text": "argue that historians should stop using written documents and rely on interviews instead",
+     "correct": false,
+     "trap": "not_present",
+     "why": "No such recommendation is made."
+    },
+    {
+     "id": "E",
+     "text": "show that the skeptics' standard would also call written sources into question",
+     "correct": true,
+     "trap": null,
+     "why": "Documents are also biased, yet historians use them critically."
+    }
+   ],
+   "tldr": "Documents have biases too.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P3."
+    },
+    {
+     "label": "Role",
+     "body": "A comparison that blunts the objection."
+    }
+   ],
+   "takeaway": "Pointing out that a rival standard has the same flaw is a common rebuttal.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0217",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p32",
+   "position": 4,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference"
+   ],
+   "difficulty": 4,
+   "rating": 3.95,
+   "rank": 187,
+   "targetSec": 78,
+   "prompt": "The argument in the last paragraph suggests that a shared error in many people's recollections of an event could be valuable to a historian studying",
+   "options": [
+    {
+     "id": "A",
+     "text": "the weather on the day of the event",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Weather isn't relevant."
+    },
+    {
+     "id": "B",
+     "text": "how the event was understood in the community",
+     "correct": true,
+     "trap": null,
+     "why": "P4 says such patterns may reveal how the event came to be understood."
+    },
+    {
+     "id": "C",
+     "text": "why individuals lie",
+     "correct": false,
+     "trap": "distortion",
+     "why": "The passage concerns shared misremembering, not lying."
+    },
+    {
+     "id": "D",
+     "text": "the exact date the event took place, since many people remembering the same thing suggests it is true",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The point is about meaning, not factual accuracy."
+    },
+    {
+     "id": "E",
+     "text": "the official records of the event",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Official records aren't the focus."
+    }
+   ],
+   "tldr": "How the event came to be understood.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P4."
+    },
+    {
+     "label": "Infer",
+     "body": "Shared distortions reveal meaning."
+    }
+   ],
+   "takeaway": "Distinguish evidence of \"what happened\" from evidence of \"what it meant.\"",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0218",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p32",
+   "position": 5,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference",
+    "kp-rc-viewpoints"
+   ],
+   "difficulty": 4,
+   "rating": 3.9,
+   "rank": 175,
+   "targetSec": 78,
+   "prompt": "The skeptics described in the second paragraph would most likely regard which one of the following as the weakest source?",
+   "options": [
+    {
+     "id": "A",
+     "text": "An interview recorded fifty years after the event it describes",
+     "correct": true,
+     "trap": null,
+     "why": "They argue that interviews recorded decades later are a poor guide."
+    },
+    {
+     "id": "B",
+     "text": "A government report written at the time",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "Contemporary documents aren't their target."
+    },
+    {
+     "id": "C",
+     "text": "A photograph taken at the event",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Photographs aren't discussed."
+    },
+    {
+     "id": "D",
+     "text": "A diary written on the day of the event by someone who witnessed it at close range",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "A contemporary written record wouldn't trouble them in the same way."
+    },
+    {
+     "id": "E",
+     "text": "A newspaper article published the next day",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "This is contemporary, not a late recollection."
+    }
+   ],
+   "tldr": "The late recollection.",
+   "steps": [
+    {
+     "label": "Skeptics",
+     "body": "Interviews decades later are unreliable."
+    },
+    {
+     "label": "Apply",
+     "body": "The fifty-year-old memory."
+    }
+   ],
+   "takeaway": "Apply a group's stated objection to the most vulnerable case.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0219",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p32",
+   "position": 6,
+   "type": "rc_attitude",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-tone"
+   ],
+   "difficulty": 2,
+   "rating": 3.05,
+   "rank": 66,
+   "targetSec": 78,
+   "prompt": "The passage's presentation of the oral historians' response to the skeptics is best described as",
+   "options": [
+    {
+     "id": "A",
+     "text": "sympathetic",
+     "correct": true,
+     "trap": null,
+     "why": "The passage develops their replies in detail and ends with their strongest point."
+    },
+    {
+     "id": "B",
+     "text": "dismissive",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "The replies are presented seriously."
+    },
+    {
+     "id": "C",
+     "text": "confused",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The replies are explained clearly."
+    },
+    {
+     "id": "D",
+     "text": "hostile, since the author agrees with the skeptics that memory is too fallible to be useful",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "The author gives the oral historians the last word."
+    },
+    {
+     "id": "E",
+     "text": "mocking",
+     "correct": false,
+     "trap": "not_present",
+     "why": "No mockery appears."
+    }
+   ],
+   "tldr": "Sympathetic.",
+   "steps": [
+    {
+     "label": "Evidence",
+     "body": "Two developed replies; ends on their point."
+    },
+    {
+     "label": "Tone",
+     "body": "Sympathetic."
+    }
+   ],
+   "takeaway": "The side that gets the last word and the most development usually has the author's sympathy.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0220",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p32",
+   "position": 7,
+   "type": "rc_application",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-analogy"
+   ],
+   "difficulty": 5,
+   "rating": 4.49,
+   "rank": 218,
+   "targetSec": 78,
+   "prompt": "Which one of the following is most analogous to the point made in the last sentence of the passage?",
+   "options": [
+    {
+     "id": "A",
+     "text": "A family's accurate records of an ancestor's life tell historians exactly what he did each year.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "This is about accuracy, not about distortion being revealing."
+    },
+    {
+     "id": "B",
+     "text": "A family loses its records of an ancestor in a fire.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Loss isn't the point."
+    },
+    {
+     "id": "C",
+     "text": "A family's story is confirmed by official documents.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "The point concerns distortion that reveals meaning."
+    },
+    {
+     "id": "D",
+     "text": "A family refuses to talk about an ancestor.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Silence isn't the point."
+    },
+    {
+     "id": "E",
+     "text": "A family's exaggerated story about an ancestor is poor evidence of what he did but good evidence of how the family sees itself.",
+     "correct": true,
+     "trap": null,
+     "why": "Like distorted memories, the story is unreliable about events but revealing about meaning."
+    }
+   ],
+   "tldr": "Unreliable about facts, revealing about meaning.",
+   "steps": [
+    {
+     "label": "Point",
+     "body": "Distortions reveal what something meant."
+    },
+    {
+     "label": "Match",
+     "body": "The family's exaggerated story."
+    }
+   ],
+   "takeaway": "Two-part claims (\"unreliable as X, reliable as Y\") need both parts matched.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0221",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p33",
+   "position": 1,
+   "type": "rc_main_point",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-main-point"
+   ],
+   "difficulty": 2,
+   "rating": 3,
+   "rank": 47,
+   "targetSec": 78,
+   "prompt": "Which one of the following most accurately expresses the main point of the passage?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Earth's magnetic field never reverses.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The magnetic stripes record reversals."
+    },
+    {
+     "id": "B",
+     "text": "Wegener's critics were foolish to reject his theory, since the fit between South America and Africa was obvious.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The author says their reasoning was not foolish."
+    },
+    {
+     "id": "C",
+     "text": "Wegener's critics reasonably doubted his mechanism but overlooked that his conclusion could be right while his explanation was wrong.",
+     "correct": true,
+     "trap": null,
+     "why": "The passage traces the rejection and revival, then judges the critics fairly."
+    },
+    {
+     "id": "D",
+     "text": "Wegener proposed his theory in 1912.",
+     "correct": false,
+     "trap": "too_narrow",
+     "why": "This is a detail."
+    },
+    {
+     "id": "E",
+     "text": "Continents plow through the ocean floor.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "This was Wegener's mistaken mechanism."
+    }
+   ],
+   "tldr": "Reasonable doubt, but a missed possibility.",
+   "steps": [
+    {
+     "label": "Map",
+     "body": "P1 theory; P2 rejection; P3 revival; P4 assessment."
+    },
+    {
+     "label": "Main point",
+     "body": "P4's balanced verdict."
+    }
+   ],
+   "takeaway": "\"It is tempting to say... But\" usually introduces the author's real view.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0222",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p33",
+   "position": 2,
+   "type": "rc_detail",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-detail"
+   ],
+   "difficulty": 1,
+   "rating": 2.25,
+   "rank": 20,
+   "targetSec": 78,
+   "prompt": "According to the passage, geologists' main objection to Wegener's theory concerned",
+   "options": [
+    {
+     "id": "A",
+     "text": "the magnetic stripes",
+     "correct": false,
+     "trap": "distortion",
+     "why": "The stripes were discovered later."
+    },
+    {
+     "id": "B",
+     "text": "his explanation of how continents could move",
+     "correct": true,
+     "trap": null,
+     "why": "P2 says the main objection was to his mechanism."
+    },
+    {
+     "id": "C",
+     "text": "the fossil evidence he cited, which they believed had been misidentified by earlier collectors",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The passage says the objection was not to his evidence."
+    },
+    {
+     "id": "D",
+     "text": "his nationality",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Nationality isn't mentioned as an objection."
+    },
+    {
+     "id": "E",
+     "text": "the shape of the coastlines",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The objection wasn't to the evidence."
+    }
+   ],
+   "tldr": "His mechanism.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P2, second sentence."
+    },
+    {
+     "label": "Match",
+     "body": "Not the evidence, but the mechanism."
+    }
+   ],
+   "takeaway": "\"Not X but Y\" sentences tell you exactly what the objection was.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0223",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p33",
+   "position": 3,
+   "type": "rc_function",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-function"
+   ],
+   "difficulty": 3,
+   "rating": 3.5,
+   "rank": 120,
+   "targetSec": 78,
+   "prompt": "The third paragraph serves primarily to",
+   "options": [
+    {
+     "id": "A",
+     "text": "show that Wegener's proposed mechanism was correct after all, despite the physicists' calculations",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The new mechanism differs from his."
+    },
+    {
+     "id": "B",
+     "text": "describe the evidence that supplied a workable mechanism for moving continents",
+     "correct": true,
+     "trap": null,
+     "why": "Sea-floor spreading gave a mechanism that replaced Wegener's."
+    },
+    {
+     "id": "C",
+     "text": "judge the critics",
+     "correct": false,
+     "trap": "distortion",
+     "why": "That's P4."
+    },
+    {
+     "id": "D",
+     "text": "list Wegener's original evidence",
+     "correct": false,
+     "trap": "distortion",
+     "why": "That's P1."
+    },
+    {
+     "id": "E",
+     "text": "explain why geologists rejected the theory",
+     "correct": false,
+     "trap": "distortion",
+     "why": "That's P2."
+    }
+   ],
+   "tldr": "The new mechanism.",
+   "steps": [
+    {
+     "label": "P3",
+     "body": "Ridges and magnetic stripes; plates ride on spreading sea floor."
+    },
+    {
+     "label": "Role",
+     "body": "The revival's evidence."
+    }
+   ],
+   "takeaway": "Track what each paragraph adds to the story.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0224",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p33",
+   "position": 4,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference"
+   ],
+   "difficulty": 4,
+   "rating": 3.9,
+   "rank": 166,
+   "targetSec": 78,
+   "prompt": "It can be inferred from the passage that the magnetic stripes on the ocean floor",
+   "options": [
+    {
+     "id": "A",
+     "text": "prove that Earth's rotation moves continents",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Rotation was Wegener's discredited idea."
+    },
+    {
+     "id": "B",
+     "text": "run perpendicular to the underwater ranges",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "They run parallel."
+    },
+    {
+     "id": "C",
+     "text": "were discovered by Wegener, who used them to support his claim that continents plow through the sea floor",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "They were found after his death."
+    },
+    {
+     "id": "D",
+     "text": "formed as new crust cooled near the underwater ranges and recorded the field at that time",
+     "correct": true,
+     "trap": null,
+     "why": "The stripes record reversals as new crust spread outward from the ranges."
+    },
+    {
+     "id": "E",
+     "text": "show that continents plow through the sea floor",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "They support a different mechanism."
+    }
+   ],
+   "tldr": "A record of the field as new crust formed.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P3."
+    },
+    {
+     "label": "Infer",
+     "body": "New crust records the field as it spreads."
+    }
+   ],
+   "takeaway": "Check details like \"parallel\" and the timing of discovery.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0225",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p33",
+   "position": 5,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference",
+    "kp-rc-viewpoints"
+   ],
+   "difficulty": 4,
+   "rating": 3.9,
+   "rank": 170,
+   "targetSec": 78,
+   "prompt": "The author would most likely agree with which one of the following statements about scientific theories?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Fossil evidence is unreliable.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Fossil evidence isn't criticized."
+    },
+    {
+     "id": "B",
+     "text": "Physicists' calculations are usually mistaken.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The calculations about Wegener's forces weren't wrong."
+    },
+    {
+     "id": "C",
+     "text": "Scientists should never reject theories.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author defends the critics' reasoning as not foolish."
+    },
+    {
+     "id": "D",
+     "text": "A theory's conclusion can be correct even if the mechanism first proposed for it is wrong.",
+     "correct": true,
+     "trap": null,
+     "why": "P4 says the critics underestimated exactly this possibility."
+    },
+    {
+     "id": "E",
+     "text": "A theory without a mechanism should always be accepted if the evidence for it is strong enough.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author says such theories reasonably invite skepticism."
+    }
+   ],
+   "tldr": "Right conclusion, wrong mechanism.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P4, last sentence."
+    },
+    {
+     "label": "Match",
+     "body": "Conclusion and explanation can come apart."
+    }
+   ],
+   "takeaway": "Look for the author's general lesson in the last sentence.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0226",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p33",
+   "position": 6,
+   "type": "rc_attitude",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-tone"
+   ],
+   "difficulty": 2,
+   "rating": 3.1,
+   "rank": 77,
+   "targetSec": 78,
+   "prompt": "The author's attitude toward the geologists who rejected Wegener's theory is best described as",
+   "options": [
+    {
+     "id": "A",
+     "text": "hostile",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "No hostility appears."
+    },
+    {
+     "id": "B",
+     "text": "admiring without reservation",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author notes what they underestimated."
+    },
+    {
+     "id": "C",
+     "text": "understanding, though noting what they missed",
+     "correct": true,
+     "trap": null,
+     "why": "The author calls their reasoning not foolish while saying what they underestimated."
+    },
+    {
+     "id": "D",
+     "text": "indifferent",
+     "correct": false,
+     "trap": "distortion",
+     "why": "The author evaluates them carefully."
+    },
+    {
+     "id": "E",
+     "text": "scornful, because they ignored strong evidence and clung to the physicists' faulty calculations",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author defends their reasoning."
+    }
+   ],
+   "tldr": "Understanding, with a caveat.",
+   "steps": [
+    {
+     "label": "Evidence",
+     "body": "Not foolish... What they underestimated..."
+    },
+    {
+     "label": "Tone",
+     "body": "Understanding."
+    }
+   ],
+   "takeaway": "Fair-minded authors credit reasoning while noting errors.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0227",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p33",
+   "position": 7,
+   "type": "rc_application",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-analogy"
+   ],
+   "difficulty": 5,
+   "rating": 4.49,
+   "rank": 219,
+   "targetSec": 78,
+   "prompt": "Which one of the following situations is most analogous to the story of Wegener's theory as the passage presents it?",
+   "options": [
+    {
+     "id": "A",
+     "text": "A doctor proposes a treatment with a correct explanation, and colleagues accept it at once because the reasoning is clear.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "There's no wrong mechanism or delayed acceptance."
+    },
+    {
+     "id": "B",
+     "text": "A doctor copies a treatment from a colleague.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Copying isn't the issue."
+    },
+    {
+     "id": "C",
+     "text": "A doctor proposes a treatment that turns out not to work.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "Wegener's conclusion was right."
+    },
+    {
+     "id": "D",
+     "text": "A doctor refuses to try any new treatments.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "This doesn't match the pattern."
+    },
+    {
+     "id": "E",
+     "text": "A doctor notices a treatment works and offers a wrong explanation; colleagues doubt it until a correct mechanism is found.",
+     "correct": true,
+     "trap": null,
+     "why": "The conclusion is right, the proposed mechanism wrong, and acceptance waits for a correct mechanism."
+    }
+   ],
+   "tldr": "Right result, wrong explanation, later vindicated.",
+   "steps": [
+    {
+     "label": "Pattern",
+     "body": "Correct conclusion; mistaken mechanism; doubt; later a new mechanism."
+    },
+    {
+     "label": "Match",
+     "body": "The doctor's treatment."
+    }
+   ],
+   "takeaway": "Analogy answers should match every stage of the story.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
    "id": "lsat-rc-0001",
    "version": 1,
    "exam": "LSAT",
@@ -60873,7 +63779,7 @@
    ],
    "difficulty": 1,
    "rating": 2.78,
-   "rank": 35,
+   "rank": 40,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -60946,7 +63852,7 @@
    ],
    "difficulty": 3,
    "rating": 3.4,
-   "rank": 91,
+   "rank": 109,
    "targetSec": 78,
    "prompt": "The author mentions that many supposedly settled phrases \"had in fact been litigated repeatedly\" (second paragraph) primarily in order to",
    "options": [
@@ -61015,7 +63921,7 @@
    ],
    "difficulty": 1,
    "rating": 2.7,
-   "rank": 29,
+   "rank": 34,
    "targetSec": 78,
    "prompt": "The author's attitude toward the critics described in the third paragraph can most accurately be described as",
    "options": [
@@ -61153,7 +64059,7 @@
    ],
    "difficulty": 3,
    "rating": 3.65,
-   "rank": 110,
+   "rank": 132,
    "targetSec": 78,
    "prompt": "The author would be most likely to agree with which one of the following statements?",
    "options": [
@@ -61226,7 +64132,7 @@
    ],
    "difficulty": 1,
    "rating": 2.67,
-   "rank": 24,
+   "rank": 29,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -61295,7 +64201,7 @@
    ],
    "difficulty": 3,
    "rating": 3.45,
-   "rank": 98,
+   "rank": 119,
    "targetSec": 78,
    "prompt": "The author mentions that birds' orientation is disrupted by weak radio-frequency noise primarily in order to",
    "options": [
@@ -61364,7 +64270,7 @@
    ],
    "difficulty": 1,
    "rating": 2.25,
-   "rank": 17,
+   "rank": 21,
    "targetSec": 78,
    "prompt": "According to the passage, skeptics of the light-sensitive-protein hypothesis point out that",
    "options": [
@@ -61433,7 +64339,7 @@
    ],
    "difficulty": 3,
    "rating": 3.55,
-   "rank": 105,
+   "rank": 127,
    "targetSec": 78,
    "prompt": "The passage most strongly suggests that the researchers who suspect a role for iron-containing structures would agree that",
    "options": [
@@ -61502,7 +64408,7 @@
    ],
    "difficulty": 1,
    "rating": 2.7,
-   "rank": 26,
+   "rank": 31,
    "targetSec": 78,
    "prompt": "The author's attitude toward the light-sensitive-protein hypothesis can most accurately be described as",
    "options": [
@@ -62134,6 +65040,144 @@
     "lsat-rc-0183",
     "lsat-rc-0184",
     "lsat-rc-0185"
+   ]
+  },
+  {
+   "id": "lsat-rc-p28",
+   "exam": "LSAT",
+   "section": "RC",
+   "title": "What counts as public use",
+   "domain": "law",
+   "paragraphs": [
+    "The Fifth Amendment to the United States Constitution allows the government to take private property only for \"public use\" and only with just compensation. For much of American history, public use was understood to cover projects such as roads, schools and military bases, which the public would own or use directly. Over time, courts came to read the phrase more broadly, to include the clearing of urban areas that were judged to be blighted.",
+    "In 2005, the Supreme Court went further. In Kelo v. City of New London, it held, by a vote of five to four, that a city could take homes that were not blighted and transfer the land to private developers as part of a plan to revitalize a struggling local economy. The majority reasoned that promoting economic development is a traditional and accepted function of government, and that courts should defer to local officials' judgments about what will benefit the public.",
+    "The decision provoked a strong reaction. Critics argued that if economic development counts as public use, almost any taking could be justified, since nearly any new business promises more jobs or tax revenue than an ordinary home. They warned that the burden would fall most heavily on people with the least political influence, whose property is cheapest to acquire. Within a few years, a large majority of states had passed laws restricting the use of eminent domain for economic development.",
+    "The episode illustrates a recurring feature of constitutional law. The Court's interpretation set a floor, not a ceiling: it held only that the federal Constitution did not forbid such takings. States remained free to offer their citizens more protection, and many chose to do so. The public reaction thus accomplished through state legislatures what the dissenting justices had been unable to accomplish in court."
+   ],
+   "mini": false,
+   "itemIds": [
+    "lsat-rc-0186",
+    "lsat-rc-0187",
+    "lsat-rc-0188",
+    "lsat-rc-0189",
+    "lsat-rc-0190",
+    "lsat-rc-0191",
+    "lsat-rc-0192"
+   ]
+  },
+  {
+   "id": "lsat-rc-p29",
+   "exam": "LSAT",
+   "section": "RC",
+   "title": "A transplant from the gut",
+   "domain": "natural science",
+   "paragraphs": [
+    "The human gut is home to trillions of bacteria, collectively known as the gut microbiome. Far from being mere passengers, many of these bacteria help digest food, produce vitamins and keep harmful microbes in check. When the balance of the community is disturbed, illness can follow.",
+    "One striking example involves Clostridioides difficile, a bacterium that can cause severe and sometimes fatal intestinal infections. It often takes hold after a course of antibiotics has killed off many of the gut's other bacteria. Treating the infection with more antibiotics works in many cases, but some patients suffer repeated relapses, as the drugs again clear away the bacteria that might otherwise compete with C. difficile.",
+    "For such patients, doctors have turned to an unusual treatment: fecal microbiota transplantation, in which stool from a healthy donor is introduced into the patient's gut. The idea is to restore a diverse bacterial community that can crowd out C. difficile. In clinical trials, the treatment has cured recurrent infections at high rates, often outperforming further rounds of antibiotics.",
+    "The success has prompted hopes that similar transplants might treat other conditions linked to the microbiome, from inflammatory bowel disease to obesity. Results so far have been far less consistent. One reason may be that recurrent C. difficile infection is unusually simple: it involves a single invading microbe that a healthy community can outcompete. Conditions with many interacting causes may not respond to the same approach, and donor stool can carry risks of its own, including the transfer of unrecognized harmful microbes."
+   ],
+   "mini": false,
+   "itemIds": [
+    "lsat-rc-0193",
+    "lsat-rc-0194",
+    "lsat-rc-0195",
+    "lsat-rc-0196",
+    "lsat-rc-0197",
+    "lsat-rc-0198",
+    "lsat-rc-0199"
+   ]
+  },
+  {
+   "id": "lsat-rc-p30",
+   "exam": "LSAT",
+   "section": "RC",
+   "title": "Should the treasures go home?",
+   "domain": "humanities",
+   "paragraphs": [
+    "Passage A",
+    "Many of the world's great museums hold objects taken from other countries during periods of conquest or colonial rule. When the people whose ancestors made these objects ask for them back, museums often reply that they are better able to preserve the objects, or that displaying them in a major museum allows millions of visitors from around the world to see them. But neither reply addresses the central issue, which is how the objects were acquired. An object taken by force does not become the rightful property of its holder simply because the holder cares for it well. Return should be the default, with exceptions only where returning an object would truly endanger it.",
+    "Passage B",
+    "Debates over returning museum objects are often framed as simple questions of ownership, but the facts are rarely simple. Many objects changed hands several times, through purchase, gift and inheritance as well as theft, and the states that now request them did not exist when the objects were made. Deciding who has the best claim requires historical investigation case by case. Museums should certainly return objects that were plainly stolen, but a blanket presumption in favor of return risks substituting a slogan for the careful judgment each case requires."
+   ],
+   "mini": false,
+   "itemIds": [
+    "lsat-rc-0200",
+    "lsat-rc-0201",
+    "lsat-rc-0202",
+    "lsat-rc-0203",
+    "lsat-rc-0204",
+    "lsat-rc-0205",
+    "lsat-rc-0206"
+   ]
+  },
+  {
+   "id": "lsat-rc-p31",
+   "exam": "LSAT",
+   "section": "RC",
+   "title": "Why firms cluster",
+   "domain": "social science",
+   "paragraphs": [
+    "It might seem that modern communication would allow businesses to spread out. Rent is far cheaper in small towns than in major cities, and much work can now be done remotely. Yet firms in many industries remain concentrated in a handful of expensive places: software in a few metropolitan regions, finance in a few global centers. Economists call the advantages that draw firms together agglomeration economies.",
+    "Three sources of these advantages are usually distinguished. Firms that cluster can share suppliers and specialized services that would not be profitable in a smaller market. They can draw on a deep pool of workers with the skills they need, and workers in turn can change jobs without moving. And ideas spread more readily among people who meet often, whether at work, at conferences or in casual conversation, so that innovations made by one firm are quickly picked up by others.",
+    "The third source, the spread of knowledge, is the hardest to measure and, some economists argue, the most important. Studies of patents have found that inventors are more likely to cite earlier patents from their own region than patents from elsewhere, even when the earlier patents are in the same technical field. Such findings suggest that proximity still matters for how ideas travel, despite the ease of long-distance communication.",
+    "If this is right, the benefits of clustering may not be fully captured by the firms themselves. A firm that moves to a cluster gains from its neighbors' ideas, but it also adds to the pool from which they draw. Because no single firm is paid for the knowledge it lets spill over, markets may produce less clustering than would be best for the economy as a whole, a possibility that has led some governments to try to encourage clusters deliberately."
+   ],
+   "mini": false,
+   "itemIds": [
+    "lsat-rc-0207",
+    "lsat-rc-0208",
+    "lsat-rc-0209",
+    "lsat-rc-0210",
+    "lsat-rc-0211",
+    "lsat-rc-0212",
+    "lsat-rc-0213"
+   ]
+  },
+  {
+   "id": "lsat-rc-p32",
+   "exam": "LSAT",
+   "section": "RC",
+   "title": "Memory as evidence",
+   "domain": "humanities",
+   "paragraphs": [
+    "Oral history, the recording of people's recollections of events they lived through, became a widely used method among historians in the second half of the twentieth century. Its practitioners argued that it gave voice to people who left few written records: workers, migrants, and others whose lives were seldom documented in official archives.",
+    "Skeptics raised an obvious objection. Memory is fallible. People forget, confuse the order of events, and reshape their recollections to fit later beliefs or to present themselves favorably. An interview recorded decades after an event, the skeptics argued, is a poor guide to what actually happened.",
+    "Oral historians accepted much of this criticism but drew a different conclusion from it. Written documents, they pointed out, are also shaped by the purposes and biases of their authors, and historians have long learned to read them critically. Recollections can be read the same way, checked against other sources where possible and examined for the ways they differ from the record.",
+    "Moreover, some argued, the very distortions of memory can be informative. When many people who lived through the same event misremember it in the same way, the pattern may reveal how the event came to be understood in their community, a question that is itself part of history. A recollection that is unreliable as a record of what happened may be reliable as a record of what it meant to those who remembered it."
+   ],
+   "mini": false,
+   "itemIds": [
+    "lsat-rc-0214",
+    "lsat-rc-0215",
+    "lsat-rc-0216",
+    "lsat-rc-0217",
+    "lsat-rc-0218",
+    "lsat-rc-0219",
+    "lsat-rc-0220"
+   ]
+  },
+  {
+   "id": "lsat-rc-p33",
+   "exam": "LSAT",
+   "section": "RC",
+   "title": "A theory without a mechanism",
+   "domain": "natural science",
+   "paragraphs": [
+    "In 1912, the German scientist Alfred Wegener proposed that the continents had once been joined in a single landmass and had since drifted apart. He pointed to the way the coastlines of South America and Africa seem to fit together, to matching rock formations on opposite sides of the Atlantic, and to fossils of the same species of plants and land animals found on continents now separated by ocean.",
+    "Most geologists rejected the idea. Their main objection was not to Wegener's evidence but to his explanation of how continents could move. Wegener suggested that continents plowed through the rock of the ocean floor, driven by forces such as Earth's rotation. Physicists calculated that these forces were far too weak, and that the ocean floor was too rigid to be plowed through. Without a plausible mechanism, many scientists concluded, the evidence must have some other explanation.",
+    "The idea was revived decades later, after Wegener's death, by evidence from the ocean floor. Surveys in the 1950s and 1960s revealed long underwater mountain ranges where new crust forms, and stripes of rock with alternating magnetic patterns running parallel to them, recording reversals of Earth's magnetic field as the new crust spread outward. These findings supported a new mechanism: continents do not plow through the ocean floor but ride on plates that move as the sea floor spreads.",
+    "It is tempting to say that the geologists who rejected Wegener were simply wrong. But their reasoning was not foolish. A theory that cannot explain how its proposed process works invites skepticism, and the mechanism Wegener proposed was in fact mistaken. What they underestimated was the possibility that his conclusion could be right even though his explanation of it was wrong."
+   ],
+   "mini": false,
+   "itemIds": [
+    "lsat-rc-0221",
+    "lsat-rc-0222",
+    "lsat-rc-0223",
+    "lsat-rc-0224",
+    "lsat-rc-0225",
+    "lsat-rc-0226",
+    "lsat-rc-0227"
    ]
   },
   {

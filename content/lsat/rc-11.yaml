@@ -1,0 +1,722 @@
+# LSAT Reading Comprehension: original passages for ApexPrep. Not official LSAC content.
+# The correct option is listed first; the build shuffles answer order.
+
+- passage:
+    id: lsat-rc-p31
+    title: Why firms cluster
+    domain: social science
+    paragraphs:
+      - >-
+        It might seem that modern communication would allow businesses to
+        spread out. Rent is far cheaper in small towns than in major cities, and
+        much work can now be done remotely. Yet firms in many industries remain
+        concentrated in a handful of expensive places: software in a few
+        metropolitan regions, finance in a few global centers. Economists call
+        the advantages that draw firms together agglomeration economies.
+      - >-
+        Three sources of these advantages are usually distinguished. Firms that
+        cluster can share suppliers and specialized services that would not be
+        profitable in a smaller market. They can draw on a deep pool of workers
+        with the skills they need, and workers in turn can change jobs without
+        moving. And ideas spread more readily among people who meet often,
+        whether at work, at conferences or in casual conversation, so that
+        innovations made by one firm are quickly picked up by others.
+      - >-
+        The third source, the spread of knowledge, is the hardest to measure
+        and, some economists argue, the most important. Studies of patents have
+        found that inventors are more likely to cite earlier patents from their
+        own region than patents from elsewhere, even when the earlier patents
+        are in the same technical field. Such findings suggest that proximity
+        still matters for how ideas travel, despite the ease of long-distance
+        communication.
+      - >-
+        If this is right, the benefits of clustering may not be fully captured
+        by the firms themselves. A firm that moves to a cluster gains from its
+        neighbors' ideas, but it also adds to the pool from which they draw.
+        Because no single firm is paid for the knowledge it lets spill over,
+        markets may produce less clustering than would be best for the economy
+        as a whole, a possibility that has led some governments to try to
+        encourage clusters deliberately.
+  items:
+    - id: lsat-rc-0207
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: Which one of the following most accurately expresses the main point of the passage?
+      options:
+        - text: Firms cluster for several advantages, and the spread of knowledge, perhaps the most important, may justify encouraging clusters.
+          correct: true
+          why: The passage lists the sources, emphasizes knowledge spillovers and draws a policy implication.
+        - text: Modern communication has made the location of firms irrelevant, since nearly all work can now be done remotely.
+          trap: contradicts
+          why: The passage says firms remain concentrated.
+        - text: Governments should never try to encourage clusters.
+          trap: contradicts
+          why: The passage suggests why they might.
+        - text: Rent is cheaper in small towns.
+          trap: too_narrow
+          why: This is background.
+        - text: Inventors cite patents from their own region.
+          trap: too_narrow
+          why: This is evidence for one point.
+      tldr: Clustering advantages, especially knowledge, with policy implications.
+      steps:
+        - label: Map
+          body: P1 puzzle; P2 three sources; P3 knowledge evidence; P4 implication.
+        - label: Main point
+          body: Sources, emphasis and implication.
+      takeaway: Main points of explanatory passages often end with an implication.
+
+    - id: lsat-rc-0208
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, workers in a cluster benefit because they can
+      options:
+        - text: change jobs without moving
+          correct: true
+          why: P2 says this directly.
+        - text: earn higher wages than workers outside clusters, which more than makes up for the higher rents they pay
+          trap: not_present
+          why: Wages aren't compared.
+        - text: work entirely from home
+          trap: not_present
+          why: Remote work isn't described as a cluster benefit.
+        - text: avoid paying rent
+          trap: contradicts
+          why: Clusters are described as expensive.
+        - text: file more patents
+          trap: distortion
+          why: Patents are evidence about knowledge spread, not a worker benefit.
+      tldr: Switch jobs without relocating.
+      steps:
+        - label: Locate
+          body: P2, the labor pool.
+        - label: Match
+          body: Change jobs without moving.
+      takeaway: Detail questions about one group need that group's benefit.
+
+    - id: lsat-rc-0209
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The study of patent citations is mentioned primarily in order to
+      options:
+        - text: support the claim that proximity still affects how ideas spread
+          correct: true
+          why: Inventors cite local patents more, suggesting nearness matters.
+        - text: show that inventors deliberately ignore patents from other regions, even when those patents are more relevant
+          trap: too_strong
+          why: The study shows a tendency, not deliberate ignoring.
+        - text: argue that patents are unimportant
+          trap: not_present
+          why: Nothing suggests this.
+        - text: explain why rent is high in cities
+          trap: not_present
+          why: Rent isn't explained by patents.
+        - text: describe how firms share suppliers
+          trap: distortion
+          why: Suppliers are a different source.
+      tldr: Evidence that nearness matters for ideas.
+      steps:
+        - label: Locate
+          body: P3.
+        - label: Role
+          body: Evidence for knowledge spillovers.
+      takeaway: Studies cited in a paragraph usually support its first claim.
+
+    - id: lsat-rc-0210
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: The passage suggests that markets may produce too little clustering because
+      options:
+        - text: firms aren't paid for the knowledge they let spill over to neighbors
+          correct: true
+          why: P4 says no firm is paid for spillovers, so firms undervalue joining clusters.
+        - text: firms in clusters pay higher taxes than firms elsewhere, which discourages them from moving there
+          trap: not_present
+          why: Taxes aren't mentioned.
+        - text: clusters have too many suppliers
+          trap: not_present
+          why: Supplier excess isn't suggested.
+        - text: governments forbid clustering
+          trap: contradicts
+          why: Some governments encourage it.
+        - text: workers dislike cities
+          trap: not_present
+          why: Workers' preferences aren't discussed.
+      tldr: Unpaid spillovers.
+      steps:
+        - label: Locate
+          body: P4.
+        - label: Infer
+          body: A benefit firms don't capture is undervalued.
+      takeaway: Benefits that go unpaid tend to be underprovided.
+
+    - id: lsat-rc-0211
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-viewpoints]
+      difficulty: 4
+      prompt: The economists described as considering the spread of knowledge "the most important" source would most likely agree that
+      options:
+        - text: the ease of long-distance communication hasn't removed the advantages of being near other firms
+          correct: true
+          why: They see local idea-sharing as the key advantage despite modern communication.
+        - text: shared suppliers matter more than the spread of knowledge, since suppliers' costs are easiest to measure
+          trap: contradicts
+          why: They rank knowledge first.
+        - text: firms should leave cities
+          trap: contradicts
+          why: Their view explains why firms stay.
+        - text: patents are never cited across regions
+          trap: too_strong
+          why: Inventors are more likely to cite local patents, not exclusively.
+        - text: clusters are harmful to the economy
+          trap: contradicts
+          why: The passage presents clusters as beneficial.
+      tldr: Proximity still matters for ideas.
+      steps:
+        - label: Locate
+          body: P3.
+        - label: Infer
+          body: Communication hasn't erased the value of nearness.
+      takeaway: Infer a group's view from the evidence they rely on.
+
+    - id: lsat-rc-0212
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The author's attitude toward the idea that governments should encourage clusters is best described as
+      options:
+        - text: open to it but not committed
+          correct: true
+          why: The author says it is "a possibility" that "has led some governments" to try, without endorsing it.
+        - text: strongly supportive, regarding it as the obvious response to the problem of unpaid knowledge spillovers
+          trap: too_strong
+          why: The author presents it as a possibility.
+        - text: strongly opposed
+          trap: not_present
+          why: No opposition is expressed.
+        - text: mocking
+          trap: not_present
+          why: No mockery appears.
+        - text: confused
+          trap: not_present
+          why: The author explains the reasoning clearly.
+      tldr: Open but uncommitted.
+      steps:
+        - label: Evidence
+          body: "If this is right... may... a possibility."
+        - label: Tone
+          body: Tentative.
+      takeaway: >-
+        "If this is right" and "may" signal tentative views.
+
+    - id: lsat-rc-0213
+      type: rc_application
+      kps: [kp-rc-analogy]
+      difficulty: 5
+      prompt: Which one of the following is most analogous to the situation described in the last paragraph?
+      options:
+        - text: A homeowner who plants a beautiful garden raises the value of nearby homes but isn't paid for it, so gardens may be planted less than would be ideal.
+          correct: true
+          why: Like knowledge spillovers, the garden benefits others without payment, leading to underprovision.
+        - text: A homeowner who builds a fence keeps out a neighbor's dog and pays for the fence entirely, with no benefit to anyone else.
+          trap: not_present
+          why: There's no spillover benefit to others.
+        - text: A homeowner pays a neighbor to mow her lawn.
+          trap: wrong_direction
+          why: The benefit is paid for.
+        - text: A homeowner sells her house for a profit.
+          trap: not_present
+          why: No unpaid benefit to others is involved.
+        - text: A homeowner's loud parties annoy the neighbors.
+          trap: wrong_direction
+          why: This is an unpaid cost, not an unpaid benefit.
+      tldr: An unpaid benefit to neighbors leads to too little of it.
+      steps:
+        - label: Situation
+          body: Spillover benefits not paid, so too little clustering.
+        - label: Match
+          body: A garden that helps neighbors for free.
+      takeaway: >-
+        Match the direction of the spillover: benefit, not cost.
+
+- passage:
+    id: lsat-rc-p32
+    title: Memory as evidence
+    domain: humanities
+    paragraphs:
+      - >-
+        Oral history, the recording of people's recollections of events they
+        lived through, became a widely used method among historians in the
+        second half of the twentieth century. Its practitioners argued that it
+        gave voice to people who left few written records: workers, migrants,
+        and others whose lives were seldom documented in official archives.
+      - >-
+        Skeptics raised an obvious objection. Memory is fallible. People forget,
+        confuse the order of events, and reshape their recollections to fit
+        later beliefs or to present themselves favorably. An interview recorded
+        decades after an event, the skeptics argued, is a poor guide to what
+        actually happened.
+      - >-
+        Oral historians accepted much of this criticism but drew a different
+        conclusion from it. Written documents, they pointed out, are also
+        shaped by the purposes and biases of their authors, and historians have
+        long learned to read them critically. Recollections can be read the
+        same way, checked against other sources where possible and examined for
+        the ways they differ from the record.
+      - >-
+        Moreover, some argued, the very distortions of memory can be
+        informative. When many people who lived through the same event
+        misremember it in the same way, the pattern may reveal how the event
+        came to be understood in their community, a question that is itself
+        part of history. A recollection that is unreliable as a record of what
+        happened may be reliable as a record of what it meant to those who
+        remembered it.
+  items:
+    - id: lsat-rc-0214
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: Which one of the following most accurately expresses the main point of the passage?
+      options:
+        - text: Oral historians answered doubts about memory by reading recollections critically, as with documents, and by treating distortions as evidence too.
+          correct: true
+          why: The passage presents the skeptics' objection and both replies.
+        - text: Oral history is useless because memory is unreliable, especially when interviews are recorded decades after the events.
+          trap: wrong_viewpoint
+          why: That's the skeptics' view, which is answered.
+        - text: Written documents are always more reliable than recollections.
+          trap: contradicts
+          why: Oral historians say documents are also biased.
+        - text: Oral history began in the nineteenth century.
+          trap: contradicts
+          why: The passage dates it to the second half of the twentieth century.
+        - text: Workers left few written records.
+          trap: too_narrow
+          why: This is background.
+      tldr: Two replies to the problem of fallible memory.
+      steps:
+        - label: Map
+          body: P1 method; P2 objection; P3 first reply; P4 second reply.
+        - label: Main point
+          body: The replies.
+      takeaway: When most of a passage answers an objection, the answers are the point.
+
+    - id: lsat-rc-0215
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, practitioners of oral history argued that it
+      options:
+        - text: gave voice to people who left few written records
+          correct: true
+          why: P1 states this.
+        - text: was more accurate than any written source, since it came directly from people who lived through events
+          trap: contradicts
+          why: Oral historians accepted that memory is fallible.
+        - text: replaced the need for archives
+          trap: not_present
+          why: Nothing says this.
+        - text: was useful only for recent events
+          trap: not_present
+          why: Nothing says this.
+        - text: was easy to verify
+          trap: not_present
+          why: Verification is described as possible "where possible."
+      tldr: A voice for the undocumented.
+      steps:
+        - label: Locate
+          body: P1, second sentence.
+        - label: Match
+          body: Voice to people with few records.
+      takeaway: Find the claim attributed to the right group.
+
+    - id: lsat-rc-0216
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The third paragraph's reference to written documents serves to
+      options:
+        - text: show that the skeptics' standard would also call written sources into question
+          correct: true
+          why: Documents are also biased, yet historians use them critically.
+        - text: argue that historians should stop using written documents and rely on interviews instead
+          trap: not_present
+          why: No such recommendation is made.
+        - text: support the skeptics' view
+          trap: wrong_direction
+          why: It answers the skeptics.
+        - text: explain how oral history began
+          trap: distortion
+          why: Origins are in P1.
+        - text: describe how memory works
+          trap: distortion
+          why: Memory's workings are in P2.
+      tldr: Documents have biases too.
+      steps:
+        - label: Locate
+          body: P3.
+        - label: Role
+          body: A comparison that blunts the objection.
+      takeaway: Pointing out that a rival standard has the same flaw is a common rebuttal.
+
+    - id: lsat-rc-0217
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: The argument in the last paragraph suggests that a shared error in many people's recollections of an event could be valuable to a historian studying
+      options:
+        - text: how the event was understood in the community
+          correct: true
+          why: P4 says such patterns may reveal how the event came to be understood.
+        - text: the exact date the event took place, since many people remembering the same thing suggests it is true
+          trap: contradicts
+          why: The point is about meaning, not factual accuracy.
+        - text: the weather on the day of the event
+          trap: not_present
+          why: Weather isn't relevant.
+        - text: the official records of the event
+          trap: not_present
+          why: Official records aren't the focus.
+        - text: why individuals lie
+          trap: distortion
+          why: The passage concerns shared misremembering, not lying.
+      tldr: How the event came to be understood.
+      steps:
+        - label: Locate
+          body: P4.
+        - label: Infer
+          body: Shared distortions reveal meaning.
+      takeaway: Distinguish evidence of "what happened" from evidence of "what it meant."
+
+    - id: lsat-rc-0218
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-viewpoints]
+      difficulty: 4
+      prompt: The skeptics described in the second paragraph would most likely regard which one of the following as the weakest source?
+      options:
+        - text: An interview recorded fifty years after the event it describes
+          correct: true
+          why: They argue that interviews recorded decades later are a poor guide.
+        - text: A diary written on the day of the event by someone who witnessed it at close range
+          trap: wrong_direction
+          why: A contemporary written record wouldn't trouble them in the same way.
+        - text: A government report written at the time
+          trap: wrong_direction
+          why: Contemporary documents aren't their target.
+        - text: A photograph taken at the event
+          trap: not_present
+          why: Photographs aren't discussed.
+        - text: A newspaper article published the next day
+          trap: wrong_direction
+          why: This is contemporary, not a late recollection.
+      tldr: The late recollection.
+      steps:
+        - label: Skeptics
+          body: Interviews decades later are unreliable.
+        - label: Apply
+          body: The fifty-year-old memory.
+      takeaway: Apply a group's stated objection to the most vulnerable case.
+
+    - id: lsat-rc-0219
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The passage's presentation of the oral historians' response to the skeptics is best described as
+      options:
+        - text: sympathetic
+          correct: true
+          why: The passage develops their replies in detail and ends with their strongest point.
+        - text: hostile, since the author agrees with the skeptics that memory is too fallible to be useful
+          trap: wrong_direction
+          why: The author gives the oral historians the last word.
+        - text: mocking
+          trap: not_present
+          why: No mockery appears.
+        - text: dismissive
+          trap: wrong_direction
+          why: The replies are presented seriously.
+        - text: confused
+          trap: not_present
+          why: The replies are explained clearly.
+      tldr: Sympathetic.
+      steps:
+        - label: Evidence
+          body: Two developed replies; ends on their point.
+        - label: Tone
+          body: Sympathetic.
+      takeaway: The side that gets the last word and the most development usually has the author's sympathy.
+
+    - id: lsat-rc-0220
+      type: rc_application
+      kps: [kp-rc-analogy]
+      difficulty: 5
+      prompt: Which one of the following is most analogous to the point made in the last sentence of the passage?
+      options:
+        - text: A family's exaggerated story about an ancestor is poor evidence of what he did but good evidence of how the family sees itself.
+          correct: true
+          why: Like distorted memories, the story is unreliable about events but revealing about meaning.
+        - text: A family's accurate records of an ancestor's life tell historians exactly what he did each year.
+          trap: wrong_direction
+          why: This is about accuracy, not about distortion being revealing.
+        - text: A family loses its records of an ancestor in a fire.
+          trap: not_present
+          why: Loss isn't the point.
+        - text: A family refuses to talk about an ancestor.
+          trap: not_present
+          why: Silence isn't the point.
+        - text: A family's story is confirmed by official documents.
+          trap: wrong_direction
+          why: The point concerns distortion that reveals meaning.
+      tldr: Unreliable about facts, revealing about meaning.
+      steps:
+        - label: Point
+          body: Distortions reveal what something meant.
+        - label: Match
+          body: The family's exaggerated story.
+      takeaway: Two-part claims ("unreliable as X, reliable as Y") need both parts matched.
+
+- passage:
+    id: lsat-rc-p33
+    title: A theory without a mechanism
+    domain: natural science
+    paragraphs:
+      - >-
+        In 1912, the German scientist Alfred Wegener proposed that the
+        continents had once been joined in a single landmass and had since
+        drifted apart. He pointed to the way the coastlines of South America
+        and Africa seem to fit together, to matching rock formations on
+        opposite sides of the Atlantic, and to fossils of the same species of
+        plants and land animals found on continents now separated by ocean.
+      - >-
+        Most geologists rejected the idea. Their main objection was not to
+        Wegener's evidence but to his explanation of how continents could move.
+        Wegener suggested that continents plowed through the rock of the ocean
+        floor, driven by forces such as Earth's rotation. Physicists calculated
+        that these forces were far too weak, and that the ocean floor was too
+        rigid to be plowed through. Without a plausible mechanism, many
+        scientists concluded, the evidence must have some other explanation.
+      - >-
+        The idea was revived decades later, after Wegener's death, by evidence
+        from the ocean floor. Surveys in the 1950s and 1960s revealed long
+        underwater mountain ranges where new crust forms, and stripes of rock
+        with alternating magnetic patterns running parallel to them, recording
+        reversals of Earth's magnetic field as the new crust spread outward.
+        These findings supported a new mechanism: continents do not plow
+        through the ocean floor but ride on plates that move as the sea floor
+        spreads.
+      - >-
+        It is tempting to say that the geologists who rejected Wegener were
+        simply wrong. But their reasoning was not foolish. A theory that cannot
+        explain how its proposed process works invites skepticism, and the
+        mechanism Wegener proposed was in fact mistaken. What they
+        underestimated was the possibility that his conclusion could be right
+        even though his explanation of it was wrong.
+  items:
+    - id: lsat-rc-0221
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: Which one of the following most accurately expresses the main point of the passage?
+      options:
+        - text: Wegener's critics reasonably doubted his mechanism but overlooked that his conclusion could be right while his explanation was wrong.
+          correct: true
+          why: The passage traces the rejection and revival, then judges the critics fairly.
+        - text: Wegener's critics were foolish to reject his theory, since the fit between South America and Africa was obvious.
+          trap: contradicts
+          why: The author says their reasoning was not foolish.
+        - text: Continents plow through the ocean floor.
+          trap: contradicts
+          why: This was Wegener's mistaken mechanism.
+        - text: Earth's magnetic field never reverses.
+          trap: contradicts
+          why: The magnetic stripes record reversals.
+        - text: Wegener proposed his theory in 1912.
+          trap: too_narrow
+          why: This is a detail.
+      tldr: Reasonable doubt, but a missed possibility.
+      steps:
+        - label: Map
+          body: P1 theory; P2 rejection; P3 revival; P4 assessment.
+        - label: Main point
+          body: P4's balanced verdict.
+      takeaway: >-
+        "It is tempting to say... But" usually introduces the author's real view.
+
+    - id: lsat-rc-0222
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, geologists' main objection to Wegener's theory concerned
+      options:
+        - text: his explanation of how continents could move
+          correct: true
+          why: P2 says the main objection was to his mechanism.
+        - text: the fossil evidence he cited, which they believed had been misidentified by earlier collectors
+          trap: contradicts
+          why: The passage says the objection was not to his evidence.
+        - text: the shape of the coastlines
+          trap: contradicts
+          why: The objection wasn't to the evidence.
+        - text: his nationality
+          trap: not_present
+          why: Nationality isn't mentioned as an objection.
+        - text: the magnetic stripes
+          trap: distortion
+          why: The stripes were discovered later.
+      tldr: His mechanism.
+      steps:
+        - label: Locate
+          body: P2, second sentence.
+        - label: Match
+          body: Not the evidence, but the mechanism.
+      takeaway: >-
+        "Not X but Y" sentences tell you exactly what the objection was.
+
+    - id: lsat-rc-0223
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The third paragraph serves primarily to
+      options:
+        - text: describe the evidence that supplied a workable mechanism for moving continents
+          correct: true
+          why: Sea-floor spreading gave a mechanism that replaced Wegener's.
+        - text: show that Wegener's proposed mechanism was correct after all, despite the physicists' calculations
+          trap: contradicts
+          why: The new mechanism differs from his.
+        - text: list Wegener's original evidence
+          trap: distortion
+          why: That's P1.
+        - text: explain why geologists rejected the theory
+          trap: distortion
+          why: That's P2.
+        - text: judge the critics
+          trap: distortion
+          why: That's P4.
+      tldr: The new mechanism.
+      steps:
+        - label: P3
+          body: Ridges and magnetic stripes; plates ride on spreading sea floor.
+        - label: Role
+          body: The revival's evidence.
+      takeaway: Track what each paragraph adds to the story.
+
+    - id: lsat-rc-0224
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: It can be inferred from the passage that the magnetic stripes on the ocean floor
+      options:
+        - text: formed as new crust cooled near the underwater ranges and recorded the field at that time
+          correct: true
+          why: The stripes record reversals as new crust spread outward from the ranges.
+        - text: were discovered by Wegener, who used them to support his claim that continents plow through the sea floor
+          trap: contradicts
+          why: They were found after his death.
+        - text: show that continents plow through the sea floor
+          trap: contradicts
+          why: They support a different mechanism.
+        - text: run perpendicular to the underwater ranges
+          trap: contradicts
+          why: They run parallel.
+        - text: prove that Earth's rotation moves continents
+          trap: contradicts
+          why: Rotation was Wegener's discredited idea.
+      tldr: A record of the field as new crust formed.
+      steps:
+        - label: Locate
+          body: P3.
+        - label: Infer
+          body: New crust records the field as it spreads.
+      takeaway: Check details like "parallel" and the timing of discovery.
+
+    - id: lsat-rc-0225
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-viewpoints]
+      difficulty: 4
+      prompt: The author would most likely agree with which one of the following statements about scientific theories?
+      options:
+        - text: A theory's conclusion can be correct even if the mechanism first proposed for it is wrong.
+          correct: true
+          why: P4 says the critics underestimated exactly this possibility.
+        - text: A theory without a mechanism should always be accepted if the evidence for it is strong enough.
+          trap: too_strong
+          why: The author says such theories reasonably invite skepticism.
+        - text: Physicists' calculations are usually mistaken.
+          trap: not_present
+          why: The calculations about Wegener's forces weren't wrong.
+        - text: Scientists should never reject theories.
+          trap: too_strong
+          why: The author defends the critics' reasoning as not foolish.
+        - text: Fossil evidence is unreliable.
+          trap: not_present
+          why: Fossil evidence isn't criticized.
+      tldr: Right conclusion, wrong mechanism.
+      steps:
+        - label: Locate
+          body: P4, last sentence.
+        - label: Match
+          body: Conclusion and explanation can come apart.
+      takeaway: Look for the author's general lesson in the last sentence.
+
+    - id: lsat-rc-0226
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The author's attitude toward the geologists who rejected Wegener's theory is best described as
+      options:
+        - text: understanding, though noting what they missed
+          correct: true
+          why: The author calls their reasoning not foolish while saying what they underestimated.
+        - text: scornful, because they ignored strong evidence and clung to the physicists' faulty calculations
+          trap: too_strong
+          why: The author defends their reasoning.
+        - text: admiring without reservation
+          trap: too_strong
+          why: The author notes what they underestimated.
+        - text: indifferent
+          trap: distortion
+          why: The author evaluates them carefully.
+        - text: hostile
+          trap: too_strong
+          why: No hostility appears.
+      tldr: Understanding, with a caveat.
+      steps:
+        - label: Evidence
+          body: "Not foolish... What they underestimated..."
+        - label: Tone
+          body: Understanding.
+      takeaway: Fair-minded authors credit reasoning while noting errors.
+
+    - id: lsat-rc-0227
+      type: rc_application
+      kps: [kp-rc-analogy]
+      difficulty: 5
+      prompt: Which one of the following situations is most analogous to the story of Wegener's theory as the passage presents it?
+      options:
+        - text: A doctor notices a treatment works and offers a wrong explanation; colleagues doubt it until a correct mechanism is found.
+          correct: true
+          why: The conclusion is right, the proposed mechanism wrong, and acceptance waits for a correct mechanism.
+        - text: A doctor proposes a treatment with a correct explanation, and colleagues accept it at once because the reasoning is clear.
+          trap: wrong_direction
+          why: There's no wrong mechanism or delayed acceptance.
+        - text: A doctor proposes a treatment that turns out not to work.
+          trap: wrong_direction
+          why: Wegener's conclusion was right.
+        - text: A doctor copies a treatment from a colleague.
+          trap: not_present
+          why: Copying isn't the issue.
+        - text: A doctor refuses to try any new treatments.
+          trap: not_present
+          why: This doesn't match the pattern.
+      tldr: Right result, wrong explanation, later vindicated.
+      steps:
+        - label: Pattern
+          body: Correct conclusion; mistaken mechanism; doubt; later a new mechanism.
+        - label: Match
+          body: The doctor's treatment.
+      takeaway: Analogy answers should match every stage of the story.
