@@ -1,0 +1,719 @@
+# LSAT Reading Comprehension: original passages for ApexPrep. Not official LSAC content.
+# The correct option is listed first; the build shuffles answer order.
+
+- passage:
+    id: lsat-rc-p37
+    title: Form and function
+    domain: humanities
+    paragraphs:
+      - >-
+        "Form follows function," wrote the American architect Louis Sullivan in
+        1896, and the phrase became a slogan of modern architecture. Taken at
+        its simplest, it holds that a building's shape should arise from what
+        the building is for, rather than from inherited styles or applied
+        decoration. A factory should look like a factory, a train station like
+        a train station, and ornament that serves no purpose should be stripped
+        away.
+      - >-
+        The slogan was powerful partly because it seemed to offer an objective
+        standard. Taste varies, but function, it was thought, could be measured.
+        An architect who designed to fit a building's use could claim to be
+        solving a problem rather than indulging a preference.
+      - >-
+        Critics have long pointed out that the standard is less objective than
+        it appears. A building's functions are many and often in tension: it
+        must shelter, but also stand within a street, express the
+        institution it houses and please the people who use it. Deciding which
+        functions matter most is itself a judgment of value. Moreover, the
+        plain surfaces and exposed structures associated with functionalist
+        buildings became a recognizable style in their own right, chosen as
+        often for how they looked as for any purpose they served.
+      - >-
+        Sullivan himself, it is worth noting, was no enemy of ornament. His
+        own buildings are richly decorated, and he seems to have meant that a
+        building's expression, ornament included, should grow out of its
+        purpose, not that decoration should be abolished. The slogan's later
+        use as a case against ornament thus owed more to his successors than
+        to him.
+  items:
+    - id: lsat-rc-0249
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: Which one of the following most accurately expresses the main point of the passage?
+      options:
+        - text: >-
+            "Form follows function" promised an objective standard it couldn't deliver, and its use against ornament departs from Sullivan's meaning.
+          correct: true
+          why: The passage explains the slogan's appeal, its critics' points and Sullivan's own view.
+        - text: Modern buildings should be richly decorated, as Sullivan's own buildings were, to express the institutions they house.
+          trap: not_present
+          why: The author makes no recommendation.
+        - text: Function can be measured objectively.
+          trap: wrong_viewpoint
+          why: This is what the slogan seemed to promise and critics doubted.
+        - text: Sullivan opposed all ornament.
+          trap: contradicts
+          why: The passage says he was no enemy of ornament.
+        - text: Factories should look like factories.
+          trap: too_narrow
+          why: This is an illustration.
+      tldr: Less objective than claimed, and misread from its author.
+      steps:
+        - label: Map
+          body: P1 slogan; P2 appeal; P3 critique; P4 Sullivan's meaning.
+        - label: Main point
+          body: Both the critique and the correction.
+      takeaway: When a passage ends with a twist about the originator, include it.
+
+    - id: lsat-rc-0250
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, the slogan appealed to architects partly because it
+      options:
+        - text: seemed to offer an objective standard
+          correct: true
+          why: P2 says this directly.
+        - text: allowed them to use whatever ornament they liked, as long as it pleased the building's users
+          trap: contradicts
+          why: The slogan was used to strip away ornament.
+        - text: was coined by a famous architect
+          trap: not_present
+          why: Fame isn't given as the reason.
+        - text: made buildings cheaper
+          trap: not_present
+          why: Cost isn't mentioned.
+        - text: required no judgment
+          trap: distortion
+          why: It seemed objective, but the critics argue judgment remains.
+      tldr: An apparently objective standard.
+      steps:
+        - label: Locate
+          body: P2, first sentence.
+        - label: Match
+          body: Objective standard.
+      takeaway: >-
+        "Partly because" points to the stated reason.
+
+    - id: lsat-rc-0251
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The author mentions that a building must "express the institution it houses and please the people who use it" in order to
+      options:
+        - text: show that buildings have several functions that can conflict
+          correct: true
+          why: The list illustrates many functions in tension, so ranking them involves judgment.
+        - text: argue that pleasing users is a building's most important function, more important even than shelter
+          trap: not_present
+          why: No ranking is offered.
+        - text: support the claim that function can be measured
+          trap: wrong_direction
+          why: It undermines that claim.
+        - text: describe Sullivan's buildings
+          trap: distortion
+          why: Sullivan's buildings come in P4.
+        - text: define ornament
+          trap: not_present
+          why: Ornament isn't defined here.
+      tldr: Many functions, in tension.
+      steps:
+        - label: Locate
+          body: P3, the critics' first point.
+        - label: Role
+          body: An illustration of conflicting functions.
+      takeaway: Lists in a critique usually show complexity the original view ignored.
+
+    - id: lsat-rc-0252
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: The critics described in the third paragraph would most likely agree that
+      options:
+        - text: functionalist buildings' plain look can be chosen for appearance as much as for any practical reason
+          correct: true
+          why: They say plain surfaces became a style chosen as often for how they looked.
+        - text: function is the only factor that should determine a building's form, as long as it is measured properly
+          trap: wrong_viewpoint
+          why: The critics challenge this.
+        - text: ornament always serves a purpose
+          trap: too_strong
+          why: The critics don't make this claim.
+        - text: Sullivan's buildings are poorly designed
+          trap: not_present
+          why: The critics don't discuss Sullivan's buildings.
+        - text: taste never varies
+          trap: contradicts
+          why: The passage says taste varies.
+      tldr: Plainness became a style.
+      steps:
+        - label: Locate
+          body: P3, last sentence.
+        - label: Match
+          body: Chosen for looks.
+      takeaway: Infer from the group's strongest specific point.
+
+    - id: lsat-rc-0253
+      type: rc_function
+      kps: [kp-rc-function, kp-rc-structure]
+      difficulty: 4
+      prompt: The last paragraph functions primarily to
+      options:
+        - text: distinguish Sullivan's own view from the way later architects used his slogan
+          correct: true
+          why: It notes his ornate buildings and says the anti-ornament reading came from his successors.
+        - text: argue that ornament should be abolished, as Sullivan's successors believed his slogan required
+          trap: contradicts
+          why: The paragraph suggests Sullivan didn't hold this view.
+        - text: summarize the critics' objections
+          trap: distortion
+          why: Those were in P3.
+        - text: explain why the slogan seemed objective
+          trap: distortion
+          why: That was in P2.
+        - text: praise functionalist architecture
+          trap: not_present
+          why: No praise appears.
+      tldr: The author versus his followers.
+      steps:
+        - label: P4
+          body: Sullivan liked ornament; the later reading is his successors'.
+        - label: Role
+          body: A correction about origins.
+      takeaway: >-
+        "It is worth noting" often introduces a corrective point.
+
+    - id: lsat-rc-0254
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The author's attitude toward the claim that "form follows function" provides an objective standard is best described as
+      options:
+        - text: skeptical
+          correct: true
+          why: The author presents the critics' case that the standard is less objective than it appears.
+        - text: enthusiastic, since measuring function lets architects avoid relying on their own taste
+          trap: wrong_direction
+          why: The author doubts this.
+        - text: hostile toward Sullivan
+          trap: not_present
+          why: The author defends Sullivan's meaning.
+        - text: indifferent
+          trap: distortion
+          why: The author engages with the question.
+        - text: uncertain what the slogan means
+          trap: distortion
+          why: The author explains it clearly.
+      tldr: Skeptical.
+      steps:
+        - label: Evidence
+          body: "Less objective than it appears."
+        - label: Tone
+          body: Skeptical.
+      takeaway: The author's agreement with critics signals skepticism.
+
+    - id: lsat-rc-0255
+      type: rc_application
+      kps: [kp-rc-analogy]
+      difficulty: 5
+      prompt: Which one of the following is most analogous to the fate of Sullivan's slogan as described in the last paragraph?
+      options:
+        - text: A scientist's remark that theories should be tested is later cited to dismiss any theory not yet tested, a use the scientist never intended.
+          correct: true
+          why: Like the slogan, a reasonable principle was hardened by followers into a stricter rule its author didn't hold.
+        - text: A scientist's theory is tested and confirmed by later researchers, who cite it often in their own work.
+          trap: not_present
+          why: There's no distortion of the original meaning.
+        - text: A scientist changes her mind about her own theory.
+          trap: not_present
+          why: Sullivan didn't change his mind.
+        - text: A scientist's work is forgotten after her death.
+          trap: not_present
+          why: The slogan became famous, not forgotten.
+        - text: A scientist invents a new term.
+          trap: not_present
+          why: This lacks the later misuse.
+      tldr: A principle hardened beyond its author's meaning.
+      steps:
+        - label: Fate
+          body: Successors turned the slogan into a ban its author didn't intend.
+        - label: Match
+          body: A remark stretched into a stricter rule.
+      takeaway: Analogies to "misread by successors" need an original moderate view and a later extreme use.
+
+- passage:
+    id: lsat-rc-p38
+    title: When copying is fair
+    domain: law
+    paragraphs:
+      - >-
+        Copyright law gives authors exclusive rights to reproduce and adapt
+        their works, but it also recognizes that some uses of a protected work
+        should be allowed without permission. In the United States, this
+        exception is known as fair use. Courts deciding whether a use is fair
+        consider several factors, including the purpose of the use, the nature
+        of the original work, the amount taken and the effect of the use on
+        the market for the original.
+      - >-
+        Parody has posed a special challenge. A parody must borrow enough of
+        its target to call it to mind, and it often borrows the most memorable
+        parts. Its purpose is frequently commercial, and its tone is often
+        mocking. On a mechanical reading of the factors, parody might seem to
+        fail nearly every test.
+      - >-
+        In a 1994 case involving a rap group's commercial parody of a well-known
+        rock ballad, the Supreme Court held that such uses can nonetheless be
+        fair. The Court emphasized whether the new work is "transformative,"
+        adding something new with a different purpose or character, rather than
+        merely substituting for the original. A parody that comments on its
+        target transforms it, and because few people would buy a mocking
+        parody instead of the original, it is unlikely to harm the original's
+        market in the way that matters. The Court also held that a use's
+        commercial character does not by itself make it unfair.
+      - >-
+        The decision has had influence well beyond parody, as courts have
+        increasingly asked whether a use is transformative. Some commentators
+        worry that the concept has become too elastic, allowing users to claim
+        that nearly any new context transforms a work. Others reply that a
+        flexible standard is unavoidable in an area where new forms of
+        expression keep appearing.
+  items:
+    - id: lsat-rc-0256
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: Which one of the following most accurately expresses the main point of the passage?
+      options:
+        - text: A 1994 decision held parody can be fair use by stressing transformation, a test that has spread and stirred debate over its limits.
+          correct: true
+          why: The passage explains the problem, the decision and its wider influence and controversy.
+        - text: Parody is never fair use, since it borrows the most memorable parts of its target for commercial purposes.
+          trap: contradicts
+          why: The Court held it can be fair.
+        - text: Commercial uses are always unfair.
+          trap: contradicts
+          why: The Court held commercial character doesn't by itself make a use unfair.
+        - text: Copyright gives authors exclusive rights.
+          trap: too_narrow
+          why: This is background.
+        - text: The concept of transformation should be abandoned.
+          trap: wrong_viewpoint
+          why: Some commentators worry about it; the author doesn't call for abandoning it.
+      tldr: Transformation saved parody and spread widely.
+      steps:
+        - label: Map
+          body: P1 fair use; P2 parody's problem; P3 the decision; P4 influence and debate.
+        - label: Main point
+          body: The decision and its reach.
+      takeaway: Include the passage's ending debate when it's central to its point.
+
+    - id: lsat-rc-0257
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, the Court held in the 1994 case that
+      options:
+        - text: a use's commercial character doesn't by itself make it unfair
+          correct: true
+          why: P3 states this.
+        - text: parodies must not borrow the most memorable parts of the original, since that would harm its market
+          trap: contradicts
+          why: The passage notes parodies often borrow these parts.
+        - text: all parodies are fair use
+          trap: too_strong
+          why: The Court held they can be fair, not that they always are.
+        - text: rap music can't parody rock music
+          trap: contradicts
+          why: The case involved exactly such a parody.
+        - text: the amount taken doesn't matter
+          trap: not_present
+          why: The passage doesn't say the Court discarded this factor.
+      tldr: Commercial doesn't mean unfair.
+      steps:
+        - label: Locate
+          body: P3, last sentence.
+        - label: Match
+          body: Commercial character alone isn't decisive.
+      takeaway: Distinguish "can be" from "always is."
+
+    - id: lsat-rc-0258
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The second paragraph functions primarily to
+      options:
+        - text: explain why parody seemed hard to fit within fair use
+          correct: true
+          why: It shows parody might seem to fail the factors on a mechanical reading.
+        - text: argue that parody should be banned, since it mocks the original and often borrows its best parts
+          trap: not_present
+          why: No such argument is made.
+        - text: describe the 1994 case
+          trap: distortion
+          why: The case comes in P3.
+        - text: list the fair-use factors
+          trap: distortion
+          why: The factors are listed in P1.
+        - text: summarize commentators' worries
+          trap: distortion
+          why: Those come in P4.
+      tldr: Parody's problem.
+      steps:
+        - label: P2
+          body: Borrowing, commercial purpose, mocking tone.
+        - label: Role
+          body: Sets up the challenge the Court resolved.
+      takeaway: Problem paragraphs often precede the resolution.
+
+    - id: lsat-rc-0259
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: It can be inferred from the passage that the Court regarded the market harm that "matters" as harm that comes from
+      options:
+        - text: the new work substituting for the original in buyers' choices
+          correct: true
+          why: The Court reasoned that a parody rarely replaces the original, so it doesn't cause that harm.
+        - text: the new work's criticism making people think less of the original, so that fewer of them buy it
+          trap: wrong_direction
+          why: The Court's reasoning implies that harm from criticism isn't the kind that counts.
+        - text: any reduction in the original's sales
+          trap: too_strong
+          why: The passage implies only some kinds of harm count.
+        - text: the parody being commercial
+          trap: contradicts
+          why: Commercial character alone doesn't make it unfair.
+        - text: the parody being popular
+          trap: not_present
+          why: Popularity isn't the test.
+      tldr: Harm from substitution.
+      steps:
+        - label: Locate
+          body: P3, "few people would buy a mocking parody instead of the original."
+        - label: Infer
+          body: Substitution is the relevant harm.
+      takeaway: >-
+        "In the way that matters" signals a distinction between kinds of harm.
+
+    - id: lsat-rc-0260
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-viewpoints]
+      difficulty: 4
+      prompt: The commentators who worry that transformation has become "too elastic" would most likely object to a ruling that
+      options:
+        - text: called it transformative to post a whole song online with a new title and no commentary
+          correct: true
+          why: Calling nearly any new context transformative is exactly their worry.
+        - text: found a parody that mocked its target to be transformative, after considering how much of the original it borrowed
+          trap: wrong_viewpoint
+          why: That's the core case the Court approved.
+        - text: held that a straightforward copy was unfair
+          trap: wrong_direction
+          why: This applies the concept narrowly.
+        - text: considered the effect on the market
+          trap: not_present
+          why: Considering the market is a standard factor.
+        - text: held a commercial parody fair
+          trap: wrong_viewpoint
+          why: That's the 1994 holding, not an elastic extension.
+      tldr: A trivial change called transformation.
+      steps:
+        - label: Worry
+          body: Nearly any new context gets called transformative.
+        - label: Apply
+          body: A copy with only a new title.
+      takeaway: Apply a group's concern to the case that best fits it.
+
+    - id: lsat-rc-0261
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The author's attitude toward the debate described in the last paragraph is best described as
+      options:
+        - text: neutral
+          correct: true
+          why: The author reports both sides without choosing between them.
+        - text: firmly on the side of the commentators who worry that transformation has become too elastic
+          trap: not_present
+          why: The author doesn't take their side.
+        - text: firmly on the side of flexible standards
+          trap: not_present
+          why: The author doesn't take this side either.
+        - text: dismissive of both sides
+          trap: not_present
+          why: Both are presented respectfully.
+        - text: amused
+          trap: not_present
+          why: No amusement appears.
+      tldr: Neutral.
+      steps:
+        - label: Evidence
+          body: "Some commentators worry... Others reply..."
+        - label: Tone
+          body: Neutral reporting.
+      takeaway: >-
+        "Some... others" endings often signal neutrality.
+
+    - id: lsat-rc-0262
+      type: rc_application
+      kps: [kp-rc-analogy]
+      difficulty: 5
+      prompt: Which one of the following uses would most clearly be "transformative" in the sense the Court emphasized?
+      options:
+        - text: A review that quotes passages from a novel in order to criticize its style
+          correct: true
+          why: It adds commentary with a different purpose and wouldn't substitute for the novel.
+        - text: A website that posts the full text of a novel so readers can read it free, without any changes or commentary
+          trap: wrong_direction
+          why: This substitutes for the original.
+        - text: A bookstore that sells copies of the novel
+          trap: not_present
+          why: Selling authorized copies isn't a new use.
+        - text: A translation sold in place of the original
+          trap: distortion
+          why: It may largely substitute for the original rather than comment on it.
+        - text: A photocopy of the novel's cover
+          trap: not_present
+          why: This adds nothing new.
+      tldr: Commentary with a new purpose.
+      steps:
+        - label: Standard
+          body: Adds something new; doesn't substitute.
+        - label: Match
+          body: A critical review.
+      takeaway: Transformative uses comment on or repurpose the original without replacing it.
+
+- passage:
+    id: lsat-rc-p39
+    title: Bringing back the mammoth
+    domain: natural science
+    paragraphs:
+      - Passage A
+      - >-
+        Advances in genetic engineering have made it conceivable to bring back
+        species that have vanished, or at least to create animals that closely
+        resemble them. Researchers have proposed, for example, editing the
+        genes of Asian elephants to produce animals with the woolly mammoth's
+        cold-adapted traits. Such projects are often dismissed as stunts, but
+        they could serve real purposes. Large grazing animals once shaped
+        northern landscapes, trampling snow and keeping forests from replacing
+        grasslands, and restoring them might help protect frozen soils that
+        store vast amounts of carbon. The techniques developed along the way
+        could also help endangered species that survive today.
+      - Passage B
+      - >-
+        The promise of "de-extinction" draws attention and money, but it rests
+        on optimistic assumptions. An animal engineered to resemble a mammoth
+        would not be a mammoth; it would be an elephant with some altered
+        genes, raised without the herd from which young mammoths once learned
+        how to live. Producing enough such animals to change a landscape would
+        take decades, if it could be done at all. Meanwhile, many living species
+        are declining for well-understood reasons, such as habitat loss, that
+        could be addressed now. Funds spent recreating the past might do far
+        more good protecting what remains.
+  items:
+    - id: lsat-rc-0263
+      type: rc_comparative
+      kps: [kp-rc-comparative]
+      difficulty: 3
+      prompt: The authors of the two passages would most likely disagree about whether
+      options:
+        - text: projects to recreate extinct species are a worthwhile use of resources
+          correct: true
+          why: Passage A sees real purposes; passage B says the funds would do more good protecting living species.
+        - text: genetic engineering can alter an elephant's genes
+          trap: wrong_viewpoint
+          why: Passage B assumes such editing is possible.
+        - text: habitat loss threatens some living species, especially large animals with limited ranges
+          trap: not_present
+          why: Passage A doesn't dispute this.
+        - text: mammoths once existed
+          trap: not_present
+          why: Neither disputes this.
+        - text: elephants are mammals
+          trap: not_present
+          why: Not at issue.
+      tldr: Worth the money?
+      steps:
+        - label: Passage A
+          body: Real ecological and technical benefits.
+        - label: Passage B
+          body: Better spent on living species.
+      takeaway: The point at issue is usually each passage's overall recommendation.
+
+    - id: lsat-rc-0264
+      type: rc_comparative
+      kps: [kp-rc-comparative]
+      difficulty: 4
+      prompt: The author of passage B would most likely respond to passage A's claim that restored grazers "might help protect frozen soils" by pointing out that
+      options:
+        - text: producing enough animals to change a landscape would take decades, if it could be done at all
+          correct: true
+          why: Passage B argues the ecological benefit depends on numbers that may be unattainable.
+        - text: frozen soils store no carbon, since the carbon has already escaped during warm periods in the past
+          trap: not_present
+          why: Passage B doesn't dispute the carbon point.
+        - text: elephants can't survive in cold climates even with altered genes
+          trap: not_present
+          why: Passage B doesn't make this claim.
+        - text: grasslands are less valuable than forests
+          trap: not_present
+          why: Passage B doesn't compare them.
+        - text: mammoths never shaped landscapes
+          trap: not_present
+          why: Passage B doesn't dispute their past role.
+      tldr: Not enough animals, not soon enough.
+      steps:
+        - label: Passage A's claim
+          body: Grazers could protect soils.
+        - label: Passage B's reply
+          body: The numbers needed may be out of reach.
+      takeaway: Match the reply to the specific claim, using the second passage's points.
+
+    - id: lsat-rc-0265
+      type: rc_function
+      kps: [kp-rc-function, kp-rc-comparative]
+      difficulty: 3
+      prompt: In passage B, the remark that the engineered animal would be "raised without the herd" serves to
+      options:
+        - text: suggest that it would lack learned behaviors that real mammoths had
+          correct: true
+          why: Young mammoths learned how to live from their herds, which an engineered animal wouldn't have.
+        - text: argue that elephants are poor mothers who couldn't raise mammoth-like calves, even with help from zookeepers
+          trap: not_present
+          why: Passage B doesn't say this.
+        - text: support passage A's argument
+          trap: wrong_direction
+          why: It's part of passage B's critique.
+        - text: explain how genes are edited
+          trap: not_present
+          why: Editing methods aren't explained.
+        - text: show that mammoths lived alone
+          trap: contradicts
+          why: The remark implies mammoths lived in herds.
+      tldr: Missing learned behavior.
+      steps:
+        - label: Locate
+          body: Passage B, second sentence.
+        - label: Role
+          body: Another way the animal wouldn't be a mammoth.
+      takeaway: Small details in a critique often add a separate reason.
+
+    - id: lsat-rc-0266
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-comparative]
+      difficulty: 4
+      prompt: Which one of the following is a consideration raised in passage A but not addressed in passage B?
+      options:
+        - text: Techniques developed in de-extinction research might help living endangered species.
+          correct: true
+          why: Passage A raises this side benefit; passage B doesn't address it.
+        - text: Many living species are declining because of habitat loss, which could be addressed now.
+          trap: wrong_viewpoint
+          why: Passage B raises this.
+        - text: An engineered animal would not be a true mammoth.
+          trap: wrong_viewpoint
+          why: Passage B raises this.
+        - text: Large grazers once shaped northern landscapes, trampling snow and keeping forests from spreading.
+          trap: wrong_viewpoint
+          why: Passage B addresses the landscape benefit by doubting enough animals could ever be produced.
+        - text: De-extinction attracts attention and money.
+          trap: wrong_viewpoint
+          why: Passage B raises this.
+      tldr: The spillover benefit to living species.
+      steps:
+        - label: Passage A
+          body: Ecological purpose and technical spillovers.
+        - label: Passage B
+          body: Answers the ecology, ignores the spillovers.
+      takeaway: >-
+        "Not addressed" means the other passage is silent on it.
+
+    - id: lsat-rc-0267
+      type: rc_attitude
+      kps: [kp-rc-tone, kp-rc-comparative]
+      difficulty: 3
+      prompt: The attitude of the author of passage A toward de-extinction projects is best described as
+      options:
+        - text: cautiously favorable
+          correct: true
+          why: Passage A defends them against dismissal using "could" and "might."
+        - text: wildly enthusiastic, predicting that mammoths will soon roam the northern landscapes again
+          trap: too_strong
+          why: Passage A uses hedged language.
+        - text: dismissive
+          trap: wrong_direction
+          why: Passage A defends them.
+        - text: hostile
+          trap: wrong_direction
+          why: No hostility appears.
+        - text: indifferent
+          trap: distortion
+          why: Passage A argues a position.
+      tldr: Cautiously favorable.
+      steps:
+        - label: Evidence
+          body: >-
+            "Could serve real purposes"; "might help."
+        - label: Tone
+          body: Cautious support.
+      takeaway: Hedged support is still support.
+
+    - id: lsat-rc-0268
+      type: rc_comparative
+      kps: [kp-rc-comparative, kp-rc-structure]
+      difficulty: 4
+      prompt: Which one of the following most accurately describes the relationship between the two passages?
+      options:
+        - text: Passage A argues that de-extinction could serve real purposes, and passage B argues that those purposes are uncertain and the money better spent elsewhere.
+          correct: true
+          why: Passage B questions passage A's benefits and offers an opportunity-cost argument.
+        - text: Passage B provides new evidence that supports passage A's ecological argument, drawn from studies of grazers in other regions.
+          trap: wrong_direction
+          why: Passage B is critical.
+        - text: Passage A responds to passage B.
+          trap: not_present
+          why: Passage A doesn't address passage B.
+        - text: Both passages reject de-extinction.
+          trap: wrong_viewpoint
+          why: Passage A defends it.
+        - text: The passages discuss different extinct species.
+          trap: not_present
+          why: Both focus on the mammoth example.
+      tldr: Benefits, then doubts and opportunity cost.
+      steps:
+        - label: Passage A
+          body: Real purposes.
+        - label: Passage B
+          body: Uncertain benefits; better uses of the money.
+      takeaway: Relationship answers should capture the second passage's specific strategy.
+
+    - id: lsat-rc-0269
+      type: rc_application
+      kps: [kp-rc-analogy, kp-rc-comparative]
+      difficulty: 5
+      prompt: The reasoning in the last two sentences of passage B is most similar to which one of the following?
+      options:
+        - text: A city should repair its crumbling existing schools before building a showcase school whose benefits are uncertain.
+          correct: true
+          why: Like passage B, it favors addressing known current needs over a costly, uncertain project.
+        - text: A city should build a showcase school because it will attract attention and money from donors who might not otherwise give.
+          trap: wrong_viewpoint
+          why: This echoes passage A's spirit, not passage B's reasoning.
+        - text: A city should close all its schools.
+          trap: not_present
+          why: This has nothing to do with opportunity cost.
+        - text: A city should study its schools before deciding anything.
+          trap: too_weak
+          why: This lacks the comparison between uses of funds.
+        - text: A city should spend equally on new and existing schools.
+          trap: not_present
+          why: Passage B favors one use over the other.
+      tldr: Fix known problems before chasing uncertain ones.
+      steps:
+        - label: Reasoning
+          body: Known, addressable declines versus a costly long shot.
+        - label: Match
+          body: Repair existing schools first.
+      takeaway: Opportunity-cost reasoning compares two uses of the same resources.
