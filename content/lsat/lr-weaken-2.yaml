@@ -1,0 +1,638 @@
+# LSAT Logical Reasoning: Weaken questions, part 2. Original items written for ApexPrep.
+# The correct option is listed first; the build shuffles answer order.
+
+- id: lsat-lr-0525
+  type: weaken
+  kps: [kp-lsat-rival-cause]
+  difficulty: 2
+  stimulus: >-
+    Since the town built a new playground in Riverside Park, the number of
+    families visiting the park on weekends has doubled. The new playground
+    must be the reason so many more families now visit.
+  prompt: Which one of the following, if true, most seriously weakens the argument?
+  options:
+    - text: The town also opened a free splash pad and a weekend farmers market in the park that same month.
+      correct: true
+      why: These are rival attractions that could explain the increase.
+    - text: The new playground cost more than the town had budgeted.
+      trap: out_of_scope
+      why: Cost doesn't bear on why families visit.
+    - text: Many families with young children live near Riverside Park.
+      trap: true_irrelevant
+      why: This was likely true before the playground, so it doesn't explain the change.
+    - text: Parents surveyed at the park said their children love the new playground, and many said they would like a second one.
+      trap: wrong_direction
+      why: This supports the argument.
+    - text: Some families visit the park only on weekdays.
+      trap: true_irrelevant
+      why: The argument is about weekend visits.
+  tldr: Other new attractions could explain the rise.
+  steps:
+    - label: Argument
+      body: New playground, then more families.
+    - label: Weaken
+      body: Offer a rival cause that arrived at the same time.
+  takeaway: A rival cause at the same time is the classic weakener for before-and-after arguments.
+
+- id: lsat-lr-0526
+  type: weaken
+  kps: [kp-lsat-plan]
+  difficulty: 3
+  stimulus: >-
+    To reduce the number of students who skip breakfast, the school plans to
+    sell breakfast in the cafeteria starting half an hour before classes
+    begin. School officials predict that far fewer students will skip
+    breakfast.
+  prompt: Which one of the following, if true, most seriously calls into question the officials' prediction?
+  options:
+    - text: Most students who skip breakfast do so because they arrive just as classes begin, on buses that can't come earlier.
+      correct: true
+      why: If they can't arrive early, a breakfast before classes won't reach them.
+    - text: The cafeteria will offer healthy options such as fruit and yogurt.
+      trap: out_of_scope
+      why: The menu doesn't bear on whether students will be able to eat.
+    - text: Students who eat breakfast tend to do better in morning classes than students who skip it, according to research.
+      trap: true_irrelevant
+      why: This explains why the goal matters, not whether the plan will work.
+    - text: Some teachers already allow students to eat in class.
+      trap: too_weak
+      why: This hardly affects whether the plan reduces skipping.
+    - text: The breakfast will be sold at a low price.
+      trap: wrong_direction
+      why: A low price makes the plan more likely to work.
+  tldr: Students who skip can't arrive early enough.
+  steps:
+    - label: Plan
+      body: Serve breakfast before class.
+    - label: Weaken
+      body: Show the plan doesn't reach the students who skip.
+  takeaway: A plan is weakened when it can't reach the people causing the problem.
+
+- id: lsat-lr-0527
+  type: weaken
+  kps: [kp-lsat-reverse-causation]
+  difficulty: 3
+  stimulus: >-
+    People who regularly attend religious services report greater life
+    satisfaction than people who don't. So attending religious services
+    increases life satisfaction.
+  prompt: Which one of the following, if true, most seriously weakens the argument?
+  options:
+    - text: People who are dissatisfied with life are more likely to withdraw from community activities, including religious services.
+      correct: true
+      why: Low satisfaction could cause lower attendance, the reverse of the claimed direction.
+    - text: Religious services in the region vary widely in length.
+      trap: true_irrelevant
+      why: Length doesn't affect the causal question.
+    - text: Life satisfaction surveys are widely used by researchers in many countries and have been studied for decades.
+      trap: true_irrelevant
+      why: Common use doesn't challenge the argument.
+    - text: Many people who attend religious services also volunteer.
+      trap: too_weak
+      why: This might hint at a third factor but doesn't clearly weaken.
+    - text: Attendance at religious services has declined over the past decade.
+      trap: out_of_scope
+      why: Trends in attendance don't address causation.
+  tldr: Unhappiness might reduce attendance instead.
+  steps:
+    - label: Argument
+      body: Attendance correlates with satisfaction, so attendance causes it.
+    - label: Weaken
+      body: Reverse the direction.
+  takeaway: Reverse causation weakens arguments that move from correlation to cause.
+
+- id: lsat-lr-0528
+  type: weaken
+  kps: [kp-lsat-sampling]
+  difficulty: 3
+  stimulus: >-
+    A poll of 500 people leaving the city's art museum found that 85 percent
+    support increasing public funding for the arts. So most city residents
+    support increased arts funding.
+  prompt: Which one of the following, if true, most seriously weakens the argument?
+  options:
+    - text: People who visit art museums are much more likely than other residents to favor arts funding.
+      correct: true
+      why: The sample is skewed toward supporters, so it doesn't represent residents.
+    - text: The poll was conducted on a weekend.
+      trap: too_weak
+      why: Timing alone doesn't show bias unless weekend visitors differ.
+    - text: The museum's attendance rose last year, especially after it introduced free admission on the first Sunday of each month.
+      trap: out_of_scope
+      why: Attendance trends don't bear on the sample's representativeness.
+    - text: Some respondents said they would support funding only if taxes didn't rise.
+      trap: too_weak
+      why: Conditional support among some respondents doesn't undermine the main result.
+    - text: Arts funding in the city is lower than in comparable cities.
+      trap: irrelevant_comparison
+      why: Funding levels elsewhere don't affect what residents think.
+  tldr: Museum visitors favor arts funding more than residents in general.
+  steps:
+    - label: Argument
+      body: Museum visitors support funding, so residents do.
+    - label: Weaken
+      body: Show the sample is biased.
+  takeaway: A sample drawn where supporters gather will overstate support.
+
+- id: lsat-lr-0529
+  type: weaken
+  kps: [kp-lsat-analogy]
+  difficulty: 3
+  stimulus: >-
+    Banning cars from the main street of Hollis increased foot traffic and
+    sales at its shops. So banning cars from the main street of Bramford will
+    do the same for Bramford's shops.
+  prompt: Which one of the following, if true, most seriously weakens the argument?
+  options:
+    - text: Most of Bramford's shoppers drive in from distant suburbs, while most of Hollis's shoppers walk from nearby homes.
+      correct: true
+      why: Bramford's shoppers depend on cars, so a ban might drive them away.
+    - text: Hollis and Bramford have about the same number of shops.
+      trap: wrong_direction
+      why: A similarity strengthens the analogy.
+    - text: The ban in Hollis was proposed by the town's merchants, who had lobbied for it for several years.
+      trap: true_irrelevant
+      why: Who proposed it doesn't affect whether it would work in Bramford.
+    - text: Bramford's main street is somewhat longer than Hollis's.
+      trap: too_weak
+      why: A small difference in length doesn't clearly matter.
+    - text: Some shops in Hollis closed after the ban.
+      trap: too_weak
+      why: Some closures are consistent with overall gains.
+  tldr: Bramford's shoppers depend on cars; Hollis's don't.
+  steps:
+    - label: Argument
+      body: It worked in Hollis, so it'll work in Bramford.
+    - label: Weaken
+      body: Show a relevant difference.
+  takeaway: Analogies are weakened by differences that bear on the outcome.
+
+- id: lsat-lr-0530
+  type: weaken
+  kps: [kp-lsat-rival-cause]
+  difficulty: 4
+  stimulus: >-
+    Over the past twenty years, the number of people in the country diagnosed
+    with food allergies has tripled. Clearly, something in the modern food
+    supply is causing far more people to develop food allergies.
+  prompt: Which one of the following, if true, most seriously weakens the argument?
+  options:
+    - text: Over the same period, doctors began testing far more patients for food allergies, including people with only mild symptoms.
+      correct: true
+      why: More testing would raise diagnoses even if the number of people with allergies stayed the same.
+    - text: Food allergies can cause severe reactions in some people.
+      trap: true_irrelevant
+      why: Severity doesn't explain the rise in diagnoses.
+    - text: Many processed foods now carry labels warning of common allergens, such as nuts, milk and wheat.
+      trap: true_irrelevant
+      why: Labeling doesn't explain more diagnoses.
+    - text: Food allergies are more common among children than adults.
+      trap: irrelevant_comparison
+      why: This doesn't explain the change over time.
+    - text: The country's population grew slightly over the twenty years.
+      trap: too_weak
+      why: Slight growth can't explain a tripling.
+  tldr: More testing, not more allergies.
+  steps:
+    - label: Argument
+      body: Diagnoses tripled, so allergies tripled.
+    - label: Weaken
+      body: Detection rose.
+  takeaway: A rise in diagnoses can reflect more testing rather than more disease.
+
+- id: lsat-lr-0531
+  type: weaken
+  kps: [kp-lsat-plan]
+  difficulty: 4
+  stimulus: >-
+    To reduce its carbon emissions, a company plans to replace its fleet of
+    gasoline delivery trucks with electric trucks. The company expects its
+    emissions to fall sharply as a result.
+  prompt: Which one of the following, if true, most seriously weakens the company's expectation?
+  options:
+    - text: Most of the company's emissions come from heating its warehouses, not from its delivery trucks.
+      correct: true
+      why: If the trucks are a small share, replacing them can't cut total emissions sharply.
+    - text: Electric trucks cost more to buy than gasoline trucks.
+      trap: out_of_scope
+      why: Cost doesn't affect emissions.
+    - text: The company's drivers will need training to operate the electric trucks, which have different controls and braking systems.
+      trap: out_of_scope
+      why: Training doesn't bear on emissions.
+    - text: Several of the company's competitors have switched to electric trucks.
+      trap: irrelevant_comparison
+      why: Competitors' choices don't affect this company's emissions.
+    - text: Electric trucks produce no exhaust.
+      trap: wrong_direction
+      why: This supports the expectation.
+  tldr: The trucks aren't the main source of emissions.
+  steps:
+    - label: Plan
+      body: Electrify the trucks to cut emissions sharply.
+    - label: Weaken
+      body: Show the trucks are a minor source.
+  takeaway: A plan aimed at a small part of a problem can't solve the whole problem.
+  siblings: [lsat-lr-0526]
+
+- id: lsat-lr-0532
+  type: weaken
+  kps: [kp-lsat-numbers-proportions]
+  difficulty: 4
+  stimulus: >-
+    The number of bicycle commuters in the city has doubled in five years.
+    So cycling has become a much larger share of all commuting in the city.
+  prompt: Which one of the following, if true, most seriously weakens the argument?
+  options:
+    - text: The total number of commuters in the city has more than doubled over the same five years.
+      correct: true
+      why: If total commuting grew faster, cycling's share could have stayed the same or fallen.
+    - text: Many bicycle commuters ride only in warm weather.
+      trap: too_weak
+      why: Seasonal riding doesn't show the share hasn't grown.
+    - text: The city has added many miles of bike lanes, including protected lanes on several of the busiest downtown streets.
+      trap: wrong_direction
+      why: New lanes make growth in cycling's share more plausible.
+    - text: Bicycle commuters save money on gas and parking.
+      trap: true_irrelevant
+      why: Savings don't bear on the share.
+    - text: Other cities have seen similar growth in cycling.
+      trap: irrelevant_comparison
+      why: Other cities don't affect this city's share.
+  tldr: Total commuting grew even faster.
+  steps:
+    - label: Argument
+      body: Cyclists doubled, so cycling's share grew.
+    - label: Weaken
+      body: The total grew faster.
+  takeaway: A count can rise while its share falls if the total rises faster.
+
+- id: lsat-lr-0533
+  type: weaken
+  kps: [kp-lsat-rival-cause, kp-lsat-strengthen-causal]
+  difficulty: 5
+  stimulus: >-
+    In a study, office workers who were given standing desks reported fewer
+    back problems six months later than workers who kept their regular desks.
+    The researchers concluded that standing desks reduce back problems.
+  prompt: Which one of the following, if true, most seriously weakens the researchers' conclusion?
+  options:
+    - text: The workers given standing desks were also given ergonomic training that the other workers did not receive.
+      correct: true
+      why: The training is a rival explanation for the improvement.
+    - text: Standing desks are more expensive than regular desks, and most companies buy them only for workers who ask.
+      trap: out_of_scope
+      why: Price and purchasing practices don't bear on the result.
+    - text: Some workers with standing desks used them only for part of the day.
+      trap: too_weak
+      why: Partial use could still produce a benefit.
+    - text: Back problems are common among office workers.
+      trap: true_irrelevant
+      why: How common they are doesn't challenge the result.
+    - text: The workers were randomly assigned to the two groups.
+      trap: wrong_direction
+      why: Random assignment strengthens the conclusion.
+  tldr: The standing-desk group got training too.
+  steps:
+    - label: Argument
+      body: Standing desks led to fewer back problems.
+    - label: Weaken
+      body: Another difference between the groups.
+  takeaway: A confounding difference between the groups undermines an experimental conclusion.
+  siblings: [lsat-lr-0525]
+
+- id: lsat-lr-0534
+  type: weaken
+  kps: [kp-lsat-flaw-alternatives]
+  difficulty: 3
+  stimulus: >-
+    Detective: The thief must have had a key to the shop. There was no sign of
+    forced entry, and the alarm didn't go off.
+  prompt: Which one of the following, if true, most seriously weakens the detective's argument?
+  options:
+    - text: The shop's back door is often left unlocked during deliveries, and the alarm isn't set until closing.
+      correct: true
+      why: The thief could have entered without a key through the unlocked door.
+    - text: The shop's owner keeps a spare key in her office.
+      trap: wrong_direction
+      why: This, if anything, makes key access more likely.
+    - text: Several shops on the same street were robbed that month, including a bakery and a hardware store.
+      trap: out_of_scope
+      why: Other robberies don't show how this one happened.
+    - text: The alarm was installed five years ago.
+      trap: too_weak
+      why: Age alone doesn't show the alarm failed.
+    - text: The thief took only cash.
+      trap: true_irrelevant
+      why: What was taken doesn't bear on how the thief entered.
+  tldr: An unlocked door offers another way in.
+  steps:
+    - label: Argument
+      body: No forced entry and no alarm, so the thief had a key.
+    - label: Weaken
+      body: Another way to get in without force or alarm.
+  takeaway: Arguments that infer one explanation are weakened by a plausible alternative.
+
+- id: lsat-lr-0535
+  type: weaken
+  kps: [kp-lsat-rival-cause]
+  difficulty: 4
+  stimulus: >-
+    Ornithologist: The decline of songbirds in the region is due to the spread
+    of a new invasive plant that has replaced the native shrubs songbirds
+    nest in. The decline began the same year the plant was first recorded
+    here.
+  prompt: Which one of the following, if true, most seriously weakens the ornithologist's argument?
+  options:
+    - text: Songbirds have declined just as sharply in nearby regions where the invasive plant has never been found.
+      correct: true
+      why: The same decline without the plant suggests some other cause.
+    - text: The invasive plant spreads quickly and is hard to remove.
+      trap: wrong_direction
+      why: Rapid spread fits the ornithologist's explanation.
+    - text: Some songbirds in the region nest in trees rather than shrubs, and these species have also declined somewhat.
+      trap: too_weak
+      why: A smaller decline in tree nesters only slightly suggests another cause.
+    - text: The invasive plant was introduced as a garden ornament.
+      trap: true_irrelevant
+      why: How it arrived doesn't affect the argument.
+    - text: Songbird populations were stable before the decline began.
+      trap: wrong_direction
+      why: A stable baseline makes the timing more telling.
+  tldr: The decline happened without the plant elsewhere.
+  steps:
+    - label: Argument
+      body: The plant arrived, and songbirds declined.
+    - label: Weaken
+      body: Show the effect without the cause.
+  takeaway: The effect appearing where the supposed cause is absent weakens a causal claim.
+  siblings: [lsat-lr-0533]
+
+- id: lsat-lr-0536
+  type: weaken
+  kps: [kp-lsat-plan]
+  difficulty: 3
+  stimulus: >-
+    A city plans to reduce traffic deaths by lowering speed limits on major
+    roads from 45 to 35 miles per hour. Officials predict that traffic deaths
+    on those roads will fall significantly.
+  prompt: Which one of the following, if true, most seriously weakens the officials' prediction?
+  options:
+    - text: The city has no plans to enforce the lower limits, and studies show drivers rarely slow down for unenforced limits.
+      correct: true
+      why: If drivers don't slow down, the lower limits won't reduce deaths.
+    - text: Most traffic deaths in the city happen at night.
+      trap: too_weak
+      why: Night deaths could still be reduced by lower speeds.
+    - text: Some drivers oppose the lower speed limits, saying they will make their commutes longer.
+      trap: too_weak
+      why: Opposition doesn't show drivers won't comply.
+    - text: Lower speeds reduce the severity of crashes.
+      trap: wrong_direction
+      why: This supports the prediction.
+    - text: Neighboring cities have speed limits of 40 miles per hour.
+      trap: irrelevant_comparison
+      why: Other cities' limits don't bear on this plan.
+  tldr: Unenforced limits won't change driving.
+  steps:
+    - label: Plan
+      body: Lower limits to reduce deaths.
+    - label: Weaken
+      body: Drivers won't actually slow down.
+  takeaway: Plans depend on people actually changing their behavior.
+  siblings: [lsat-lr-0531]
+
+- id: lsat-lr-0537
+  type: weaken
+  kps: [kp-lsat-strengthen-gap]
+  difficulty: 4
+  stimulus: >-
+    The documentary was nominated for more awards than any other film this
+    year. So it was the year's best film.
+  prompt: Which one of the following, if true, most seriously weakens the argument?
+  options:
+    - text: Documentaries compete in many more award categories than other films, so they can collect more nominations.
+      correct: true
+      why: More categories inflate a documentary's nomination count, so the count doesn't reflect quality.
+    - text: The documentary was made on a small budget by a first-time director who had previously worked as a journalist.
+      trap: true_irrelevant
+      why: Budget and the director's background don't bear on whether nominations show quality.
+    - text: Several critics praised the documentary.
+      trap: wrong_direction
+      why: Praise supports the argument.
+    - text: The documentary won only two of its nominations.
+      trap: too_weak
+      why: Few wins might matter, but the argument relies on nominations.
+    - text: Some films this year were not eligible for any awards.
+      trap: too_weak
+      why: A few ineligible films only slightly weaken a claim about the whole year.
+  tldr: More categories inflate the count.
+  steps:
+    - label: Argument
+      body: Most nominations, so best film.
+    - label: Weaken
+      body: The count reflects opportunity, not quality.
+  takeaway: Counts are weakened when the opportunity to accumulate them differs.
+
+- id: lsat-lr-0538
+  type: weaken
+  kps: [kp-lsat-reverse-causation]
+  difficulty: 4
+  stimulus: >-
+    Children who have many books at home score higher on reading tests than
+    children who have few. So giving books to families will raise children's
+    reading scores.
+  prompt: Which one of the following, if true, most seriously weakens the argument?
+  options:
+    - text: Homes with many books are usually homes where parents read to children often, which is what raises scores.
+      correct: true
+      why: Reading habits, not the books themselves, may raise scores, and giving books won't create those habits.
+    - text: Books are more expensive than they were a decade ago.
+      trap: out_of_scope
+      why: Price doesn't bear on the causal question.
+    - text: Some children with many books at home score poorly on reading tests, especially those who prefer sports or video games.
+      trap: too_weak
+      why: Exceptions don't undermine an average pattern.
+    - text: Libraries lend books free of charge.
+      trap: true_irrelevant
+      why: This doesn't show giving books wouldn't help.
+    - text: Reading tests measure vocabulary as well as comprehension.
+      trap: true_irrelevant
+      why: What the tests measure doesn't affect the argument.
+  tldr: Reading habits, not the books, raise scores.
+  steps:
+    - label: Argument
+      body: Books correlate with scores, so giving books raises scores.
+    - label: Weaken
+      body: A third factor drives both.
+  takeaway: A plan based on a correlation fails if a hidden factor does the real work.
+  siblings: [lsat-lr-0527]
+
+- id: lsat-lr-0539
+  type: weaken
+  kps: [kp-lsat-sampling]
+  difficulty: 2
+  stimulus: >-
+    Customers who completed our online satisfaction survey gave our service an
+    average rating of 4.8 out of 5. So nearly all our customers are highly
+    satisfied with our service.
+  prompt: Which one of the following, if true, most seriously weakens the argument?
+  options:
+    - text: Only customers who had just received a refund or a discount were invited to take the survey.
+      correct: true
+      why: Those customers are likely happier than the rest, so the sample overstates satisfaction.
+    - text: The survey asked about several aspects of service.
+      trap: true_irrelevant
+      why: The number of questions doesn't affect representativeness.
+    - text: The company's competitors also survey their customers, and they report similar average ratings.
+      trap: irrelevant_comparison
+      why: Competitors' ratings don't bear on this sample.
+    - text: Most customers who took the survey completed it in under two minutes.
+      trap: too_weak
+      why: Speed of completion doesn't show bias.
+    - text: The company has improved its service over the past year.
+      trap: wrong_direction
+      why: Improvement makes high satisfaction more plausible.
+  tldr: Only refunded customers were asked.
+  steps:
+    - label: Argument
+      body: Survey takers rated 4.8, so nearly everyone is satisfied.
+    - label: Weaken
+      body: Show the sample was skewed.
+  takeaway: Surveys of a favored subgroup can't speak for everyone.
+  siblings: [lsat-lr-0528]
+
+- id: lsat-lr-0540
+  type: weaken
+  kps: [kp-lsat-analogy]
+  difficulty: 4
+  stimulus: >-
+    The drug lowered cholesterol in adult patients in a large clinical trial.
+    So doctors should prescribe it to children with high cholesterol, since it
+    will work just as well for them.
+  prompt: Which one of the following, if true, most seriously weakens the argument?
+  options:
+    - text: Children's bodies process the drug far faster than adults' bodies do, so standard doses barely affect them.
+      correct: true
+      why: A key difference in how children process the drug suggests it won't work as well.
+    - text: The trial included several thousand adults.
+      trap: wrong_direction
+      why: A large trial strengthens confidence in the adult result.
+    - text: High cholesterol is less common in children than in adults, though it has become more common in recent decades.
+      trap: true_irrelevant
+      why: How common it is doesn't show the drug wouldn't work.
+    - text: The drug has been approved for adults for several years.
+      trap: true_irrelevant
+      why: Approval history doesn't bear on children's response.
+    - text: Some adults in the trial reported mild side effects.
+      trap: out_of_scope
+      why: Side effects in adults don't show it won't work for children.
+  tldr: Children process the drug differently.
+  steps:
+    - label: Argument
+      body: Works in adults, so works in children.
+    - label: Weaken
+      body: A relevant difference between the groups.
+  takeaway: Extending results to a new group is weakened by differences in how the cause operates.
+  siblings: [lsat-lr-0529]
+
+- id: lsat-lr-0541
+  type: weaken
+  kps: [kp-lsat-rival-cause]
+  difficulty: 3
+  stimulus: >-
+    Sales of umbrellas at the department store rose sharply last month. The
+    store manager credits the new display near the entrance, which was set up
+    at the start of the month.
+  prompt: Which one of the following, if true, most seriously weakens the manager's explanation?
+  options:
+    - text: Last month was the rainiest month the city has had in a decade.
+      correct: true
+      why: Heavy rain is a rival explanation for higher umbrella sales.
+    - text: The new display was designed by a well-known retail consultant who has worked with several national chains.
+      trap: wrong_direction
+      why: An expert design makes the manager's explanation more plausible.
+    - text: The store also sells raincoats.
+      trap: true_irrelevant
+      why: Raincoat sales don't affect the umbrella explanation.
+    - text: Umbrellas are among the store's lowest-priced items.
+      trap: true_irrelevant
+      why: Price doesn't explain the change.
+    - text: Some customers who bought umbrellas did not notice the display.
+      trap: too_weak
+      why: The display needn't reach everyone to raise sales.
+  tldr: Rain, not the display, could explain it.
+  steps:
+    - label: Argument
+      body: New display, more umbrella sales.
+    - label: Weaken
+      body: A rival cause.
+  takeaway: Look for the obvious alternative cause, like weather for umbrella sales.
+  siblings: [lsat-lr-0525]
+
+- id: lsat-lr-0542
+  type: weaken
+  kps: [kp-lsat-numbers-proportions, kp-lsat-scope-shift]
+  difficulty: 5
+  stimulus: >-
+    Hospital records show that most patients injured in bicycle accidents in
+    the city were not wearing helmets. So helmets are highly effective at
+    preventing bicycle injuries.
+  prompt: Which one of the following, if true, most seriously weakens the argument?
+  options:
+    - text: Most cyclists in the city don't wear helmets at all.
+      correct: true
+      why: If most riders lack helmets, most injured riders would too, even if helmets did nothing.
+    - text: Helmets are required by law for children in the city.
+      trap: true_irrelevant
+      why: The law doesn't tell us how many riders wear helmets.
+    - text: Many bicycle injuries involve the arms and legs rather than the head, and these are the most common injuries treated.
+      trap: too_weak
+      why: This suggests helmets prevent some injuries less, but doesn't address the base-rate problem.
+    - text: Hospitals in the city treat thousands of cyclists each year.
+      trap: true_irrelevant
+      why: Volume doesn't affect the inference.
+    - text: Helmets have improved in design over the past decade.
+      trap: wrong_direction
+      why: Better design supports effectiveness.
+  tldr: Most riders don't wear helmets, so most injured riders wouldn't either.
+  steps:
+    - label: Argument
+      body: Most injured weren't wearing helmets, so helmets work.
+    - label: Weaken
+      body: Supply the base rate.
+  takeaway: Without the base rate, the share of a group with a trait tells you little.
+  siblings: [lsat-lr-0532]
+
+- id: lsat-lr-0543
+  type: weaken
+  kps: [kp-lsat-plan]
+  difficulty: 4
+  stimulus: >-
+    A struggling magazine plans to increase revenue by doubling its
+    subscription price. Its publisher reasons that even if some readers cancel,
+    the higher price will bring in more money overall.
+  prompt: Which one of the following, if true, most seriously weakens the publisher's reasoning?
+  options:
+    - text: Most of the magazine's revenue comes from advertisers, who pay according to the number of subscribers.
+      correct: true
+      why: Lost subscribers would cut advertising revenue, which could outweigh the higher price.
+    - text: The magazine's subscription price is currently lower than that of competing magazines.
+      trap: wrong_direction
+      why: A low current price suggests room to raise it.
+    - text: Some readers renew their subscriptions automatically every year without checking the price they are charged.
+      trap: wrong_direction
+      why: Automatic renewals would soften the loss of subscribers.
+    - text: The magazine has published for over fifty years.
+      trap: true_irrelevant
+      why: Its age doesn't affect the plan.
+    - text: The magazine plans to add more pages.
+      trap: out_of_scope
+      why: Page count doesn't bear on revenue from the price increase.
+  tldr: Losing subscribers costs advertising revenue.
+  steps:
+    - label: Plan
+      body: Double the price; more revenue despite cancellations.
+    - label: Weaken
+      body: Cancellations cost more than just subscription fees.
+  takeaway: A plan's hidden costs can outweigh its direct gains.
+  siblings: [lsat-lr-0536]

@@ -1,0 +1,617 @@
+# LSAT Logical Reasoning: Weaken questions, part 3. Original items written for ApexPrep.
+# The correct option is listed first; the build shuffles answer order.
+
+- id: lsat-lr-0544
+  type: weaken
+  kps: [kp-lsat-rival-cause]
+  difficulty: 3
+  stimulus: >-
+    Since the hospital began serving organic food to patients, the average
+    length of patient stays has fallen by a day. The hospital's nutrition
+    director concludes that the organic food speeds recovery.
+  prompt: Which one of the following, if true, most seriously weakens the director's conclusion?
+  options:
+    - text: At the same time, the hospital's insurers began paying less for each extra day a patient stays.
+      correct: true
+      why: A financial push to discharge patients sooner is a rival explanation for shorter stays.
+    - text: Organic food costs the hospital more than conventional food, though the difference is small.
+      trap: out_of_scope
+      why: Cost doesn't explain the shorter stays.
+    - text: Patients say they prefer the taste of the organic food.
+      trap: too_weak
+      why: Taste preference doesn't show the food speeds recovery or not.
+    - text: Many hospitals have begun serving organic food in recent years, especially in their maternity and children's wards.
+      trap: irrelevant_comparison
+      why: Other hospitals' practices don't bear on this result.
+    - text: Some patients didn't eat the food the hospital served.
+      trap: too_weak
+      why: Partial uptake doesn't explain the overall change.
+  tldr: Insurance pressure could explain shorter stays.
+  steps:
+    - label: Argument
+      body: Organic food, then shorter stays.
+    - label: Weaken
+      body: A rival cause for earlier discharges.
+  takeaway: Measures like "length of stay" can change for administrative reasons, not just medical ones.
+
+- id: lsat-lr-0545
+  type: weaken
+  kps: [kp-lsat-flaw-alternatives]
+  difficulty: 4
+  stimulus: >-
+    Geologist: The boulders scattered across this valley must have been carried
+    here by a glacier. They are made of granite, and the nearest granite
+    bedrock is in mountains fifty kilometers to the north.
+  prompt: Which one of the following, if true, most seriously weakens the geologist's argument?
+  options:
+    - text: A large river that once ran through the valley regularly carried granite boulders down from those mountains during floods.
+      correct: true
+      why: Flood-driven river transport is an alternative way the boulders could have arrived.
+    - text: Glaciers covered much of the region during the last ice age.
+      trap: wrong_direction
+      why: Glaciers in the region support the explanation.
+    - text: Granite is one of the most common rocks in Earth's crust and is widely used as a building stone.
+      trap: true_irrelevant
+      why: Its abundance elsewhere doesn't change that the nearest source is far away.
+    - text: Some of the boulders are partly buried in soil.
+      trap: too_weak
+      why: Burial doesn't indicate how they arrived.
+    - text: The valley's own bedrock is limestone.
+      trap: wrong_direction
+      why: This supports the claim that the boulders came from elsewhere.
+  tldr: A river could have carried them.
+  steps:
+    - label: Argument
+      body: Distant granite means glacier transport.
+    - label: Weaken
+      body: Another way to move the boulders.
+  takeaway: An argument for one mechanism is weakened by a plausible alternative mechanism.
+
+- id: lsat-lr-0546
+  type: weaken
+  kps: [kp-lsat-plan]
+  difficulty: 3
+  stimulus: >-
+    To reduce waiting times at its pharmacy counter, a drugstore plans to hire
+    two more pharmacists. The store's manager predicts that customers will
+    spend much less time waiting.
+  prompt: Which one of the following, if true, most seriously weakens the manager's prediction?
+  options:
+    - text: Most of the wait comes from insurance approvals, which take the same time no matter how many pharmacists are on duty.
+      correct: true
+      why: More pharmacists won't speed up a bottleneck they don't control.
+    - text: The new pharmacists will be paid more than the current pharmacists, who have asked for raises.
+      trap: out_of_scope
+      why: Pay doesn't affect wait times.
+    - text: Customers at the store have complained about waiting times.
+      trap: restates_premise
+      why: This describes the problem, not why the plan might fail.
+    - text: The store is one of the busiest in the chain.
+      trap: too_weak
+      why: A busy store could still benefit from more staff.
+    - text: Other drugstores in the area have shorter waits.
+      trap: irrelevant_comparison
+      why: Other stores don't affect this plan's outcome.
+  tldr: The bottleneck isn't the pharmacists.
+  steps:
+    - label: Plan
+      body: More pharmacists, shorter waits.
+    - label: Weaken
+      body: The delay is somewhere the plan doesn't reach.
+  takeaway: Adding capacity doesn't help if the bottleneck lies elsewhere.
+  siblings: [lsat-lr-0543]
+
+- id: lsat-lr-0547
+  type: weaken
+  kps: [kp-lsat-reverse-causation]
+  difficulty: 4
+  stimulus: >-
+    Researchers found that neighborhoods with more coffee shops have higher
+    property values. They concluded that opening coffee shops raises property
+    values.
+  prompt: Which one of the following, if true, most seriously weakens the researchers' conclusion?
+  options:
+    - text: Coffee shop chains deliberately choose to open in neighborhoods where property values are already high.
+      correct: true
+      why: High values might attract coffee shops, rather than the reverse.
+    - text: Coffee shops in these neighborhoods tend to stay open late, and many host community events in the evenings.
+      trap: true_irrelevant
+      why: Hours and events don't address the direction of causation.
+    - text: Some neighborhoods with many coffee shops have seen property values fall.
+      trap: too_weak
+      why: A few exceptions don't undercut a general pattern.
+    - text: Coffee is one of the most popular drinks in the country.
+      trap: true_irrelevant
+      why: Popularity doesn't bear on causation.
+    - text: Property values rose across the city over the past decade.
+      trap: doesnt_differentiate
+      why: A city-wide rise doesn't explain the difference between neighborhoods.
+  tldr: High property values attract coffee shops.
+  steps:
+    - label: Argument
+      body: Coffee shops correlate with values, so shops raise values.
+    - label: Weaken
+      body: Reverse the causation.
+  takeaway: Businesses choose locations; their presence can be an effect of wealth, not a cause.
+  siblings: [lsat-lr-0538]
+
+- id: lsat-lr-0548
+  type: weaken
+  kps: [kp-lsat-analogy]
+  difficulty: 3
+  stimulus: >-
+    A four-day school week saved one rural district a great deal of money on
+    buses and heating without lowering test scores. So a large city district
+    should switch to a four-day week, since it will see the same results.
+  prompt: Which one of the following, if true, most seriously weakens the argument?
+  options:
+    - text: Most families in the city district depend on school to supervise children while parents work, unlike families in the rural district.
+      correct: true
+      why: A fifth day without school would cause problems for city families that the rural case doesn't reflect.
+    - text: The rural district has fewer students than the city district.
+      trap: too_weak
+      why: Size alone doesn't show the results would differ.
+    - text: Test scores in the rural district were already high before the switch, and the district had won several state awards.
+      trap: too_weak
+      why: High prior scores don't clearly bear on what the city would see.
+    - text: The city district already saves money on buses by using public transit.
+      trap: half_right
+      why: This trims one source of savings but doesn't address the main concern about results.
+    - text: Several rural districts in other states have also adopted four-day weeks.
+      trap: wrong_direction
+      why: Wider adoption, if anything, supports the policy.
+  tldr: City families can't cover the extra day.
+  steps:
+    - label: Argument
+      body: It worked in a rural district, so it'll work in the city.
+    - label: Weaken
+      body: A relevant difference between the districts.
+  takeaway: Look for differences that bear on what the policy is supposed to achieve.
+  siblings: [lsat-lr-0540]
+
+- id: lsat-lr-0549
+  type: weaken
+  kps: [kp-lsat-rival-cause, kp-lsat-numbers-proportions]
+  difficulty: 4
+  stimulus: >-
+    Last year, the number of tourists visiting the island rose by 30 percent,
+    and the number of reported thefts on the island rose by 30 percent too.
+    The police chief says the island has become a more dangerous place.
+  prompt: Which one of the following, if true, most seriously weakens the police chief's claim?
+  options:
+    - text: Nearly all the reported thefts involved tourists' belongings, and the risk to any given visitor didn't change.
+      correct: true
+      why: Thefts rose in step with visitors, so the risk per person stayed the same.
+    - text: The island hired more police officers last year, mostly to patrol the beaches and the ferry terminal.
+      trap: too_weak
+      why: More officers doesn't show the danger stayed the same.
+    - text: Some thefts on the island go unreported.
+      trap: too_weak
+      why: Unreported thefts don't change the comparison.
+    - text: Tourists spend more money on the island than residents do.
+      trap: true_irrelevant
+      why: Spending doesn't bear on danger.
+    - text: The island's population of permanent residents fell slightly.
+      trap: wrong_direction
+      why: Fewer residents with more thefts would make things look worse.
+  tldr: Thefts rose with visitors, so the rate per person stayed flat.
+  steps:
+    - label: Argument
+      body: Thefts rose 30%, so more dangerous.
+    - label: Weaken
+      body: Visitors rose 30% too; per-person risk is unchanged.
+  takeaway: A rise in counts that matches a rise in population leaves the rate unchanged.
+  siblings: [lsat-lr-0542]
+
+- id: lsat-lr-0550
+  type: weaken
+  kps: [kp-lsat-sampling]
+  difficulty: 4
+  stimulus: >-
+    In a study of people who had lived past age 100, most said they had eaten
+    oatmeal for breakfast nearly every day of their adult lives. So eating
+    oatmeal every day helps people live longer.
+  prompt: Which one of the following, if true, most seriously weakens the argument?
+  options:
+    - text: Most people of that generation ate oatmeal for breakfast nearly every day, whether they lived long or not.
+      correct: true
+      why: If oatmeal was nearly universal, it can't explain why these people lived longer than others.
+    - text: Oatmeal is high in fiber, which has been linked to good health in several studies.
+      trap: wrong_direction
+      why: A plausible mechanism strengthens the argument.
+    - text: Some of the people in the study also exercised regularly throughout their lives, often by walking or gardening.
+      trap: too_weak
+      why: Some exercising doesn't rule out oatmeal's role.
+    - text: The study relied on participants' memories.
+      trap: too_weak
+      why: Memory problems might add noise but don't clearly undercut the link.
+    - text: People who live past 100 are rare.
+      trap: true_irrelevant
+      why: Rarity doesn't affect the inference.
+  tldr: Everyone ate oatmeal then, so it can't explain the difference.
+  steps:
+    - label: Argument
+      body: Centenarians ate oatmeal, so oatmeal extends life.
+    - label: Weaken
+      body: Show non-centenarians ate it too.
+  takeaway: A trait shared by nearly everyone can't explain why some people differ.
+  siblings: [lsat-lr-0539]
+
+- id: lsat-lr-0551
+  type: weaken
+  kps: [kp-lsat-plan]
+  difficulty: 4
+  stimulus: >-
+    To attract younger readers, a newspaper plans to publish more articles
+    about technology and popular culture. Its editor expects the number of
+    readers under thirty to grow substantially.
+  prompt: Which one of the following, if true, most seriously weakens the editor's expectation?
+  options:
+    - text: Readers under thirty rarely buy newspapers in any form and get nearly all their news from free online sources.
+      correct: true
+      why: If young readers don't buy newspapers regardless of content, changing the content won't attract them.
+    - text: The newspaper's current readers are mostly over fifty.
+      trap: restates_premise
+      why: This describes the problem, not why the plan would fail.
+    - text: Articles about technology are popular with readers of all ages, including many longtime subscribers.
+      trap: wrong_direction
+      why: This suggests the new articles might help.
+    - text: The newspaper will need to hire new writers.
+      trap: out_of_scope
+      why: Hiring doesn't bear on whether young readers will come.
+    - text: Other newspapers have tried similar changes, with results that varied from city to city.
+      trap: too_weak
+      why: Mixed results elsewhere don't clearly weaken the plan here.
+  tldr: Young people don't read newspapers whatever the content.
+  steps:
+    - label: Plan
+      body: Change content to attract young readers.
+    - label: Weaken
+      body: The format, not the content, keeps them away.
+  takeaway: A plan fails if it targets the wrong barrier.
+  siblings: [lsat-lr-0546]
+
+- id: lsat-lr-0552
+  type: weaken
+  kps: [kp-lsat-rival-cause]
+  difficulty: 5
+  stimulus: >-
+    Ecologist: Wolves were reintroduced to the park twenty years ago, and since
+    then the park's elk population has fallen by half. Clearly, wolves have
+    reduced the elk population by preying on them.
+  prompt: Which one of the following, if true, most seriously weakens the ecologist's argument?
+  options:
+    - text: Over the same period, the state greatly expanded elk hunting just outside the park, where most elk spend the winter.
+      correct: true
+      why: Hunting is a rival cause that could explain much of the decline.
+    - text: Wolves in the park also prey on deer and small mammals, especially during summer months when elk calves are harder to find.
+      trap: too_weak
+      why: Wolves can eat other prey and still have reduced the elk.
+    - text: Elk populations in the park were rising before the wolves returned.
+      trap: wrong_direction
+      why: A reversal after the wolves arrived supports their effect.
+    - text: The park's wolf population has grown steadily.
+      trap: wrong_direction
+      why: More wolves fits more predation.
+    - text: Elk are larger than most of the wolves' other prey.
+      trap: true_irrelevant
+      why: Size doesn't bear on the cause of the decline.
+  tldr: Expanded hunting is a rival cause.
+  steps:
+    - label: Argument
+      body: Wolves returned, elk halved.
+    - label: Weaken
+      body: Another cause over the same period.
+  takeaway: Long time spans leave room for many rival causes.
+  siblings: [lsat-lr-0544]
+
+- id: lsat-lr-0553
+  type: weaken
+  kps: [kp-lsat-scope-shift]
+  difficulty: 3
+  stimulus: >-
+    Tests show that the new paint resists fading in direct sunlight for at
+    least ten years. So it is the best choice for painting the outside of the
+    library.
+  prompt: Which one of the following, if true, most seriously weakens the argument?
+  options:
+    - text: The library sits in a damp, shaded spot, and the new paint peels quickly when exposed to moisture.
+      correct: true
+      why: Resisting sun is irrelevant if the paint fails in the library's actual conditions.
+    - text: The new paint is available in many colors.
+      trap: true_irrelevant
+      why: Color choice doesn't affect whether it's the best choice.
+    - text: The tests were conducted by an independent laboratory with a long record of reliable testing for building materials.
+      trap: wrong_direction
+      why: Reliable tests strengthen the argument.
+    - text: The library was last painted fifteen years ago.
+      trap: true_irrelevant
+      why: When it was last painted doesn't affect which paint is best.
+    - text: Some other paints also resist fading for ten years.
+      trap: too_weak
+      why: Being tied on one feature doesn't show the paint is a bad choice.
+  tldr: The library's conditions are damp and shady, not sunny.
+  steps:
+    - label: Argument
+      body: Resists sun, so best for the library.
+    - label: Weaken
+      body: The relevant conditions are different.
+  takeaway: A strength in one condition doesn't matter if the real conditions are different.
+
+- id: lsat-lr-0554
+  type: weaken
+  kps: [kp-lsat-strengthen-gap]
+  difficulty: 4
+  stimulus: >-
+    Editorial: The proposed curfew for teenagers will reduce vandalism in the
+    city. Most acts of vandalism happen late at night, when the curfew would
+    require teenagers to be home.
+  prompt: Which one of the following, if true, most seriously weakens the editorial's argument?
+  options:
+    - text: Police records show that most late-night vandalism in the city is committed by adults.
+      correct: true
+      why: If adults commit most of it, keeping teenagers home won't reduce vandalism much.
+    - text: Some teenagers work late shifts at restaurants and would need exemptions from the curfew.
+      trap: too_weak
+      why: A few exemptions don't undercut the plan much.
+    - text: Vandalism costs the city a great deal each year in repairs to parks, bus shelters and public buildings.
+      trap: true_irrelevant
+      why: The cost explains why the goal matters.
+    - text: Several nearby cities have curfews for teenagers.
+      trap: irrelevant_comparison
+      why: Other cities' curfews don't show this one would fail.
+    - text: Many parents support the curfew.
+      trap: wrong_direction
+      why: Parental support could help enforcement.
+  tldr: Adults commit most late-night vandalism.
+  steps:
+    - label: Argument
+      body: Vandalism happens late; the curfew keeps teens home then.
+    - label: Gap
+      body: It assumes teens are the vandals.
+    - label: Weaken
+      body: Show they aren't.
+  takeaway: Weaken by attacking the unstated assumption that connects the plan to the problem.
+  siblings: [lsat-lr-0537]
+
+- id: lsat-lr-0555
+  type: weaken
+  kps: [kp-lsat-rival-cause]
+  difficulty: 3
+  stimulus: >-
+    After the company began offering free snacks in its break rooms, employee
+    absences fell by 15 percent. Managers concluded that the free snacks
+    improved employee morale.
+  prompt: Which one of the following, if true, most seriously weakens the managers' conclusion?
+  options:
+    - text: At the same time, the company began docking pay for any absence not approved in advance.
+      correct: true
+      why: A new penalty is a rival explanation for fewer absences.
+    - text: The snacks offered include fruit, nuts and granola bars, and the selection changes each week based on employee requests.
+      trap: true_irrelevant
+      why: Which snacks are offered doesn't bear on the cause.
+    - text: Employees say they enjoy the free snacks.
+      trap: wrong_direction
+      why: Enjoyment fits improved morale.
+    - text: Absences at the company are usually highest in winter.
+      trap: too_weak
+      why: Seasonal patterns matter only if the periods compared differ in season, which isn't stated.
+    - text: The snacks cost the company very little.
+      trap: out_of_scope
+      why: Cost doesn't explain fewer absences.
+  tldr: A new pay penalty could explain fewer absences.
+  steps:
+    - label: Argument
+      body: Snacks, then fewer absences, so better morale.
+    - label: Weaken
+      body: A rival cause.
+  takeaway: Penalties and incentives introduced at the same time are common rival causes.
+  siblings: [lsat-lr-0552]
+
+- id: lsat-lr-0556
+  type: weaken
+  kps: [kp-lsat-plan, kp-lsat-numbers-proportions]
+  difficulty: 5
+  stimulus: >-
+    To raise money, a city plans to install parking meters on residential
+    streets. Officials estimate the meters will bring in $2 million a year,
+    based on how many cars now park on those streets each day.
+  prompt: Which one of the following, if true, most seriously weakens the officials' estimate?
+  options:
+    - text: Most cars now parked there belong to residents, who can use their driveways once the meters arrive.
+      correct: true
+      why: If many cars move to driveways, far fewer will pay, and the estimate will be too high.
+    - text: The meters will cost the city several hundred thousand dollars to install, and they will need regular maintenance and repair.
+      trap: out_of_scope
+      why: Installation and upkeep costs affect net gain, not the revenue estimate.
+    - text: Some residents oppose the meters.
+      trap: too_weak
+      why: Opposition doesn't show revenue will fall short.
+    - text: Parking meters downtown bring in more money per meter than the residential meters are expected to.
+      trap: irrelevant_comparison
+      why: Downtown meters aren't the issue.
+    - text: The city's budget has a deficit of $5 million.
+      trap: true_irrelevant
+      why: The deficit doesn't affect the estimate.
+  tldr: Drivers will change behavior once they have to pay.
+  steps:
+    - label: Estimate
+      body: Based on current parking, before meters.
+    - label: Weaken
+      body: Behavior will change once parking costs money.
+  takeaway: Estimates based on current behavior fail when the plan changes that behavior.
+  siblings: [lsat-lr-0551]
+
+- id: lsat-lr-0557
+  type: weaken
+  kps: [kp-lsat-flaw-alternatives]
+  difficulty: 3
+  stimulus: >-
+    The lights in the office were left on overnight. Since Paolo was the last
+    one to leave yesterday, he must have left them on.
+  prompt: Which one of the following, if true, most seriously weakens the argument?
+  options:
+    - text: The cleaning crew works in the office every night after the last employee leaves.
+      correct: true
+      why: The cleaners could have turned the lights on, or left them on, after Paolo left.
+    - text: Paolo has left the lights on before, though he usually remembers to turn them off.
+      trap: wrong_direction
+      why: A past lapse makes it more likely he did it again.
+    - text: The office lights are on a single switch.
+      trap: true_irrelevant
+      why: The number of switches doesn't affect who left them on.
+    - text: Paolo usually leaves the office around six in the evening.
+      trap: true_irrelevant
+      why: His usual time doesn't bear on the argument.
+    - text: The office manager has asked employees to turn off the lights when they leave and posted reminders by the door.
+      trap: true_irrelevant
+      why: The request doesn't show who left them on.
+  tldr: The cleaners came after Paolo.
+  steps:
+    - label: Argument
+      body: Paolo left last, so he left the lights on.
+    - label: Weaken
+      body: Someone came after him.
+  takeaway: >-
+    "Last to leave" isn't "last in the building" if others come later.
+  siblings: [lsat-lr-0545]
+
+- id: lsat-lr-0558
+  type: weaken
+  kps: [kp-lsat-reverse-causation]
+  difficulty: 4
+  stimulus: >-
+    Employees who take more vacation days receive higher performance ratings.
+    So the company should require all employees to take more vacation, since
+    doing so would improve their performance.
+  prompt: Which one of the following, if true, most seriously weakens the argument?
+  options:
+    - text: Employees with high ratings are given more vacation days as a reward.
+      correct: true
+      why: High ratings may cause more vacation, not the reverse.
+    - text: Some employees prefer not to take vacations, saying they fall behind on their work when they return.
+      trap: too_weak
+      why: Preferences don't show vacation wouldn't help.
+    - text: Vacation days are paid at the company.
+      trap: true_irrelevant
+      why: Pay doesn't bear on the causal claim.
+    - text: Performance ratings are assigned by managers.
+      trap: too_weak
+      why: Who assigns ratings doesn't by itself weaken the link.
+    - text: Employees who take more vacation report lower stress.
+      trap: wrong_direction
+      why: Lower stress suggests a mechanism that supports the argument.
+  tldr: High ratings earn more vacation.
+  steps:
+    - label: Argument
+      body: More vacation goes with higher ratings, so vacation improves performance.
+    - label: Weaken
+      body: Reverse causation.
+  takeaway: Rewards that follow performance can look like causes of it.
+  siblings: [lsat-lr-0547]
+
+- id: lsat-lr-0559
+  type: weaken
+  kps: [kp-lsat-sampling, kp-lsat-scope-shift]
+  difficulty: 4
+  stimulus: >-
+    In a test of a new language-learning app, volunteers who used it for thirty
+    minutes a day learned more vocabulary in a month than volunteers who took
+    a weekly class. So the app is more effective than classes for learning a
+    language.
+  prompt: Which one of the following, if true, most seriously weakens the argument?
+  options:
+    - text: The test measured only vocabulary, and the class group did much better on speaking and grammar.
+      correct: true
+      why: Learning a language involves more than vocabulary, and on the other skills the class did better.
+    - text: The app costs less than the weekly class, and it can be used at any time of day.
+      trap: wrong_direction
+      why: Lower cost and flexibility don't weaken effectiveness and might favor the app.
+    - text: Volunteers in both groups were adults.
+      trap: true_irrelevant
+      why: Age alone doesn't weaken the comparison.
+    - text: Some volunteers using the app skipped a few days.
+      trap: too_weak
+      why: Missed days, if anything, would make the app's results more impressive.
+    - text: The app was developed by a large technology company.
+      trap: true_irrelevant
+      why: Its developer doesn't bear on its effectiveness.
+  tldr: Vocabulary isn't the whole language.
+  steps:
+    - label: Evidence
+      body: More vocabulary with the app.
+    - label: Conclusion
+      body: Better for learning a language.
+    - label: Weaken
+      body: The class won on other skills.
+  takeaway: A narrow measure can't support a broad conclusion when other measures disagree.
+  siblings: [lsat-lr-0553]
+
+- id: lsat-lr-0560
+  type: weaken
+  kps: [kp-lsat-rival-cause]
+  difficulty: 4
+  stimulus: >-
+    In the decade since the state required calorie counts on restaurant menus,
+    obesity rates in the state have continued to rise. So posting calorie
+    counts does nothing to reduce obesity.
+  prompt: Which one of the following, if true, most seriously weakens the argument?
+  options:
+    - text: Obesity rates rose much faster over the decade in neighboring states with no such requirement.
+      correct: true
+      why: If rates rose faster without the requirement, the counts may have slowed the rise.
+    - text: Many restaurants posted calorie counts even before they were required to do so.
+      trap: too_weak
+      why: This suggests a smaller change, but doesn't show the counts helped.
+    - text: Most people in the state eat at restaurants at least once a week, especially at fast-food chains.
+      trap: true_irrelevant
+      why: Frequency of eating out doesn't show the counts had an effect.
+    - text: Calorie counts on menus are sometimes inaccurate.
+      trap: wrong_direction
+      why: Inaccurate counts make it more plausible that they did little.
+    - text: Obesity is linked to many health problems.
+      trap: true_irrelevant
+      why: Health effects don't bear on whether counts reduced obesity.
+  tldr: Rates rose faster elsewhere, so the counts may have helped.
+  steps:
+    - label: Argument
+      body: Obesity kept rising, so counts did nothing.
+    - label: Weaken
+      body: Compare with what happened without counts.
+  takeaway: >-
+    "It kept getting worse" doesn't show a policy failed; it might have gotten worse faster without it.
+  siblings: [lsat-lr-0555]
+
+- id: lsat-lr-0561
+  type: weaken
+  kps: [kp-lsat-analogy]
+  difficulty: 3
+  stimulus: >-
+    The city's new tram line was completed on time and under budget. So the
+    city's planned subway line, which the same agency will build, will also be
+    completed on time and under budget.
+  prompt: Which one of the following, if true, most seriously weakens the argument?
+  options:
+    - text: Subways require tunneling, which often runs into unexpected problems that a street-level tram never faces.
+      correct: true
+      why: A key difference makes delays and overruns more likely for the subway.
+    - text: The tram line is popular with riders, and its ridership has exceeded the agency's projections every month.
+      trap: true_irrelevant
+      why: Popularity doesn't bear on construction schedules.
+    - text: The agency's director has worked there for many years.
+      trap: wrong_direction
+      why: Experienced leadership, if anything, supports the prediction.
+    - text: The subway line will serve a different part of the city.
+      trap: too_weak
+      why: Location alone doesn't show the project will be harder.
+    - text: The tram line was the agency's first project in a decade.
+      trap: too_weak
+      why: This doesn't show the subway will go worse.
+  tldr: Tunneling is far riskier than laying tram tracks.
+  steps:
+    - label: Argument
+      body: Same agency did the tram well, so it'll do the subway well.
+    - label: Weaken
+      body: The projects differ in a way that matters.
+  takeaway: Track records transfer poorly when the new task is much harder.
+  siblings: [lsat-lr-0548]
