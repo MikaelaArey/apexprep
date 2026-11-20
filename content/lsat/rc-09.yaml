@@ -1,0 +1,716 @@
+# LSAT Reading Comprehension: original passages for ApexPrep. Not official LSAC content.
+# The correct option is listed first; the build shuffles answer order.
+
+- passage:
+    id: lsat-rc-p25
+    title: Money with no strings
+    domain: social science
+    paragraphs:
+      - Passage A
+      - >-
+        A universal basic income, a regular cash payment to every adult with no
+        conditions attached, would replace much of the patchwork of existing
+        welfare programs with something simpler and more respectful. Current
+        programs require applicants to prove need, often through intrusive and
+        confusing paperwork, and benefits typically shrink as earnings rise,
+        which can make taking a job barely worthwhile. A payment that everyone
+        receives carries no stigma, costs little to administer and never
+        punishes people for earning more. It would also give workers the
+        security to turn down exploitative jobs and to retrain for better ones.
+      - Passage B
+      - >-
+        The appeal of a universal payment lies in its simplicity, but
+        simplicity has a price. A payment large enough to live on, given to
+        every adult, would cost far more than existing programs, and the taxes
+        needed to fund it would fall partly on the very workers it is meant to
+        help. A smaller payment would be affordable but would not replace
+        programs that meet specific needs, such as disability support, whose
+        recipients face costs that a flat payment ignores. Targeted programs are
+        clumsy, but their clumsiness is partly the cost of directing help to
+        those who need it most.
+  items:
+    - id: lsat-rc-0165
+      type: rc_comparative
+      kps: [kp-rc-comparative]
+      difficulty: 3
+      prompt: The authors of the two passages would most likely disagree about whether
+      options:
+        - text: a universal payment should replace much of the existing welfare system
+          correct: true
+          why: Passage A favors replacement; passage B argues targeted programs remain necessary.
+        - text: existing programs can be clumsy
+          trap: wrong_viewpoint
+          why: Passage B concedes they're clumsy.
+        - text: a universal payment would be simple to administer
+          trap: wrong_viewpoint
+          why: Passage B grants its simplicity.
+        - text: disability support should be abolished, since a flat payment would cover the needs of disabled recipients
+          trap: wrong_viewpoint
+          why: Passage B defends disability support, and passage A doesn't call for abolishing it specifically.
+        - text: taxes should be cut
+          trap: not_present
+          why: Neither passage argues this.
+      tldr: Replace the system or keep targeting?
+      steps:
+        - label: Passage A
+          body: Replace the patchwork.
+        - label: Passage B
+          body: Targeted help is still needed.
+      takeaway: Concessions mark what isn't in dispute.
+
+    - id: lsat-rc-0166
+      type: rc_comparative
+      kps: [kp-rc-comparative]
+      difficulty: 3
+      prompt: Both passages acknowledge which one of the following?
+      options:
+        - text: A universal payment would be simpler than existing programs.
+          correct: true
+          why: Passage A praises its simplicity, and passage B grants that its appeal lies in simplicity.
+        - text: A universal payment would cost less than existing programs, since it would require no caseworkers or paperwork to administer.
+          trap: half_right
+          why: Passage A says it costs little to administer; passage B says a livable payment would cost far more overall.
+        - text: Current programs carry no stigma.
+          trap: contradicts
+          why: Passage A says current programs carry stigma.
+        - text: Disability support is unnecessary.
+          trap: contradicts
+          why: Passage B defends it.
+        - text: Workers should turn down all jobs.
+          trap: too_strong
+          why: Passage A speaks only of exploitative jobs.
+      tldr: Both grant simplicity.
+      steps:
+        - label: Passage A
+          body: Simpler and more respectful.
+        - label: Passage B
+          body: "The appeal... lies in its simplicity."
+      takeaway: Agreement answers are often a point one passage praises and the other concedes.
+
+    - id: lsat-rc-0167
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: In passage B, the example of disability support serves to
+      options:
+        - text: illustrate a need that a flat payment would fail to meet
+          correct: true
+          why: Disability recipients face costs a uniform payment ignores.
+        - text: show that disability programs are too generous, since they pay more than a basic income would
+          trap: not_present
+          why: Generosity isn't discussed.
+        - text: support passage A's argument
+          trap: wrong_direction
+          why: It supports passage B's critique.
+        - text: explain how taxes are collected
+          trap: not_present
+          why: Tax collection isn't explained.
+        - text: argue that all welfare programs should be abolished
+          trap: contradicts
+          why: Passage B defends targeted programs.
+      tldr: A need a flat payment misses.
+      steps:
+        - label: Locate
+          body: Passage B, middle.
+        - label: Role
+          body: An example of a specific need.
+      takeaway: Examples in a critique usually show what the proposal overlooks.
+
+    - id: lsat-rc-0168
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-comparative]
+      difficulty: 4
+      prompt: The author of passage B would most likely respond to passage A's claim that a universal payment "never punishes people for earning more" by noting that
+      options:
+        - text: the taxes needed to fund the payment could fall partly on those same workers
+          correct: true
+          why: Passage B says funding taxes would fall partly on the workers the payment is meant to help.
+        - text: workers earn too much already and don't need additional support from the government
+          trap: not_present
+          why: Passage B makes no such claim.
+        - text: the payment would be too small to matter
+          trap: half_right
+          why: Passage B says a smaller payment wouldn't replace programs, not that it wouldn't matter at all.
+        - text: targeted programs never reduce benefits as earnings rise
+          trap: contradicts
+          why: Passage B doesn't deny this feature of targeted programs.
+        - text: stigma is not a real problem
+          trap: not_present
+          why: Passage B doesn't address stigma.
+      tldr: Workers pay the taxes that fund it.
+      steps:
+        - label: Passage A's claim
+          body: No penalty for earning more.
+        - label: Passage B's reply
+          body: The taxes fall partly on workers.
+      takeaway: Responses come from the second passage's own points.
+
+    - id: lsat-rc-0169
+      type: rc_attitude
+      kps: [kp-rc-tone, kp-rc-comparative]
+      difficulty: 3
+      prompt: The author of passage B regards targeted welfare programs as
+      options:
+        - text: imperfect but justified by their ability to direct help where it's needed
+          correct: true
+          why: Passage B calls them clumsy but says that's partly the cost of targeting.
+        - text: so flawed that they should be abolished and replaced with a payment that every adult receives
+          trap: wrong_viewpoint
+          why: That's closer to passage A's view.
+        - text: perfectly designed
+          trap: too_strong
+          why: Passage B calls them clumsy.
+        - text: too expensive
+          trap: distortion
+          why: Passage B says the universal payment would be more expensive.
+        - text: irrelevant
+          trap: not_present
+          why: Passage B defends them.
+      tldr: Clumsy but worth it.
+      steps:
+        - label: Evidence
+          body: "Clumsy, but... the cost of directing help."
+        - label: Tone
+          body: Qualified defense.
+      takeaway: A concession plus a justification signals a qualified defense.
+
+    - id: lsat-rc-0170
+      type: rc_comparative
+      kps: [kp-rc-comparative, kp-rc-structure]
+      difficulty: 4
+      prompt: Which one of the following best describes the relationship between the passages?
+      options:
+        - text: Passage A argues for a proposal on grounds of simplicity and dignity, and passage B argues those benefits come at costs that targeted programs avoid.
+          correct: true
+          why: Passage B grants the simplicity and weighs it against cost and unmet needs.
+        - text: Passage B supports passage A's proposal and adds evidence from pilot programs in several countries.
+          trap: not_present
+          why: Passage B is critical and cites no pilot programs.
+        - text: Passage A responds to objections raised in passage B.
+          trap: not_present
+          why: Passage A doesn't address passage B's points.
+        - text: Both passages reject welfare programs entirely.
+          trap: contradicts
+          why: Passage B defends targeted programs.
+        - text: The passages discuss different countries.
+          trap: not_present
+          why: No countries are named.
+      tldr: Proposal, then costs.
+      steps:
+        - label: Passage A
+          body: Benefits of a universal payment.
+        - label: Passage B
+          body: Costs and unmet needs.
+      takeaway: Relationship answers capture what each passage emphasizes.
+
+    - id: lsat-rc-0171
+      type: rc_application
+      kps: [kp-rc-strengthen, kp-rc-comparative]
+      difficulty: 5
+      prompt: Which one of the following, if true, would most strengthen passage A's argument against the objections in passage B?
+      options:
+        - text: A universal payment could be funded by taxes that fall mostly on high earners, with targeted disability support kept as a supplement.
+          correct: true
+          why: >-
+            This answers both objections: the tax burden on workers and the unmet specific needs.
+        - text: Many people find existing welfare paperwork confusing, and some give up on applying before their applications are complete.
+          trap: restates_premise
+          why: Passage A already makes this point; it doesn't answer passage B.
+        - text: Disability support is expensive.
+          trap: wrong_direction
+          why: This doesn't help passage A answer passage B.
+        - text: Some workers take exploitative jobs.
+          trap: restates_premise
+          why: Passage A already relies on this.
+        - text: Targeted programs are clumsy.
+          trap: wrong_viewpoint
+          why: Passage B already concedes this.
+      tldr: Answer both objections.
+      steps:
+        - label: Passage B's objections
+          body: Cost to workers; unmet specific needs.
+        - label: Strengthen
+          body: Address both.
+      takeaway: To strengthen one passage against another, answer the other's specific objections.
+
+- passage:
+    id: lsat-rc-p26
+    title: Narrators who can't be trusted
+    domain: humanities
+    paragraphs:
+      - >-
+        Readers usually trust the narrator of a story. When a narrator tells us
+        that a character is generous or that an event happened at dusk, we
+        accept it, because the narrator is our only access to the fictional
+        world. Some of the most interesting works of fiction exploit this trust
+        by giving us narrators whose accounts we gradually learn to doubt.
+      - >-
+        The critic Wayne Booth called such narrators unreliable, meaning that
+        their values or perceptions differ from those implied by the work as a
+        whole. An unreliable narrator need not lie. More often, he misunderstands
+        his own situation: he describes his treatment of others without seeing
+        its cruelty, or reports conversations whose meaning he misses. The
+        reader, guided by details the narrator records without grasping their
+        significance, comes to understand more than the narrator does.
+      - >-
+        This creates a peculiar double reading. We follow the narrator's account
+        while constructing another account beneath it. The pleasure of such
+        fiction lies partly in this activity, in noticing the gap between what
+        we are told and what we are shown. But the technique also has a moral
+        dimension. In learning to see past a narrator's self-justifications, the
+        reader practices a kind of attention that applies outside fiction, to
+        the stories people tell about themselves.
+      - >-
+        Some critics have objected that the concept is less clear than it
+        seems. If a narrator's unreliability is detected by comparing his values
+        with those "implied by the work," the critic must first decide what the
+        work implies, and different readers may decide differently. Yet the
+        objection may prove too much. Interpretation always involves judgment,
+        and the fact that readers sometimes disagree about a narrator does not
+        show that they never have good reasons for doubting one.
+  items:
+    - id: lsat-rc-0172
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: Which one of the following most accurately expresses the main point of the passage?
+      options:
+        - text: Unreliable narrators invite a double reading of literary and moral value, and an objection to the concept doesn't undermine it.
+          correct: true
+          why: The passage explains the concept and its value, then answers an objection.
+        - text: Narrators should always be trusted, since they are the reader's only access to the fictional world.
+          trap: contradicts
+          why: The passage describes narrators readers learn to doubt.
+        - text: Unreliable narrators are usually liars.
+          trap: contradicts
+          why: The passage says they need not lie.
+        - text: The concept of the unreliable narrator is too vague to be useful.
+          trap: wrong_viewpoint
+          why: That's the objection the author answers.
+        - text: Wayne Booth was a critic.
+          trap: too_narrow
+          why: This is a detail.
+      tldr: A valuable concept that survives an objection.
+      steps:
+        - label: Map
+          body: P1 trust; P2 definition; P3 value; P4 objection answered.
+        - label: Main point
+          body: Value plus defense.
+      takeaway: When an author answers an objection, the main point includes the defended view.
+
+    - id: lsat-rc-0173
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, an unreliable narrator most often
+      options:
+        - text: misunderstands his own situation
+          correct: true
+          why: P2 says he more often misunderstands than lies.
+        - text: deliberately deceives the reader, hiding facts he knows the reader would find important
+          trap: contradicts
+          why: The passage says he need not lie and more often misunderstands.
+        - text: refuses to describe events
+          trap: not_present
+          why: Nothing says this.
+        - text: shares the values implied by the work
+          trap: contradicts
+          why: His values differ from those implied by the work.
+        - text: speaks directly to the author
+          trap: not_present
+          why: Nothing says this.
+      tldr: He misunderstands.
+      steps:
+        - label: Locate
+          body: P2.
+        - label: Match
+          body: "More often, he misunderstands."
+      takeaway: >-
+        "More often" marks the typical case.
+
+    - id: lsat-rc-0174
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The phrase "double reading" in the third paragraph refers to
+      options:
+        - text: following the narrator's account while building a different account beneath it
+          correct: true
+          why: The next sentence explains it this way.
+        - text: reading a novel twice to catch details that were missed the first time through
+          trap: distortion
+          why: The phrase concerns simultaneous readings, not rereading.
+        - text: reading two novels at once
+          trap: not_present
+          why: Nothing suggests this.
+        - text: comparing a novel with its film version
+          trap: not_present
+          why: Films aren't mentioned.
+        - text: reading critics' opinions alongside the novel
+          trap: not_present
+          why: Critics aren't part of the double reading.
+      tldr: Two accounts at once.
+      steps:
+        - label: Locate
+          body: P3, first two sentences.
+        - label: Match
+          body: The explanation that follows the phrase.
+      takeaway: Definitions often follow a phrase immediately.
+
+    - id: lsat-rc-0175
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: The author suggests that reading fiction with unreliable narrators can
+      options:
+        - text: train a kind of attention useful for judging people's accounts of themselves
+          correct: true
+          why: P3 says the reader practices attention that applies to the stories people tell about themselves.
+        - text: make readers distrust all narrators, including those whose accounts are entirely accurate
+          trap: too_strong
+          why: The author doesn't say this.
+        - text: replace moral education
+          trap: too_strong
+          why: The author claims a moral dimension, not a replacement.
+        - text: confuse readers permanently
+          trap: not_present
+          why: The author describes understanding, not confusion.
+        - text: improve readers' memory
+          trap: not_present
+          why: Memory isn't discussed.
+      tldr: Attention to self-justifying stories.
+      steps:
+        - label: Locate
+          body: P3, last sentence.
+        - label: Match
+          body: Attention that applies outside fiction.
+      takeaway: Look for the passage's claim about wider significance.
+
+    - id: lsat-rc-0176
+      type: rc_function
+      kps: [kp-rc-function, kp-rc-viewpoints]
+      difficulty: 4
+      prompt: The author's statement that the objection "may prove too much" serves to suggest that
+      options:
+        - text: the objection, if accepted, would cast doubt on interpretation in general, not just on this concept
+          correct: true
+          why: Since all interpretation involves judgment, the objection would apply everywhere.
+        - text: the objection is correct and the concept of unreliability should be abandoned by critics and readers alike
+          trap: contradicts
+          why: The author resists the objection.
+        - text: readers never disagree about narrators
+          trap: contradicts
+          why: The author grants they sometimes do.
+        - text: Booth's definition is the only correct one
+          trap: too_strong
+          why: The author doesn't make this claim.
+        - text: unreliable narrators are rare
+          trap: not_present
+          why: Frequency isn't discussed.
+      tldr: It would undermine all interpretation.
+      steps:
+        - label: Locate
+          body: P4.
+        - label: Meaning
+          body: >-
+            "Proves too much" means it would condemn too much.
+      takeaway: >-
+        "Proves too much" means the reasoning would reach unacceptable conclusions.
+
+    - id: lsat-rc-0177
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The author's attitude toward the concept of the unreliable narrator is best described as
+      options:
+        - text: appreciative and willing to defend it
+          correct: true
+          why: The author explains its value and answers an objection to it.
+        - text: dismissive, because readers may disagree about what a work implies about its narrator's values
+          trap: wrong_viewpoint
+          why: That's the objection the author answers.
+        - text: indifferent
+          trap: distortion
+          why: The author engages with it at length.
+        - text: hostile toward Booth
+          trap: not_present
+          why: Booth is cited respectfully.
+        - text: uncertain whether it exists
+          trap: distortion
+          why: The author treats it as real.
+      tldr: Appreciative defender.
+      steps:
+        - label: Evidence
+          body: Value in P3; defense in P4.
+        - label: Tone
+          body: Appreciative.
+      takeaway: Authors who rebut objections usually support the view.
+
+    - id: lsat-rc-0178
+      type: rc_application
+      kps: [kp-rc-analogy]
+      difficulty: 5
+      prompt: Which one of the following narrators would best fit the passage's description of a typical unreliable narrator?
+      options:
+        - text: A butler who praises his own loyalty while describing, without noticing, how that loyalty led him to ignore his employer's wrongdoing
+          correct: true
+          why: He records details whose significance he misses, so the reader sees more than he does.
+        - text: A narrator who deliberately lies about a murder and confesses the truth in the novel's final chapter
+          trap: distortion
+          why: Deliberate lying isn't the typical case the passage describes.
+        - text: A narrator who describes events accurately and understands them fully
+          trap: wrong_direction
+          why: This narrator is reliable.
+        - text: A narrator who speaks very little
+          trap: not_present
+          why: Quantity of speech isn't the issue.
+        - text: A narrator who tells the story in the present tense
+          trap: not_present
+          why: Tense isn't relevant.
+      tldr: He misses the meaning of what he reports.
+      steps:
+        - label: Typical case
+          body: Misunderstands his own situation; records details without grasping them.
+        - label: Match
+          body: The butler.
+      takeaway: Match the specific mechanism the passage describes as typical.
+
+- passage:
+    id: lsat-rc-p27
+    title: The rhythm of the ice ages
+    domain: natural science
+    paragraphs:
+      - >-
+        Over the past several hundred thousand years, Earth has swung
+        repeatedly between long ice ages and shorter warm periods. In the
+        early twentieth century, the Serbian scientist Milutin Milankovitch
+        proposed that these swings are paced by slow changes in Earth's orbit
+        and in the tilt of its axis, which alter how much sunlight reaches high
+        northern latitudes in summer.
+      - >-
+        Three such changes are involved. The shape of Earth's orbit varies from
+        nearly circular to slightly elliptical over a cycle of about 100,000
+        years. The tilt of the axis varies over about 41,000 years. And the
+        direction in which the axis points shifts over roughly 23,000 years.
+        When summer sunlight in the north is weak, snow that falls in winter
+        may survive the summer, and ice sheets can grow.
+      - >-
+        For decades the theory was hard to test, because it required precise
+        records of past climate. In the 1970s, studies of ocean sediment cores
+        provided such records and found cycles matching all three periods.
+        The theory has since become the standard explanation for the timing of
+        ice ages.
+      - >-
+        A puzzle remains. Over the past million years or so, the dominant cycle
+        of ice ages has been about 100,000 years. Yet the change in orbital
+        shape that operates on that cycle has the weakest direct effect on
+        summer sunlight of the three. Most researchers think the answer lies in
+        feedbacks within the climate system, such as changes in ice sheets and
+        in atmospheric carbon dioxide, that amplify small orbital nudges. How
+        these feedbacks produce the 100,000-year rhythm is still debated.
+  items:
+    - id: lsat-rc-0179
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: Which one of the following most accurately expresses the main point of the passage?
+      options:
+        - text: Orbital changes are the accepted pacemaker of the ice ages, though why the 100,000-year cycle dominates remains debated.
+          correct: true
+          why: The passage presents the theory, its confirmation and the remaining puzzle.
+        - text: Ice ages are caused entirely by changes in atmospheric carbon dioxide, with orbital changes playing no role.
+          trap: contradicts
+          why: The passage treats orbital changes as the standard explanation.
+        - text: Milankovitch's theory has been disproven by ocean sediment cores.
+          trap: contradicts
+          why: The cores supported it.
+        - text: Earth's axis tilts over a cycle of about 41,000 years.
+          trap: too_narrow
+          why: This is a detail.
+        - text: Ice ages will never occur again.
+          trap: not_present
+          why: The future isn't discussed.
+      tldr: Accepted theory, open puzzle.
+      steps:
+        - label: Map
+          body: P1 theory; P2 mechanism; P3 confirmation; P4 puzzle.
+        - label: Main point
+          body: Accepted with an open puzzle.
+      takeaway: >-
+        "A puzzle remains" paragraphs belong in the main point.
+
+    - id: lsat-rc-0180
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, ice sheets can grow when
+      options:
+        - text: weak summer sunlight lets winter snow survive the summer
+          correct: true
+          why: P2 describes this mechanism.
+        - text: summer sunlight in the north is unusually strong and melts the sea ice, adding moisture to the air
+          trap: contradicts
+          why: Weak sunlight, not strong, allows growth.
+        - text: Earth's orbit is perfectly circular
+          trap: not_present
+          why: The passage doesn't link a circular orbit directly to growth.
+        - text: carbon dioxide levels rise
+          trap: not_present
+          why: This isn't given as a cause of growth.
+        - text: ocean sediments accumulate
+          trap: not_present
+          why: Sediments are records, not causes.
+      tldr: Snow survives weak summers.
+      steps:
+        - label: Locate
+          body: P2, last sentence.
+        - label: Match
+          body: Weak summer sunlight.
+      takeaway: Cause-and-effect detail questions often hinge on a direction word like "weak."
+
+    - id: lsat-rc-0181
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The third paragraph serves primarily to
+      options:
+        - text: explain how the theory came to be confirmed
+          correct: true
+          why: It describes the sediment records that matched the predicted cycles.
+        - text: present a challenge to the theory, which later sediment records raised about the timing of ice ages
+          trap: distortion
+          why: The challenge comes in P4.
+        - text: describe the three orbital changes
+          trap: distortion
+          why: That's P2.
+        - text: introduce Milankovitch
+          trap: distortion
+          why: That's P1.
+        - text: argue that ice ages are caused by feedbacks
+          trap: distortion
+          why: Feedbacks are in P4.
+      tldr: Confirmation.
+      steps:
+        - label: P3
+          body: Testing was hard; cores matched the cycles; it became standard.
+        - label: Role
+          body: It reports the evidence that confirmed the theory; the challenge waits for P4.
+      takeaway: >-
+        Identify each paragraph's job: theory, mechanism, evidence, puzzle.
+
+    - id: lsat-rc-0182
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: The passage suggests that the 100,000-year cycle is puzzling because
+      options:
+        - text: the orbital change on that cycle has the weakest direct effect on summer sunlight
+          correct: true
+          why: P4 says this is the source of the puzzle.
+        - text: no ocean sediment cores show any cycle of about 100,000 years, despite searches in several oceans
+          trap: contradicts
+          why: The cores found all three periods.
+        - text: the tilt of Earth's axis doesn't change
+          trap: contradicts
+          why: The tilt changes over 41,000 years.
+        - text: Milankovitch predicted only a 23,000-year cycle
+          trap: not_present
+          why: The passage says he proposed all three changes pace the swings.
+        - text: carbon dioxide doesn't affect climate
+          trap: contradicts
+          why: The passage treats CO₂ as a possible feedback.
+      tldr: The dominant cycle has the weakest direct push.
+      steps:
+        - label: Locate
+          body: P4, "Yet..."
+        - label: Match
+          body: Weakest effect, strongest rhythm.
+      takeaway: Puzzles are usually stated right after "yet."
+
+    - id: lsat-rc-0183
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-extreme-language]
+      difficulty: 4
+      prompt: Which one of the following is most strongly supported by the passage?
+      options:
+        - text: Effects within the climate system can make the climate's response much larger than the orbital change alone would produce.
+          correct: true
+          why: Most researchers think feedbacks amplify small orbital nudges.
+        - text: The exact mechanism producing the 100,000-year rhythm has been fully explained, and researchers now agree on it.
+          trap: contradicts
+          why: The passage says it's still debated.
+        - text: Orbital changes have no effect on climate.
+          trap: contradicts
+          why: The passage says they pace the ice ages.
+        - text: Ocean sediment cores are unreliable.
+          trap: contradicts
+          why: They provided the confirming records.
+        - text: Warm periods last longer than ice ages.
+          trap: contradicts
+          why: The passage calls warm periods shorter.
+      tldr: Feedbacks amplify.
+      steps:
+        - label: Locate
+          body: P4, "amplify small orbital nudges."
+        - label: Match
+          body: The response exceeds the push.
+      takeaway: Supported answers match the passage's hedges ("most researchers think").
+
+    - id: lsat-rc-0184
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The author's attitude toward Milankovitch's theory is best described as
+      options:
+        - text: accepting, while noting an unresolved problem
+          correct: true
+          why: The author calls it the standard explanation and describes the remaining puzzle.
+        - text: skeptical, since the strongest cycle has the weakest effect on sunlight and therefore shows the theory is wrong
+          trap: too_strong
+          why: The author treats the puzzle as open, not as a refutation.
+        - text: hostile
+          trap: wrong_direction
+          why: No hostility appears.
+        - text: dismissive
+          trap: wrong_direction
+          why: The author accepts it.
+        - text: uncritically certain that every detail is settled
+          trap: too_strong
+          why: The author notes debate.
+      tldr: Accepting, with a caveat.
+      steps:
+        - label: Evidence
+          body: >-
+            "Standard explanation"; "a puzzle remains."
+        - label: Tone
+          body: Qualified acceptance.
+      takeaway: Accepting a theory and noting a puzzle aren't in tension.
+
+    - id: lsat-rc-0185
+      type: rc_application
+      kps: [kp-rc-analogy]
+      difficulty: 5
+      prompt: Which one of the following is most analogous to the explanation that most researchers favor for the 100,000-year puzzle?
+      options:
+        - text: A small push sets off a rockslide much bigger than the push itself, because the loose rock was ready to move.
+          correct: true
+          why: A small trigger produces a large effect through processes that amplify it, like climate feedbacks.
+        - text: A heavy weight pressing on a spring compresses it in exact proportion to the weight.
+          trap: wrong_direction
+          why: This is a proportional response, not amplification.
+        - text: A light switch turns a lamp on and off.
+          trap: not_present
+          why: This is a simple on-off cause, not amplification.
+        - text: Rain fills a bucket slowly over time.
+          trap: not_present
+          why: This is gradual accumulation without amplification.
+        - text: A thermostat keeps a room at a steady temperature.
+          trap: wrong_direction
+          why: This damps change rather than amplifying it.
+      tldr: A small trigger, a big amplified response.
+      steps:
+        - label: Explanation
+          body: Feedbacks amplify a weak orbital nudge.
+        - label: Match
+          body: A small push, a large rockslide.
+      takeaway: Amplification analogies need a disproportionately large response.

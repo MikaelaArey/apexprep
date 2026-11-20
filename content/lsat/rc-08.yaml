@@ -1,0 +1,724 @@
+# LSAT Reading Comprehension: original passages for ApexPrep. Not official LSAC content.
+# The correct option is listed first; the build shuffles answer order.
+
+- passage:
+    id: lsat-rc-p22
+    title: Can a machine make art?
+    domain: humanities
+    paragraphs:
+      - >-
+        When photography appeared in the nineteenth century, many critics
+        denied that it could be an art. A painting, they argued, is the product
+        of the painter's hand and judgment at every stroke, while a photograph
+        is made by a machine that records whatever happens to be in front of
+        it. The photographer, on this view, was at most a skilled technician.
+      - >-
+        Photographers answered in two ways. Some tried to make their pictures
+        look like paintings, using soft focus, elaborate staging and hand
+        retouching to show that a human sensibility had shaped the image.
+        Others took the opposite course, insisting that photography's value lay
+        precisely in what it did differently. The choice of subject, the moment
+        of exposure and the framing of a scene, they argued, demanded as much
+        judgment as any brushstroke, even though the camera did the recording.
+      - >-
+        The second response has proved more durable. The early critics had
+        assumed that artistic value depends on the artist's control over every
+        detail of a work's surface. But that assumption, once stated, looks
+        doubtful even for painting. Painters rely on materials whose behavior
+        they cannot fully control, and much of what we admire in a great
+        painting lies in its conception and composition rather than in the
+        individual strokes.
+      - >-
+        The debate over photography thus did more than settle the status of a
+        new medium. It forced critics to say what they had taken for granted
+        about art, and once that assumption was examined, it gave way. The
+        lesson is worth remembering whenever a new technology is said to be
+        incapable of producing art: the objection often reveals more about
+        critics' unstated assumptions than about the technology itself.
+  items:
+    - id: lsat-rc-0144
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: Which one of the following most accurately expresses the main point of the passage?
+      options:
+        - text: The photography debate showed that the objection to it rested on a doubtful assumption about art, a lesson that applies to new technologies.
+          correct: true
+          why: The passage traces the debate, exposes the critics' assumption and draws a general lesson.
+        - text: Photography is a superior art to painting, because the camera records scenes more accurately than any painter's hand.
+          trap: not_present
+          why: The author doesn't rank the arts.
+        - text: Photographers should imitate painters.
+          trap: wrong_direction
+          why: The author favors the response that embraced photography's differences.
+        - text: Painters fully control every detail of their work.
+          trap: contradicts
+          why: The author says they rely on materials they can't fully control.
+        - text: Nineteenth-century critics rejected photography.
+          trap: too_narrow
+          why: This is the starting point, not the main point.
+      tldr: The objection exposed an assumption, and the assumption failed.
+      steps:
+        - label: Map
+          body: P1 objection; P2 two responses; P3 second response wins; P4 lesson.
+        - label: Main point
+          body: Combine the exposed assumption with the lesson.
+      takeaway: When a passage ends with "the lesson," include it in the main point.
+
+    - id: lsat-rc-0145
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, some early photographers tried to show that their images had been shaped by a human sensibility by
+      options:
+        - text: using soft focus, staging and hand retouching
+          correct: true
+          why: P2 lists these techniques.
+        - text: refusing to photograph people, so that critics couldn't say they were simply recording portraits
+          trap: not_present
+          why: Subject matter isn't described this way.
+        - text: printing their photographs in black and white
+          trap: not_present
+          why: Color isn't mentioned.
+        - text: exhibiting only in galleries
+          trap: not_present
+          why: Exhibition venues aren't mentioned.
+        - text: emphasizing the moment of exposure
+          trap: wrong_viewpoint
+          why: That's the second group's argument.
+      tldr: Painterly techniques.
+      steps:
+        - label: Locate
+          body: P2, the first group.
+        - label: Match
+          body: The listed techniques.
+      takeaway: Keep the two groups' approaches separate.
+
+    - id: lsat-rc-0146
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 4
+      prompt: The author mentions that painters "rely on materials whose behavior they cannot fully control" in order to
+      options:
+        - text: show that the critics' assumption about control doesn't hold even for painting
+          correct: true
+          why: If painters lack full control, control can't be what makes painting art.
+        - text: argue that painting is less of an art than photography, since painters control less than they claim
+          trap: not_present
+          why: No ranking is made.
+        - text: explain why photographers used soft focus
+          trap: not_present
+          why: Soft focus is unrelated to this point.
+        - text: describe how paint is made
+          trap: not_present
+          why: Paint production isn't described.
+        - text: support the early critics' view
+          trap: wrong_direction
+          why: It undermines their view.
+      tldr: Even painters lack total control.
+      steps:
+        - label: Locate
+          body: P3, after "looks doubtful even for painting."
+        - label: Role
+          body: Evidence against the assumption.
+      takeaway: Turning an argument's assumption against its own favored case is a common move.
+
+    - id: lsat-rc-0147
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: The early critics described in the first paragraph would most likely have been most persuaded by an argument showing that
+      options:
+        - text: photographers control the details of an image's surface as closely as painters do
+          correct: true
+          why: Their objection rested on control over every detail, so showing such control would meet it on their terms.
+        - text: photographs sell for higher prices than paintings at major auctions in Europe and America
+          trap: out_of_scope
+          why: Price doesn't address their criterion.
+        - text: cameras are expensive machines
+          trap: true_irrelevant
+          why: Cost doesn't bear on artistic status.
+        - text: many people enjoy looking at photographs
+          trap: too_weak
+          why: Popularity doesn't address their objection.
+        - text: painters also use machines
+          trap: too_weak
+          why: This doesn't show photographers have control.
+      tldr: Meet their control standard.
+      steps:
+        - label: Criterion
+          body: Art requires control over every detail.
+        - label: Infer
+          body: Show photographers have that control.
+      takeaway: To persuade a group, use their own criterion.
+
+    - id: lsat-rc-0148
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The author's attitude toward the second group of photographers' response is best described as
+      options:
+        - text: approving
+          correct: true
+          why: The author says it proved more durable and supports its reasoning.
+        - text: skeptical, since the camera still did the recording and photographers had no control over the image's surface
+          trap: wrong_direction
+          why: The author defends this response.
+        - text: hostile
+          trap: wrong_direction
+          why: No hostility appears.
+        - text: neutral
+          trap: distortion
+          why: The author takes its side.
+        - text: amused
+          trap: not_present
+          why: No amusement is expressed.
+      tldr: Approving.
+      steps:
+        - label: Evidence
+          body: "Has proved more durable."
+        - label: Tone
+          body: Approval.
+      takeaway: >-
+        "Proved more durable" signals the author's endorsement.
+
+    - id: lsat-rc-0149
+      type: rc_application
+      kps: [kp-rc-analogy]
+      difficulty: 5
+      prompt: Which one of the following situations best illustrates the lesson stated in the last paragraph?
+      options:
+        - text: Critics who say music made with software isn't art turn out to assume that art requires playing every note by hand.
+          correct: true
+          why: The objection reveals an unstated assumption about art, as in the photography debate.
+        - text: Critics praise a new software program for making music, and composers quickly adopt it for their film scores.
+          trap: not_present
+          why: There's no objection or exposed assumption.
+        - text: Musicians refuse to use any new technology.
+          trap: not_present
+          why: This doesn't concern critics' assumptions.
+        - text: A new instrument is invented and becomes popular.
+          trap: not_present
+          why: No debate over artistic status appears.
+        - text: Critics disagree about which composer is the greatest.
+          trap: not_present
+          why: This isn't about a new technology.
+      tldr: An objection revealing a hidden assumption.
+      steps:
+        - label: Lesson
+          body: Objections to new media reveal critics' assumptions.
+        - label: Match
+          body: A parallel objection with its assumption exposed.
+      takeaway: Application answers need both the new technology and the exposed assumption.
+
+    - id: lsat-rc-0150
+      type: rc_function
+      kps: [kp-rc-structure]
+      difficulty: 4
+      prompt: Which one of the following best describes the role of the third paragraph in the passage?
+      options:
+        - text: It evaluates the two responses and shows why the critics' assumption fails.
+          correct: true
+          why: It says the second response lasted and argues the critics' assumption is doubtful even for painting.
+        - text: It introduces a third response by photographers, which combined elements of the first two.
+          trap: not_present
+          why: No third response appears.
+        - text: It defends the early critics against the photographers' replies.
+          trap: wrong_direction
+          why: It argues against the critics.
+        - text: It describes the history of painting.
+          trap: distortion
+          why: Painting is used as evidence, not as history.
+        - text: It summarizes the passage's main point.
+          trap: distortion
+          why: The general lesson comes in P4.
+      tldr: Evaluation and refutation.
+      steps:
+        - label: P3
+          body: Second response wins; the assumption fails.
+        - label: Check
+          body: The general lesson waits until P4.
+      takeaway: Middle paragraphs often evaluate; last paragraphs generalize.
+
+- passage:
+    id: lsat-rc-p23
+    title: Liability without fault
+    domain: law
+    paragraphs:
+      - >-
+        In most cases, a person who injures another is legally responsible only
+        if he was at fault, typically by acting carelessly. A driver who
+        exercised reasonable care and still caused an accident may owe nothing.
+        But the law also recognizes a narrower category of strict liability, in
+        which a person must pay for harm caused by certain activities even if
+        he took every reasonable precaution.
+      - >-
+        Strict liability has traditionally applied to activities that are
+        unusually dangerous even when carried out carefully, such as using
+        explosives or keeping wild animals. The justification usually offered
+        is one of fairness. A person who chooses to engage in such an activity
+        for his own benefit imposes a special risk on others, and it seems
+        right that he, rather than an innocent neighbor, should bear the cost
+        when that risk materializes.
+      - >-
+        Economists have offered a different justification. When a person is
+        liable only for careless conduct, he has reason to take care but no
+        reason to consider whether the activity is worth doing at all, or how
+        often to do it. Strict liability makes him bear the full expected cost
+        of the activity, including the harm that occurs despite care, and so
+        encourages him to engage in it only when its benefits exceed its total
+        costs.
+      - >-
+        The two justifications usually point in the same direction, but they
+        rest on different foundations. The fairness argument looks to the
+        relationship between the person who chose the risk and the person who
+        suffered from it. The economic argument looks forward, to the incentives
+        a rule creates. Where they diverge, as when applying strict liability
+        would have little effect on behavior but would shift costs onto someone
+        who seems blameless, courts must decide which consideration matters
+        more.
+  items:
+    - id: lsat-rc-0151
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: Which one of the following most accurately states the main point of the passage?
+      options:
+        - text: Strict liability is supported by fairness and economic arguments that usually agree but rest on different grounds.
+          correct: true
+          why: The passage presents both justifications and explains how they differ and when they diverge.
+        - text: Strict liability should replace fault-based liability in every case, since it gives people better incentives.
+          trap: too_strong
+          why: The passage describes a narrow category, not a replacement.
+        - text: Economists have shown the fairness argument to be mistaken.
+          trap: not_present
+          why: The passage presents them as different, not one refuting the other.
+        - text: Drivers who are careful owe nothing after an accident.
+          trap: too_narrow
+          why: This is an example from P1.
+        - text: Keeping wild animals is dangerous.
+          trap: too_narrow
+          why: This is an example.
+      tldr: Two justifications, usually aligned, differently grounded.
+      steps:
+        - label: Map
+          body: P1 definition; P2 fairness; P3 economics; P4 comparison.
+        - label: Main point
+          body: The comparison.
+      takeaway: When a passage presents two rationales and compares them, the comparison is usually the point.
+
+    - id: lsat-rc-0152
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, strict liability has traditionally applied to activities that are
+      options:
+        - text: unusually dangerous even when carried out carefully
+          correct: true
+          why: P2 states this.
+        - text: carried out carelessly by people who failed to take reasonable precautions against harm
+          trap: distortion
+          why: Careless conduct falls under ordinary fault-based liability.
+        - text: profitable
+          trap: not_present
+          why: Profit isn't the criterion.
+        - text: performed by businesses only
+          trap: not_present
+          why: The passage refers to "a person."
+        - text: illegal
+          trap: not_present
+          why: Legality isn't mentioned.
+      tldr: Dangerous even with care.
+      steps:
+        - label: Locate
+          body: P2, first sentence.
+        - label: Match
+          body: The stated category.
+      takeaway: Distinguish strict liability (no fault needed) from negligence (fault).
+
+    - id: lsat-rc-0153
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: According to the economic argument in the passage, a person liable only for careless conduct would have insufficient reason to
+      options:
+        - text: consider how often to carry out a risky activity
+          correct: true
+          why: P3 says fault-based liability gives reason to take care but not to consider whether or how often to do it.
+        - text: take reasonable care when carrying out the activity, since careful conduct protects him from liability
+          trap: contradicts
+          why: The passage says he has reason to take care.
+        - text: buy insurance
+          trap: not_present
+          why: Insurance isn't mentioned.
+        - text: avoid all activities
+          trap: too_strong
+          why: The argument doesn't concern avoiding everything.
+        - text: compensate victims of careless conduct
+          trap: contradicts
+          why: He is liable for careless conduct.
+      tldr: How much of the activity to do.
+      steps:
+        - label: Locate
+          body: P3, second sentence.
+        - label: Match
+          body: Whether and how often.
+      takeaway: The economic argument distinguishes care from activity level.
+
+    - id: lsat-rc-0154
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The last paragraph functions primarily to
+      options:
+        - text: contrast the foundations of the two justifications and note a case where they diverge
+          correct: true
+          why: It explains the backward-looking and forward-looking foundations and when they conflict.
+        - text: reject the economic justification in favor of fairness, since fairness looks at the actual relationship between the parties
+          trap: not_present
+          why: Neither justification is rejected.
+        - text: define strict liability
+          trap: distortion
+          why: That's P1.
+        - text: give examples of dangerous activities
+          trap: distortion
+          why: Examples are in P2.
+        - text: summarize court decisions
+          trap: not_present
+          why: No decisions are summarized.
+      tldr: Foundations and divergence.
+      steps:
+        - label: P4
+          body: Relationship versus incentives; a case of divergence.
+        - label: Eliminate
+          body: Neither rationale is rejected, so answers that pick a winner are out.
+      takeaway: Final paragraphs that compare often end with a hard case.
+
+    - id: lsat-rc-0155
+      type: rc_application
+      kps: [kp-rc-analogy]
+      difficulty: 5
+      prompt: Which one of the following cases best illustrates the divergence described in the last paragraph?
+      options:
+        - text: Making a person who inherited, and can't avoid, a dangerous site liable would change no one's behavior but would burden someone who chose no risk.
+          correct: true
+          why: Strict liability would have little incentive effect and would fall on someone who seems blameless.
+        - text: A blasting company that takes every precaution still causes damage, and it is held liable for the harm it caused to nearby homes.
+          trap: not_present
+          why: Here the two justifications agree.
+        - text: A careless driver causes an accident and is held liable.
+          trap: not_present
+          why: This is ordinary fault-based liability.
+        - text: A zoo keeps wild animals and charges admission.
+          trap: not_present
+          why: No divergence is illustrated.
+        - text: A company stops using explosives because of liability.
+          trap: wrong_direction
+          why: This shows the incentive working, not divergence.
+      tldr: No incentive effect, blameless payer.
+      steps:
+        - label: Divergence
+          body: Little effect on behavior; cost on a seemingly blameless party.
+        - label: Match
+          body: An unavoidable inherited risk.
+      takeaway: Find a case where one rationale applies and the other doesn't.
+
+    - id: lsat-rc-0156
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-viewpoints]
+      difficulty: 4
+      prompt: The fairness justification described in the second paragraph would most strongly support holding a person strictly liable when that person
+      options:
+        - text: chose to undertake a dangerous activity for his own benefit
+          correct: true
+          why: Fairness focuses on who chose to impose the risk.
+        - text: was forced by law to carry out a dangerous activity for the public's benefit, against his own wishes
+          trap: wrong_direction
+          why: He didn't choose the risk for his own benefit.
+        - text: was careless
+          trap: distortion
+          why: Carelessness is the basis for ordinary liability, not strict liability.
+        - text: could easily change his behavior
+          trap: wrong_viewpoint
+          why: That's the economic argument's concern.
+        - text: was a large company
+          trap: not_present
+          why: Size isn't part of the fairness argument.
+      tldr: Chose the risk for his own benefit.
+      steps:
+        - label: Fairness
+          body: The chooser, not the innocent neighbor, bears the cost.
+        - label: Apply
+          body: A voluntary, self-interested choice.
+      takeaway: Apply each rationale using its own key factor.
+
+    - id: lsat-rc-0157
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The author's attitude toward the two justifications of strict liability is best described as
+      options:
+        - text: evenhanded
+          correct: true
+          why: The author presents both and leaves the choice between them to courts.
+        - text: dismissive of both, as attempts to rationalize rules that courts adopted for other reasons
+          trap: not_present
+          why: The author presents both seriously.
+        - text: strongly favoring the economic one
+          trap: not_present
+          why: The author doesn't rank them.
+        - text: strongly favoring the fairness one
+          trap: not_present
+          why: The author doesn't rank them.
+        - text: confused
+          trap: not_present
+          why: The author distinguishes them clearly.
+      tldr: Evenhanded.
+      steps:
+        - label: Evidence
+          body: Both presented; "courts must decide."
+        - label: Tone
+          body: Neutral.
+      takeaway: Leaving a choice to others signals neutrality.
+
+- passage:
+    id: lsat-rc-p24
+    title: Dialects in birdsong
+    domain: natural science
+    paragraphs:
+      - >-
+        Many songbirds learn their songs rather than inheriting them. A young
+        male listens to adult males singing nearby during an early sensitive
+        period, then practices, gradually refining his attempts until they
+        match what he has heard. Birds raised in isolation from adult singers
+        often develop abnormal songs, showing that the specific song depends on
+        experience.
+      - >-
+        Because songs are learned locally, they can vary from place to place,
+        much as human dialects do. In some species, such as the white-crowned
+        sparrow, researchers have mapped neighborhoods of distinct song types
+        that can shift sharply over a few kilometers. These dialects can
+        persist for decades, passed from generation to generation of birds.
+      - >-
+        Why such dialects exist is less clear. One view holds that they are
+        simply a side effect of learning: small copying errors accumulate, and
+        isolated groups drift apart, just as isolated human communities develop
+        distinct accents. Another view holds that dialects serve a function,
+        perhaps helping birds recognize neighbors or allowing females to choose
+        mates adapted to local conditions.
+      - >-
+        Distinguishing the views is difficult because they make similar
+        predictions about where dialect boundaries fall. Some evidence favors a
+        functional role: in certain species, females respond more strongly to
+        songs of their own dialect, and males singing a local dialect may hold
+        territories more successfully. But such preferences could themselves be
+        learned side effects, and their effects on survival and reproduction
+        are hard to measure in the wild. For now, the most that can be said is
+        that dialects certainly arise from learning, and may also have been
+        shaped by its consequences.
+  items:
+    - id: lsat-rc-0158
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: Which one of the following most accurately expresses the main point of the passage?
+      options:
+        - text: Birdsong dialects come from local learning, but whether they also serve a function is unresolved.
+          correct: true
+          why: The passage establishes learning as the source and treats function as an open question.
+        - text: Birdsong dialects serve to help females choose mates adapted to local conditions.
+          trap: too_strong
+          why: This is one possibility the passage leaves unsettled.
+        - text: Songbirds inherit their songs from their parents genetically, which is why dialects persist across many generations.
+          trap: contradicts
+          why: The passage says songs are learned.
+        - text: Birds raised in isolation develop normal songs.
+          trap: contradicts
+          why: They often develop abnormal songs.
+        - text: White-crowned sparrows live in neighborhoods.
+          trap: too_narrow
+          why: This is a detail.
+      tldr: Learned for sure; functional maybe.
+      steps:
+        - label: Map
+          body: P1 learning; P2 dialects; P3 two views; P4 unresolved.
+        - label: Main point
+          body: The last sentence.
+      takeaway: >-
+        "For now, the most that can be said" often states the main point.
+
+    - id: lsat-rc-0159
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, birds raised in isolation from adult singers
+      options:
+        - text: often develop abnormal songs
+          correct: true
+          why: P1 states this.
+        - text: develop songs identical to those of their species, because the basic song is inherited genetically
+          trap: contradicts
+          why: The passage says they often develop abnormal songs.
+        - text: don't sing at all
+          trap: too_strong
+          why: They sing, but abnormally.
+        - text: learn songs faster
+          trap: not_present
+          why: Learning speed isn't mentioned.
+        - text: invent new dialects
+          trap: distortion
+          why: Abnormal songs aren't described as dialects.
+      tldr: Abnormal songs.
+      steps:
+        - label: Locate
+          body: P1, last sentence.
+        - label: Match
+          body: Abnormal.
+      takeaway: Don't upgrade "abnormal" to "none."
+
+    - id: lsat-rc-0160
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The author compares birdsong dialects to human accents in the third paragraph in order to
+      options:
+        - text: illustrate how dialects could arise as a side effect of learning in isolated groups
+          correct: true
+          why: The comparison supports the side-effect view.
+        - text: argue that birds and humans learn language in exactly the same way, through the same brain processes
+          trap: too_strong
+          why: The comparison is an illustration, not a claim of identity.
+        - text: show that dialects serve a function
+          trap: wrong_viewpoint
+          why: It supports the other view.
+        - text: explain why females prefer local songs
+          trap: distortion
+          why: Female preference is in P4.
+        - text: describe the white-crowned sparrow
+          trap: distortion
+          why: The sparrow is in P2.
+      tldr: Drift, like accents.
+      steps:
+        - label: Locate
+          body: P3, the first view.
+        - label: Role
+          body: An illustrative comparison.
+      takeaway: Comparisons often illustrate a mechanism.
+
+    - id: lsat-rc-0161
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: The passage suggests that the two views of dialects are hard to distinguish mainly because
+      options:
+        - text: both predict similar locations for dialect boundaries
+          correct: true
+          why: P4 says they make similar predictions about where boundaries fall.
+        - text: birds sing too quietly to be recorded accurately, especially in dense forest habitats
+          trap: not_present
+          why: Recording quality isn't mentioned.
+        - text: no one has mapped dialects
+          trap: contradicts
+          why: Researchers have mapped them.
+        - text: dialects don't last long
+          trap: contradicts
+          why: They can persist for decades.
+        - text: females don't respond to songs
+          trap: contradicts
+          why: In some species they do.
+      tldr: Similar predictions.
+      steps:
+        - label: Locate
+          body: P4, first sentence.
+        - label: Match
+          body: Similar predictions about boundaries.
+      takeaway: >-
+        "Difficult because" points to the stated reason.
+
+    - id: lsat-rc-0162
+      type: rc_function
+      kps: [kp-rc-function, kp-rc-viewpoints]
+      difficulty: 4
+      prompt: The author's statement that "such preferences could themselves be learned side effects" serves to
+      options:
+        - text: qualify evidence that seemed to favor a functional role
+          correct: true
+          why: It suggests the female preferences might not show function after all.
+        - text: reject the side-effect view, since learned preferences show that dialects matter to birds
+          trap: contradicts
+          why: It gives the side-effect view a way to explain the evidence.
+        - text: prove that dialects have no function
+          trap: too_strong
+          why: It raises a possibility; it doesn't prove anything.
+        - text: describe how females learn songs
+          trap: not_present
+          why: Female learning isn't described.
+        - text: summarize the passage
+          trap: distortion
+          why: The summary comes in the last sentence.
+      tldr: The evidence may not show function.
+      steps:
+        - label: Locate
+          body: P4, after the evidence for function.
+        - label: Role
+          body: A qualification.
+      takeaway: >-
+        "But such X could themselves be Y" usually qualifies the preceding evidence.
+
+    - id: lsat-rc-0163
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The author's attitude toward the question of whether dialects serve a function is best described as
+      options:
+        - text: open-minded and undecided
+          correct: true
+          why: The author presents evidence on both sides and says they "may" have been shaped by consequences.
+        - text: convinced that dialects have no function at all, since they arise from copying errors
+          trap: too_strong
+          why: The author allows that function may play a role.
+        - text: convinced that dialects serve a function
+          trap: too_strong
+          why: The author says it's unresolved.
+        - text: dismissive of the question as unimportant
+          trap: not_present
+          why: The author treats it seriously.
+        - text: impatient with researchers
+          trap: not_present
+          why: No impatience appears.
+      tldr: Undecided.
+      steps:
+        - label: Evidence
+          body: "For now, the most that can be said..."
+        - label: Tone
+          body: Open-minded.
+      takeaway: Hedged conclusions signal an undecided author.
+
+    - id: lsat-rc-0164
+      type: rc_application
+      kps: [kp-rc-strengthen]
+      difficulty: 5
+      prompt: Which one of the following findings would most strongly support the view that dialects serve a function?
+      options:
+        - text: Females that mate with local-dialect males raise more surviving young than those mating with outsiders, even when the outsiders are otherwise similar.
+          correct: true
+          why: A measured survival advantage tied to dialect is what the passage says is hard to show.
+        - text: Dialect boundaries in one species shift gradually over many decades, as songs are passed from older to younger birds.
+          trap: too_weak
+          why: Gradual change fits either view.
+        - text: Young birds copy songs imperfectly.
+          trap: wrong_viewpoint
+          why: This supports the side-effect view.
+        - text: Some species have no dialects.
+          trap: too_weak
+          why: This doesn't bear on function in species that have them.
+        - text: Isolated groups of birds develop different songs.
+          trap: wrong_viewpoint
+          why: This fits the side-effect view.
+      tldr: A real reproductive advantage.
+      steps:
+        - label: Gap
+          body: Effects on survival and reproduction are hard to measure.
+        - label: Strengthen
+          body: Measure them.
+      takeaway: Strengthen by supplying the missing evidence the passage identifies.
