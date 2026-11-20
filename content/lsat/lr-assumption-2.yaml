@@ -1,0 +1,933 @@
+# LSAT Logical Reasoning: Necessary Assumption questions, part 2. Original items written for ApexPrep.
+# The correct option is listed first; the build shuffles answer order.
+
+- id: lsat-lr-0325
+  type: necessary_assumption
+  kps: [kp-lsat-negation-test]
+  difficulty: 2
+  stimulus: >-
+    The bakery should add gluten-free bread to its menu. Several customers have
+    asked for it, and it would attract new customers who avoid gluten.
+  prompt: Which one of the following is an assumption on which the argument depends?
+  options:
+    - text: Adding gluten-free bread wouldn't drive away more customers than it attracts.
+      correct: true
+      why: Negate it and the change loses customers overall, which undercuts the recommendation.
+    - text: Most of the bakery's customers avoid gluten, and many of them have asked for more options.
+      trap: too_strong
+      why: The argument needs only some new customers, not most current ones.
+    - text: Gluten-free bread is healthier than regular bread.
+      trap: out_of_scope
+      why: Health isn't part of the argument.
+    - text: The bakery's competitors already sell gluten-free bread.
+      trap: true_irrelevant
+      why: The argument doesn't depend on what competitors do.
+    - text: Gluten-free bread costs less to make than regular bread.
+      trap: too_strong
+      why: The argument doesn't need lower costs.
+  tldr: The addition mustn't cost more customers than it gains.
+  steps:
+    - label: Argument
+      body: Customers asked, and it would attract new ones, so add it.
+    - label: Negation test
+      body: If it drove away more customers than it drew, the case collapses.
+  takeaway: A necessary assumption, negated, destroys the argument.
+
+- id: lsat-lr-0326
+  type: necessary_assumption
+  kps: [kp-lsat-negation-test, kp-lsat-rival-cause]
+  difficulty: 3
+  stimulus: >-
+    After the town planted trees along Maple Street, summer temperatures on
+    the street dropped by several degrees. So the trees cooled the street.
+  prompt: The argument requires the assumption that
+  options:
+    - text: summers weren't simply cooler overall in the years after the trees were planted
+      correct: true
+      why: Negate it, and cooler summers in general explain the drop, not the trees.
+    - text: trees cool streets more than any other kind of plant does, including shrubs and grasses
+      trap: too_strong
+      why: The argument doesn't compare trees with other plants.
+    - text: Maple Street was the hottest street in town
+      trap: not_present
+      why: The argument doesn't depend on this.
+    - text: residents of Maple Street support planting more trees
+      trap: out_of_scope
+      why: Support isn't relevant.
+    - text: the trees will keep growing
+      trap: out_of_scope
+      why: Future growth isn't needed.
+  tldr: The drop must not be just a cooler summer.
+  steps:
+    - label: Argument
+      body: Trees, then cooler street.
+    - label: Assumption
+      body: No general cooling explains it.
+  takeaway: Causal arguments assume the rival explanations don't hold.
+  siblings: [lsat-lr-0325]
+
+- id: lsat-lr-0327
+  type: necessary_assumption
+  kps: [kp-lsat-negation-test, kp-lsat-new-term]
+  difficulty: 3
+  stimulus: >-
+    Candidates for the conservatory's piano program must perform a piece by
+    Chopin at their audition. Tomas has never learned a piece by Chopin. So
+    Tomas will not be admitted to the piano program this year.
+  prompt: The argument assumes which one of the following?
+  options:
+    - text: Tomas won't learn a Chopin piece before his audition.
+      correct: true
+      why: Negate it, and Tomas could learn one in time and meet the requirement.
+    - text: Tomas is not a talented pianist, as his teachers have noted on several occasions.
+      trap: out_of_scope
+      why: Talent isn't the issue; the requirement is.
+    - text: Chopin is the most difficult composer for the piano.
+      trap: out_of_scope
+      why: Difficulty isn't needed.
+    - text: Every candidate who performs Chopin is admitted.
+      trap: reversal
+      why: The argument treats Chopin as necessary, not sufficient.
+    - text: Tomas has applied to the program before.
+      trap: true_irrelevant
+      why: Past applications don't matter.
+  tldr: He must not learn one in time.
+  steps:
+    - label: Gap
+      body: >-
+        "Has never learned" is about the past; the audition is in the future.
+    - label: Assumption
+      body: He won't learn one before then.
+  takeaway: Watch for time shifts between premise and conclusion.
+
+- id: lsat-lr-0328
+  type: necessary_assumption
+  kps: [kp-lsat-negation-test]
+  difficulty: 4
+  stimulus: >-
+    The company's new website has a simpler checkout process than the old one.
+    Since a complicated checkout is a major reason shoppers abandon their
+    carts, the new website will lead to more completed sales.
+  prompt: Which one of the following is an assumption required by the argument?
+  options:
+    - text: The new website doesn't create other problems that drive shoppers away at a similar rate.
+      correct: true
+      why: Negate it, and new problems could cancel the benefit of the simpler checkout.
+    - text: Complicated checkouts are the only reason shoppers abandon their carts.
+      trap: too_strong
+      why: The argument says "a major reason," not the only one.
+    - text: The new website was expensive to build, and it took the company's designers more than a year to complete.
+      trap: out_of_scope
+      why: Cost doesn't matter to the argument.
+    - text: Most shoppers prefer the new website's design.
+      trap: too_strong
+      why: Preference for the design isn't required.
+    - text: The old website had more products for sale.
+      trap: wrong_direction
+      why: Fewer products would, if anything, hurt sales.
+  tldr: The new site must not add offsetting problems.
+  steps:
+    - label: Argument
+      body: Simpler checkout, so more sales.
+    - label: Assumption
+      body: Nothing else about the new site cancels the gain.
+  takeaway: Arguments about improvements assume no offsetting harm.
+  siblings: [lsat-lr-0325]
+
+- id: lsat-lr-0329
+  type: necessary_assumption
+  kps: [kp-lsat-negation-test, kp-lsat-sampling]
+  difficulty: 3
+  stimulus: >-
+    In a survey of the town's dog owners, most said they would use a
+    fenced dog park if one were built. So a dog park would be heavily used by
+    the town's residents.
+  prompt: The argument depends on the assumption that
+  options:
+    - text: the town has enough dog owners for "most of them" to amount to heavy use
+      correct: true
+      why: Negate it, and even if most owners use the park, there may be too few to make it busy.
+    - text: dog parks are more popular than other kinds of parks, especially with families who have young children
+      trap: irrelevant_comparison
+      why: The argument doesn't compare parks.
+    - text: every dog owner in the town would use the park daily
+      trap: too_strong
+      why: The argument needs much less than this.
+    - text: the park would be free to use
+      trap: too_strong
+      why: Low fees could still allow heavy use.
+    - text: dogs are healthier when they exercise in parks
+      trap: out_of_scope
+      why: Dog health isn't part of the argument.
+  tldr: Enough dog owners for heavy use.
+  steps:
+    - label: Gap
+      body: >-
+        "Most owners" might be a small number of people.
+    - label: Assumption
+      body: The number is large enough.
+  takeaway: Percentages assume a base large enough to matter.
+
+- id: lsat-lr-0330
+  type: necessary_assumption
+  kps: [kp-lsat-negation-test]
+  difficulty: 4
+  stimulus: >-
+    The library should replace its printed encyclopedias with an online
+    subscription. The online version is updated constantly, while the printed
+    set is now eight years out of date.
+  prompt: Which one of the following is an assumption on which the argument relies?
+  options:
+    - text: Library patrons would be able to use the online version.
+      correct: true
+      why: Negate it, and patrons couldn't benefit from the up-to-date version, so replacement wouldn't make sense.
+    - text: The online subscription costs less than a new printed set.
+      trap: too_strong
+      why: The argument rests on currency, not cost.
+    - text: Printed encyclopedias are no longer being produced by any publisher, though some libraries still buy used sets.
+      trap: not_present
+      why: The argument doesn't depend on this.
+    - text: The library's patrons prefer reading on screens to reading on paper.
+      trap: too_strong
+      why: A preference isn't required; access is.
+    - text: The online version contains more articles than the printed set.
+      trap: too_strong
+      why: The argument is about being up to date, not size.
+  tldr: Patrons must be able to use the online version.
+  steps:
+    - label: Argument
+      body: Online is current; print is outdated; so switch.
+    - label: Negation
+      body: If patrons can't use it, switching helps no one.
+  takeaway: Recommendations assume the recommended option is actually usable.
+
+- id: lsat-lr-0331
+  type: necessary_assumption
+  kps: [kp-lsat-negation-test, kp-lsat-rival-cause]
+  difficulty: 4
+  stimulus: >-
+    Students who used the school's new math tutoring program improved their
+    test scores more than students who didn't. So the tutoring program
+    improved students' math skills.
+  prompt: The argument assumes which one of the following?
+  options:
+    - text: The students who used the program weren't simply the ones already about to improve.
+      correct: true
+      why: Negate it, and the gain reflects who chose the program, not what it did.
+    - text: The tutoring program is the best way to improve math skills, better than smaller classes or extra homework.
+      trap: too_strong
+      why: The argument doesn't compare it with all other methods.
+    - text: All students should use the tutoring program.
+      trap: out_of_scope
+      why: This is a recommendation the argument doesn't make.
+    - text: Math tests measure only memorization.
+      trap: wrong_direction
+      why: If true, higher scores might not reflect skills, which weakens the argument.
+    - text: The tutors were paid for their work.
+      trap: true_irrelevant
+      why: Pay doesn't matter.
+  tldr: The participants mustn't have been improving anyway.
+  steps:
+    - label: Argument
+      body: Program users improved more, so the program worked.
+    - label: Assumption
+      body: No self-selection explains the gain.
+  takeaway: Comparisons between chosen groups assume the groups were otherwise comparable.
+  siblings: [lsat-lr-0326]
+
+- id: lsat-lr-0332
+  type: necessary_assumption
+  kps: [kp-lsat-negation-test, kp-lsat-new-term]
+  difficulty: 3
+  stimulus: >-
+    The new dishwasher uses less water than any other model on the market. So
+    households that buy it will lower their water bills.
+  prompt: Which one of the following is an assumption required by the argument?
+  options:
+    - text: Households that buy it won't run it so much more often that they use more water overall.
+      correct: true
+      why: Negate it, and more frequent use could raise total water use and bills.
+    - text: The new dishwasher is the most expensive model on the market.
+      trap: out_of_scope
+      why: Price doesn't affect water bills.
+    - text: Every household that buys it currently washes dishes by hand.
+      trap: too_strong
+      why: Households replacing another dishwasher could also save.
+    - text: Water bills depend only on how much water a dishwasher uses, not on showers, laundry or watering gardens.
+      trap: too_strong
+      why: The argument needs only that the dishwasher's savings lower the bill.
+    - text: Other dishwasher makers will soon release more efficient models.
+      trap: out_of_scope
+      why: Future models don't affect this argument.
+  tldr: Using it more mustn't erase the savings.
+  steps:
+    - label: Gap
+      body: Less water per load doesn't mean less water overall.
+    - label: Assumption
+      body: Usage doesn't rise enough to cancel the savings.
+  takeaway: Efficiency gains assume behavior doesn't change to offset them.
+  siblings: [lsat-lr-0328]
+
+- id: lsat-lr-0333
+  type: necessary_assumption
+  kps: [kp-lsat-negation-test]
+  difficulty: 2
+  stimulus: >-
+    Jada should take the bus to the airport instead of driving. The bus costs
+    less than parking at the airport for a week.
+  prompt: The argument depends on which one of the following assumptions?
+  options:
+    - text: Taking the bus wouldn't cause Jada to miss her flight.
+      correct: true
+      why: Negate it, and saving money wouldn't make the bus the better choice.
+    - text: The bus is the cheapest way to reach the airport, cheaper even than getting a ride from a friend.
+      trap: too_strong
+      why: The argument only compares the bus with driving and parking.
+    - text: Jada has flown from this airport before.
+      trap: true_irrelevant
+      why: Her travel history doesn't matter.
+    - text: Driving to the airport is more stressful than taking the bus.
+      trap: too_strong
+      why: Stress isn't needed for the argument.
+    - text: The airport's parking prices have risen recently.
+      trap: true_irrelevant
+      why: Price trends don't matter; the current comparison does.
+  tldr: The bus must get her there on time.
+  steps:
+    - label: Argument
+      body: Bus is cheaper, so take the bus.
+    - label: Negation
+      body: If the bus made her miss her flight, the savings wouldn't matter.
+  takeaway: Cost-based recommendations assume the cheaper option still meets the basic goal.
+
+- id: lsat-lr-0334
+  type: necessary_assumption
+  kps: [kp-lsat-negation-test, kp-lsat-analogy]
+  difficulty: 4
+  stimulus: >-
+    In laboratory mice, a new drug slowed the growth of tumors. So the drug
+    will probably slow tumor growth in human cancer patients.
+  prompt: The argument requires assuming that
+  options:
+    - text: the drug doesn't slow mouse tumors by a mechanism humans lack
+      correct: true
+      why: Negate it, and the mouse result says little about humans.
+    - text: the drug has no side effects in humans, even at the high doses used in the mouse experiments
+      trap: too_strong
+      why: Side effects don't bear on whether it slows tumors.
+    - text: all human cancers grow at the same rate
+      trap: too_strong
+      why: The argument doesn't need this.
+    - text: mice are more likely than humans to develop tumors
+      trap: irrelevant_comparison
+      why: How often tumors occur isn't relevant.
+    - text: the drug will be cheap to produce
+      trap: out_of_scope
+      why: Cost is irrelevant.
+  tldr: The drug's mechanism must carry over to humans.
+  steps:
+    - label: Argument
+      body: Works in mice, so likely in humans.
+    - label: Assumption
+      body: The relevant mechanism is shared.
+  takeaway: Animal-to-human arguments assume the relevant biology is shared.
+
+- id: lsat-lr-0335
+  type: necessary_assumption
+  kps: [kp-lsat-negation-test, kp-lsat-new-term]
+  difficulty: 4
+  stimulus: >-
+    Ms. Tan is the most popular teacher at the school. So she should be chosen
+    to give the graduation speech.
+  prompt: Which one of the following is an assumption on which the argument depends?
+  options:
+    - text: Popularity is relevant to choosing who should give the graduation speech.
+      correct: true
+      why: Negate it, and her popularity is no reason to choose her.
+    - text: Ms. Tan is the best public speaker at the school, and she has given speeches at several school events.
+      trap: too_strong
+      why: The argument rests on popularity, not speaking skill.
+    - text: Every student at the school likes Ms. Tan.
+      trap: too_strong
+      why: Being the most popular doesn't require universal approval.
+    - text: Ms. Tan has given a graduation speech before.
+      trap: true_irrelevant
+      why: Past speeches aren't needed.
+    - text: Students vote on who gives the graduation speech.
+      trap: not_present
+      why: The selection process isn't needed.
+  tldr: Popularity must count in choosing the speaker.
+  steps:
+    - label: Gap
+      body: Premise is about popularity; conclusion is about the speech.
+    - label: Assumption
+      body: Popularity matters for the choice.
+  takeaway: When a premise and conclusion use different concepts, the argument assumes they're linked.
+
+- id: lsat-lr-0336
+  type: necessary_assumption
+  kps: [kp-lsat-negation-test]
+  difficulty: 5
+  stimulus: >-
+    Archaeologist: The carved stone found at the site must have been used in
+    religious ceremonies. It bears symbols that appear on the walls of the
+    temple at the center of the site, and those symbols appear nowhere else in
+    the region.
+  prompt: The archaeologist's argument assumes which one of the following?
+  options:
+    - text: The symbols weren't also used for some purpose other than religious ceremonies.
+      correct: true
+      why: Negate it, and the symbols might mark a non-religious use, breaking the link.
+    - text: The temple was the largest building at the site, and it took several generations to complete.
+      trap: true_irrelevant
+      why: Size doesn't matter to the inference.
+    - text: All carved stones at the site were used in ceremonies.
+      trap: too_strong
+      why: The argument is about this stone only.
+    - text: The symbols were carved by the same artist who carved the temple walls.
+      trap: too_strong
+      why: The same artist isn't required.
+    - text: Religious ceremonies were held only in the temple.
+      trap: too_strong
+      why: The argument doesn't depend on where ceremonies were held.
+  tldr: The symbols must not have had another use.
+  steps:
+    - label: Argument
+      body: Temple symbols on the stone, so a religious use.
+    - label: Assumption
+      body: The symbols signal religion, not something else.
+  takeaway: Inferences from shared markings assume the markings carry the same meaning.
+
+- id: lsat-lr-0337
+  type: necessary_assumption
+  kps: [kp-lsat-negation-test]
+  difficulty: 3
+  stimulus: >-
+    To reduce costs, the hospital plans to switch to a cheaper brand of
+    surgical gloves. Hospital administrators say the switch will save the
+    hospital thousands of dollars a year.
+  prompt: The administrators' claim assumes that
+  options:
+    - text: the cheaper gloves won't tear so often that staff use many more of them
+      correct: true
+      why: Negate it, and using more gloves could erase the savings.
+    - text: the cheaper gloves are made in the same country as the current ones
+      trap: true_irrelevant
+      why: Where they're made doesn't matter.
+    - text: surgeons prefer the cheaper gloves, which some find easier to put on during long operations
+      trap: too_strong
+      why: Preference isn't required for savings.
+    - text: the hospital spends more on gloves than on any other supply
+      trap: too_strong
+      why: The claim needs only that savings occur.
+    - text: other hospitals use the cheaper brand
+      trap: true_irrelevant
+      why: What others use doesn't matter.
+  tldr: Cheaper gloves must not be used up faster.
+  steps:
+    - label: Claim
+      body: Cheaper gloves save money.
+    - label: Assumption
+      body: Usage doesn't rise enough to offset the price.
+  takeaway: Savings from a cheaper unit assume the number of units doesn't rise to compensate.
+  siblings: [lsat-lr-0332]
+
+- id: lsat-lr-0338
+  type: necessary_assumption
+  kps: [kp-lsat-negation-test, kp-lsat-rival-cause]
+  difficulty: 4
+  stimulus: >-
+    Over the past year, sales of the company's software rose by 40 percent.
+    The marketing director attributes the rise to the company's new television
+    ads, which began running a year ago.
+  prompt: Which one of the following is an assumption on which the director's reasoning depends?
+  options:
+    - text: The company didn't cut its software prices sharply during the same year.
+      correct: true
+      why: Negate it, and a big price cut explains the rise instead of the ads.
+    - text: Television ads are more effective than online ads, especially for software aimed at small businesses.
+      trap: irrelevant_comparison
+      why: The argument doesn't compare ad types.
+    - text: The new ads won industry awards.
+      trap: true_irrelevant
+      why: Awards aren't needed.
+    - text: Every customer who bought the software saw the ads.
+      trap: too_strong
+      why: The ads could raise sales without reaching everyone.
+    - text: The company's competitors didn't advertise on television.
+      trap: too_strong
+      why: Competitors' ads aren't required to be absent.
+  tldr: No big price cut explains the rise.
+  steps:
+    - label: Argument
+      body: Ads began, then sales rose.
+    - label: Assumption
+      body: No rival cause, like a price cut.
+  takeaway: Necessary assumptions often rule out one specific alternative.
+  siblings: [lsat-lr-0331]
+
+- id: lsat-lr-0339
+  type: necessary_assumption
+  kps: [kp-lsat-negation-test, kp-lsat-new-term]
+  difficulty: 3
+  stimulus: >-
+    The city's new recycling bins are larger than the old ones. So residents
+    will recycle more.
+  prompt: The argument assumes that
+  options:
+    - text: bin size limited how much some residents recycled
+      correct: true
+      why: Negate it, and bigger bins wouldn't change anything.
+    - text: all residents will use the new bins every week, including those who live in apartment buildings
+      trap: too_strong
+      why: The argument needs only that some recycle more.
+    - text: recycling saves the city money
+      trap: out_of_scope
+      why: Savings aren't part of the argument.
+    - text: larger bins are more expensive
+      trap: out_of_scope
+      why: Cost isn't relevant.
+    - text: residents prefer the new bins' color
+      trap: true_irrelevant
+      why: Color isn't relevant.
+  tldr: Small bins must have been holding people back.
+  steps:
+    - label: Gap
+      body: Bigger bins help only if size was a constraint.
+    - label: Negation
+      body: If no one was limited by size, nothing changes.
+  takeaway: A change helps only if the old condition was actually a limit.
+
+- id: lsat-lr-0340
+  type: necessary_assumption
+  kps: [kp-lsat-negation-test]
+  difficulty: 5
+  stimulus: >-
+    Philosopher: An action is morally praiseworthy only if it is done for the
+    right reasons. Elena returned the lost wallet only because she hoped for a
+    reward. So her action was not morally praiseworthy.
+  prompt: Which one of the following is an assumption required by the philosopher's argument?
+  options:
+    - text: Hoping for a reward isn't a right reason for returning a lost wallet.
+      correct: true
+      why: Negate it, and Elena acted for the right reason, so the conclusion fails.
+    - text: Elena has returned lost items before, each time after a reward was offered by the owner.
+      trap: true_irrelevant
+      why: Her past behavior doesn't bear on this action's motive.
+    - text: Most people who return lost wallets do so for the right reasons.
+      trap: true_irrelevant
+      why: Other people's motives don't matter.
+    - text: Elena received a reward.
+      trap: true_irrelevant
+      why: Whether she got one doesn't affect her reason.
+    - text: Every action done for the right reasons is praiseworthy.
+      trap: reversal
+      why: The argument uses right reasons as necessary, not sufficient.
+  tldr: Reward-seeking must not count as a right reason.
+  steps:
+    - label: Rule
+      body: Praiseworthy → right reasons.
+    - label: Gap
+      body: The argument needs reward-seeking to be a wrong reason.
+  takeaway: Applying a principle assumes the case fits its terms.
+
+- id: lsat-lr-0341
+  type: necessary_assumption
+  kps: [kp-lsat-negation-test, kp-lsat-plan]
+  difficulty: 4
+  stimulus: >-
+    To shorten lines at its entrance, an amusement park plans to let visitors
+    buy tickets online in advance. Park managers expect the lines to become
+    much shorter.
+  prompt: The managers' expectation depends on the assumption that
+  options:
+    - text: a large share of visitors will buy tickets online
+      correct: true
+      why: Negate it, and few visitors skip the ticket line, so lines stay long.
+    - text: online tickets will cost less than tickets at the gate, at least on weekends and holidays
+      trap: too_strong
+      why: Visitors might buy online for convenience even without a discount.
+    - text: the park's rides have short lines
+      trap: out_of_scope
+      why: Ride lines aren't the issue.
+    - text: competing parks already sell tickets online
+      trap: true_irrelevant
+      why: Competitors don't matter.
+    - text: all visitors have smartphones
+      trap: too_strong
+      why: Visitors could buy online at home on computers.
+  tldr: Enough visitors must use the online option.
+  steps:
+    - label: Plan
+      body: Online tickets to shorten lines.
+    - label: Assumption
+      body: Enough people use them.
+  takeaway: Plans that offer an option assume enough people take it.
+  siblings: [lsat-lr-0330]
+
+- id: lsat-lr-0342
+  type: necessary_assumption
+  kps: [kp-lsat-negation-test, kp-lsat-reverse-causation]
+  difficulty: 4
+  stimulus: >-
+    Employees who use the company gym report fewer sick days than employees who
+    don't. So using the gym reduces how often employees get sick.
+  prompt: Which one of the following is an assumption on which the argument depends?
+  options:
+    - text: Employees aren't using the gym less simply because they get sick more.
+      correct: true
+      why: Negate it, and sickness causes lower gym use, reversing the argument's direction.
+    - text: The company gym has modern equipment and offers classes such as yoga and spinning several times a week.
+      trap: true_irrelevant
+      why: Equipment quality isn't needed.
+    - text: Every employee who uses the gym is healthy.
+      trap: too_strong
+      why: The argument concerns averages.
+    - text: The company should require employees to use the gym.
+      trap: out_of_scope
+      why: The argument makes no recommendation.
+    - text: Sick days cost the company money.
+      trap: out_of_scope
+      why: Cost isn't part of the argument.
+  tldr: Sickness mustn't be what keeps people out of the gym.
+  steps:
+    - label: Argument
+      body: Gym users are sick less, so the gym prevents sickness.
+    - label: Assumption
+      body: Not the reverse direction.
+  takeaway: Correlation-to-cause arguments assume causation doesn't run the other way.
+  siblings: [lsat-lr-0338]
+
+- id: lsat-lr-0343
+  type: necessary_assumption
+  kps: [kp-lsat-negation-test]
+  difficulty: 3
+  stimulus: >-
+    Kai finished the marathon in under three hours, so he must have trained
+    hard for months.
+  prompt: The argument assumes which one of the following?
+  options:
+    - text: It isn't possible for Kai to run a marathon in under three hours without months of hard training.
+      correct: true
+      why: Negate it, and Kai could have done it another way, so the conclusion wouldn't follow.
+    - text: Every runner who trains hard for months finishes a marathon in under three hours.
+      trap: reversal
+      why: This treats training as sufficient, but the argument needs it to be necessary.
+    - text: Kai has run marathons before, though never quite as fast as this one.
+      trap: true_irrelevant
+      why: Past races aren't needed.
+    - text: Most marathon runners finish in over three hours.
+      trap: true_irrelevant
+      why: Other runners' times don't matter.
+    - text: Kai is the fastest runner in his club.
+      trap: too_strong
+      why: Being the fastest isn't needed.
+  tldr: Sub-three-hour marathons require months of training.
+  steps:
+    - label: Argument
+      body: He ran under three hours, so he trained hard.
+    - label: Assumption
+      body: Such a time requires hard training.
+  takeaway: Reasoning from an outcome to its cause assumes the cause is required.
+
+- id: lsat-lr-0344
+  type: necessary_assumption
+  kps: [kp-lsat-negation-test, kp-lsat-scope-shift]
+  difficulty: 4
+  stimulus: >-
+    Most visitors to the city's history museum are tourists. So if the museum
+    wants to increase attendance, it should advertise in hotels.
+  prompt: The argument requires the assumption that
+  options:
+    - text: advertising in hotels would reach tourists who might visit the museum
+      correct: true
+      why: Negate it, and hotel ads won't reach the people likely to come, so the recommendation fails.
+    - text: the city's hotels are nearly full throughout the summer, when most tourists visit
+      trap: too_strong
+      why: Hotels needn't be full for ads there to reach tourists.
+    - text: residents never visit the museum
+      trap: too_strong
+      why: >-
+        "Most visitors are tourists" allows residents to visit.
+    - text: the museum's exhibits change every year
+      trap: true_irrelevant
+      why: Exhibit changes aren't needed.
+    - text: advertising is the only way to increase attendance
+      trap: too_strong
+      why: The argument recommends one way, not the only way.
+  tldr: Hotel ads must reach potential visitors.
+  steps:
+    - label: Argument
+      body: Visitors are mostly tourists, so advertise in hotels.
+    - label: Assumption
+      body: Hotel ads reach tourists who might come.
+  takeaway: Targeting arguments assume the target can be reached through the chosen channel.
+
+- id: lsat-lr-0345
+  type: necessary_assumption
+  kps: [kp-lsat-negation-test]
+  difficulty: 5
+  stimulus: >-
+    Historian: The letter is dated 1852 and mentions the author's new
+    telegraph. Since telegraphs were not available for private homes until
+    the 1870s, the letter's date must be wrong.
+  prompt: The historian's argument depends on which one of the following assumptions?
+  options:
+    - text: The "telegraph" in the letter refers to a device in the author's home or private use.
+      correct: true
+      why: Negate it, and the author might have meant access to a public telegraph office, which existed in 1852.
+    - text: The letter was written by a famous person, whose papers are now held at a university library.
+      trap: true_irrelevant
+      why: The author's fame doesn't matter.
+    - text: All letters from the 1850s mention the telegraph.
+      trap: too_strong
+      why: Nothing like this is needed.
+    - text: The letter was forged.
+      trap: too_strong
+      why: A mistaken date doesn't require forgery.
+    - text: Telegraphs were invented in the 1870s.
+      trap: contradicts
+      why: The historian says only private home telegraphs came then.
+  tldr: >-
+    "New telegraph" must mean a private one.
+  steps:
+    - label: Argument
+      body: Private telegraphs came in the 1870s, so the 1852 date is wrong.
+    - label: Assumption
+      body: The letter means a private telegraph.
+  takeaway: Arguments that rely on a term's meaning assume the source used it in that sense.
+
+- id: lsat-lr-0346
+  type: necessary_assumption
+  kps: [kp-lsat-negation-test]
+  difficulty: 3
+  stimulus: >-
+    The city should build a new high school. The existing high school is
+    already over capacity, and enrollment is expected to grow.
+  prompt: Which one of the following is an assumption on which the argument depends?
+  options:
+    - text: Expanding the existing school wouldn't solve the problem just as well.
+      correct: true
+      why: Negate it, and expansion is an equally good option, so the case for a new school weakens.
+    - text: The new school would be the largest in the region, with room for at least two thousand students.
+      trap: too_strong
+      why: Size isn't required.
+    - text: Every student would prefer a new school.
+      trap: too_strong
+      why: Preferences aren't needed.
+    - text: The city has already chosen a site for the new school.
+      trap: true_irrelevant
+      why: Site selection isn't needed.
+    - text: Enrollment will double in the next decade.
+      trap: too_strong
+      why: Any growth beyond capacity is enough.
+  tldr: Expansion mustn't be just as good.
+  steps:
+    - label: Argument
+      body: Overcrowded and growing, so build a new school.
+    - label: Assumption
+      body: No equally good alternative.
+  takeaway: Recommendations of one solution assume alternatives aren't just as good.
+  siblings: [lsat-lr-0330]
+
+- id: lsat-lr-0347
+  type: necessary_assumption
+  kps: [kp-lsat-negation-test, kp-lsat-sampling]
+  difficulty: 4
+  stimulus: >-
+    Of the 200 patients who tried the new arthritis cream in a trial, 70 percent
+    reported less joint pain. So the cream is an effective treatment for
+    arthritis pain.
+  prompt: The argument depends on assuming that
+  options:
+    - text: a similar share of patients wouldn't have reported less pain after using a cream with no active ingredient
+      correct: true
+      why: Negate it, and the result could be a placebo effect, not the cream's effect.
+    - text: the cream works better than every pill for arthritis, including the newer prescription medications
+      trap: too_strong
+      why: The argument doesn't compare it with pills.
+    - text: all 200 patients had severe arthritis
+      trap: too_strong
+      why: Severity isn't required.
+    - text: the cream has no side effects
+      trap: out_of_scope
+      why: Side effects aren't relevant to effectiveness.
+    - text: the cream will be sold without a prescription
+      trap: out_of_scope
+      why: How it's sold doesn't matter.
+  tldr: The improvement must exceed what a placebo would produce.
+  steps:
+    - label: Argument
+      body: 70% reported less pain, so the cream works.
+    - label: Assumption
+      body: Not just a placebo effect.
+  takeaway: Treatment claims without a control assume the placebo effect doesn't explain the result.
+  siblings: [lsat-lr-0342]
+
+- id: lsat-lr-0348
+  type: necessary_assumption
+  kps: [kp-lsat-negation-test, kp-lsat-new-term]
+  difficulty: 4
+  stimulus: >-
+    Lucia has more experience managing budgets than any other applicant. So
+    she is the best-qualified applicant for the position of finance director.
+  prompt: The argument assumes that
+  options:
+    - text: budget experience matters most among the qualifications for finance director
+      correct: true
+      why: Negate it, and other qualifications could make someone else better qualified.
+    - text: Lucia has never made a mistake managing a budget, even during years when her department's funding was cut
+      trap: too_strong
+      why: A perfect record isn't needed.
+    - text: the other applicants have no budget experience at all
+      trap: too_strong
+      why: They only need less than Lucia.
+    - text: finance directors are paid more than other managers
+      trap: out_of_scope
+      why: Pay isn't relevant.
+    - text: Lucia wants the position more than the others do
+      trap: true_irrelevant
+      why: Desire isn't a qualification here.
+  tldr: Budget experience must be the decisive qualification.
+  steps:
+    - label: Gap
+      body: Most experience in one area doesn't make the best-qualified overall.
+    - label: Assumption
+      body: That area dominates.
+  takeaway: >-
+    "Best on one measure, therefore best overall" assumes the measure dominates.
+  siblings: [lsat-lr-0335]
+
+- id: lsat-lr-0349
+  type: necessary_assumption
+  kps: [kp-lsat-negation-test]
+  difficulty: 3
+  stimulus: >-
+    The new bridge will cut the commute from Easton to the city by twenty
+    minutes. So many Easton residents who now work in Easton will take jobs in
+    the city.
+  prompt: Which one of the following is an assumption required by the argument?
+  options:
+    - text: The current commute is one of the things keeping Easton residents from taking city jobs.
+      correct: true
+      why: Negate it, and shortening the commute wouldn't change where they work.
+    - text: City jobs pay more than jobs in Easton, especially in finance, health care and technology.
+      trap: too_strong
+      why: Higher pay isn't required; the commute must be a factor.
+    - text: The bridge will be toll-free.
+      trap: too_strong
+      why: A toll might not stop people from commuting.
+    - text: Easton residents dislike their current jobs.
+      trap: too_strong
+      why: Disliking their jobs isn't necessary.
+    - text: The bridge will be finished on schedule.
+      trap: true_irrelevant
+      why: The argument concerns what happens once the bridge exists.
+  tldr: The commute must be part of what's holding them back.
+  steps:
+    - label: Argument
+      body: Shorter commute, so more people take city jobs.
+    - label: Assumption
+      body: The commute was a barrier.
+  takeaway: Removing a barrier helps only if it was actually a barrier.
+  siblings: [lsat-lr-0339]
+
+- id: lsat-lr-0350
+  type: necessary_assumption
+  kps: [kp-lsat-negation-test, kp-lsat-rival-cause]
+  difficulty: 5
+  stimulus: >-
+    Biologist: The frogs in this pond have developed unusually long hind legs
+    over the past fifty years. The pond's water level has dropped over that
+    time, forcing the frogs to jump farther to reach water. So the longer legs
+    are an adaptation to the lower water level.
+  prompt: The biologist's argument assumes which one of the following?
+  options:
+    - text: The longer legs aren't due mainly to some other change in the frogs' environment over those fifty years.
+      correct: true
+      why: Negate it, and another change explains the legs, so the water level gets no credit.
+    - text: Frogs in every pond with falling water levels develop longer legs, including ponds in very different climates.
+      trap: too_strong
+      why: The argument is about this pond.
+    - text: The pond's water level will keep dropping.
+      trap: out_of_scope
+      why: The future isn't relevant.
+    - text: Longer legs make frogs better swimmers.
+      trap: true_irrelevant
+      why: Swimming isn't the argument's mechanism.
+    - text: The frogs were introduced to the pond fifty years ago.
+      trap: true_irrelevant
+      why: Their origin isn't needed.
+  tldr: No other change explains the longer legs.
+  steps:
+    - label: Argument
+      body: Lower water, longer jumps, longer legs.
+    - label: Assumption
+      body: No rival cause.
+  takeaway: Adaptation arguments assume the proposed pressure, not another, drove the change.
+  siblings: [lsat-lr-0338]
+
+- id: lsat-lr-0351
+  type: necessary_assumption
+  kps: [kp-lsat-negation-test]
+  difficulty: 2
+  stimulus: >-
+    The restaurant is crowded every night, so it must be profitable.
+  prompt: The argument depends on the assumption that
+  options:
+    - text: the restaurant's costs don't exceed what it earns from its many customers
+      correct: true
+      why: Negate it, and a crowded restaurant could still lose money.
+    - text: the restaurant is the most popular in town, according to a recent survey of local diners
+      trap: too_strong
+      why: Being the most popular isn't needed.
+    - text: the restaurant serves high-quality food
+      trap: true_irrelevant
+      why: Quality isn't required for profit.
+    - text: the restaurant is open every day of the week
+      trap: true_irrelevant
+      why: The argument is about nights it's open.
+    - text: the restaurant's owner is an experienced chef
+      trap: true_irrelevant
+      why: The owner's skill isn't needed.
+  tldr: Busy only means profitable if costs are covered.
+  steps:
+    - label: Gap
+      body: Customers bring revenue, but profit depends on costs too.
+    - label: Assumption
+      body: Costs don't exceed revenue.
+  takeaway: Busy isn't the same as profitable.
+
+- id: lsat-lr-0352
+  type: necessary_assumption
+  kps: [kp-lsat-negation-test, kp-lsat-analogy]
+  difficulty: 4
+  stimulus: >-
+    The parking app reduced the time drivers spent searching for spaces in
+    Westbury by a third. So the app will reduce search times by a third in
+    Easton too.
+  prompt: Which one of the following is an assumption on which the argument depends?
+  options:
+    - text: Easton doesn't differ from Westbury in some way that would sharply change the app's effect.
+      correct: true
+      why: Negate it, and a major difference could make the app much more or less effective in Easton.
+    - text: Easton and Westbury have exactly the same number of parking spaces and the same mix of street and garage parking.
+      trap: too_strong
+      why: Exact sameness isn't required, only no relevant difference.
+    - text: Most drivers in Easton have smartphones.
+      trap: too_strong
+      why: Enough drivers using it is what matters, not most.
+    - text: The app is free to download.
+      trap: true_irrelevant
+      why: Cost isn't required.
+    - text: Easton has more traffic than Westbury.
+      trap: irrelevant_comparison
+      why: This difference isn't required; if anything it could matter the other way.
+  tldr: No relevant difference between the towns.
+  steps:
+    - label: Argument
+      body: It worked in Westbury, so it'll work the same in Easton.
+    - label: Assumption
+      body: The towns don't differ in ways that matter.
+  takeaway: Analogies assume the absence of relevant differences.
+  siblings: [lsat-lr-0334]

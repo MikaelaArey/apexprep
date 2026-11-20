@@ -1,0 +1,719 @@
+# LSAT Logical Reasoning: Sufficient Assumption questions. Original items written for ApexPrep.
+# The correct option is listed first; the build shuffles answer order.
+
+- id: lsat-lr-0353
+  type: sufficient_assumption
+  kps: [kp-lsat-sufficient-bridge]
+  difficulty: 2
+  stimulus: >-
+    Every member of the chess club has played in a tournament. So every member
+    of the chess club has a tournament rating.
+  prompt: The conclusion follows logically if which one of the following is assumed?
+  options:
+    - text: Anyone who has played in a tournament has a tournament rating.
+      correct: true
+      why: Members played in tournaments, and tournament players have ratings, so members have ratings.
+    - text: Anyone who has a tournament rating has played in a tournament.
+      trap: reversal
+      why: This runs the wrong way and doesn't give members a rating.
+    - text: Some members of the chess club have high tournament ratings.
+      trap: too_weak
+      why: >-
+        "Some" can't establish a claim about every member.
+    - text: Most tournament players belong to a chess club.
+      trap: reversal
+      why: This doesn't link tournament play to having a rating.
+    - text: The chess club holds its own tournament every year, open to members and to players from other clubs.
+      trap: out_of_scope
+      why: The club's tournament doesn't establish ratings.
+  tldr: Tournament play → rating closes the gap.
+  steps:
+    - label: Premise
+      body: Member → played in a tournament.
+    - label: Conclusion
+      body: Member → rating.
+    - label: Bridge
+      body: Played in a tournament → rating.
+  takeaway: A sufficient assumption links the premise's new term to the conclusion's new term in the right direction.
+
+- id: lsat-lr-0354
+  type: sufficient_assumption
+  kps: [kp-lsat-sufficient-bridge]
+  difficulty: 3
+  stimulus: >-
+    The proposed building is taller than any building now permitted in the
+    historic district. Therefore, the proposed building should not be approved.
+  prompt: Which one of the following, if assumed, enables the conclusion to be properly drawn?
+  options:
+    - text: No proposed building should be approved if it's taller than any building now permitted in the historic district.
+      correct: true
+      why: Combined with the premise, this guarantees the building shouldn't be approved.
+    - text: Some tall buildings harm the character of historic districts, especially when they block views of older landmarks.
+      trap: too_weak
+      why: >-
+        "Some" harm doesn't guarantee this building shouldn't be approved.
+    - text: Buildings that should not be approved are usually taller than those permitted.
+      trap: reversal
+      why: This runs the wrong way.
+    - text: The historic district has strict rules about building materials.
+      trap: out_of_scope
+      why: Materials aren't part of the argument.
+    - text: Residents of the district oppose the proposed building.
+      trap: too_weak
+      why: Opposition doesn't guarantee rejection.
+  tldr: Taller than permitted → not approved.
+  steps:
+    - label: Premise
+      body: Taller than any permitted building.
+    - label: Conclusion
+      body: Should not be approved.
+    - label: Bridge
+      body: Taller than permitted → not approved.
+  takeaway: Sufficient assumptions are often principles that turn the premise into the conclusion.
+
+- id: lsat-lr-0355
+  type: sufficient_assumption
+  kps: [kp-lsat-sufficient-bridge, kp-lsat-contrapositive]
+  difficulty: 3
+  stimulus: >-
+    Ravi didn't receive a bonus this year. So Ravi didn't meet his sales
+    target.
+  prompt: The conclusion follows logically if which one of the following is assumed?
+  options:
+    - text: Everyone who met their sales target received a bonus.
+      correct: true
+      why: Its contrapositive is that no bonus means no target met, which applies to Ravi.
+    - text: Everyone who received a bonus met their sales target.
+      trap: reversal
+      why: This doesn't tell us about people without bonuses.
+    - text: Most employees who didn't meet their targets didn't receive bonuses.
+      trap: too_weak
+      why: >-
+        "Most" can't guarantee Ravi's case.
+    - text: Ravi has met his sales target in previous years, though usually only in the last month.
+      trap: true_irrelevant
+      why: Past years don't settle this year.
+    - text: Bonuses this year were smaller than last year.
+      trap: out_of_scope
+      why: Bonus size doesn't matter.
+  tldr: >-
+    Met target → bonus; contrapositive: no bonus → not met.
+  steps:
+    - label: Needed
+      body: No bonus → didn't meet target.
+    - label: Equivalent
+      body: Met target → bonus.
+  takeaway: A conditional and its contrapositive are equally sufficient.
+
+- id: lsat-lr-0356
+  type: sufficient_assumption
+  kps: [kp-lsat-sufficient-bridge]
+  difficulty: 4
+  stimulus: >-
+    Any treatment that has passed a large clinical trial is safe for general
+    use. So the new migraine treatment is safe for general use.
+  prompt: Which one of the following, if assumed, allows the conclusion to be properly drawn?
+  options:
+    - text: The new migraine treatment has passed a large clinical trial.
+      correct: true
+      why: It places the treatment within the rule, so the conclusion follows.
+    - text: Some treatments that haven't passed large trials are also safe for general use.
+      trap: out_of_scope
+      why: This says nothing about the new treatment.
+    - text: The new treatment is safe for general use, according to the doctors who developed it at a university hospital.
+      trap: restates_premise
+      why: This assumes the conclusion rather than establishing it from the premise.
+    - text: Every treatment that is safe for general use has passed a large clinical trial.
+      trap: reversal
+      why: This runs the wrong way and doesn't place the new treatment in the rule.
+    - text: Migraines are a common and painful condition.
+      trap: true_irrelevant
+      why: Prevalence doesn't help.
+  tldr: Supply the missing fact that triggers the rule.
+  steps:
+    - label: Rule
+      body: Passed a large trial → safe.
+    - label: Gap
+      body: Nothing says the new treatment passed one.
+    - label: Fix
+      body: Say that it did.
+  takeaway: When the premise is a rule, the sufficient assumption often supplies the case that triggers it.
+
+- id: lsat-lr-0357
+  type: sufficient_assumption
+  kps: [kp-lsat-sufficient-bridge]
+  difficulty: 4
+  stimulus: >-
+    All of the paintings in the east gallery are by Impressionists. None of the
+    paintings in the east gallery are for sale. So no painting by an
+    Impressionist is for sale.
+  prompt: The conclusion follows logically if which one of the following is assumed?
+  options:
+    - text: Every painting by an Impressionist is in the east gallery.
+      correct: true
+      why: If all Impressionist paintings are in the east gallery, and none there are for sale, none is for sale.
+    - text: Some Impressionist paintings are in other galleries, including several on loan from private collectors.
+      trap: wrong_direction
+      why: Paintings elsewhere might be for sale, which blocks the conclusion.
+    - text: No painting for sale is by an Impressionist.
+      trap: restates_premise
+      why: This is the conclusion itself, not an assumption that leads to it.
+    - text: The east gallery is the museum's largest gallery.
+      trap: out_of_scope
+      why: Size doesn't matter.
+    - text: Most paintings for sale are in other galleries.
+      trap: too_weak
+      why: >-
+        "Most" doesn't rule out an Impressionist painting for sale elsewhere.
+  tldr: All Impressionist paintings must be in the east gallery.
+  steps:
+    - label: Premises
+      body: East gallery → Impressionist; east gallery → not for sale.
+    - label: Gap
+      body: The conclusion needs Impressionist → east gallery.
+  takeaway: >-
+    Watch the direction: the conclusion's subject must lead into a premise's subject.
+
+- id: lsat-lr-0358
+  type: sufficient_assumption
+  kps: [kp-lsat-sufficient-bridge]
+  difficulty: 3
+  stimulus: >-
+    The new policy will reduce the number of late payments, because it imposes
+    a fee on anyone who pays late.
+  prompt: Which one of the following, if assumed, enables the argument's conclusion to be properly drawn?
+  options:
+    - text: Imposing a fee for late payment always leads some people who would have paid late to pay on time.
+      correct: true
+      why: If a late fee always moves some late payers to pay on time, the policy reduces late payments.
+    - text: Late fees are common at other companies, especially utilities and credit card issuers.
+      trap: irrelevant_comparison
+      why: Practice elsewhere doesn't guarantee the effect here.
+    - text: Some people who pay late can't afford to pay on time.
+      trap: wrong_direction
+      why: This suggests the fee might not change their behavior.
+    - text: Late payments cost the company money.
+      trap: out_of_scope
+      why: Cost doesn't establish the policy's effect.
+    - text: The fee will be larger than the fees charged by competitors.
+      trap: too_weak
+      why: A larger fee doesn't guarantee fewer late payments.
+  tldr: A fee must change some behavior.
+  steps:
+    - label: Premise
+      body: A late fee.
+    - label: Conclusion
+      body: Fewer late payments.
+    - label: Bridge
+      body: A late fee always shifts some payers to on-time.
+  takeaway: Sufficient assumptions for causal claims often state that the cause reliably produces the effect.
+
+- id: lsat-lr-0359
+  type: sufficient_assumption
+  kps: [kp-lsat-sufficient-bridge, kp-lsat-necessary-vs-sufficient]
+  difficulty: 5
+  stimulus: >-
+    Only students who have taken Latin can enroll in the classics seminar.
+    Mira cannot enroll in the classics seminar. So Mira has not taken Latin.
+  prompt: Which one of the following, if assumed, allows the conclusion to be properly drawn?
+  options:
+    - text: Any student who has taken Latin can enroll in the classics seminar.
+      correct: true
+      why: Its contrapositive is that a student who can't enroll hasn't taken Latin, which gives the conclusion.
+    - text: Mira has taken Greek but not Latin.
+      trap: restates_premise
+      why: This simply asserts the conclusion.
+    - text: Some students who have taken Latin cannot enroll in the seminar.
+      trap: wrong_direction
+      why: This leaves open that Mira took Latin but still can't enroll.
+    - text: Students who can enroll in the seminar have all taken Latin.
+      trap: restates_premise
+      why: This repeats the premise and doesn't help.
+    - text: The classics seminar has limited space, and seats are usually filled within a day of registration opening.
+      trap: wrong_direction
+      why: Limited space gives another reason Mira can't enroll.
+  tldr: Latin must be enough to enroll.
+  steps:
+    - label: Premise
+      body: Enroll → Latin (Latin is necessary).
+    - label: Conclusion
+      body: Can't enroll → no Latin.
+    - label: Bridge
+      body: Latin → can enroll (Latin is sufficient).
+  takeaway: To conclude "not P" from "not Q," you need "P → Q."
+
+- id: lsat-lr-0360
+  type: sufficient_assumption
+  kps: [kp-lsat-sufficient-bridge]
+  difficulty: 3
+  stimulus: >-
+    The documentary contains several factual errors. So the documentary should
+    not be shown in history classes.
+  prompt: The conclusion follows logically if which one of the following is assumed?
+  options:
+    - text: No film with factual errors should be shown in history classes.
+      correct: true
+      why: Together with the premise, this guarantees the documentary shouldn't be shown.
+    - text: Films with many factual errors are rarely shown in classes, since teachers usually preview them first.
+      trap: too_weak
+      why: What usually happens doesn't establish what should happen.
+    - text: History teachers should check films for errors before showing them.
+      trap: out_of_scope
+      why: Checking doesn't establish the conclusion.
+    - text: Some documentaries have no factual errors.
+      trap: true_irrelevant
+      why: Other documentaries don't matter.
+    - text: The documentary was popular with audiences.
+      trap: true_irrelevant
+      why: Popularity is irrelevant.
+  tldr: Factual errors → don't show in history classes.
+  steps:
+    - label: Gap
+      body: The premise is a fact about errors; the conclusion is about what should happen.
+    - label: Bridge
+      body: Errors → shouldn't be shown.
+  takeaway: A "should" conclusion from a factual premise needs a "should" principle.
+
+- id: lsat-lr-0361
+  type: sufficient_assumption
+  kps: [kp-lsat-sufficient-bridge]
+  difficulty: 4
+  stimulus: >-
+    Every species of bird in the reserve feeds on insects. Insects in the
+    reserve have declined sharply. So every species of bird in the reserve
+    faces a food shortage.
+  prompt: Which one of the following, if assumed, enables the conclusion to be properly drawn?
+  options:
+    - text: Any species that feeds on insects faces a food shortage when the insects it eats decline sharply.
+      correct: true
+      why: Every bird species eats insects that declined, so each faces a shortage.
+    - text: Some bird species in the reserve also eat seeds, which have become more plentiful in recent years.
+      trap: wrong_direction
+      why: Other food sources could prevent a shortage.
+    - text: Insects in the reserve declined because of pesticide use.
+      trap: out_of_scope
+      why: The cause doesn't matter to the conclusion.
+    - text: Most bird species in the reserve depend on insects.
+      trap: too_weak
+      why: >-
+        "Most" can't support "every."
+    - text: Food shortages cause bird populations to fall.
+      trap: out_of_scope
+      why: This goes beyond the conclusion rather than establishing it.
+  tldr: Insect-eaters face shortages when insects crash.
+  steps:
+    - label: Premises
+      body: Birds eat insects; insects crashed.
+    - label: Bridge
+      body: Insect-eaters + insect crash → shortage.
+  takeaway: The bridge may need to combine two premises into the conclusion.
+
+- id: lsat-lr-0362
+  type: sufficient_assumption
+  kps: [kp-lsat-sufficient-bridge]
+  difficulty: 2
+  stimulus: >-
+    Tickets to the concert are sold out. So Leo won't be able to attend the
+    concert.
+  prompt: The conclusion follows logically if which one of the following is assumed?
+  options:
+    - text: No one can attend the concert without a ticket, and Leo doesn't have one.
+      correct: true
+      why: Without a ticket, and with tickets needed, Leo can't attend.
+    - text: Leo wanted to attend the concert.
+      trap: too_weak
+      why: Wanting to attend doesn't decide whether he can.
+    - text: The concert is the band's last show of the year, and many fans traveled from other cities to see it.
+      trap: true_irrelevant
+      why: Its significance doesn't matter.
+    - text: Some people who wanted tickets didn't get them.
+      trap: too_weak
+      why: This doesn't place Leo among them.
+    - text: The concert hall is small.
+      trap: true_irrelevant
+      why: Size isn't relevant once tickets are sold out.
+  tldr: Tickets are required, and Leo has none.
+  steps:
+    - label: Gaps
+      body: Leo might already have a ticket, or attend without one.
+    - label: Fix
+      body: Rule out both.
+  takeaway: A sufficient assumption must close every gap, not just one.
+
+- id: lsat-lr-0363
+  type: sufficient_assumption
+  kps: [kp-lsat-sufficient-bridge, kp-lsat-quantifiers]
+  difficulty: 5
+  stimulus: >-
+    Some of the town's council members are lawyers who practice in the town.
+    Every lawyer who practices in the town belongs to the county bar
+    association. So some members of the county bar association are council
+    members who live in the town.
+  prompt: Which one of the following, if assumed, enables the conclusion to be properly drawn?
+  options:
+    - text: All of the town's council members live in the town.
+      correct: true
+      why: Some council members belong to the bar association, and if all council members live in town, those members do too.
+    - text: Some members of the bar association live outside the town, mostly in the county seat.
+      trap: true_irrelevant
+      why: Members living elsewhere doesn't help.
+    - text: All lawyers belong to some professional association.
+      trap: too_weak
+      why: This doesn't add the residence link.
+    - text: Most council members are not lawyers.
+      trap: true_irrelevant
+      why: This doesn't help establish the conclusion.
+    - text: Every member of the bar association is a lawyer.
+      trap: reversal
+      why: This doesn't establish that council members live in the town.
+  tldr: Add that council members live in town.
+  steps:
+    - label: Valid so far
+      body: Some council members are lawyers in the bar association.
+    - label: Gap
+      body: The conclusion adds "who live in the town."
+    - label: Fix
+      body: All council members live in town.
+  takeaway: Look for a term in the conclusion that appears in no premise.
+
+- id: lsat-lr-0364
+  type: sufficient_assumption
+  kps: [kp-lsat-sufficient-bridge]
+  difficulty: 3
+  stimulus: >-
+    This printer uses ink cartridges that are no longer manufactured. So the
+    printer will soon be unusable.
+  prompt: The conclusion follows logically if which one of the following is assumed?
+  options:
+    - text: The printer can't work without new cartridges, and no remaining supply will last beyond the near future.
+      correct: true
+      why: >-
+        This closes both gaps: the need for cartridges and the lack of a lasting supply.
+    - text: Printers using discontinued cartridges are often thrown away, even when they still print well.
+      trap: too_weak
+      why: What people often do doesn't establish that this printer will become unusable.
+    - text: The printer is more than ten years old.
+      trap: too_weak
+      why: Age alone doesn't make it unusable.
+    - text: The manufacturer has released a new printer model, which uses a different kind of cartridge.
+      trap: true_irrelevant
+      why: New models don't affect this printer.
+    - text: Some printers can use cartridges from other brands.
+      trap: wrong_direction
+      why: This leaves open that this printer could keep working.
+  tldr: It needs new cartridges, and they'll run out.
+  steps:
+    - label: Gaps
+      body: It might work without them, or stocks might last.
+    - label: Fix
+      body: Close both.
+  takeaway: Sufficient answers rule out every way the conclusion could fail.
+  siblings: [lsat-lr-0362]
+
+- id: lsat-lr-0365
+  type: sufficient_assumption
+  kps: [kp-lsat-sufficient-bridge, kp-lsat-contrapositive]
+  difficulty: 4
+  stimulus: >-
+    If the factory had complied with the new regulations, its emissions would
+    be below the legal limit. The factory's emissions are above the legal
+    limit. So the factory will be fined.
+  prompt: Which one of the following, if assumed, allows the conclusion to be properly drawn?
+  options:
+    - text: Any factory that hasn't complied with the new regulations will be fined.
+      correct: true
+      why: The premises show the factory didn't comply, and this rule makes noncompliance lead to a fine.
+    - text: Factories with emissions below the legal limit are never fined, even if inspectors find other violations at them.
+      trap: wrong_direction
+      why: This concerns factories below the limit; the factory is above it.
+    - text: The new regulations were passed recently.
+      trap: true_irrelevant
+      why: Timing isn't relevant.
+    - text: Some factories with high emissions have been fined.
+      trap: too_weak
+      why: >-
+        "Some" doesn't guarantee this factory will be.
+    - text: The factory's owners knew about the new regulations.
+      trap: too_weak
+      why: Knowledge doesn't establish a fine.
+  tldr: Noncompliance → fine.
+  steps:
+    - label: Premises
+      body: Complied → below limit; above limit; so not complied.
+    - label: Bridge
+      body: Not complied → fined.
+  takeaway: First draw what the premises already prove, then bridge to the conclusion.
+
+- id: lsat-lr-0366
+  type: sufficient_assumption
+  kps: [kp-lsat-sufficient-bridge]
+  difficulty: 4
+  stimulus: >-
+    Professor Diaz has published more articles than any other faculty member in
+    the department. So Professor Diaz should receive the department's research
+    award.
+  prompt: Which one of the following principles, if assumed, enables the conclusion to be properly drawn?
+  options:
+    - text: The research award should go to whichever faculty member has published the most articles.
+      correct: true
+      why: Diaz has published the most, so she should receive it.
+    - text: Faculty members who publish many articles should be promoted, and their teaching loads should be reduced.
+      trap: out_of_scope
+      why: Promotion isn't the award.
+    - text: Research awards should be based partly on the number of articles published.
+      trap: too_weak
+      why: >-
+        "Partly" doesn't guarantee Diaz should win.
+    - text: The quality of articles matters more than their number.
+      trap: wrong_direction
+      why: This would undercut the conclusion.
+    - text: Professor Diaz has won awards before.
+      trap: true_irrelevant
+      why: Past awards don't settle this one.
+  tldr: Most articles → award.
+  steps:
+    - label: Gap
+      body: Most articles is a fact; the conclusion says who should get the award.
+    - label: Bridge
+      body: Award goes to the most articles.
+  takeaway: Look for a principle strong enough to settle the case, not just tilt it.
+  siblings: [lsat-lr-0360]
+
+- id: lsat-lr-0367
+  type: sufficient_assumption
+  kps: [kp-lsat-sufficient-bridge]
+  difficulty: 3
+  stimulus: >-
+    Every hiker who reached the summit yesterday carried an ice axe. Jun
+    reached the summit yesterday. So Jun was able to cross the glacier on the
+    way down.
+  prompt: The conclusion follows logically if which one of the following is assumed?
+  options:
+    - text: Anyone carrying an ice axe yesterday was able to cross the glacier.
+      correct: true
+      why: Jun summited, so he carried an ice axe, and anyone with one could cross the glacier.
+    - text: Anyone who crossed the glacier yesterday was carrying an ice axe.
+      trap: reversal
+      why: This makes the axe necessary for crossing, not enough for it.
+    - text: Jun is the most experienced climber in his group, and he has crossed the glacier many times before.
+      trap: too_weak
+      why: Experience doesn't guarantee he crossed it yesterday.
+    - text: Some hikers who reached the summit crossed the glacier on the way down.
+      trap: too_weak
+      why: >-
+        "Some" doesn't place Jun among them.
+    - text: The glacier is the only route down from the summit.
+      trap: too_weak
+      why: Having to cross it doesn't mean he was able to.
+  tldr: Carrying an axe must be enough to cross.
+  steps:
+    - label: Chain
+      body: Jun summited → carried an axe.
+    - label: Bridge
+      body: Carried an axe → could cross the glacier.
+  takeaway: The bridge links the last term the premises reach to the conclusion's new term.
+
+- id: lsat-lr-0368
+  type: sufficient_assumption
+  kps: [kp-lsat-sufficient-bridge]
+  difficulty: 4
+  stimulus: >-
+    The new curriculum emphasizes problem solving over memorization. So
+    students taught under the new curriculum will be better prepared for
+    college.
+  prompt: Which one of the following, if assumed, enables the argument's conclusion to be properly drawn?
+  options:
+    - text: Any curriculum that emphasizes problem solving over memorization prepares students better for college.
+      correct: true
+      why: The new curriculum does this, so it prepares students better.
+    - text: Colleges value problem solving, and most professors say it is the skill entering students most often lack.
+      trap: too_weak
+      why: Colleges valuing it doesn't guarantee the curriculum prepares students better.
+    - text: Memorization is useless in college.
+      trap: too_weak
+      why: This doesn't show the new curriculum improves preparation.
+    - text: Teachers prefer the new curriculum.
+      trap: true_irrelevant
+      why: Preferences don't establish the effect.
+    - text: Some students did poorly under the old curriculum.
+      trap: true_irrelevant
+      why: This doesn't establish the conclusion.
+  tldr: Problem-solving emphasis → better preparation.
+  steps:
+    - label: Gap
+      body: The premise describes the curriculum; the conclusion is about preparation for college.
+    - label: Bridge
+      body: Emphasizes problem solving → better prepared.
+  takeaway: Sufficient assumptions often state the premise's feature guarantees the conclusion's result.
+  siblings: [lsat-lr-0358]
+
+- id: lsat-lr-0369
+  type: sufficient_assumption
+  kps: [kp-lsat-sufficient-bridge, kp-lsat-quantifiers]
+  difficulty: 5
+  stimulus: >-
+    No one who works the night shift attends the morning meetings. Everyone
+    on the security team works the night shift. So no one on the security
+    team will be informed of changes announced at the morning meetings.
+  prompt: Which one of the following, if assumed, allows the conclusion to be properly drawn?
+  options:
+    - text: Only those who attend the morning meetings are informed of changes announced there.
+      correct: true
+      why: The security team doesn't attend, and only attendees are informed, so they won't be informed.
+    - text: Everyone who attends the morning meetings is informed of changes announced there.
+      trap: reversal
+      why: This doesn't rule out non-attendees being informed another way.
+    - text: Some security team members read the meeting notes, which are posted online by the end of each day.
+      trap: wrong_direction
+      why: This suggests some might be informed.
+    - text: The morning meetings are held every day.
+      trap: true_irrelevant
+      why: Frequency doesn't matter.
+    - text: The night shift ends before the morning meetings begin.
+      trap: true_irrelevant
+      why: Timing doesn't establish who is informed.
+  tldr: Only attendees learn the changes.
+  steps:
+    - label: Premises
+      body: Security → night shift → no meetings.
+    - label: Bridge
+      body: Informed → attended.
+  takeaway: >-
+    "Only" introduces a necessary condition; that's what blocks other routes.
+
+- id: lsat-lr-0370
+  type: sufficient_assumption
+  kps: [kp-lsat-sufficient-bridge]
+  difficulty: 3
+  stimulus: >-
+    The museum's new exhibit features only works made before 1900. So the
+    exhibit includes no photographs by Ansel Adams.
+  prompt: The conclusion follows logically if which one of the following is assumed?
+  options:
+    - text: Ansel Adams made all of his photographs after 1900.
+      correct: true
+      why: If all his photographs date after 1900, none can be in an exhibit of pre-1900 works.
+    - text: Ansel Adams was a famous photographer whose work is held by many major museums.
+      trap: true_irrelevant
+      why: Fame doesn't settle the dates.
+    - text: The exhibit includes some photographs.
+      trap: true_irrelevant
+      why: This doesn't establish anything about Adams.
+    - text: Most photographs were made after 1900.
+      trap: too_weak
+      why: >-
+        "Most" doesn't cover Adams specifically.
+    - text: The museum owns no works by Ansel Adams.
+      trap: too_weak
+      why: The exhibit could include borrowed works.
+  tldr: Adams's photos all postdate 1900.
+  steps:
+    - label: Premise
+      body: Exhibit → before 1900.
+    - label: Bridge
+      body: Adams photo → after 1900.
+  takeaway: Supply the fact that places the item outside the premise's category.
+
+- id: lsat-lr-0371
+  type: sufficient_assumption
+  kps: [kp-lsat-sufficient-bridge]
+  difficulty: 4
+  stimulus: >-
+    Cities that invest heavily in public transit have less traffic congestion.
+    Our city is investing heavily in public transit. So our city's traffic
+    congestion will decrease.
+  prompt: Which one of the following, if assumed, enables the conclusion to be properly drawn?
+  options:
+    - text: Heavy investment in public transit always reduces a city's congestion below what it was before.
+      correct: true
+      why: Our city is investing heavily, so its congestion will fall.
+    - text: Our city's congestion is worse than that of most cities, especially during the evening rush hour.
+      trap: true_irrelevant
+      why: How bad it is now doesn't establish a decrease.
+    - text: Some cities that invest in transit still have heavy congestion.
+      trap: wrong_direction
+      why: This undercuts the conclusion.
+    - text: Public transit is popular with our city's residents.
+      trap: too_weak
+      why: Popularity doesn't guarantee less congestion.
+    - text: Cities with less congestion tend to invest in public transit.
+      trap: reversal
+      why: This runs the wrong way.
+  tldr: Investment always reduces congestion.
+  steps:
+    - label: Gap
+      body: >-
+        "Have less congestion" compares cities; the conclusion is about change over time.
+    - label: Fix
+      body: Investment reduces a city's own congestion.
+  takeaway: Watch for comparisons between groups used as if they described change within one.
+  siblings: [lsat-lr-0368]
+
+- id: lsat-lr-0372
+  type: sufficient_assumption
+  kps: [kp-lsat-sufficient-bridge]
+  difficulty: 2
+  stimulus: >-
+    Sam is taller than Maria. So Sam is taller than Lee.
+  prompt: The conclusion follows logically if which one of the following is assumed?
+  options:
+    - text: Maria is at least as tall as Lee.
+      correct: true
+      why: If Sam is taller than Maria and Maria is at least as tall as Lee, Sam is taller than Lee.
+    - text: Lee is taller than Maria, though only by a centimeter or two.
+      trap: wrong_direction
+      why: This leaves open that Lee is taller than Sam.
+    - text: Sam is the tallest person in his family.
+      trap: true_irrelevant
+      why: Lee may not be in his family.
+    - text: Maria is shorter than most of her friends.
+      trap: true_irrelevant
+      why: This says nothing about Lee.
+    - text: Lee is shorter than Sam's brother.
+      trap: true_irrelevant
+      why: Sam's brother isn't part of the argument.
+  tldr: Link Maria to Lee.
+  steps:
+    - label: Gap
+      body: Nothing links Maria to Lee, so add that link.
+    - label: Chain
+      body: Sam > Maria ≥ Lee, so Sam > Lee.
+  takeaway: Comparison chains need every link.
+  siblings: [lsat-lr-0353]
+
+- id: lsat-lr-0373
+  type: sufficient_assumption
+  kps: [kp-lsat-sufficient-bridge, kp-lsat-new-term]
+  difficulty: 5
+  stimulus: >-
+    Ethicist: A policy is fair only if everyone it affects has a voice in
+    making it. The new zoning policy was drafted without any input from the
+    residents it affects. So the new zoning policy is unjust.
+  prompt: Which one of the following, if assumed, enables the ethicist's conclusion to be properly drawn?
+  options:
+    - text: Any policy that is not fair is unjust.
+      correct: true
+      why: The premises show the policy isn't fair, and this links unfairness to injustice.
+    - text: Residents who are affected by a policy usually want a voice in making it, especially when the policy affects their homes.
+      trap: too_weak
+      why: Wanting a voice doesn't link unfairness to injustice.
+    - text: Every policy drafted with public input is fair.
+      trap: reversal
+      why: This says nothing about policies drafted without input.
+    - text: Some zoning policies are unjust.
+      trap: too_weak
+      why: >-
+        "Some" doesn't settle this policy.
+    - text: The zoning policy will raise property taxes.
+      trap: out_of_scope
+      why: Taxes aren't part of the argument.
+  tldr: Unfair → unjust.
+  steps:
+    - label: Premises
+      body: Fair → everyone had a voice; residents had none; so not fair.
+    - label: Gap
+      body: The conclusion says "unjust," a new term.
+    - label: Bridge
+      body: Not fair → unjust.
+  takeaway: A new term in the conclusion needs a bridge from a term already proved.
+  siblings: [lsat-lr-0365]
