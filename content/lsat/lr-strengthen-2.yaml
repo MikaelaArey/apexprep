@@ -6,27 +6,27 @@
   kps: [kp-lsat-strengthen-causal]
   difficulty: 3
   stimulus: >-
-    Nutritionist: People who drink green tea daily have lower blood pressure, on
-    average, than people who don't. A compound in green tea relaxes blood
-    vessels, so drinking green tea lowers blood pressure.
+    Nutritionist: People who drink hibiscus tea daily have lower blood pressure,
+    on average, than people who don't. A compound in hibiscus relaxes blood
+    vessels, so drinking hibiscus tea lowers blood pressure.
   prompt: Which one of the following, if true, most strengthens the nutritionist's argument?
   options:
-    - text: Daily green tea drinkers do not differ from other people in diet, exercise or salt intake.
+    - text: Daily hibiscus tea drinkers do not differ from other people in diet, exercise or salt intake.
       correct: true
       why: It rules out the lifestyle differences that could otherwise explain the lower blood pressure.
-    - text: Green tea contains less caffeine than coffee, and caffeine can raise blood pressure in people who rarely consume it.
+    - text: Hibiscus tea contains no caffeine, unlike coffee, and caffeine can raise blood pressure in people who rarely consume it.
       trap: irrelevant_comparison
       why: The argument compares tea drinkers with everyone else, not with coffee drinkers, and this doesn't show tea itself lowers pressure.
-    - text: Some people who drink green tea every day still have high blood pressure.
+    - text: Some people who drink hibiscus tea every day still have high blood pressure.
       trap: too_weak
       why: The claim concerns averages, so individual exceptions don't matter much.
-    - text: Black tea is more popular than green tea in most countries.
+    - text: Black tea is more popular than hibiscus tea in most countries.
       trap: out_of_scope
       why: Popularity has nothing to do with the effect on blood pressure.
     - text: People with high blood pressure are often advised by doctors to avoid all caffeinated drinks, including tea.
       trap: wrong_direction
       why: This suggests high blood pressure leads people to avoid tea, a reverse-causation explanation.
-  tldr: If tea drinkers are otherwise similar, the tea is the likely cause.
+  tldr: If hibiscus drinkers are otherwise similar, the tea is the likely cause.
   steps:
     - label: Argument
       body: Tea drinkers have lower pressure, and a compound could explain why.

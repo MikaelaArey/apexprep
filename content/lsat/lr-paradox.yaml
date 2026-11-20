@@ -6,33 +6,34 @@
   kps: [kp-lsat-paradox-both]
   difficulty: 2
   stimulus: >-
-    The town installed brighter streetlights on Elm Avenue to reduce
-    nighttime crime there. Yet in the year after the new lights went up,
-    reported crimes on Elm Avenue increased.
+    To improve the welfare of its lions, a zoo moved them from a small concrete
+    pen to a much larger enclosure with grass, trees and places to hide. Yet
+    keepers report that the lions now spend more time pacing, a common sign of
+    stress, than they did in the old pen.
   prompt: Which one of the following, if true, most helps to resolve the apparent discrepancy described above?
   options:
-    - text: With better lighting, residents could see crimes they'd have missed before and reported more of them.
+    - text: The new enclosure borders the hyena exhibit, and the lions can smell and hear the hyenas all day.
       correct: true
-      why: More crimes were reported, not necessarily committed, so the lights could still have reduced crime.
-    - text: Crime on most other streets in the town remained about the same during that year, according to police records.
-      trap: deepens
-      why: If crime was stable elsewhere, the rise on Elm Avenue looks even more puzzling.
-    - text: The new streetlights use less electricity than the old ones.
-      trap: out_of_scope
-      why: Energy use doesn't explain the crime figures.
-    - text: Some residents of Elm Avenue said the new lights were too bright.
+      why: A constant nearby rival is a new source of stress, so the lions can pace more despite the better space.
+    - text: Lions in the wild spend most of the day resting, and they are most active around dawn and dusk.
       trap: true_irrelevant
-      why: Complaints about brightness don't explain more reported crime.
-    - text: Brighter streetlights have reduced crime in many other towns.
+      why: Wild behavior doesn't explain why these lions became more stressed.
+    - text: Visitors say they enjoy seeing the lions in the new enclosure.
+      trap: out_of_scope
+      why: Visitors' enjoyment doesn't explain the lions' stress.
+    - text: Animals kept in larger, more natural enclosures generally show fewer signs of stress than animals kept in small pens.
       trap: deepens
-      why: This makes the result on Elm Avenue harder to explain.
-  tldr: Better visibility raised reporting, not necessarily crime.
+      why: This makes the lions' increased pacing more surprising.
+    - text: The new enclosure cost more to build than any other exhibit at the zoo.
+      trap: out_of_scope
+      why: Cost doesn't explain the lions' behavior.
+  tldr: A new stressor, the hyenas next door, outweighs the better space.
   steps:
     - label: Puzzle
-      body: Brighter lights should cut crime, but reported crime rose.
+      body: A better enclosure, yet more signs of stress.
     - label: Resolve
-      body: Find a reason both facts can be true at once.
-  takeaway: A rise in reported events can reflect better detection rather than more events.
+      body: Find a new source of stress that came with the move.
+  takeaway: When an improvement is followed by a worse result, look for something else that changed with it.
 
 - id: lsat-lr-0801
   type: paradox

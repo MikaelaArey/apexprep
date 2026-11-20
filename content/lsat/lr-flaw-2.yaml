@@ -1,0 +1,783 @@
+# LSAT Logical Reasoning: Flaw questions, part 2. Original items written for ApexPrep.
+# The correct option is listed first; the build shuffles answer order.
+
+- id: lsat-lr-0150
+  type: flaw
+  kps: [kp-lsat-scope-shift]
+  difficulty: 3
+  stimulus: >-
+    A survey of the members of the Lakeview Hiking Club found that most of them
+    oppose the proposed ski resort on Mount Ash. So most residents of the county
+    oppose the resort.
+  prompt: The reasoning in the argument is flawed because the argument
+  options:
+    - text: draws a conclusion about the whole county from a group that may not represent it
+      correct: true
+      why: Hiking club members may care more about the mountain than other residents.
+    - text: assumes that the resort would harm Mount Ash's environment, since the club's members hike on the mountain's trails every week
+      trap: not_present
+      why: The argument never discusses harm to the mountain.
+    - text: relies on the opinions of experts outside their field
+      trap: not_present
+      why: No experts are cited.
+    - text: confuses a cause with an effect
+      trap: not_present
+      why: No causal claim is made.
+    - text: treats the absence of support as proof of opposition
+      trap: not_present
+      why: The survey found actual opposition, not merely a lack of support.
+  tldr: Hikers aren't a fair sample of the county.
+  steps:
+    - label: Evidence
+      body: Hiking club members oppose the resort.
+    - label: Conclusion
+      body: Most county residents do.
+    - label: Flaw
+      body: The group may be unrepresentative.
+  takeaway: Conclusions about a population need a sample that represents it.
+
+- id: lsat-lr-0151
+  type: flaw
+  kps: [kp-lsat-relative-absolute]
+  difficulty: 3
+  stimulus: >-
+    The new model of the Torrent sedan gets better gas mileage than last year's
+    model. So anyone looking for a fuel-efficient car should buy the new
+    Torrent.
+  prompt: The argument is most vulnerable to criticism on the grounds that it
+  options:
+    - text: infers that the car is fuel-efficient just because it beats an earlier model
+      correct: true
+      why: The new Torrent could beat last year's model and still use more fuel than most cars.
+    - text: assumes that gas mileage is the only thing that matters in choosing a car, ignoring price, safety and reliability
+      trap: not_present
+      why: The conclusion is addressed only to those seeking fuel efficiency, so it doesn't assume this.
+    - text: relies on a sample that is too small
+      trap: not_present
+      why: No sample is involved.
+    - text: confuses a necessary condition with a sufficient one
+      trap: not_present
+      why: No conditional reasoning appears.
+    - text: attacks the makers of competing cars
+      trap: not_present
+      why: Competitors aren't mentioned.
+  tldr: Better than last year isn't the same as efficient.
+  steps:
+    - label: Evidence
+      body: Better mileage than last year's model.
+    - label: Conclusion
+      body: It's the car for fuel efficiency.
+    - label: Flaw
+      body: A comparison doesn't establish an absolute standard.
+  takeaway: >-
+    "Better than" one thing doesn't make something good, or the best.
+
+- id: lsat-lr-0152
+  type: flaw
+  kps: [kp-lsat-necessary-vs-sufficient]
+  difficulty: 3
+  stimulus: >-
+    To win the regional science fair, a project must use original data. Jamal's
+    project uses original data. So Jamal's project will win the regional science
+    fair.
+  prompt: The flaw in the argument is that it
+  options:
+    - text: treats a requirement for winning as if it guaranteed a win
+      correct: true
+      why: Original data is necessary for winning but doesn't ensure victory.
+    - text: assumes that every project at the fair uses original data, including those from schools with fewer resources
+      trap: not_present
+      why: The argument doesn't assume this.
+    - text: relies on the opinion of the fair's judges
+      trap: not_present
+      why: The judges aren't mentioned.
+    - text: uses the term "original" in two different senses
+      trap: not_present
+      why: The term is used consistently.
+    - text: draws a conclusion about all projects from Jamal's project
+      trap: not_present
+      why: The conclusion concerns only Jamal's project.
+  tldr: Necessary isn't sufficient.
+  steps:
+    - label: Rule
+      body: Win requires original data.
+    - label: Flaw
+      body: Having original data doesn't guarantee a win.
+  takeaway: >-
+    "To X, you must Y" makes Y necessary, not sufficient.
+
+- id: lsat-lr-0153
+  type: flaw
+  kps: [kp-lsat-flaw-post-hoc, kp-lsat-rival-cause]
+  difficulty: 3
+  stimulus: >-
+    Ever since Ms. Ortega became principal of Westfield High three years ago,
+    the school's graduation rate has risen every year. Clearly, her leadership
+    is responsible for the improvement.
+  prompt: The reasoning in the argument is flawed because it
+  options:
+    - text: assumes that because the improvement followed her arrival, she caused it
+      correct: true
+      why: Other changes during those years could explain the rising graduation rate.
+    - text: relies on a definition of leadership that is too narrow, since leadership also includes managing budgets and staff
+      trap: not_present
+      why: No definition of leadership is given.
+    - text: ignores the possibility that graduation rates fell elsewhere
+      trap: not_present
+      why: Rates elsewhere wouldn't show that Ortega caused this rise.
+    - text: attacks the previous principal's character
+      trap: not_present
+      why: The previous principal isn't mentioned.
+    - text: assumes that graduation rates are the only measure of a school's quality
+      trap: not_present
+      why: The argument only credits her for the graduation rate, not overall quality.
+  tldr: After her arrival isn't proof she caused it.
+  steps:
+    - label: Evidence
+      body: Rates rose after she arrived.
+    - label: Flaw
+      body: Timing alone doesn't prove causation.
+  takeaway: >-
+    "After this, therefore because of this" ignores other possible causes.
+
+- id: lsat-lr-0154
+  type: flaw
+  kps: [kp-lsat-flaw-equivocation]
+  difficulty: 4
+  stimulus: >-
+    The law says that a contract is binding only if both parties enter it
+    freely. But no one is truly free, since all our choices are shaped by our
+    upbringing and circumstances. So no contract is binding.
+  prompt: The argument's reasoning is most vulnerable to criticism on the grounds that it
+  options:
+    - text: shifts between a legal sense of "freely" and a philosophical sense of "free"
+      correct: true
+      why: The law's "freely" means without coercion, not free of all outside influence, so the premise doesn't apply.
+    - text: relies on the authority of the law without justifying it, even though some laws are unjust
+      trap: not_present
+      why: The argument doesn't appeal to the law as an authority for its conclusion.
+    - text: generalizes from too few cases
+      trap: not_present
+      why: No cases are examined.
+    - text: confuses a cause with its effect
+      trap: not_present
+      why: No causal claim is reversed.
+    - text: fails to consider that some contracts are written down
+      trap: true_irrelevant
+      why: Whether a contract is written doesn't affect the flaw in the reasoning.
+  tldr: >-
+    "Freely" means different things in the premise and the law.
+  steps:
+    - label: Law
+      body: Binding only if entered freely (without coercion).
+    - label: Premise
+      body: No one is free (from all influence).
+    - label: Flaw
+      body: The two senses differ, so the conclusion doesn't follow.
+  takeaway: When a key word shifts meaning between premises, the argument equivocates.
+
+- id: lsat-lr-0155
+  type: flaw
+  kps: [kp-lsat-part-whole]
+  difficulty: 3
+  stimulus: >-
+    Each ingredient in the chef's new dessert is low in calories. Therefore,
+    the dessert itself must be low in calories.
+  prompt: The reasoning above is flawed because it
+  options:
+    - text: assumes that what's true of each part must be true of the whole
+      correct: true
+      why: Many low-calorie ingredients can add up to a high-calorie dessert.
+    - text: relies on the chef's reputation, which rests mostly on main courses rather than desserts
+      trap: not_present
+      why: The chef's reputation isn't mentioned.
+    - text: confuses low calories with good taste
+      trap: not_present
+      why: Taste isn't discussed.
+    - text: takes for granted that the ingredients are healthy
+      trap: not_present
+      why: The premise is about calories, and the conclusion follows the same idea.
+    - text: draws a general conclusion from one dessert
+      trap: not_present
+      why: The conclusion is about this dessert only.
+  tldr: Parts low in calories can sum to a whole that isn't.
+  steps:
+    - label: Evidence
+      body: Each ingredient is low in calories.
+    - label: Flaw
+      body: The total depends on amounts and combination.
+  takeaway: Properties of parts don't automatically transfer to the whole.
+
+- id: lsat-lr-0156
+  type: flaw
+  kps: [kp-lsat-source-attack]
+  difficulty: 2
+  stimulus: >-
+    Councilmember Park argues that the city should invest in more bike lanes.
+    But Park rides a bicycle to work every day, so her argument is obviously
+    just self-serving and should be rejected.
+  prompt: The argument is flawed because it
+  options:
+    - text: rejects Park's argument because of her personal interest rather than its merits
+      correct: true
+      why: Whether Park benefits doesn't show her reasons are bad.
+    - text: assumes that bike lanes are expensive to build and maintain, without citing any estimates of their cost
+      trap: not_present
+      why: Cost isn't discussed.
+    - text: draws a conclusion from a biased sample
+      trap: not_present
+      why: No sample is involved.
+    - text: confuses correlation with causation
+      trap: not_present
+      why: No causal claim is made.
+    - text: relies on an unproven claim about Park's commute
+      trap: not_present
+      why: The commute is stated as fact; the flaw is how it's used.
+  tldr: A self-interest attack doesn't refute the argument.
+  steps:
+    - label: Target
+      body: Park's argument for bike lanes.
+    - label: Flaw
+      body: Attacks her motive, not her reasons.
+  takeaway: Pointing to someone's interest doesn't show their argument is wrong.
+
+- id: lsat-lr-0157
+  type: flaw
+  kps: [kp-lsat-flaw-alternatives, kp-lsat-flaw-false-choice]
+  difficulty: 4
+  stimulus: >-
+    The company's profits fell last quarter. Since the marketing department
+    did not increase sales, it must be the manufacturing department that drove
+    up costs.
+  prompt: The reasoning is flawed because it
+  options:
+    - text: overlooks other ways profits could have fallen, such as lower prices or costs outside manufacturing
+      correct: true
+      why: Profits can fall for many reasons besides higher manufacturing costs.
+    - text: assumes that the marketing department's budget was cut last quarter, leaving it unable to run its usual campaigns
+      trap: not_present
+      why: The marketing budget isn't mentioned.
+    - text: relies on data from a single quarter
+      trap: too_weak
+      why: The conclusion is about that quarter, so one quarter's data is appropriate.
+    - text: attacks the manufacturing department's employees
+      trap: not_present
+      why: No one's character is attacked.
+    - text: uses "profits" in two different senses
+      trap: not_present
+      why: The term is used consistently.
+  tldr: It treats two explanations as the only ones.
+  steps:
+    - label: Structure
+      body: Not marketing, so manufacturing.
+    - label: Flaw
+      body: Other causes exist.
+  takeaway: Ruling out one explanation doesn't prove a particular other one.
+
+- id: lsat-lr-0158
+  type: flaw
+  kps: [kp-lsat-numbers-proportions]
+  difficulty: 4
+  stimulus: >-
+    In Hartford County, the number of residents over age 65 grew by 20 percent
+    last decade, while in Linden County it grew by only 5 percent. So Hartford
+    County now has more residents over 65 than Linden County.
+  prompt: The argument's reasoning is flawed because it
+  options:
+    - text: infers a difference in numbers from a difference in rates of growth
+      correct: true
+      why: If Linden started with far more older residents, it could still have more after slower growth.
+    - text: assumes that older residents moved from Linden to Hartford, though most older people stay in the county where they raised their families
+      trap: not_present
+      why: The argument doesn't assume any movement between counties.
+    - text: relies on outdated census data
+      trap: not_present
+      why: Nothing suggests the data are outdated.
+    - text: generalizes from too small a sample
+      trap: not_present
+      why: The data cover whole counties.
+    - text: fails to define "resident"
+      trap: not_present
+      why: The meaning of "resident" isn't at issue.
+  tldr: Faster growth doesn't mean a larger total.
+  steps:
+    - label: Evidence
+      body: Growth rates of 20% versus 5%.
+    - label: Flaw
+      body: Starting sizes are unknown.
+  takeaway: Percentages say nothing about absolute numbers without the base.
+
+- id: lsat-lr-0159
+  type: flaw
+  kps: [kp-lsat-flaw-absence]
+  difficulty: 3
+  stimulus: >-
+    The inspectors who examined the bridge last spring found no evidence of
+    structural weakness. Therefore, the bridge has no structural weakness.
+  prompt: The argument is flawed because it
+  options:
+    - text: treats a failure to find evidence of a problem as proof there's no problem
+      correct: true
+      why: The inspectors could have missed weaknesses, or weaknesses could have developed since spring.
+    - text: relies on inspectors who lack the necessary training, though most of them have examined bridges for many years
+      trap: not_present
+      why: Nothing questions the inspectors' training.
+    - text: confuses the bridge with other bridges
+      trap: not_present
+      why: No other bridges are mentioned.
+    - text: assumes that the bridge will need repairs soon
+      trap: contradicts
+      why: The argument concludes the reverse.
+    - text: uses the term "weakness" ambiguously
+      trap: not_present
+      why: The term is used consistently.
+  tldr: No evidence found isn't evidence of absence.
+  steps:
+    - label: Evidence
+      body: No weakness found.
+    - label: Flaw
+      body: Absence of evidence isn't proof of absence.
+  takeaway: >-
+    "No one found X" doesn't establish "there is no X."
+
+- id: lsat-lr-0160
+  type: flaw
+  kps: [kp-lsat-reverse-causation]
+  difficulty: 4
+  stimulus: >-
+    Companies that offer generous parental leave have higher employee morale
+    than companies that don't. So any company that wants to raise morale
+    should offer generous parental leave.
+  prompt: The reasoning in the argument is most vulnerable to criticism on the grounds that it
+  options:
+    - text: overlooks that companies with high morale may simply be more likely to offer generous leave
+      correct: true
+      why: The causation could run the other way, or a third factor could explain both.
+    - text: assumes that every employee will take parental leave, including those who don't have children or don't plan to
+      trap: not_present
+      why: The argument doesn't assume this.
+    - text: relies on the testimony of company executives
+      trap: not_present
+      why: No testimony is cited.
+    - text: draws a conclusion about one company from data on all companies
+      trap: not_present
+      why: Generalizing to "any company" from a pattern isn't the core flaw here.
+    - text: confuses morale with productivity
+      trap: not_present
+      why: Productivity isn't mentioned.
+  tldr: Morale might cause the leave policy, not the reverse.
+  steps:
+    - label: Evidence
+      body: Generous leave correlates with high morale.
+    - label: Flaw
+      body: The direction of causation is unclear.
+  takeaway: A correlation doesn't tell you which factor causes the other.
+
+- id: lsat-lr-0161
+  type: flaw
+  kps: [kp-lsat-flaw-circular]
+  difficulty: 4
+  stimulus: >-
+    Professor Lane is the best teacher in the department, because students
+    learn more from her than from any other teacher there. And we know they
+    learn more from her because she is the department's best teacher.
+  prompt: The argument is flawed because it
+  options:
+    - text: uses its conclusion as evidence for the very premise that is supposed to support it
+      correct: true
+      why: Each claim is offered as the reason for the other, so neither gets independent support.
+    - text: relies on students' ratings of their teachers, which may reflect how easy a course is rather than how much students learn in it
+      trap: not_present
+      why: No ratings are cited.
+    - text: assumes that the department has many teachers
+      trap: not_present
+      why: The number of teachers doesn't matter.
+    - text: confuses teaching with research
+      trap: not_present
+      why: Research isn't mentioned.
+    - text: generalizes from one student's experience
+      trap: not_present
+      why: No individual student is cited.
+  tldr: Each claim supports the other, so neither is supported.
+  steps:
+    - label: Structure
+      body: Best because students learn more; learn more because best.
+    - label: Flaw
+      body: Circular.
+  takeaway: An argument is circular when its conclusion is one of its own reasons.
+
+- id: lsat-lr-0162
+  type: flaw
+  kps: [kp-lsat-flaw-consequences]
+  difficulty: 3
+  stimulus: >-
+    If it turned out that our solar system had no other planets capable of
+    supporting life, many people would find that discouraging. So there must
+    be other planets in our solar system capable of supporting life.
+  prompt: The flaw in the reasoning is that the argument
+  options:
+    - text: concludes a claim is true because believing otherwise would be discouraging
+      correct: true
+      why: How a conclusion would make people feel doesn't bear on whether it's true.
+    - text: relies on an unrepresentative sample of planets, since only a handful have been studied closely by spacecraft
+      trap: not_present
+      why: No sample of planets is examined.
+    - text: confuses life with intelligent life
+      trap: not_present
+      why: Intelligent life isn't mentioned.
+    - text: assumes that scientists have searched every planet
+      trap: not_present
+      why: No search is mentioned.
+    - text: attacks people who are discouraged
+      trap: not_present
+      why: No one is attacked.
+  tldr: Unwelcome consequences don't make a claim false.
+  steps:
+    - label: Structure
+      body: It would be discouraging if not, so it must be so.
+    - label: Flaw
+      body: Appeal to consequences.
+  takeaway: Whether a belief is pleasant is no evidence it's true.
+
+- id: lsat-lr-0163
+  type: flaw
+  kps: [kp-lsat-flaw-hasty]
+  difficulty: 2
+  stimulus: >-
+    I bought two shirts from the Linden clothing store, and both shrank after
+    one wash. Linden's clothes are clearly poorly made.
+  prompt: The argument is flawed because it
+  options:
+    - text: generalizes about all of a store's clothing from just two items
+      correct: true
+      why: Two shirts are too few to judge everything the store sells.
+    - text: assumes that the store sells only shirts, when it also sells coats, trousers and shoes from several different makers
+      trap: not_present
+      why: The argument makes no claim about what the store sells.
+    - text: relies on the store's advertising
+      trap: not_present
+      why: No advertising is mentioned.
+    - text: confuses shrinking with fading
+      trap: not_present
+      why: Fading isn't mentioned.
+    - text: attacks the store's employees
+      trap: not_present
+      why: No employees are mentioned.
+  tldr: Two shirts can't speak for a whole store.
+  steps:
+    - label: Evidence
+      body: Two shirts shrank.
+    - label: Flaw
+      body: Hasty generalization.
+  takeaway: Small samples can't support broad generalizations.
+
+- id: lsat-lr-0164
+  type: flaw
+  kps: [kp-lsat-flaw-possible-certain]
+  difficulty: 4
+  stimulus: >-
+    It's possible that the new vaccine will cause side effects in some people.
+    So the health department would be irresponsible to recommend it, since a
+    vaccine that causes side effects cannot be safe.
+  prompt: The reasoning in the argument is flawed because the argument
+  options:
+    - text: moves from possible side effects to the claim that the vaccine is unsafe, without weighing its benefits
+      correct: true
+      why: Possible side effects don't show the vaccine is unsafe overall or that recommending it is irresponsible.
+    - text: relies on data from clinical trials that may not represent the general population, especially older adults
+      trap: not_present
+      why: No trial data are cited.
+    - text: assumes that the health department has already recommended the vaccine
+      trap: not_present
+      why: The argument concerns whether it should.
+    - text: attacks the vaccine's manufacturer
+      trap: not_present
+      why: The manufacturer isn't mentioned.
+    - text: confuses a vaccine with a treatment
+      trap: not_present
+      why: No such confusion appears.
+  tldr: >-
+    "Possible" side effects don't make something unsafe.
+  steps:
+    - label: Evidence
+      body: Side effects are possible.
+    - label: Flaw
+      body: Treats possibility as decisive, and ignores benefits.
+  takeaway: Arguments that move from "possible" to "certain" or from "some risk" to "unsafe" overreach.
+
+- id: lsat-lr-0165
+  type: flaw
+  kps: [kp-lsat-flaw-straw-man]
+  difficulty: 3
+  stimulus: >-
+    Ms. Chen has proposed that students be allowed to use calculators on some
+    math tests. But if we let students skip learning arithmetic entirely, they
+    will be helpless whenever a calculator isn't available. Ms. Chen's proposal
+    should be rejected.
+  prompt: The argument is flawed because it
+  options:
+    - text: treats a proposal to allow calculators on some tests as if it were a proposal to skip arithmetic entirely
+      correct: true
+      why: It attacks a more extreme position than the one Ms. Chen holds.
+    - text: assumes that calculators are always available, even during power outages and in places without electricity
+      trap: contradicts
+      why: The argument assumes calculators are sometimes unavailable.
+    - text: relies on Ms. Chen's lack of expertise
+      trap: not_present
+      why: Her expertise isn't mentioned.
+    - text: generalizes from a single test
+      trap: not_present
+      why: No particular test is discussed.
+    - text: confuses arithmetic with algebra
+      trap: not_present
+      why: Algebra isn't mentioned.
+  tldr: It distorts her proposal into something more extreme.
+  steps:
+    - label: Proposal
+      body: Calculators on some tests.
+    - label: Attacked version
+      body: Skip arithmetic entirely.
+    - label: Flaw
+      body: Straw man.
+  takeaway: Refuting a distorted version of a view doesn't refute the real one.
+
+- id: lsat-lr-0166
+  type: flaw
+  kps: [kp-lsat-flaw-authority]
+  difficulty: 3
+  stimulus: >-
+    Dr. Novak, a Nobel Prize–winning chemist, says that the new tax plan will
+    slow economic growth. With such an expert opposing it, the plan should not
+    be adopted.
+  prompt: The argument is flawed because it
+  options:
+    - text: relies on an expert's opinion on a matter outside that expert's field
+      correct: true
+      why: A chemist's prize doesn't make him an authority on tax policy.
+    - text: assumes the tax plan will be adopted, even though it has not yet passed in the legislature and faces strong opposition
+      trap: not_present
+      why: The argument concerns whether it should be adopted.
+    - text: confuses economic growth with employment
+      trap: not_present
+      why: Employment isn't mentioned.
+    - text: attacks Dr. Novak's character
+      trap: wrong_direction
+      why: The argument relies on Novak, not attacks him.
+    - text: draws a conclusion from a biased sample
+      trap: not_present
+      why: No sample is involved.
+  tldr: A chemist isn't an expert on taxes.
+  steps:
+    - label: Authority
+      body: Nobel-winning chemist.
+    - label: Topic
+      body: Tax policy and growth.
+    - label: Flaw
+      body: Expertise in the wrong field.
+  takeaway: Appeals to authority fail when the authority lacks expertise on the question.
+
+- id: lsat-lr-0167
+  type: flaw
+  kps: [kp-lsat-quantifiers]
+  difficulty: 4
+  stimulus: >-
+    Most of the members of the city orchestra play string instruments, and
+    most of the members of the city orchestra studied at the Ardmore
+    Conservatory. So most of the orchestra's string players studied at the
+    Ardmore Conservatory.
+  prompt: The reasoning in the argument is flawed because the argument
+  options:
+    - text: infers that most of one group belongs to another from two "most" claims about the same whole
+      correct: true
+      why: Two majorities of the orchestra must overlap, but the overlap could be far less than most of the string players.
+    - text: generalizes from the city orchestra to every orchestra in the region, including amateur and student orchestras
+      trap: not_present
+      why: The conclusion concerns only the city orchestra.
+    - text: assumes that the conservatory trains musicians well
+      trap: not_present
+      why: The quality of the training isn't discussed.
+    - text: treats a correlation as evidence of causation
+      trap: not_present
+      why: No causal claim is made.
+    - text: relies on the testimony of the orchestra's conductor
+      trap: not_present
+      why: No testimony is cited.
+  tldr: Two "most" claims guarantee only "some" overlap.
+  steps:
+    - label: Premises
+      body: Most play strings; most studied at Ardmore.
+    - label: Valid
+      body: Some string players studied at Ardmore.
+    - label: Invalid
+      body: Most string players did.
+  takeaway: Two "most" claims about the same group guarantee only that some members share both traits.
+
+- id: lsat-lr-0168
+  type: flaw
+  kps: [kp-lsat-scope-shift]
+  difficulty: 4
+  stimulus: >-
+    Studies show that a diet high in fiber reduces the risk of heart disease
+    in middle-aged men. So children should eat a diet high in fiber to protect
+    their hearts.
+  prompt: The argument is most vulnerable to criticism on the grounds that it
+  options:
+    - text: assumes without justification that findings about middle-aged men apply to children
+      correct: true
+      why: The evidence concerns one group, and the conclusion targets a very different one.
+    - text: assumes that fiber is the only factor in heart disease, ignoring exercise, smoking and genetics
+      trap: not_present
+      why: The argument doesn't claim fiber is the only factor.
+    - text: relies on studies that may have been funded by food companies
+      trap: not_present
+      why: Funding isn't mentioned.
+    - text: confuses heart disease with high blood pressure
+      trap: not_present
+      why: Blood pressure isn't mentioned.
+    - text: treats a correlation as causation
+      trap: half_right
+      why: The premise already states that fiber reduces risk, so the main problem is the group shift.
+  tldr: Men's results may not apply to children.
+  steps:
+    - label: Evidence
+      body: About middle-aged men.
+    - label: Conclusion
+      body: About children.
+    - label: Flaw
+      body: Scope shift.
+  takeaway: Watch for evidence about one group used to support a claim about another.
+  siblings: [lsat-lr-0150]
+
+- id: lsat-lr-0169
+  type: flaw
+  kps: [kp-lsat-necessary-vs-sufficient, kp-lsat-contrapositive]
+  difficulty: 4
+  stimulus: >-
+    If a restaurant earns a five-star rating, it must have an excellent wine
+    list. The Harbor Grill doesn't have a five-star rating. So its wine list
+    can't be excellent.
+  prompt: The flaw in the argument is that it
+  options:
+    - text: assumes that only five-star restaurants can have excellent wine lists
+      correct: true
+      why: The rule says five stars require an excellent list, not that an excellent list requires five stars.
+    - text: relies on a rating system that may be unreliable, since restaurant ratings often reflect critics' tastes
+      trap: not_present
+      why: Reliability of the ratings isn't the flaw.
+    - text: confuses wine with food
+      trap: not_present
+      why: Food isn't discussed.
+    - text: generalizes from one restaurant
+      trap: not_present
+      why: The conclusion is about one restaurant.
+    - text: assumes that the Harbor Grill serves wine
+      trap: too_weak
+      why: Even granting it serves wine, the inference fails.
+  tldr: Denying the condition doesn't deny the requirement.
+  steps:
+    - label: Rule
+      body: Five stars → excellent wine list.
+    - label: Error
+      body: Not five stars → not excellent list (invalid).
+  takeaway: >-
+    "If A then B" doesn't give "if not A then not B."
+  siblings: [lsat-lr-0152]
+
+- id: lsat-lr-0170
+  type: flaw
+  kps: [kp-lsat-flaw-popularity]
+  difficulty: 2
+  stimulus: >-
+    Millions of people take vitamin C to prevent colds. With so many people
+    using it, it must be effective.
+  prompt: The argument is flawed because it
+  options:
+    - text: treats a practice's popularity as evidence that it works
+      correct: true
+      why: Many people can believe something that isn't true.
+    - text: relies on scientific studies that were poorly designed, many of which tested only small groups of people
+      trap: not_present
+      why: No studies are cited.
+    - text: confuses colds with the flu
+      trap: not_present
+      why: The flu isn't mentioned.
+    - text: attacks people who don't take vitamin C
+      trap: not_present
+      why: No one is attacked.
+    - text: assumes that vitamin C is expensive
+      trap: not_present
+      why: Cost isn't mentioned.
+  tldr: Popular isn't the same as effective.
+  steps:
+    - label: Evidence
+      body: Millions use it.
+    - label: Flaw
+      body: Appeal to popularity.
+  takeaway: The number of believers is no evidence that a claim is true.
+
+- id: lsat-lr-0171
+  type: flaw
+  kps: [kp-lsat-relative-absolute, kp-lsat-numbers-proportions]
+  difficulty: 5
+  stimulus: >-
+    This year, 30 percent of the region's new jobs were in the technology
+    sector, up from 15 percent last year. So more technology jobs were created
+    in the region this year than last year.
+  prompt: The reasoning in the argument is flawed because it
+  options:
+    - text: overlooks that far fewer new jobs in total may have been created this year
+      correct: true
+      why: Thirty percent of a smaller total could be fewer jobs than fifteen percent of a larger one.
+    - text: assumes that technology jobs pay more than other jobs, even though many new technology jobs are in support roles
+      trap: not_present
+      why: Pay isn't mentioned.
+    - text: relies on data from only two years
+      trap: too_weak
+      why: The conclusion compares those two years, so two years of data is enough in principle.
+    - text: confuses the technology sector with the manufacturing sector
+      trap: not_present
+      why: Manufacturing isn't mentioned.
+    - text: draws a conclusion about the country from regional data
+      trap: not_present
+      why: The conclusion is about the region.
+  tldr: A bigger share of a smaller total can be a smaller number.
+  steps:
+    - label: Evidence
+      body: Share doubled from 15% to 30%.
+    - label: Flaw
+      body: The total may have shrunk.
+  takeaway: Shares and counts can move in opposite directions.
+  siblings: [lsat-lr-0158]
+
+- id: lsat-lr-0172
+  type: flaw
+  kps: [kp-lsat-flaw-false-choice]
+  difficulty: 3
+  stimulus: >-
+    We must either cancel the company picnic or hold it in the rain. Since no
+    one wants a picnic in the rain, we must cancel it.
+  prompt: The argument is flawed because it
+  options:
+    - text: overlooks options such as moving the picnic indoors or to another date
+      correct: true
+      why: It presents only two choices when others exist.
+    - text: assumes that it will rain on the day of the picnic, though the forecast has been wrong several times this month
+      trap: not_present
+      why: The argument treats rain as given; the flaw is the false choice.
+    - text: relies on employees' preferences
+      trap: not_present
+      why: Using preferences isn't itself flawed.
+    - text: attacks those who want to hold the picnic
+      trap: not_present
+      why: No one is attacked.
+    - text: confuses the picnic with a different company event
+      trap: not_present
+      why: No other event is mentioned.
+  tldr: More than two options exist.
+  steps:
+    - label: Structure
+      body: Cancel or picnic in rain; not rain; so cancel.
+    - label: Flaw
+      body: False dilemma.
+  takeaway: Arguments that offer only two options often ignore others.
+  siblings: [lsat-lr-0157]

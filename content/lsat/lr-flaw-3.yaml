@@ -1,0 +1,793 @@
+# LSAT Logical Reasoning: Flaw questions, part 3. Original items written for ApexPrep.
+# The correct option is listed first; the build shuffles answer order.
+
+- id: lsat-lr-0173
+  type: flaw
+  kps: [kp-lsat-rival-cause]
+  difficulty: 4
+  stimulus: >-
+    Towns that fluoridate their water have fewer dentists per resident than
+    towns that don't. Clearly, fluoridation reduces tooth decay so much that
+    fewer dentists are needed.
+  prompt: The argument's reasoning is most vulnerable to criticism on the grounds that it
+  options:
+    - text: overlooks other reasons fluoridated towns might have fewer dentists
+      correct: true
+      why: Smaller or poorer towns, for instance, might both fluoridate and attract fewer dentists.
+    - text: assumes that dentists prefer to work in towns with fluoridated water
+      trap: wrong_direction
+      why: The argument's account would suggest the opposite.
+    - text: relies on the testimony of dentists, who have a financial interest in how much tooth decay there is in a town
+      trap: not_present
+      why: No dentists are quoted.
+    - text: confuses fluoride with chlorine
+      trap: not_present
+      why: Chlorine isn't mentioned.
+    - text: uses "tooth decay" in two senses
+      trap: not_present
+      why: The term is used once.
+  tldr: Fewer dentists could have other causes.
+  steps:
+    - label: Evidence
+      body: Fluoridated towns have fewer dentists.
+    - label: Conclusion
+      body: Fluoride cut decay, so fewer dentists are needed.
+    - label: Flaw
+      body: Ignores alternative explanations.
+  takeaway: A correlation can have many explanations; an argument that picks one must rule out the others.
+
+- id: lsat-lr-0174
+  type: flaw
+  kps: [kp-lsat-part-whole]
+  difficulty: 4
+  stimulus: >-
+    The city's orchestra is one of the finest in the country. So each of its
+    musicians must be one of the finest in the country.
+  prompt: The flaw in the reasoning is that the argument
+  options:
+    - text: assumes that what's true of a group as a whole must be true of each member
+      correct: true
+      why: A fine orchestra can include musicians who aren't individually among the country's best.
+    - text: relies on the opinions of music critics, who rank orchestras differently depending on the music they prefer
+      trap: not_present
+      why: No critics are cited.
+    - text: confuses an orchestra with a choir
+      trap: not_present
+      why: No choir is mentioned.
+    - text: overlooks the orchestra's conductor
+      trap: too_weak
+      why: The conductor might matter, but the core flaw is the whole-to-part inference.
+    - text: assumes that every orchestra has the same number of musicians
+      trap: not_present
+      why: Size isn't discussed.
+  tldr: A fine whole doesn't mean fine parts.
+  steps:
+    - label: Evidence
+      body: The orchestra is excellent.
+    - label: Flaw
+      body: Whole to part (division).
+  takeaway: What's true of a group isn't necessarily true of each member.
+  siblings: [lsat-lr-0155]
+
+- id: lsat-lr-0175
+  type: flaw
+  kps: [kp-lsat-flaw-equivocation]
+  difficulty: 4
+  stimulus: >-
+    Scientists call evolution a theory. But a theory is just a guess. So
+    evolution is just a guess, and it should not be taught as established
+    science.
+  prompt: The reasoning is flawed because it
+  options:
+    - text: treats the scientific meaning of "theory" as if it meant an untested guess
+      correct: true
+      why: In science, a theory is a well-supported explanation, not a mere guess.
+    - text: relies on the authority of scientists, who often disagree with one another about how evolution works
+      trap: not_present
+      why: The argument uses the scientists' word, not their authority.
+    - text: overlooks evidence against evolution
+      trap: not_present
+      why: The flaw is about the word, not about evidence.
+    - text: generalizes from one scientific field
+      trap: not_present
+      why: No generalization is made.
+    - text: attacks scientists' motives
+      trap: not_present
+      why: Motives aren't discussed.
+  tldr: >-
+    "Theory" shifts from scientific to everyday meaning.
+  steps:
+    - label: Premise 1
+      body: Scientists call evolution a theory (scientific sense).
+    - label: Premise 2
+      body: A theory is a guess (everyday sense).
+    - label: Flaw
+      body: Equivocation.
+  takeaway: When a technical term is swapped for its everyday meaning, the argument equivocates.
+  siblings: [lsat-lr-0154]
+
+- id: lsat-lr-0176
+  type: flaw
+  kps: [kp-lsat-sampling]
+  difficulty: 3
+  stimulus: >-
+    A website asked visitors to vote on whether the city should build a new
+    stadium. Of the 2,000 people who voted, 75 percent said yes. So most of the
+    city's residents support the stadium.
+  prompt: The argument is flawed because it
+  options:
+    - text: relies on people who chose to vote, who may differ from residents generally
+      correct: true
+      why: Self-selected respondents, possibly including non-residents, may not represent the city.
+    - text: assumes that the stadium would be profitable for the city, without citing any estimates of its revenue
+      trap: not_present
+      why: Profit isn't mentioned.
+    - text: uses too small a sample to support any conclusion
+      trap: too_weak
+      why: 2,000 can be plenty if it's representative; the problem is self-selection.
+    - text: confuses residents with taxpayers
+      trap: not_present
+      why: Taxpayers aren't mentioned.
+    - text: attacks opponents of the stadium
+      trap: not_present
+      why: No one is attacked.
+  tldr: Online volunteers aren't a representative sample.
+  steps:
+    - label: Evidence
+      body: 75% of website voters said yes.
+    - label: Flaw
+      body: Self-selected sample.
+  takeaway: Self-selected polls tell you about those who chose to answer, not the population.
+
+- id: lsat-lr-0177
+  type: flaw
+  kps: [kp-lsat-necessary-vs-sufficient]
+  difficulty: 4
+  stimulus: >-
+    Whenever the river floods, the downtown streets close. The downtown
+    streets are closed today. So the river must be flooding.
+  prompt: The reasoning is flawed because it
+  options:
+    - text: overlooks that the streets might close for reasons other than a flood
+      correct: true
+      why: Floods close the streets, but so might a parade or construction.
+    - text: assumes the river floods often, even though records show only a few floods in the past century
+      trap: not_present
+      why: How often it floods isn't the issue.
+    - text: relies on an unreliable report of the street closings
+      trap: not_present
+      why: The closing is stated as fact.
+    - text: confuses the downtown streets with other streets
+      trap: not_present
+      why: Only downtown streets are discussed.
+    - text: generalizes from one day's events
+      trap: not_present
+      why: The conclusion is about today only.
+  tldr: A flood guarantees closings; closings don't guarantee a flood.
+  steps:
+    - label: Rule
+      body: Flood → streets close.
+    - label: Error
+      body: Streets close → flood (affirming the consequent).
+  takeaway: >-
+    "If A then B" plus B doesn't give A.
+  siblings: [lsat-lr-0169]
+
+- id: lsat-lr-0178
+  type: flaw
+  kps: [kp-lsat-flaw-hasty, kp-lsat-scope-shift]
+  difficulty: 3
+  stimulus: >-
+    The new manager has cut costs in every department she has overseen so far.
+    So she will cut costs in the research department too, which she takes over
+    next month.
+  prompt: The argument is most vulnerable to criticism on the grounds that it
+  options:
+    - text: overlooks ways the research department may differ from the ones she has managed
+      correct: true
+      why: Research may have different costs or constraints, so her record may not carry over.
+    - text: assumes cutting costs is always beneficial, even when it reduces the quality of a department's work
+      trap: not_present
+      why: The argument predicts cuts; it doesn't say they're good.
+    - text: relies on the manager's own account of her record
+      trap: not_present
+      why: No source for her record is given.
+    - text: confuses costs with revenue
+      trap: not_present
+      why: Revenue isn't mentioned.
+    - text: attacks the research department
+      trap: not_present
+      why: No one is attacked.
+  tldr: Past departments may not resemble the research department.
+  steps:
+    - label: Evidence
+      body: She cut costs everywhere so far.
+    - label: Flaw
+      body: Assumes the new case is like the old ones.
+  takeaway: Track records predict new cases only when the cases are similar.
+
+- id: lsat-lr-0179
+  type: flaw
+  kps: [kp-lsat-flaw-absence, kp-lsat-flaw-possible-certain]
+  difficulty: 4
+  stimulus: >-
+    Researchers have not yet found a gene linked to perfect pitch. So perfect
+    pitch must be learned rather than inherited.
+  prompt: The flaw in the argument is that it
+  options:
+    - text: treats the lack of a known gene as proof that genes play no role
+      correct: true
+      why: A genetic basis may exist but remain undiscovered, or involve many genes.
+    - text: assumes that perfect pitch is common, though only a small share of people have it
+      trap: not_present
+      why: How common it is doesn't matter here.
+    - text: relies on researchers who are biased against genetic explanations
+      trap: not_present
+      why: No bias is mentioned.
+    - text: confuses perfect pitch with musical talent
+      trap: not_present
+      why: Talent isn't discussed.
+    - text: draws a conclusion about musicians from non-musicians
+      trap: not_present
+      why: No such groups are compared.
+  tldr: Not yet found isn't proof it doesn't exist.
+  steps:
+    - label: Evidence
+      body: No gene found yet.
+    - label: Flaw
+      body: Absence of evidence treated as evidence of absence.
+  takeaway: An undiscovered cause isn't a nonexistent one.
+  siblings: [lsat-lr-0159]
+
+- id: lsat-lr-0180
+  type: flaw
+  kps: [kp-lsat-relative-absolute]
+  difficulty: 3
+  stimulus: >-
+    The city's air is cleaner this year than it was last year. So the air is
+    now safe to breathe.
+  prompt: The argument is flawed because it
+  options:
+    - text: assumes that air that has improved must now meet the standard for safety
+      correct: true
+      why: Cleaner than last year could still be unsafe.
+    - text: relies on measurements from a single location, which may not reflect conditions across the whole city
+      trap: not_present
+      why: No measurements are described.
+    - text: confuses air quality with water quality
+      trap: not_present
+      why: Water isn't mentioned.
+    - text: attacks environmental groups
+      trap: not_present
+      why: No groups are mentioned.
+    - text: uses "cleaner" in two senses
+      trap: not_present
+      why: The term is used once and consistently.
+  tldr: Improved isn't the same as safe.
+  steps:
+    - label: Evidence
+      body: Cleaner than last year.
+    - label: Flaw
+      body: Relative improvement treated as absolute safety.
+  takeaway: Improvement says nothing about whether a threshold has been reached.
+  siblings: [lsat-lr-0151]
+
+- id: lsat-lr-0181
+  type: flaw
+  kps: [kp-lsat-source-attack]
+  difficulty: 4
+  stimulus: >-
+    The report claiming that the new highway will harm wetlands was written by
+    an environmental group that opposes nearly every highway project. So the
+    report's findings can be dismissed.
+  prompt: The reasoning is flawed because it
+  options:
+    - text: dismisses the report's findings because of who wrote it, without examining its evidence
+      correct: true
+      why: A group's general stance doesn't show its findings in this case are wrong.
+    - text: assumes the highway will be built, though funding for it has not yet been approved by the state
+      trap: not_present
+      why: The argument concerns the report, not whether the highway will be built.
+    - text: relies on a sample of wetlands that is too small
+      trap: not_present
+      why: No sample is discussed.
+    - text: confuses wetlands with forests
+      trap: not_present
+      why: Forests aren't mentioned.
+    - text: generalizes from one highway project to all of them
+      trap: not_present
+      why: The argument doesn't generalize.
+  tldr: Who wrote it doesn't make it wrong.
+  steps:
+    - label: Target
+      body: The report's findings.
+    - label: Flaw
+      body: Attacks the source instead of the evidence.
+  takeaway: A source's bias is a reason to check its work, not to dismiss it unexamined.
+  siblings: [lsat-lr-0156]
+
+- id: lsat-lr-0182
+  type: flaw
+  kps: [kp-lsat-flaw-circular]
+  difficulty: 3
+  stimulus: >-
+    This medication is the safest available, because no other medication is
+    as safe as this one.
+  prompt: The argument is flawed because it
+  options:
+    - text: offers as evidence a restatement of its own conclusion
+      correct: true
+      why: >-
+        "No other is as safe" means the same as "it's the safest," so nothing independent supports it.
+    - text: relies on studies funded by the drug's manufacturer, which may have been designed to favor the drug
+      trap: not_present
+      why: No studies are cited.
+    - text: confuses safety with effectiveness
+      trap: not_present
+      why: Effectiveness isn't mentioned.
+    - text: overlooks the medication's side effects
+      trap: too_weak
+      why: The deeper problem is that the reasoning is circular.
+    - text: generalizes from one patient
+      trap: not_present
+      why: No patient is mentioned.
+  tldr: The premise just restates the conclusion.
+  steps:
+    - label: Conclusion
+      body: It's the safest.
+    - label: Premise
+      body: Nothing is safer, the same claim.
+  takeaway: A premise that merely rewords the conclusion gives it no support.
+  siblings: [lsat-lr-0161]
+
+- id: lsat-lr-0183
+  type: flaw
+  kps: [kp-lsat-flaw-post-hoc]
+  difficulty: 3
+  stimulus: >-
+    After Maya started drinking a glass of warm milk each night, her insomnia
+    went away. So the warm milk is what cured Maya's insomnia.
+  prompt: The reasoning is flawed because it
+  options:
+    - text: concludes the milk cured her insomnia just because the improvement followed it
+      correct: true
+      why: Other changes in her life, or time itself, could explain the improvement.
+    - text: generalizes from Maya's case to everyone who has trouble sleeping
+      trap: not_present
+      why: The conclusion is only about Maya.
+    - text: relies on Maya's doctor's opinion, though her doctor is not a sleep specialist
+      trap: not_present
+      why: No doctor is mentioned.
+    - text: confuses milk with other dairy products
+      trap: not_present
+      why: Other products aren't mentioned.
+    - text: assumes that insomnia is common
+      trap: not_present
+      why: Prevalence isn't discussed.
+  tldr: Timing isn't causation.
+  steps:
+    - label: Evidence
+      body: Milk, then better sleep.
+    - label: Flaw
+      body: Post hoc reasoning.
+  takeaway: An improvement after a change doesn't prove the change caused it.
+  siblings: [lsat-lr-0153]
+
+- id: lsat-lr-0184
+  type: flaw
+  kps: [kp-lsat-flaw-straw-man]
+  difficulty: 4
+  stimulus: >-
+    The mayor wants to reduce the number of cars downtown during rush hour.
+    But banning cars from the city altogether would cripple local businesses
+    and leave many residents unable to get to work. Clearly the mayor's plan
+    is unworkable.
+  prompt: The argument is flawed because it
+  options:
+    - text: rejects the mayor's goal by attacking a far more extreme plan than the mayor proposed
+      correct: true
+      why: Reducing rush-hour cars isn't the same as banning cars from the city.
+    - text: assumes that local businesses depend on customers who drive, without evidence about how their customers travel
+      trap: half_right
+      why: This is a premise of the attack on the extreme plan, but the main flaw is attacking that plan instead of the mayor's.
+    - text: relies on the mayor's lack of experience
+      trap: not_present
+      why: Experience isn't mentioned.
+    - text: confuses residents with commuters
+      trap: not_present
+      why: No such confusion appears.
+    - text: overlooks the cost of public transit
+      trap: not_present
+      why: Transit costs aren't discussed.
+  tldr: It attacks a ban the mayor never proposed.
+  steps:
+    - label: Mayor's goal
+      body: Fewer cars at rush hour.
+    - label: Attacked version
+      body: A total ban.
+    - label: Flaw
+      body: Straw man.
+  takeaway: Check whether the position being refuted is the one actually proposed.
+  siblings: [lsat-lr-0165]
+
+- id: lsat-lr-0185
+  type: flaw
+  kps: [kp-lsat-numbers-proportions]
+  difficulty: 5
+  stimulus: >-
+    More accidents happen on Main Street than on any other street in town. So
+    Main Street is the most dangerous street in town for drivers.
+  prompt: The argument is most vulnerable to criticism on the grounds that it
+  options:
+    - text: overlooks that Main Street may simply carry far more traffic than other streets
+      correct: true
+      why: The accident count may reflect traffic volume; per trip, Main Street could be safer.
+    - text: assumes that accidents on Main Street are caused by speeding, without evidence about what causes them
+      trap: not_present
+      why: Causes aren't mentioned.
+    - text: relies on accident reports that may be incomplete
+      trap: too_weak
+      why: Incomplete reports would affect all streets; the key flaw is ignoring traffic volume.
+    - text: confuses drivers with pedestrians
+      trap: not_present
+      why: Pedestrians aren't mentioned.
+    - text: generalizes from one town to all towns
+      trap: not_present
+      why: The conclusion concerns this town.
+  tldr: More accidents may just mean more traffic.
+  steps:
+    - label: Evidence
+      body: Most accidents.
+    - label: Conclusion
+      body: Most dangerous.
+    - label: Flaw
+      body: Ignores exposure (traffic volume).
+  takeaway: Danger is a rate; a raw count ignores how many people were exposed.
+  siblings: [lsat-lr-0171]
+
+- id: lsat-lr-0186
+  type: flaw
+  kps: [kp-lsat-flaw-authority, kp-lsat-flaw-popularity]
+  difficulty: 2
+  stimulus: >-
+    Most of my friends say the new restaurant on Pine Street is overpriced, so
+    it must be overpriced.
+  prompt: The reasoning is flawed because it
+  options:
+    - text: treats the opinion of a small, possibly unrepresentative group as settling a question
+      correct: true
+      why: The speaker's friends may share tastes or budgets that differ from others'.
+    - text: assumes the restaurant's food is poor, even though no one has said anything about the food
+      trap: not_present
+      why: Food quality isn't claimed.
+    - text: relies on a single visit to the restaurant
+      trap: not_present
+      why: No visit is described.
+    - text: confuses price with value
+      trap: half_right
+      why: >-
+        "Overpriced" already concerns value, so this isn't a confusion the argument makes.
+    - text: attacks the restaurant's owners
+      trap: not_present
+      why: No one is attacked.
+  tldr: A few friends' opinions don't settle it.
+  steps:
+    - label: Evidence
+      body: Most friends say so.
+    - label: Flaw
+      body: A small, possibly biased group.
+  takeaway: Agreement within a small circle is weak evidence about a general fact.
+
+- id: lsat-lr-0187
+  type: flaw
+  kps: [kp-lsat-flaw-false-choice]
+  difficulty: 4
+  stimulus: >-
+    Either the school will hire more teachers or class sizes will grow. Since
+    the school board has voted not to hire more teachers, class sizes will
+    grow. And larger classes always harm learning, so students at the school
+    will learn less next year.
+  prompt: Which one of the following most accurately describes a flaw in the argument?
+  options:
+    - text: It overlooks ways to keep classes from growing, such as enrolling fewer students.
+      correct: true
+      why: Fewer students, or more volunteers or aides, could keep classes the same size without hiring teachers.
+    - text: It assumes that the board's vote is final, even though boards often reverse their votes after public hearings.
+      trap: too_weak
+      why: The argument takes the vote as given; that's reasonable here.
+    - text: It relies on the board's members, who are not experts in education, to decide how many teachers the school needs.
+      trap: not_present
+      why: Expertise isn't mentioned.
+    - text: It confuses teachers with administrators.
+      trap: not_present
+      why: Administrators aren't mentioned.
+    - text: It assumes that some students will leave the school.
+      trap: contradicts
+      why: The argument assumes the opposite, that enrollment won't fall.
+  tldr: Hiring and growing classes aren't the only options.
+  steps:
+    - label: Structure
+      body: Hire or classes grow; no hiring; so classes grow.
+    - label: Flaw
+      body: False dilemma.
+  takeaway: Look for unstated alternatives in "either... or" premises.
+  siblings: [lsat-lr-0172]
+
+- id: lsat-lr-0188
+  type: flaw
+  kps: [kp-lsat-reverse-causation]
+  difficulty: 4
+  stimulus: >-
+    People who own expensive running shoes run more miles each week than
+    people who own cheap ones. So buying expensive running shoes will make you
+    run more.
+  prompt: The flaw in the argument is that it
+  options:
+    - text: overlooks that people who already run a lot may be the ones who buy expensive shoes
+      correct: true
+      why: Running a lot could lead to buying good shoes, rather than the reverse.
+    - text: assumes that expensive shoes are more comfortable than cheap ones, though comfort depends on fit
+      trap: not_present
+      why: Comfort isn't mentioned.
+    - text: relies on runners' own reports of their mileage
+      trap: too_weak
+      why: Self-reports might be off, but that's not the central flaw.
+    - text: confuses running with walking
+      trap: not_present
+      why: Walking isn't mentioned.
+    - text: generalizes from a few runners
+      trap: not_present
+      why: No sample size is given.
+  tldr: Runners buy expensive shoes, not the reverse.
+  steps:
+    - label: Evidence
+      body: Expensive shoes go with more miles.
+    - label: Flaw
+      body: Possible reverse causation.
+  takeaway: When a behavior and a purchase go together, ask which one causes the other.
+  siblings: [lsat-lr-0160]
+
+- id: lsat-lr-0189
+  type: flaw
+  kps: [kp-lsat-scope-shift, kp-lsat-flaw-hasty]
+  difficulty: 5
+  stimulus: >-
+    In laboratory tests, the new pesticide killed nearly all the beetles that
+    were exposed to it. So spraying the pesticide on the region's farms will
+    eliminate the beetle problem there.
+  prompt: The reasoning in the argument is flawed because it
+  options:
+    - text: takes for granted that what happens in the lab will happen on the region's farms
+      correct: true
+      why: Field conditions, such as weather and coverage, can differ from the lab's.
+    - text: assumes that the pesticide is harmful to other insects, which would also harm the crops that need pollination
+      trap: not_present
+      why: The argument says nothing about other insects.
+    - text: relies on tests performed by the pesticide's manufacturer
+      trap: not_present
+      why: Who performed the tests isn't stated.
+    - text: confuses beetles with other pests
+      trap: not_present
+      why: Other pests aren't mentioned.
+    - text: overlooks the cost of spraying every farm in the region
+      trap: out_of_scope
+      why: Cost doesn't bear on whether the beetles will be eliminated.
+  tldr: Lab results may not hold in the field.
+  steps:
+    - label: Evidence
+      body: Lab tests killed nearly all the beetles.
+    - label: Flaw
+      body: Assumes field conditions match the lab.
+  takeaway: Controlled-setting results don't automatically transfer to real settings.
+  siblings: [lsat-lr-0178]
+
+- id: lsat-lr-0190
+  type: flaw
+  kps: [kp-lsat-flaw-consequences]
+  difficulty: 4
+  stimulus: >-
+    If we accept that the new evidence shows the defendant is innocent, we will
+    have to admit that the police made a serious mistake. Since the police in
+    this city are highly professional, the new evidence must not show that the
+    defendant is innocent.
+  prompt: The argument is flawed because it
+  options:
+    - text: rejects a conclusion because accepting it would mean admitting an unwelcome fact
+      correct: true
+      why: That an implication is uncomfortable doesn't show the evidence fails to prove innocence.
+    - text: assumes the defendant is guilty, even though no trial has yet been held on the charges
+      trap: not_present
+      why: The argument concerns the evidence, not guilt directly.
+    - text: relies on the testimony of the defendant
+      trap: not_present
+      why: No testimony is cited.
+    - text: confuses the police with prosecutors
+      trap: not_present
+      why: Prosecutors aren't mentioned.
+    - text: generalizes from one case
+      trap: not_present
+      why: No generalization is drawn.
+  tldr: Unwelcome implications don't make evidence weaker.
+  steps:
+    - label: Structure
+      body: Accepting X means a police mistake; the police are good; so not X.
+    - label: Flaw
+      body: Rejects evidence because of its implications.
+  takeaway: The truth of a claim doesn't depend on whether its consequences are welcome.
+  siblings: [lsat-lr-0162]
+
+- id: lsat-lr-0191
+  type: flaw
+  kps: [kp-lsat-quantifiers]
+  difficulty: 4
+  stimulus: >-
+    Some of the paintings in the exhibit are by famous artists. Some of the
+    paintings in the exhibit are very valuable. So some paintings by famous
+    artists in the exhibit are very valuable.
+  prompt: The reasoning is flawed because it
+  options:
+    - text: treats two "some" claims about the same collection as if they had to overlap
+      correct: true
+      why: The famous artists' paintings and the valuable ones could be entirely separate groups.
+    - text: assumes that famous artists always produce valuable paintings, even early in their careers
+      trap: not_present
+      why: The argument doesn't assume this.
+    - text: relies on an appraiser's opinion
+      trap: not_present
+      why: No appraiser is mentioned.
+    - text: confuses value with fame
+      trap: half_right
+      why: The argument links them in its conclusion, but the logical error is the overlap assumption.
+    - text: generalizes from one exhibit to all exhibits
+      trap: not_present
+      why: The conclusion concerns this exhibit.
+  tldr: Two "some" groups need not overlap.
+  steps:
+    - label: Premises
+      body: Some famous; some valuable.
+    - label: Flaw
+      body: The two groups might not overlap at all.
+  takeaway: Two "some" statements never guarantee an overlap.
+  siblings: [lsat-lr-0167]
+
+- id: lsat-lr-0192
+  type: flaw
+  kps: [kp-lsat-flaw-equivocation]
+  difficulty: 3
+  stimulus: >-
+    The law forbids anyone from disturbing the peace. Last night, my
+    neighbor's loud music disturbed my peace of mind. So my neighbor broke the
+    law.
+  prompt: The flaw in the argument is that it
+  options:
+    - text: treats "the peace," meaning public order, as if it meant one person's peace of mind
+      correct: true
+      why: The law concerns public order, not any individual's feelings, so the case may not fall under it.
+    - text: assumes that the music was loud, though the neighbor may have kept it at a moderate volume
+      trap: contradicts
+      why: The argument states the music was loud.
+    - text: relies on the neighbor's admission
+      trap: not_present
+      why: No admission is mentioned.
+    - text: generalizes from one night
+      trap: not_present
+      why: The conclusion is about last night.
+    - text: attacks the neighbor's character
+      trap: not_present
+      why: No character attack appears.
+  tldr: >-
+    "The peace" and "peace of mind" are different things.
+  steps:
+    - label: Law
+      body: Don't disturb the peace (public order).
+    - label: Case
+      body: My peace of mind was disturbed.
+    - label: Flaw
+      body: Equivocation.
+  takeaway: Similar-sounding phrases can hide a shift in meaning.
+  siblings: [lsat-lr-0175]
+
+- id: lsat-lr-0193
+  type: flaw
+  kps: [kp-lsat-sampling, kp-lsat-scope-shift]
+  difficulty: 4
+  stimulus: >-
+    A survey of college students found that most of them get their news from
+    social media. So most adults in the country get their news from social
+    media.
+  prompt: The argument is most vulnerable to criticism on the grounds that it
+  options:
+    - text: draws a conclusion about all adults from a group that may differ from them in news habits
+      correct: true
+      why: College students are younger and may use social media far more than adults generally.
+    - text: assumes that social media is an unreliable source of news, without evidence about the accuracy of what students read
+      trap: not_present
+      why: Reliability isn't discussed.
+    - text: relies on a survey that was too small
+      trap: not_present
+      why: No sample size is given; the problem is who was surveyed.
+    - text: confuses news with entertainment
+      trap: not_present
+      why: Entertainment isn't mentioned.
+    - text: attacks social media companies
+      trap: not_present
+      why: No one is attacked.
+  tldr: Students aren't representative of all adults.
+  steps:
+    - label: Evidence
+      body: Most college students use social media for news.
+    - label: Flaw
+      body: Unrepresentative sample for "all adults."
+  takeaway: Check that the surveyed group matches the group in the conclusion.
+  siblings: [lsat-lr-0176]
+
+- id: lsat-lr-0194
+  type: flaw
+  kps: [kp-lsat-necessary-vs-sufficient]
+  difficulty: 5
+  stimulus: >-
+    Only people who have completed the safety course can operate the crane.
+    Ines has completed the safety course. So Ines is allowed to operate the
+    crane, and anyone who stops her is acting improperly.
+  prompt: The flaw in the argument is that it
+  options:
+    - text: treats completing the course, which is required, as if it were enough to be allowed
+      correct: true
+      why: >-
+        "Only people who have completed" gives a necessary condition; other requirements may apply.
+    - text: assumes that the safety course is difficult, though most people who take it pass on the first try
+      trap: not_present
+      why: Difficulty isn't mentioned.
+    - text: relies on Ines's own account of her training
+      trap: not_present
+      why: Her completion is stated as fact.
+    - text: confuses the crane with other machinery
+      trap: not_present
+      why: No other machinery is mentioned.
+    - text: attacks people who might stop Ines
+      trap: half_right
+      why: It does criticize them, but only as a result of the earlier error.
+  tldr: >-
+    "Only" gives a requirement, not permission.
+  steps:
+    - label: Rule
+      body: Operate → completed course.
+    - label: Error
+      body: Completed course → allowed to operate.
+  takeaway: >-
+    "Only X can do Y" makes X necessary, not sufficient.
+  siblings: [lsat-lr-0177]
+
+- id: lsat-lr-0195
+  type: flaw
+  kps: [kp-lsat-rival-cause]
+  difficulty: 3
+  stimulus: >-
+    Students who sit in the front row of lecture halls earn higher grades than
+    students who sit farther back. So the university should assign the
+    weakest students to front-row seats to improve their grades.
+  prompt: The reasoning is flawed because it
+  options:
+    - text: overlooks that motivated students may choose front-row seats, so seats may not cause the grades
+      correct: true
+      why: Students who already work hard may sit in front; moving others there may not help.
+    - text: assumes that lecture halls have enough front-row seats for all the weakest students
+      trap: too_weak
+      why: Seat numbers are a practical issue, not the core flaw.
+    - text: relies on grades, which may not reflect what students learn, especially in large courses graded on a curve
+      trap: not_present
+      why: The argument's measure is grades, and it uses them consistently.
+    - text: confuses lectures with seminars
+      trap: not_present
+      why: Seminars aren't mentioned.
+    - text: attacks the weakest students
+      trap: not_present
+      why: No one is attacked.
+  tldr: Motivated students may choose the front.
+  steps:
+    - label: Evidence
+      body: Front-row students earn higher grades.
+    - label: Flaw
+      body: Self-selection; seats may not cause grades.
+  takeaway: When people choose their group, group differences may reflect who chose, not the group's effect.
+  siblings: [lsat-lr-0173]
