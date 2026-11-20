@@ -1,0 +1,728 @@
+# LSAT Reading Comprehension: original passages for ApexPrep. Not official LSAC content.
+# The correct option is listed first; the build shuffles answer order.
+
+- passage:
+    id: lsat-rc-p10
+    title: Bound by the past
+    domain: law
+    paragraphs:
+      - >-
+        Under the doctrine of precedent, courts are expected to follow the
+        decisions of earlier courts on the same legal question. A lower court
+        must follow the rulings of the courts above it, and even a high court
+        will usually follow its own earlier decisions. The doctrine is often
+        defended on grounds of fairness: people who arrange their affairs in
+        reliance on the law as courts have stated it should not be surprised by
+        sudden changes, and like cases should be decided alike.
+      - >-
+        Critics object that precedent asks judges to repeat mistakes. If an
+        earlier court reasoned badly, why should a later court, seeing the
+        error, be bound by it? The objection has force, but it overlooks how
+        rarely judges agree that an error has been made. Legal questions that
+        reach high courts are usually hard ones on which thoughtful people
+        differ. If every judge were free to decide such questions anew, the law
+        would shift with each change in a court's membership, and the reliance
+        that precedent protects would become impossible.
+      - >-
+        Precedent is not, however, absolute. High courts do overrule their
+        earlier decisions, though they tend to do so only when the earlier
+        ruling has proved unworkable in practice, when its legal foundations
+        have been eroded by later decisions, or when it rested on factual
+        assumptions that no longer hold. These conditions do not ask whether the
+        earlier court was wrong in some abstract sense; they ask whether
+        keeping its ruling has come to cost more than changing it.
+      - >-
+        Seen this way, the doctrine is less a rule of obedience than a
+        presumption. It places the burden on those who would change the law to
+        show not merely that a past decision could have gone the other way, but
+        that the case for change outweighs the value of stability. That burden
+        is heavy, but it is not impossible to meet, and it ensures that change,
+        when it comes, is deliberate rather than accidental.
+  items:
+    - id: lsat-rc-0060
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: Which one of the following most accurately states the main point of the passage?
+      options:
+        - text: Precedent works as a strong but rebuttable presumption that weighs stability against the case for change.
+          correct: true
+          why: The last paragraph sums up the passage's view, which the earlier paragraphs build toward.
+        - text: Courts should never overrule their own earlier decisions, because doing so would defeat the reliance that precedent protects.
+          trap: contradicts
+          why: The passage describes when overruling is appropriate.
+        - text: Precedent forces judges to repeat their predecessors' mistakes.
+          trap: wrong_viewpoint
+          why: That's the critics' objection, which the author answers.
+        - text: Legal questions that reach high courts are usually hard.
+          trap: too_narrow
+          why: This is one point in the reply to critics.
+        - text: Lower courts must follow higher courts' rulings.
+          trap: too_narrow
+          why: This is background from the first paragraph.
+      tldr: A presumption, not a rule of obedience.
+      steps:
+        - label: Map
+          body: P1 doctrine and rationale; P2 objection and reply; P3 when overruling happens; P4 the presumption view.
+        - label: Main point
+          body: P4 states it.
+      takeaway: A final paragraph that begins "Seen this way" often states the main point.
+
+    - id: lsat-rc-0061
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, high courts tend to overrule earlier decisions when the earlier decision
+      options:
+        - text: rested on factual assumptions that no longer hold
+          correct: true
+          why: This is one of the three conditions listed in P3.
+        - text: was decided by a narrow margin, with several judges writing strong dissents that later courts cited
+          trap: not_present
+          why: The margin of the earlier decision isn't mentioned.
+        - text: was criticized by legal scholars
+          trap: not_present
+          why: Scholarly criticism isn't listed.
+        - text: was made by a lower court
+          trap: distortion
+          why: The passage concerns high courts' own decisions.
+        - text: is more than a century old
+          trap: not_present
+          why: Age isn't a condition.
+      tldr: Factual assumptions that no longer hold.
+      steps:
+        - label: Locate
+          body: P3 lists three conditions.
+        - label: Match
+          body: Only one option appears there.
+      takeaway: For list-based detail questions, check each option against the list.
+
+    - id: lsat-rc-0062
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The author's statement that legal questions reaching high courts "are usually hard ones on which thoughtful people differ" functions primarily to
+      options:
+        - text: answer the critics by suggesting that judges seldom agree that an earlier decision was mistaken
+          correct: true
+          why: It explains why freeing judges to decide anew would make the law unstable rather than correct.
+        - text: show that high courts make more mistakes than lower courts, because the questions they hear are harder
+          trap: not_present
+          why: No such comparison is made.
+        - text: support the critics' objection
+          trap: wrong_direction
+          why: It's part of the reply to the critics.
+        - text: explain why lower courts follow higher courts
+          trap: distortion
+          why: The point concerns judges' disagreement, not hierarchy.
+        - text: list the conditions for overruling
+          trap: not_present
+          why: Those conditions come in P3.
+      tldr: Disagreement is normal, so "fixing mistakes" would mean constant change.
+      steps:
+        - label: Locate
+          body: P2, after "The objection has force, but..."
+        - label: Role
+          body: A reply to the critics.
+      takeaway: Claims after "but it overlooks" are the author's reply.
+
+    - id: lsat-rc-0063
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: It can be inferred from the passage that the author would regard which one of the following as the weakest reason for overruling a precedent?
+      options:
+        - text: A majority of the current judges think the earlier case was wrongly decided.
+          correct: true
+          why: P3 says the conditions don't ask whether the earlier court was wrong in the abstract.
+        - text: Later decisions have undermined the precedent's legal foundations.
+          trap: wrong_direction
+          why: This is one of the listed conditions.
+        - text: The precedent has proved unworkable in practice, leading lower courts to reach conflicting results in similar cases.
+          trap: wrong_direction
+          why: This is a listed condition.
+        - text: The facts the precedent assumed are no longer true.
+          trap: wrong_direction
+          why: This is a listed condition.
+        - text: Keeping the precedent now costs more than changing it.
+          trap: wrong_direction
+          why: The author says this is what the conditions ask.
+      tldr: Mere disagreement isn't enough.
+      steps:
+        - label: Locate
+          body: P3 and P4 on what justifies change.
+        - label: Infer
+          body: >-
+            "Could have gone the other way" is not enough.
+      takeaway: >-
+        "Weakest reason" questions look for what the author explicitly sets aside.
+
+    - id: lsat-rc-0064
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The author's attitude toward the doctrine of precedent is best described as
+      options:
+        - text: supportive, while acknowledging its limits
+          correct: true
+          why: The author defends precedent and explains when it gives way.
+        - text: uncritically enthusiastic, regarding it as the single most important principle of the legal system
+          trap: too_strong
+          why: The author acknowledges the critics' point and the doctrine's limits.
+        - text: deeply skeptical
+          trap: wrong_direction
+          why: The author defends it.
+        - text: neutral and uninterested
+          trap: distortion
+          why: The author argues for a view.
+        - text: hostile toward its critics
+          trap: too_strong
+          why: The author grants that the objection "has force."
+      tldr: Supportive with qualifications.
+      steps:
+        - label: Evidence
+          body: Defends it against critics; describes its limits.
+        - label: Tone
+          body: Qualified support.
+      takeaway: Authors who say "the objection has force, but" are usually qualified supporters.
+
+    - id: lsat-rc-0065
+      type: rc_application
+      kps: [kp-rc-analogy]
+      difficulty: 4
+      prompt: Which one of the following is most analogous to the view of precedent described in the last paragraph?
+      options:
+        - text: A club keeps its rules unless a member shows that changing one would clearly do more good than the disruption it causes.
+          correct: true
+          why: Like precedent, it places the burden on those seeking change and weighs it against stability.
+        - text: A club lets any member change a rule at any meeting, as long as the change is announced in advance.
+          trap: wrong_direction
+          why: This lacks the burden on change.
+        - text: A club never changes its rules.
+          trap: too_strong
+          why: Precedent allows change.
+        - text: A club changes its rules every year to keep them fresh.
+          trap: wrong_direction
+          why: This values change for its own sake.
+        - text: A club asks outside experts to write its rules.
+          trap: out_of_scope
+          why: Authorship of rules isn't the point.
+      tldr: A presumption for the status quo, rebuttable by a strong case.
+      steps:
+        - label: Principle
+          body: Burden on change; stability weighed.
+        - label: Match
+          body: Keep rules unless change clearly outweighs disruption.
+      takeaway: Match the structure (presumption plus burden), not the setting.
+
+    - id: lsat-rc-0066
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-viewpoints]
+      difficulty: 4
+      prompt: The passage suggests that the author would most likely agree that the reliance precedent protects
+      options:
+        - text: would be undermined if the law changed whenever a court's membership changed
+          correct: true
+          why: P2 says reliance would become impossible if the law shifted with each change in membership.
+        - text: matters more than every other legal value, including fairness to the parties before the court
+          trap: too_strong
+          why: The author weighs stability against the case for change.
+        - text: is rarely important in practice
+          trap: contradicts
+          why: The author treats reliance as a central value.
+        - text: applies only to lower courts
+          trap: contradicts
+          why: The author discusses high courts following their own decisions.
+        - text: is the reason courts never overrule decisions
+          trap: contradicts
+          why: Courts do overrule decisions.
+      tldr: Shifting law would undo reliance.
+      steps:
+        - label: Locate
+          body: End of P2.
+        - label: Match
+          body: Membership changes would destroy reliance.
+      takeaway: Check the exact claim in the passage before choosing a strong answer.
+
+- passage:
+    id: lsat-rc-p11
+    title: The puzzle of tipping
+    domain: social science
+    paragraphs:
+      - >-
+        To many economists, tipping looks like a puzzle. A diner who will never
+        return to a restaurant has no selfish reason to leave a tip after the
+        meal is over, since the service has already been delivered and no
+        future service is at stake. Yet in countries where tipping is customary,
+        most diners tip even in places they will never visit again.
+      - >-
+        One explanation appeals to social norms. People tip, on this view,
+        because they would feel guilty or embarrassed not to, and because
+        tipping is simply what one does. The explanation is plausible, but it
+        moves the puzzle back a step rather than solving it. Norms that cost
+        people money still need some account of how they arose and why they
+        persist.
+      - >-
+        A second explanation treats tipping as a way of monitoring service. A
+        restaurant owner cannot watch every table, but customers can, and by
+        making part of a server's pay depend on customers' judgment, the
+        restaurant puts that judgment to work. If this were the whole story,
+        though, tips would vary closely with the quality of service. Studies in
+        several countries have found that they vary only modestly: diners who
+        rate their service as poor still tend to leave tips not far below those
+        left by diners who rate it as excellent.
+      - >-
+        Perhaps the best answer combines the two. A norm of tipping may have
+        begun because it served restaurants' interest in motivating servers,
+        and it may persist now partly through habit and the wish to be seen as
+        fair. On this account, the weak link between tips and service quality
+        is not evidence against the monitoring story but a sign that the norm
+        has taken on a life of its own.
+  items:
+    - id: lsat-rc-0067
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: The primary purpose of the passage is to
+      options:
+        - text: consider explanations of tipping and suggest that a combination of them accounts for the practice best
+          correct: true
+          why: The passage examines two explanations and ends by combining them.
+        - text: argue that tipping should be abolished in favor of higher wages for servers, which would make service more predictable
+          trap: not_present
+          why: The passage makes no policy argument.
+        - text: show that diners who never return to a restaurant don't tip
+          trap: contradicts
+          why: The passage says most do tip.
+        - text: defend the view that tipping is irrational
+          trap: distortion
+          why: The passage explains tipping rather than condemning it.
+        - text: report studies on service quality
+          trap: too_narrow
+          why: Those studies are one piece of evidence.
+      tldr: Weigh explanations, then combine them.
+      steps:
+        - label: Map
+          body: P1 puzzle; P2 norms; P3 monitoring; P4 a combined account.
+        - label: Purpose
+          body: Explain the practice.
+      takeaway: >-
+        "Primary purpose" answers describe what the whole passage does.
+
+    - id: lsat-rc-0068
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, studies of tipping have found that
+      options:
+        - text: tips differ only modestly between diners who rate service poorly and those who rate it highly
+          correct: true
+          why: P3 reports this finding.
+        - text: diners who receive poor service usually leave no tip at all, especially in countries where tipping is optional
+          trap: contradicts
+          why: They still tend to tip, nearly as much.
+        - text: tips are higher in restaurants that diners visit often
+          trap: not_present
+          why: Repeat visits aren't compared.
+        - text: servers prefer fixed wages to tips
+          trap: not_present
+          why: Servers' preferences aren't reported.
+        - text: tipping is declining in most countries
+          trap: not_present
+          why: Trends aren't mentioned.
+      tldr: Tips barely track service.
+      steps:
+        - label: Locate
+          body: End of P3.
+        - label: Match
+          body: Only modest variation.
+      takeaway: Watch for answers that turn "modest" differences into large ones.
+
+    - id: lsat-rc-0069
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The author says the social-norms explanation "moves the puzzle back a step" in order to suggest that it
+      options:
+        - text: leaves unexplained why a costly norm began and why it lasts
+          correct: true
+          why: The next sentence says norms that cost money still need an account of their origin and persistence.
+        - text: is false, since most diners feel no guilt or embarrassment about leaving without tipping
+          trap: contradicts
+          why: The author calls it plausible.
+        - text: fully solves the puzzle
+          trap: contradicts
+          why: The author says it doesn't solve it.
+        - text: is the same as the monitoring explanation
+          trap: distortion
+          why: They're presented as different explanations.
+        - text: applies only to restaurants
+          trap: not_present
+          why: Scope isn't the issue raised.
+      tldr: Norms need their own explanation.
+      steps:
+        - label: Locate
+          body: P2, last two sentences.
+        - label: Role
+          body: A limitation, not a refutation.
+      takeaway: Distinguish "incomplete" from "wrong" when an author criticizes an explanation.
+
+    - id: lsat-rc-0070
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: Which one of the following findings would the author most likely regard as consistent with the combined account in the last paragraph?
+      options:
+        - text: Tips were more closely tied to service quality when tipping first became common than they are today.
+          correct: true
+          why: The combined account says the norm began as monitoring and later took on a life of its own.
+        - text: Tips have always been unrelated to service quality, even in the earliest records of the practice.
+          trap: contradicts
+          why: The combined account says tipping began partly to motivate servers.
+        - text: Diners who expect to return tip far more than others.
+          trap: not_present
+          why: The account doesn't address repeat visits.
+        - text: Restaurants that abolish tipping lose all their customers.
+          trap: too_strong
+          why: This has nothing to do with the combined account.
+        - text: Tipping began in countries without restaurants.
+          trap: not_present
+          why: Origins outside restaurants aren't discussed.
+      tldr: Monitoring first, habit later.
+      steps:
+        - label: Account
+          body: Origin in monitoring, persistence through habit and fairness.
+        - label: Match
+          body: A once-tighter link that has loosened.
+      takeaway: Test findings against each part of a two-stage account.
+
+    - id: lsat-rc-0071
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-viewpoints]
+      difficulty: 4
+      prompt: The passage suggests that the economists described in the first paragraph regard tipping as puzzling because
+      options:
+        - text: a one-time diner seems to gain nothing for himself by tipping after the meal
+          correct: true
+          why: P1 explains that no future service depends on the tip.
+        - text: tips are usually larger than the cost of the meal, especially in expensive restaurants
+          trap: not_present
+          why: Tip size isn't discussed.
+        - text: servers don't need tips to make a living
+          trap: not_present
+          why: Servers' needs aren't mentioned.
+        - text: restaurants discourage tipping
+          trap: contradicts
+          why: P4 suggests restaurants benefited from tipping.
+        - text: tipping is illegal in many countries
+          trap: not_present
+          why: Legality isn't mentioned.
+      tldr: No selfish reason to tip.
+      steps:
+        - label: Locate
+          body: P1.
+        - label: Match
+          body: The service is done, and nothing future depends on the tip.
+      takeaway: >-
+        "Puzzling to X" questions ask what X's framework predicts.
+
+    - id: lsat-rc-0072
+      type: rc_function
+      kps: [kp-rc-function, kp-rc-structure]
+      difficulty: 4
+      prompt: In the last paragraph, the author's treatment of the weak link between tips and service quality serves to
+      options:
+        - text: reinterpret evidence that seemed to count against the monitoring explanation
+          correct: true
+          why: The author says the weak link isn't evidence against monitoring but a sign the norm took on its own life.
+        - text: reject the monitoring explanation entirely in favor of the social-norms explanation, which the author had earlier called plausible
+          trap: contradicts
+          why: The author combines the explanations.
+        - text: show that diners are dishonest about service quality
+          trap: not_present
+          why: Honesty isn't discussed.
+        - text: introduce new evidence for the norms explanation
+          trap: distortion
+          why: No new evidence is introduced.
+        - text: summarize the economists' original puzzle
+          trap: distortion
+          why: The puzzle is from P1; this addresses P3's evidence.
+      tldr: Turning an objection into support.
+      steps:
+        - label: Earlier
+          body: P3 treated the weak link as a problem for monitoring.
+        - label: Now
+          body: P4 reinterprets it.
+      takeaway: Authors often reinterpret problematic evidence to fit their final view.
+
+    - id: lsat-rc-0073
+      type: rc_application
+      kps: [kp-rc-strengthen]
+      difficulty: 5
+      prompt: Which one of the following, if true, would most weaken the monitoring explanation as it is presented in the third paragraph?
+      options:
+        - text: Restaurants where owners closely supervise every table have tipping customs just like those where owners can't.
+          correct: true
+          why: If tipping is the same where owners already monitor, tipping isn't needed for monitoring.
+        - text: Servers in restaurants with good service earn somewhat higher tips on average, though the difference is small.
+          trap: restates_premise
+          why: This matches the modest link the passage already reports.
+        - text: Diners usually tip about the same percentage of the bill.
+          trap: too_weak
+          why: This is close to what P3 reports and doesn't add much.
+        - text: Some diners feel guilty if they don't tip.
+          trap: out_of_scope
+          why: This supports the norms explanation without weakening monitoring.
+        - text: Tipping is customary in many countries.
+          trap: true_irrelevant
+          why: This doesn't bear on the monitoring explanation.
+      tldr: Tipping persists where monitoring isn't needed.
+      steps:
+        - label: Monitoring claim
+          body: Tips let customers monitor what owners can't.
+        - label: Weaken
+          body: Show the same tipping where owners already monitor.
+      takeaway: A functional explanation is weakened if the practice persists where the function is already served.
+
+- passage:
+    id: lsat-rc-p12
+    title: The wood wide web
+    domain: natural science
+    paragraphs:
+      - >-
+        Most trees and many other plants live in partnership with fungi. Fine
+        fungal threads wrap around or penetrate a plant's roots and extend far
+        into the surrounding soil, gathering water and minerals that the plant
+        could not reach on its own. In return, the plant supplies the fungus with
+        sugars made by photosynthesis. This exchange, called a mycorrhizal
+        association, is ancient and widespread, and few biologists doubt its
+        importance.
+      - >-
+        Because a single fungus can connect to the roots of several trees, some
+        researchers have proposed that forests are linked by vast underground
+        networks through which trees share resources and even signals. In
+        popular accounts, large old "mother trees" send sugars to their
+        seedlings through these networks and warn neighbors of insect attacks.
+        The image has captured the public imagination, and it has been used to
+        argue for forest management that protects old trees.
+      - >-
+        Recent reviews of the evidence have urged caution. Researchers agree
+        that fungal threads can link the roots of different trees, but showing
+        that a network is continuous across a whole stand of forest is
+        difficult. Experiments in which tracer compounds moved from one tree to
+        another have often been small, and some of the tracer may have traveled
+        through soil rather than through fungi. And where resources do move,
+        it is not clear that the movement benefits the receiving tree enough to
+        matter, or that it reflects anything like preferential treatment of
+        offspring.
+      - >-
+        None of this shows that the network idea is wrong. It shows that a
+        plausible hypothesis has, in public discussion, been treated as an
+        established fact. The more modest claims, that mycorrhizal fungi
+        matter enormously to forests and that they sometimes link trees, rest
+        on strong evidence. Arguments for protecting old trees can stand on
+        that firmer ground, as well as on the many other roles old trees play.
+  items:
+    - id: lsat-rc-0074
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: Which one of the following most accurately expresses the main point of the passage?
+      options:
+        - text: The popular picture of forests as resource-sharing networks goes beyond the evidence, though more modest claims about fungi are well supported.
+          correct: true
+          why: The passage separates the overstated popular claims from the well-supported modest ones.
+        - text: Fungal networks don't exist, and the idea that trees share resources through them has been disproven by recent experiments using tracer compounds.
+          trap: contradicts
+          why: The author says the idea isn't shown to be wrong.
+        - text: Mother trees send sugars to their seedlings.
+          trap: wrong_viewpoint
+          why: That's the popular account the author questions.
+        - text: Old trees shouldn't be protected.
+          trap: contradicts
+          why: The author says arguments for protecting them can stand on firmer ground.
+        - text: Mycorrhizal associations are ancient.
+          trap: too_narrow
+          why: This is background from P1.
+      tldr: Popular claims outrun the evidence; modest ones hold.
+      steps:
+        - label: Map
+          body: P1 established partnership; P2 network idea; P3 caution; P4 hypothesis treated as fact.
+        - label: Main point
+          body: Separate the overstated from the supported.
+      takeaway: Main points in "caution" passages keep both the doubt and what survives it.
+
+    - id: lsat-rc-0075
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, in a mycorrhizal association the plant provides the fungus with
+      options:
+        - text: sugars made by photosynthesis
+          correct: true
+          why: P1 says the plant supplies sugars in return.
+        - text: water and minerals gathered from deep in the soil, which the fungus cannot reach
+          trap: reversal
+          why: The fungus provides water and minerals to the plant.
+        - text: signals warning of insect attacks
+          trap: wrong_viewpoint
+          why: That's a claim from popular accounts, and it concerns trees warning trees.
+        - text: protection from drought
+          trap: not_present
+          why: Drought protection isn't mentioned.
+        - text: tracer compounds
+          trap: distortion
+          why: Tracers were used in experiments.
+      tldr: Sugars.
+      steps:
+        - label: Locate
+          body: P1 describes the exchange.
+        - label: Match
+          body: The plant gives sugars.
+      takeaway: Exchange questions test direction; don't swap who gives what.
+
+    - id: lsat-rc-0076
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The author mentions that "some of the tracer may have traveled through soil" primarily in order to
+      options:
+        - text: suggest that some evidence for transfer through fungi may have another explanation
+          correct: true
+          why: If tracers moved through soil, the experiments don't show fungal transfer.
+        - text: show that soil is more important than fungi to forest health, especially in dry years
+          trap: not_present
+          why: No such comparison is made.
+        - text: prove that the network idea is false
+          trap: too_strong
+          why: The author says it isn't shown to be wrong.
+        - text: describe how mycorrhizal associations form
+          trap: not_present
+          why: Formation isn't discussed here.
+        - text: explain why old trees should be protected
+          trap: distortion
+          why: Protection is discussed in P4 for other reasons.
+      tldr: An alternative route for the tracer.
+      steps:
+        - label: Locate
+          body: P3, the experiments.
+        - label: Role
+          body: An alternative explanation for the evidence.
+      takeaway: >-
+        "May have" phrasing signals the author is raising an alternative, not refuting.
+
+    - id: lsat-rc-0077
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The author's attitude toward the popular account of "mother trees" is best described as
+      options:
+        - text: skeptical of how it has been presented as established fact
+          correct: true
+          why: The author says a plausible hypothesis has been treated as fact.
+        - text: dismissive of it as obviously absurd, unworthy of the attention scientists have given it
+          trap: too_strong
+          why: The author calls the hypothesis plausible.
+        - text: wholehearted acceptance
+          trap: wrong_direction
+          why: The author urges caution.
+        - text: indifference
+          trap: distortion
+          why: The author takes a clear position.
+        - text: admiration for its scientific rigor
+          trap: contradicts
+          why: The author questions its evidence.
+      tldr: Skeptical of the certainty, not the idea.
+      steps:
+        - label: Evidence
+          body: "Plausible hypothesis... treated as an established fact."
+        - label: Tone
+          body: Measured skepticism.
+      takeaway: Distinguish skepticism about certainty from rejection of the idea.
+
+    - id: lsat-rc-0078
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-extreme-language]
+      difficulty: 4
+      prompt: The author would be most likely to agree with which one of the following?
+      options:
+        - text: Showing that resources move between trees wouldn't by itself show that the movement benefits the receiving tree.
+          correct: true
+          why: P3 says it isn't clear that movement benefits the receiver enough to matter.
+        - text: Fungi harm trees more than they help them, since they take sugars that trees could otherwise use for growth.
+          trap: contradicts
+          why: The author says fungi matter enormously to forests.
+        - text: Old trees play no role in forests other than sharing resources.
+          trap: contradicts
+          why: P4 mentions the many other roles old trees play.
+        - text: Every forest is linked by a single continuous network.
+          trap: too_strong
+          why: The author says continuity is hard to show.
+        - text: Tracer experiments are worthless.
+          trap: too_strong
+          why: The author says they've often been small, not worthless.
+      tldr: Movement isn't the same as benefit.
+      steps:
+        - label: Locate
+          body: P3, last sentence.
+        - label: Match
+          body: Benefit isn't established.
+      takeaway: Look for answers that echo the author's distinctions.
+
+    - id: lsat-rc-0079
+      type: rc_function
+      kps: [kp-rc-structure]
+      difficulty: 3
+      prompt: Which one of the following best describes the function of the last paragraph?
+      options:
+        - text: It draws a measured conclusion from the doubts raised and notes which claims remain well supported.
+          correct: true
+          why: P4 says the idea isn't shown wrong, identifies the firmer claims, and applies them to conservation.
+        - text: It introduces a new hypothesis about how fungal networks work underground, drawing on recent experiments.
+          trap: not_present
+          why: No new hypothesis appears.
+        - text: It refutes the doubts raised in the third paragraph.
+          trap: contradicts
+          why: It builds on those doubts.
+        - text: It describes the history of mycorrhizal research.
+          trap: not_present
+          why: History isn't discussed.
+        - text: It argues that public discussion of science is always misleading.
+          trap: too_strong
+          why: It addresses one case.
+      tldr: A measured conclusion.
+      steps:
+        - label: P4
+          body: Not wrong; overstated; modest claims hold; conservation can rest on them.
+        - label: Eliminate
+          body: It neither adds a hypothesis nor rejects the doubts; it weighs them.
+      takeaway: Final paragraphs in critical passages often salvage what's well supported.
+
+    - id: lsat-rc-0080
+      type: rc_application
+      kps: [kp-rc-analogy]
+      difficulty: 5
+      prompt: The author's criticism of public discussion of fungal networks is most similar to which one of the following criticisms?
+      options:
+        - text: A promising early study of a diet was reported as proof that the diet works, though only modest benefits were well established.
+          correct: true
+          why: As with fungal networks, a plausible hypothesis was presented as fact while the firmer claims were more modest.
+        - text: A diet that had been proven to work was ignored by the public because it was difficult to follow and required expensive ingredients.
+          trap: wrong_direction
+          why: The fault here is neglecting a proven claim, not overstating an unproven one.
+        - text: A diet was rejected because its inventor was unpopular.
+          trap: not_present
+          why: The author's criticism isn't about personal attacks.
+        - text: A diet's benefits were understated by cautious researchers.
+          trap: wrong_direction
+          why: The author's criticism concerns overstatement.
+        - text: A diet was tested on too many people.
+          trap: not_present
+          why: Sample size in that sense isn't the concern.
+      tldr: A hypothesis reported as fact.
+      steps:
+        - label: Criticism
+          body: Plausible hypothesis treated as established; modest claims are what's supported.
+        - label: Match
+          body: An early study reported as proof.
+      takeaway: Analogy answers must share the specific error, not just the subject.

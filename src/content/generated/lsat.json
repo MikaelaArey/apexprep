@@ -1,7 +1,7 @@
 {
  "exam": "LSAT",
- "version": "f15b511605ae",
- "generatedAt": "2026-11-20T03:22:46.588Z",
+ "version": "d0845bca3b8d",
+ "generatedAt": "2026-11-20T03:29:34.123Z",
  "items": [
   {
    "id": "lsat-lr-0325",
@@ -48766,7 +48766,7 @@
    ],
    "difficulty": 2,
    "rating": 2.76,
-   "rank": 16,
+   "rank": 24,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -48835,7 +48835,7 @@
    ],
    "difficulty": 3,
    "rating": 3.4,
-   "rank": 23,
+   "rank": 50,
    "targetSec": 78,
    "prompt": "The author mentions a tenant who stays on after a lease expires primarily in order to",
    "options": [
@@ -48971,9 +48971,9 @@
    "knowledgePoints": [
     "kp-rc-analogy"
    ],
-   "difficulty": 5,
+   "difficulty": 4,
    "rating": 3.83,
-   "rank": 37,
+   "rank": 74,
    "targetSec": 78,
    "prompt": "The justification based on the owner's conduct (paragraph 2) would most clearly support awarding title to the possessor in which one of the following cases?",
    "options": [
@@ -49042,7 +49042,7 @@
    ],
    "difficulty": 2,
    "rating": 2.75,
-   "rank": 14,
+   "rank": 22,
    "targetSec": 78,
    "prompt": "The author's attitude toward the reliance account (paragraph 4) can most accurately be described as",
    "options": [
@@ -49109,9 +49109,9 @@
    "knowledgePoints": [
     "kp-rc-inference"
    ],
-   "difficulty": 4,
+   "difficulty": 3,
    "rating": 3.55,
-   "rank": 27,
+   "rank": 59,
    "targetSec": 78,
    "prompt": "The author would most likely agree with which one of the following statements?",
    "options": [
@@ -49178,9 +49178,9 @@
    "knowledgePoints": [
     "kp-rc-structure"
    ],
-   "difficulty": 3,
+   "difficulty": 2,
    "rating": 3.12,
-   "rank": 18,
+   "rank": 37,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately describes the organization of the passage?",
    "options": [
@@ -49247,9 +49247,9 @@
    "knowledgePoints": [
     "kp-rc-main-point"
    ],
-   "difficulty": 2,
+   "difficulty": 1,
    "rating": 2.72,
-   "rank": 12,
+   "rank": 20,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -49316,9 +49316,9 @@
    "knowledgePoints": [
     "kp-rc-function"
    ],
-   "difficulty": 3,
+   "difficulty": 2,
    "rating": 3.35,
-   "rank": 19,
+   "rank": 40,
    "targetSec": 78,
    "prompt": "The author mentions that Wegener was a meteorologist primarily in order to",
    "options": [
@@ -49385,9 +49385,9 @@
    "knowledgePoints": [
     "kp-rc-extreme-language"
    ],
-   "difficulty": 2,
+   "difficulty": 1,
    "rating": 2.7,
-   "rank": 10,
+   "rank": 17,
    "targetSec": 78,
    "prompt": "The author's attitude toward the geologists who rejected Wegener's hypothesis is best described as",
    "options": [
@@ -49456,7 +49456,7 @@
    ],
    "difficulty": 1,
    "rating": 2.05,
-   "rank": 4,
+   "rank": 5,
    "targetSec": 78,
    "prompt": "According to the passage, which one of the following helped show that new seafloor forms at mid-ocean ridges?",
    "options": [
@@ -49525,7 +49525,7 @@
    ],
    "difficulty": 3,
    "rating": 3.55,
-   "rank": 26,
+   "rank": 58,
    "targetSec": 78,
    "prompt": "The passage most strongly supports which one of the following statements?",
    "options": [
@@ -49592,9 +49592,9 @@
    "knowledgePoints": [
     "kp-rc-analogy"
    ],
-   "difficulty": 5,
+   "difficulty": 4,
    "rating": 3.86,
-   "rank": 38,
+   "rank": 75,
    "targetSec": 78,
    "prompt": "Which one of the following is most analogous to the history of Wegener's hypothesis as the author describes it?",
    "options": [
@@ -49661,9 +49661,9 @@
    "knowledgePoints": [
     "kp-rc-inference"
    ],
-   "difficulty": 4,
+   "difficulty": 3,
    "rating": 3.57,
-   "rank": 31,
+   "rank": 63,
    "targetSec": 78,
    "prompt": "The author would be most likely to endorse which one of the following principles?",
    "options": [
@@ -49730,9 +49730,9 @@
    "knowledgePoints": [
     "kp-rc-main-point"
    ],
-   "difficulty": 2,
+   "difficulty": 1,
    "rating": 2.68,
-   "rank": 8,
+   "rank": 15,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -49801,7 +49801,7 @@
    ],
    "difficulty": 1,
    "rating": 2.25,
-   "rank": 6,
+   "rank": 11,
    "targetSec": 78,
    "prompt": "According to the passage, Parry argued that a system of fixed epithets would be",
    "options": [
@@ -49868,9 +49868,9 @@
    "knowledgePoints": [
     "kp-rc-function"
    ],
-   "difficulty": 3,
+   "difficulty": 2,
    "rating": 3.35,
-   "rank": 20,
+   "rank": 43,
    "targetSec": 78,
    "prompt": "The author describes singers who insisted that a song was the same \"word for word\" primarily in order to",
    "options": [
@@ -49937,9 +49937,9 @@
    "knowledgePoints": [
     "kp-rc-inference"
    ],
-   "difficulty": 4,
+   "difficulty": 3,
    "rating": 3.55,
-   "rank": 30,
+   "rank": 62,
    "targetSec": 78,
    "prompt": "The critics mentioned in paragraph 4 would be most likely to agree with which one of the following?",
    "options": [
@@ -50008,7 +50008,7 @@
    ],
    "difficulty": 2,
    "rating": 2.75,
-   "rank": 13,
+   "rank": 21,
    "targetSec": 78,
    "prompt": "The author's attitude toward Parry's theory can most accurately be described as",
    "options": [
@@ -50075,9 +50075,9 @@
    "knowledgePoints": [
     "kp-rc-analogy"
    ],
-   "difficulty": 5,
+   "difficulty": 4,
    "rating": 3.79,
-   "rank": 36,
+   "rank": 71,
    "targetSec": 78,
    "prompt": "Which one of the following best exemplifies the kind of skill that the last sentence of the passage attributes to a poet in an oral tradition?",
    "options": [
@@ -50144,9 +50144,9 @@
    "knowledgePoints": [
     "kp-rc-inference"
    ],
-   "difficulty": 4,
+   "difficulty": 3,
    "rating": 3.65,
-   "rank": 34,
+   "rank": 67,
    "targetSec": 78,
    "prompt": "As used in the last sentence of the passage, \"different demands\" refers most directly to",
    "options": [
@@ -50213,9 +50213,9 @@
    "knowledgePoints": [
     "kp-rc-comparative"
    ],
-   "difficulty": 3,
+   "difficulty": 2,
    "rating": 3.37,
-   "rank": 21,
+   "rank": 44,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately describes the relationship between the two passages?",
    "options": [
@@ -50282,9 +50282,9 @@
    "knowledgePoints": [
     "kp-rc-comparative"
    ],
-   "difficulty": 4,
+   "difficulty": 3,
    "rating": 3.65,
-   "rank": 32,
+   "rank": 65,
    "targetSec": 78,
    "prompt": "The authors of both passages would most likely agree that",
    "options": [
@@ -50351,9 +50351,9 @@
    "knowledgePoints": [
     "kp-rc-comparative"
    ],
-   "difficulty": 5,
+   "difficulty": 3,
    "rating": 3.7,
-   "rank": 35,
+   "rank": 68,
    "targetSec": 78,
    "prompt": "The author of passage B would most likely respond to the claim in passage A that nudges \"preserve freedom\" by arguing that",
    "options": [
@@ -50489,9 +50489,9 @@
    "knowledgePoints": [
     "kp-rc-inference"
    ],
-   "difficulty": 4,
+   "difficulty": 3,
    "rating": 3.55,
-   "rank": 28,
+   "rank": 60,
    "targetSec": 78,
    "prompt": "Passage B suggests that a worker with high-interest debts who is automatically enrolled in a retirement plan",
    "options": [
@@ -50560,7 +50560,7 @@
    ],
    "difficulty": 3,
    "rating": 3.4,
-   "rank": 22,
+   "rank": 46,
    "targetSec": 78,
    "prompt": "In passage B, the reference to a law that requires saving serves mainly to",
    "options": [
@@ -50629,7 +50629,7 @@
    ],
    "difficulty": 2,
    "rating": 2.75,
-   "rank": 15,
+   "rank": 23,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately describes the attitude of the author of passage A toward nudges?",
    "options": [
@@ -50685,6 +50685,4368 @@
    "status": "review"
   },
   {
+   "id": "lsat-rc-0039",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p07",
+   "position": 1,
+   "type": "rc_main_point",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-main-point"
+   ],
+   "difficulty": 2,
+   "rating": 3.12,
+   "rank": 38,
+   "targetSec": 78,
+   "prompt": "Which one of the following most accurately expresses the main point of the passage?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Defense lawyers are often reprimanded for urging nullification.",
+     "correct": false,
+     "trap": "too_narrow",
+     "why": "This is one detail from the second paragraph."
+    },
+    {
+     "id": "B",
+     "text": "Jury nullification should be abolished because it makes the law unpredictable.",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "That's the courts' concern, and the author doesn't call for abolition."
+    },
+    {
+     "id": "C",
+     "text": "Juries have historically used nullification to resist oppressive laws, and that record shows the practice deserves the law's open endorsement in every jurisdiction.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author notes risks and doesn't call for endorsement."
+    },
+    {
+     "id": "D",
+     "text": "Judges should tell jurors that they may disregard the law.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The author describes the current practice without recommending this."
+    },
+    {
+     "id": "E",
+     "text": "Jury nullification can serve or undermine justice, which helps explain why the law protects acquittals without endorsing the practice.",
+     "correct": true,
+     "trap": null,
+     "why": "The passage presents both sides and ends by explaining the law's compromise."
+    }
+   ],
+   "tldr": "Nullification cuts both ways, explaining the law's uneasy compromise.",
+   "steps": [
+    {
+     "label": "Map",
+     "body": "P1 defines it; P2 courts' worry; P3 defenders' reply; P4 risks and the compromise."
+    },
+    {
+     "label": "Main point",
+     "body": "Combine the two-sidedness with the compromise."
+    }
+   ],
+   "takeaway": "When a passage weighs two sides and ends with an explanation, the main point usually includes both.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0040",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p07",
+   "position": 2,
+   "type": "rc_detail",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-detail"
+   ],
+   "difficulty": 1,
+   "rating": 1.85,
+   "rank": 3,
+   "targetSec": 78,
+   "prompt": "According to the passage, which one of the following is true of jury acquittals in most common-law systems?",
+   "options": [
+    {
+     "id": "A",
+     "text": "They are reviewed by an appeals court.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The passage says they can't be overruled."
+    },
+    {
+     "id": "B",
+     "text": "They must be explained in writing by the jury foreperson, who files the explanation with the court.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "No such requirement is mentioned."
+    },
+    {
+     "id": "C",
+     "text": "They are rare in criminal cases.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Frequency isn't discussed."
+    },
+    {
+     "id": "D",
+     "text": "They require a unanimous vote.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Voting rules aren't mentioned."
+    },
+    {
+     "id": "E",
+     "text": "They can't be overruled, and jurors can't be punished for them.",
+     "correct": true,
+     "trap": null,
+     "why": "The first sentence states both points."
+    }
+   ],
+   "tldr": "Unreviewable, and jurors are protected.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "The opening sentence of P1."
+    },
+    {
+     "label": "Match",
+     "body": "Both protections appear there."
+    }
+   ],
+   "takeaway": "Detail questions reward going back to the exact sentence.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0041",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p07",
+   "position": 3,
+   "type": "rc_function",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-function"
+   ],
+   "difficulty": 2,
+   "rating": 3.4,
+   "rank": 45,
+   "targetSec": 78,
+   "prompt": "The author mentions a jury \"moved by prejudice\" primarily in order to",
+   "options": [
+    {
+     "id": "A",
+     "text": "support the defenders' view that juries check officials",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "The example cuts against the defenders."
+    },
+    {
+     "id": "B",
+     "text": "illustrate a historical case of nullification",
+     "correct": false,
+     "trap": "not_present",
+     "why": "It's a hypothetical, not a historical case."
+    },
+    {
+     "id": "C",
+     "text": "show that the power defenders praise can also produce unjust results",
+     "correct": true,
+     "trap": null,
+     "why": "The example illustrates how the same power can serve ends its defenders would reject."
+    },
+    {
+     "id": "D",
+     "text": "explain why judges reprimand defense lawyers",
+     "correct": false,
+     "trap": "distortion",
+     "why": "Reprimands are discussed in P2 for a different reason."
+    },
+    {
+     "id": "E",
+     "text": "argue that juries are usually prejudiced, especially in cases that attract publicity",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author offers one possibility, not a claim about most juries."
+    }
+   ],
+   "tldr": "The same power can serve prejudice.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P4, \"Yet the same power can be used for ends its defenders would reject.\""
+    },
+    {
+     "label": "Role",
+     "body": "An example of misuse."
+    }
+   ],
+   "takeaway": "An example right after \"yet\" usually complicates the view just presented.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0042",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p07",
+   "position": 4,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference"
+   ],
+   "difficulty": 3,
+   "rating": 3.6,
+   "rank": 64,
+   "targetSec": 78,
+   "prompt": "It can be inferred from the passage that courts' unease with nullification is based mainly on concern for",
+   "options": [
+    {
+     "id": "A",
+     "text": "preserving the authority of defense lawyers",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "Defense lawyers who urge nullification may be reprimanded."
+    },
+    {
+     "id": "B",
+     "text": "protecting jurors from pressure by prosecutors, who may resent an unexpected acquittal",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Prosecutorial pressure isn't mentioned."
+    },
+    {
+     "id": "C",
+     "text": "keeping trials short",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Trial length isn't discussed."
+    },
+    {
+     "id": "D",
+     "text": "treating similar conduct the same way in different trials",
+     "correct": true,
+     "trap": null,
+     "why": "P2 says the same conduct could lead to conviction in one courtroom and acquittal in the next."
+    },
+    {
+     "id": "E",
+     "text": "preventing juries from convicting innocent people",
+     "correct": false,
+     "trap": "distortion",
+     "why": "The concern is inconsistency, especially in acquittals."
+    }
+   ],
+   "tldr": "Courts fear inconsistency.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P2 explains the reasoning."
+    },
+    {
+     "label": "Infer",
+     "body": "Predictability and like treatment."
+    }
+   ],
+   "takeaway": "Inference answers paraphrase the passage's stated reasoning.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0043",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p07",
+   "position": 5,
+   "type": "rc_attitude",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-tone",
+    "kp-rc-viewpoints"
+   ],
+   "difficulty": 2,
+   "rating": 3.1,
+   "rank": 30,
+   "targetSec": 78,
+   "prompt": "The author's attitude toward jury nullification is best described as",
+   "options": [
+    {
+     "id": "A",
+     "text": "balanced, recognizing both its value and its dangers",
+     "correct": true,
+     "trap": null,
+     "why": "The author presents defenders' points and the risk of prejudice without taking a side."
+    },
+    {
+     "id": "B",
+     "text": "open contempt for the courts' position",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The courts' reasoning is called \"straightforward,\" not contemptible."
+    },
+    {
+     "id": "C",
+     "text": "firm opposition",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author doesn't reject the practice."
+    },
+    {
+     "id": "D",
+     "text": "indifference",
+     "correct": false,
+     "trap": "distortion",
+     "why": "The author engages seriously with both sides."
+    },
+    {
+     "id": "E",
+     "text": "enthusiastic support, tempered only by minor doubts about how often juries actually use the power",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author's concerns in P4 aren't minor."
+    }
+   ],
+   "tldr": "Balanced.",
+   "steps": [
+    {
+     "label": "Evidence",
+     "body": "Defenders' case in P3; dangers in P4; the compromise described neutrally."
+    },
+    {
+     "label": "Tone",
+     "body": "Balanced."
+    }
+   ],
+   "takeaway": "Authors who end by explaining a compromise are usually balanced.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0044",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p07",
+   "position": 6,
+   "type": "rc_application",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-analogy"
+   ],
+   "difficulty": 5,
+   "rating": 4.2,
+   "rank": 93,
+   "targetSec": 78,
+   "prompt": "Which one of the following situations is most analogous to the \"uneasy compromise\" described in the last paragraph?",
+   "options": [
+    {
+     "id": "A",
+     "text": "A school hires inspectors to review teachers' grades.",
+     "correct": false,
+     "trap": "out_of_scope",
+     "why": "Review is the opposite of protection from being overruled."
+    },
+    {
+     "id": "B",
+     "text": "A school asks parents to vote on its rules.",
+     "correct": false,
+     "trap": "out_of_scope",
+     "why": "Voting isn't part of the compromise."
+    },
+    {
+     "id": "C",
+     "text": "A school punishes teachers who break any rule.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "This lacks the protection part of the compromise."
+    },
+    {
+     "id": "D",
+     "text": "A school openly lets teachers ignore any rule they consider unfair, and it lists those rules in the staff handbook.",
+     "correct": false,
+     "trap": "distortion",
+     "why": "Open permission is the opposite of the law's silence."
+    },
+    {
+     "id": "E",
+     "text": "A school doesn't punish teachers who skip a rigid rule in rare cases, but it never tells them that skipping the rule is allowed.",
+     "correct": true,
+     "trap": null,
+     "why": "Like the law, the school protects an outcome while declining to endorse the practice openly."
+    }
+   ],
+   "tldr": "Protect the result, don't advertise the power.",
+   "steps": [
+    {
+     "label": "Compromise",
+     "body": "Protect the verdict; don't tell jurors they may disregard the law."
+    },
+    {
+     "label": "Match",
+     "body": "Protection plus silence."
+    }
+   ],
+   "takeaway": "For analogy questions, match both parts of a two-part structure.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0045",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p07",
+   "position": 7,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference",
+    "kp-rc-viewpoints"
+   ],
+   "difficulty": 4,
+   "rating": 3.95,
+   "rank": 87,
+   "targetSec": 78,
+   "prompt": "The defenders of nullification described in the passage would be most likely to agree with which one of the following?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Judges should be allowed to overrule acquittals.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "That would remove the jury's check."
+    },
+    {
+     "id": "B",
+     "text": "Legislators always write unjust laws.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "They speak of some laws, not all."
+    },
+    {
+     "id": "C",
+     "text": "Juries can sometimes see injustices in applying a law that its drafters didn't foresee.",
+     "correct": true,
+     "trap": null,
+     "why": "They say juries can soften laws written with other circumstances in mind."
+    },
+    {
+     "id": "D",
+     "text": "Predictability is the most important value in criminal law, more important even than mercy toward individual defendants.",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "They say predictability isn't the only value."
+    },
+    {
+     "id": "E",
+     "text": "Prejudiced juries are rare.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The defenders don't address prejudice; the author raises it."
+    }
+   ],
+   "tldr": "Juries can correct laws that don't fit the case.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P3, the defenders' reply."
+    },
+    {
+     "label": "Match",
+     "body": "Softening laws written for other circumstances."
+    }
+   ],
+   "takeaway": "Attribute views carefully; don't mix the defenders' claims with the author's.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0046",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p08",
+   "position": 1,
+   "type": "rc_main_point",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-main-point"
+   ],
+   "difficulty": 1,
+   "rating": 2.7,
+   "rank": 18,
+   "targetSec": 78,
+   "prompt": "Which one of the following most accurately expresses the main point of the passage?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Zebra stripes serve no purpose at all, and they persist only because they have never been strongly selected against in the grasslands where zebras live.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The passage never suggests stripes are useless."
+    },
+    {
+     "id": "B",
+     "text": "Of the many explanations for zebra stripes, the insect hypothesis has the strongest experimental support, though the question isn't fully settled.",
+     "correct": true,
+     "trap": null,
+     "why": "The passage surveys hypotheses, favors the testable insect one, and adds that the case isn't closed."
+    },
+    {
+     "id": "C",
+     "text": "Horseflies carry diseases dangerous to horses.",
+     "correct": false,
+     "trap": "too_narrow",
+     "why": "This is one supporting detail."
+    },
+    {
+     "id": "D",
+     "text": "Controlled experiments are impossible in natural history.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The insect studies were controlled experiments."
+    },
+    {
+     "id": "E",
+     "text": "Zebra stripes evolved to confuse predators such as lions.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The passage casts doubt on the confusion hypothesis."
+    }
+   ],
+   "tldr": "The testable insect hypothesis has the best support, for now.",
+   "steps": [
+    {
+     "label": "Map",
+     "body": "P1 many hypotheses; P2 testing is hard, confusion doubtful; P3 insect studies; P4 caution and lesson."
+    },
+    {
+     "label": "Main point",
+     "body": "Insect hypothesis best supported, case not closed."
+    }
+   ],
+   "takeaway": "Keep the author's qualification when it's part of the conclusion.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0047",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p08",
+   "position": 2,
+   "type": "rc_detail",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-detail"
+   ],
+   "difficulty": 1,
+   "rating": 2.2,
+   "rank": 7,
+   "targetSec": 78,
+   "prompt": "According to the passage, horseflies approaching striped coats were observed to",
+   "options": [
+    {
+     "id": "A",
+     "text": "carry fewer diseases",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The flies' diseases didn't vary with coat."
+    },
+    {
+     "id": "B",
+     "text": "bite through them more easily",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Biting through coats isn't mentioned."
+    },
+    {
+     "id": "C",
+     "text": "avoid approaching them altogether, turning away well before they reached the horses",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Flies approached both kinds of coat."
+    },
+    {
+     "id": "D",
+     "text": "approach only at night",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Timing of approach isn't mentioned."
+    },
+    {
+     "id": "E",
+     "text": "land on them less often than on plain coats",
+     "correct": true,
+     "trap": null,
+     "why": "P3 says flies were much less likely to land on striped coats."
+    }
+   ],
+   "tldr": "They approached but landed less.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P3 describes the studies."
+    },
+    {
+     "label": "Match",
+     "body": "Less likely to land."
+    }
+   ],
+   "takeaway": "Watch for answers that exaggerate a finding (\"avoid altogether\").",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0048",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p08",
+   "position": 3,
+   "type": "rc_function",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-function"
+   ],
+   "difficulty": 3,
+   "rating": 3.4,
+   "rank": 47,
+   "targetSec": 78,
+   "prompt": "The author mentions that lions hunt mostly at dusk and at night in order to",
+   "options": [
+    {
+     "id": "A",
+     "text": "show that lions rarely hunt zebras",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Lions do hunt zebras; the point concerns visibility."
+    },
+    {
+     "id": "B",
+     "text": "describe how researchers filmed horseflies",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Filming is in P3."
+    },
+    {
+     "id": "C",
+     "text": "support the insect hypothesis",
+     "correct": false,
+     "trap": "distortion",
+     "why": "It weakens a rival hypothesis but doesn't directly support the insect one."
+    },
+    {
+     "id": "D",
+     "text": "cast doubt on the hypothesis that stripes confuse predators",
+     "correct": true,
+     "trap": null,
+     "why": "Stripes would be hard to see in low light, which weakens the confusion hypothesis."
+    },
+    {
+     "id": "E",
+     "text": "explain why zebras live in open grasslands, where they can see predators approaching from far away",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Habitat isn't explained by lions' hunting times."
+    }
+   ],
+   "tldr": "Stripes are hard to see when lions hunt.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P2, after the confusion hypothesis."
+    },
+    {
+     "label": "Role",
+     "body": "Evidence against that hypothesis."
+    }
+   ],
+   "takeaway": "A fact introduced with \"but\" right after a hypothesis is usually evidence against it.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0049",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p08",
+   "position": 4,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference"
+   ],
+   "difficulty": 4,
+   "rating": 3.95,
+   "rank": 85,
+   "targetSec": 78,
+   "prompt": "The passage suggests that selection would be most likely to favor stripes in a population of zebras that",
+   "options": [
+    {
+     "id": "A",
+     "text": "is unusually large",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Herd size isn't discussed."
+    },
+    {
+     "id": "B",
+     "text": "lives where disease-carrying horseflies are common",
+     "correct": true,
+     "trap": null,
+     "why": "P3 says this gives a reason selection might favor stripes in such regions."
+    },
+    {
+     "id": "C",
+     "text": "lives where lions hunt during the day, when stripes are most visible to predators",
+     "correct": false,
+     "trap": "distortion",
+     "why": "The passage links stripes to flies, not to daytime hunting."
+    },
+    {
+     "id": "D",
+     "text": "lives in a cool climate",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The cooling hypothesis isn't supported in the passage."
+    },
+    {
+     "id": "E",
+     "text": "has no contact with horses",
+     "correct": false,
+     "trap": "true_irrelevant",
+     "why": "Horses were only the experimental subjects."
+    }
+   ],
+   "tldr": "Where biting flies are common.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "End of P3."
+    },
+    {
+     "label": "Infer",
+     "body": "Regions with many disease-carrying flies."
+    }
+   ],
+   "takeaway": "Inference answers often restate a conditional the passage gives.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0050",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p08",
+   "position": 5,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference",
+    "kp-rc-extreme-language"
+   ],
+   "difficulty": 4,
+   "rating": 3.9,
+   "rank": 78,
+   "targetSec": 78,
+   "prompt": "The author would be most likely to agree with which one of the following statements?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Support for one function of stripes doesn't show stripes have no other function.",
+     "correct": true,
+     "trap": null,
+     "why": "P4 says evidence for one function doesn't rule out others."
+    },
+    {
+     "id": "B",
+     "text": "Experiments on horses tell us nothing about zebras.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The author treats the horse studies as informative."
+    },
+    {
+     "id": "C",
+     "text": "Dramatic explanations are usually correct.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The author says the best-supported explanation isn't always the most dramatic."
+    },
+    {
+     "id": "D",
+     "text": "The confusion hypothesis has been conclusively disproven.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author casts doubt on it without claiming disproof."
+    },
+    {
+     "id": "E",
+     "text": "The insect hypothesis has been conclusively proven, and further research on the question would be of little value.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author says the case isn't closed."
+    }
+   ],
+   "tldr": "Stripes might do more than one thing.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P4's caution."
+    },
+    {
+     "label": "Match",
+     "body": "One function doesn't exclude others."
+    }
+   ],
+   "takeaway": "Moderate claims that echo the author's hedges are usually right.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0051",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p08",
+   "position": 6,
+   "type": "rc_function",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-structure"
+   ],
+   "difficulty": 3,
+   "rating": 3.45,
+   "rank": 56,
+   "targetSec": 78,
+   "prompt": "Which one of the following best describes the organization of the passage?",
+   "options": [
+    {
+     "id": "A",
+     "text": "A puzzle is introduced, hypotheses are weighed, one is favored on the evidence, and a general lesson is drawn.",
+     "correct": true,
+     "trap": null,
+     "why": "This tracks P1 through P4."
+    },
+    {
+     "id": "B",
+     "text": "An experiment is described and its methods criticized.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The methods aren't criticized."
+    },
+    {
+     "id": "C",
+     "text": "A theory is stated, defended against objections, and declared proven.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author says the case isn't closed."
+    },
+    {
+     "id": "D",
+     "text": "A history of zebra research is presented in chronological order.",
+     "correct": false,
+     "trap": "distortion",
+     "why": "The passage is organized by argument, not chronology."
+    },
+    {
+     "id": "E",
+     "text": "Two hypotheses are compared, and both are rejected in favor of a third, which the author proposes in the last paragraph.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The author doesn't propose a new hypothesis."
+    }
+   ],
+   "tldr": "Puzzle, hypotheses, evidence, lesson.",
+   "steps": [
+    {
+     "label": "Map",
+     "body": "P1 puzzle; P2 obstacles and doubts; P3 evidence; P4 caution and lesson."
+    },
+    {
+     "label": "Match",
+     "body": "Find the description that covers all four."
+    }
+   ],
+   "takeaway": "Structure answers must fit every paragraph, including the ending.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0052",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p08",
+   "position": 7,
+   "type": "rc_application",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-strengthen"
+   ],
+   "difficulty": 5,
+   "rating": 4.46,
+   "rank": 98,
+   "targetSec": 78,
+   "prompt": "Which one of the following findings, if true, would most strengthen the insect hypothesis as presented in the passage?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Horseflies are attracted to warm-bodied animals.",
+     "correct": false,
+     "trap": "too_weak",
+     "why": "This doesn't connect stripes to fly behavior."
+    },
+    {
+     "id": "B",
+     "text": "Across Africa, zebra populations living where biting flies are most common tend to have the boldest stripes.",
+     "correct": true,
+     "trap": null,
+     "why": "Stripes tracking fly abundance fits the idea that selection by flies favors stripes."
+    },
+    {
+     "id": "C",
+     "text": "Some unstriped animals live in fly-rich regions.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "This slightly undercuts the link between flies and stripes."
+    },
+    {
+     "id": "D",
+     "text": "Lions catch zebras as often as they catch similar prey.",
+     "correct": false,
+     "trap": "restates_premise",
+     "why": "This repeats the evidence against the confusion hypothesis."
+    },
+    {
+     "id": "E",
+     "text": "Zebras in captivity, where they are kept away from both predators and biting flies, live longer than zebras in the wild.",
+     "correct": false,
+     "trap": "true_irrelevant",
+     "why": "Captive lifespan doesn't link stripes to flies."
+    }
+   ],
+   "tldr": "Stripes tracking fly density supports the hypothesis.",
+   "steps": [
+    {
+     "label": "Hypothesis",
+     "body": "Flies drove selection for stripes."
+    },
+    {
+     "label": "Strengthen",
+     "body": "Find a pattern only that hypothesis predicts."
+    }
+   ],
+   "takeaway": "A geographic correlation between a trait and its proposed cause strengthens an evolutionary explanation.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0053",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p09",
+   "position": 1,
+   "type": "rc_comparative",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-comparative"
+   ],
+   "difficulty": 3,
+   "rating": 3.75,
+   "rank": 69,
+   "targetSec": 78,
+   "prompt": "The authors of the two passages would most likely disagree over whether",
+   "options": [
+    {
+     "id": "A",
+     "text": "dirt and grime should be removed from old paintings",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "Both accept removing grime."
+    },
+    {
+     "id": "B",
+     "text": "old paintings yellow over time as their varnish ages and darkens",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "Both accept this."
+    },
+    {
+     "id": "C",
+     "text": "conservators can usually tell what surface an artist intended",
+     "correct": true,
+     "trap": null,
+     "why": "Passage A thinks the evidence often permits recovering it; passage B says the evidence is usually incomplete."
+    },
+    {
+     "id": "D",
+     "text": "museum visitors' preferences should guide conservation",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Passage B doesn't address visitors, and passage A rejects their objection."
+    },
+    {
+     "id": "E",
+     "text": "glazes are the most important part of a painting",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Neither makes this claim."
+    }
+   ],
+   "tldr": "Can we know the artist's intended surface?",
+   "steps": [
+    {
+     "label": "A",
+     "body": "Recover the intended surface; cleaning does it."
+    },
+    {
+     "label": "B",
+     "body": "We often can't know it, so be cautious."
+    }
+   ],
+   "takeaway": "Disagreement questions need a claim both passages address from opposite sides.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0054",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p09",
+   "position": 2,
+   "type": "rc_comparative",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-comparative"
+   ],
+   "difficulty": 4,
+   "rating": 3.8,
+   "rank": 72,
+   "targetSec": 78,
+   "prompt": "Both passages accept which one of the following?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Artists' intentions don't matter.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Both treat intentions as important."
+    },
+    {
+     "id": "B",
+     "text": "Cleaning should be avoided whenever possible.",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "Passage A supports cleaning."
+    },
+    {
+     "id": "C",
+     "text": "Thin glazes are usually indistinguishable from varnish, even with the most advanced imaging techniques.",
+     "correct": false,
+     "trap": "half_right",
+     "why": "Only passage B discusses glazes, and it says they \"can be\" hard to tell apart, not usually."
+    },
+    {
+     "id": "D",
+     "text": "Museum visitors are wrong to find cleaned paintings garish.",
+     "correct": false,
+     "trap": "half_right",
+     "why": "Only passage A makes this claim."
+    },
+    {
+     "id": "E",
+     "text": "Grime on the surface of a painting should be removed.",
+     "correct": true,
+     "trap": null,
+     "why": "Passage A favors cleaning; passage B says \"no one wishes to see a masterpiece obscured by dirt\" and endorses removing grime."
+    }
+   ],
+   "tldr": "Both accept removing grime.",
+   "steps": [
+    {
+     "label": "Common ground",
+     "body": "Passage A cleans; passage B removes grime but keeps uncertain layers."
+    },
+    {
+     "label": "Eliminate",
+     "body": "Claims only one passage makes, like the glaze point or the visitors, are out."
+    }
+   ],
+   "takeaway": "Agreement answers are often the modest point both passages concede.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0055",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p09",
+   "position": 3,
+   "type": "rc_function",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-function"
+   ],
+   "difficulty": 3,
+   "rating": 3.4,
+   "rank": 48,
+   "targetSec": 78,
+   "prompt": "In passage A, the remark that the visitors' objection \"mistakes familiarity for authenticity\" serves to",
+   "options": [
+    {
+     "id": "A",
+     "text": "argue that museum visitors shouldn't be allowed to see cleaned paintings until conservators have finished every stage of the work",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Access isn't discussed."
+    },
+    {
+     "id": "B",
+     "text": "explain how varnish yellows",
+     "correct": false,
+     "trap": "distortion",
+     "why": "The yellowing is described earlier; this remark addresses the objection."
+    },
+    {
+     "id": "C",
+     "text": "show that old paintings were originally dark",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The author says the originals were brighter."
+    },
+    {
+     "id": "D",
+     "text": "concede that cleaning damages paintings",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The author defends cleaning."
+    },
+    {
+     "id": "E",
+     "text": "suggest that what viewers are used to seeing isn't necessarily what the painter made",
+     "correct": true,
+     "trap": null,
+     "why": "The author explains that generations of brown varnish shaped expectations, not the original work."
+    }
+   ],
+   "tldr": "Familiar isn't the same as authentic.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "Right after the visitors' objection."
+    },
+    {
+     "label": "Role",
+     "body": "Passage A rebuttal to that objection."
+    }
+   ],
+   "takeaway": "Passage A phrase that names an error in an objection is the author's rebuttal.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0056",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p09",
+   "position": 4,
+   "type": "rc_comparative",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-comparative"
+   ],
+   "difficulty": 4,
+   "rating": 4.05,
+   "rank": 90,
+   "targetSec": 78,
+   "prompt": "The author of passage B would most likely respond to passage A's claim that cleaning recovers \"the surface the artist intended\" by pointing out that",
+   "options": [
+    {
+     "id": "A",
+     "text": "some layers removed in cleaning may be part of what the artist intended",
+     "correct": true,
+     "trap": null,
+     "why": "Passage B warns that glazes the artist applied can be mistaken for varnish and removed."
+    },
+    {
+     "id": "B",
+     "text": "varnish doesn't darken over time",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Passage B doesn't dispute this."
+    },
+    {
+     "id": "C",
+     "text": "grime is part of the artist's intention",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Passage B endorses removing grime."
+    },
+    {
+     "id": "D",
+     "text": "artists never intended their paintings to be cleaned, since they expected the varnish to protect the paint forever",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Passage B doesn't claim this."
+    },
+    {
+     "id": "E",
+     "text": "museum visitors prefer darker paintings",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "That's the visitors' view, which passage B doesn't adopt."
+    }
+   ],
+   "tldr": "Cleaning may remove the artist's own glazes.",
+   "steps": [
+    {
+     "label": "A's claim",
+     "body": "Cleaning recovers the intended surface."
+    },
+    {
+     "label": "B's reply",
+     "body": "Some removed layers may be the artist's."
+    }
+   ],
+   "takeaway": "Predict how one author answers the other by using that author's main reason.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0057",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p09",
+   "position": 5,
+   "type": "rc_attitude",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-tone"
+   ],
+   "difficulty": 2,
+   "rating": 3.1,
+   "rank": 35,
+   "targetSec": 78,
+   "prompt": "The attitude of the author of passage B toward thorough cleaning is best described as",
+   "options": [
+    {
+     "id": "A",
+     "text": "hostile to all forms of conservation, including the removal of surface grime and dirt",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "Passage B supports removing grime."
+    },
+    {
+     "id": "B",
+     "text": "enthusiastic, despite minor reservations",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "Passage B's reservations are central."
+    },
+    {
+     "id": "C",
+     "text": "indifferent",
+     "correct": false,
+     "trap": "distortion",
+     "why": "Passage B clearly cares about the outcome."
+    },
+    {
+     "id": "D",
+     "text": "amused by its supporters",
+     "correct": false,
+     "trap": "not_present",
+     "why": "No amusement is expressed."
+    },
+    {
+     "id": "E",
+     "text": "wary, because its risks are permanent and the evidence is uncertain",
+     "correct": true,
+     "trap": null,
+     "why": "Passage B stresses irreversible loss and incomplete evidence and urges caution."
+    }
+   ],
+   "tldr": "Cautious, not hostile.",
+   "steps": [
+    {
+     "label": "Evidence",
+     "body": "\"Cannot be undone\"; \"cautious approach\"; \"more responsible.\""
+    },
+    {
+     "label": "Tone",
+     "body": "Wary."
+    }
+   ],
+   "takeaway": "Pick moderate tone words unless the author is truly extreme.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0058",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p09",
+   "position": 6,
+   "type": "rc_comparative",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-comparative",
+    "kp-rc-structure"
+   ],
+   "difficulty": 4,
+   "rating": 4,
+   "rank": 88,
+   "targetSec": 78,
+   "prompt": "Which one of the following most accurately describes how the two passages relate?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Both passages reject cleaning.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Passage A favors cleaning."
+    },
+    {
+     "id": "B",
+     "text": "Passage A responds directly to passage B.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Passage A doesn't address passage B's argument."
+    },
+    {
+     "id": "C",
+     "text": "Passage B questions an assumption that the argument in passage A relies on.",
+     "correct": true,
+     "trap": null,
+     "why": "Passage A assumes the intended surface can often be known; passage B questions that."
+    },
+    {
+     "id": "D",
+     "text": "The passages discuss unrelated topics.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Both concern cleaning paintings."
+    },
+    {
+     "id": "E",
+     "text": "Passage B provides new evidence that supports passage A's conclusion, drawn from recent technical studies of paintings.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "Passage B argues for a more cautious approach than passage A."
+    }
+   ],
+   "tldr": "Passage B challenges passage A's key assumption.",
+   "steps": [
+    {
+     "label": "A's assumption",
+     "body": "We can know the intended surface."
+    },
+    {
+     "label": "B",
+     "body": "Often we can't."
+    }
+   ],
+   "takeaway": "Relationship questions often turn on one passage challenging the other's assumption.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0059",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p09",
+   "position": 7,
+   "type": "rc_application",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-analogy",
+    "kp-rc-comparative"
+   ],
+   "difficulty": 5,
+   "rating": 4.47,
+   "rank": 99,
+   "targetSec": 78,
+   "prompt": "Which one of the following practices would the author of passage B be most likely to endorse?",
+   "options": [
+    {
+     "id": "A",
+     "text": "An editor leaves all later errors in place to preserve history.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "Passage B favors removing clear additions like grime."
+    },
+    {
+     "id": "B",
+     "text": "An editor restoring an old manuscript fixes obvious later errors but keeps uncertain variants in place.",
+     "correct": true,
+     "trap": null,
+     "why": "Like passage B's approach, it removes clear later additions while preserving what might be original."
+    },
+    {
+     "id": "C",
+     "text": "An editor publishes the manuscript without examining it.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Passage B's approach involves careful judgment, not neglect."
+    },
+    {
+     "id": "D",
+     "text": "An editor removes every passage whose authorship is uncertain.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "Removing uncertain material is what passage B warns against."
+    },
+    {
+     "id": "E",
+     "text": "An editor rewrites an old manuscript in modern language so that it can be read more easily by today's readers.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "This changes the original, the opposite of passage B's caution."
+    }
+   ],
+   "tldr": "Remove the clearly added, keep the uncertain.",
+   "steps": [
+    {
+     "label": "B's principle",
+     "body": "Remove grime; leave uncertain layers."
+    },
+    {
+     "label": "Match",
+     "body": "Fix clear errors; keep uncertain variants."
+    }
+   ],
+   "takeaway": "Translate the author's principle into the new domain, keeping both halves.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0060",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p10",
+   "position": 1,
+   "type": "rc_main_point",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-main-point"
+   ],
+   "difficulty": 2,
+   "rating": 3.1,
+   "rank": 33,
+   "targetSec": 78,
+   "prompt": "Which one of the following most accurately states the main point of the passage?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Precedent works as a strong but rebuttable presumption that weighs stability against the case for change.",
+     "correct": true,
+     "trap": null,
+     "why": "The last paragraph sums up the passage's view, which the earlier paragraphs build toward."
+    },
+    {
+     "id": "B",
+     "text": "Courts should never overrule their own earlier decisions, because doing so would defeat the reliance that precedent protects.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The passage describes when overruling is appropriate."
+    },
+    {
+     "id": "C",
+     "text": "Legal questions that reach high courts are usually hard.",
+     "correct": false,
+     "trap": "too_narrow",
+     "why": "This is one point in the reply to critics."
+    },
+    {
+     "id": "D",
+     "text": "Lower courts must follow higher courts' rulings.",
+     "correct": false,
+     "trap": "too_narrow",
+     "why": "This is background from the first paragraph."
+    },
+    {
+     "id": "E",
+     "text": "Precedent forces judges to repeat their predecessors' mistakes.",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "That's the critics' objection, which the author answers."
+    }
+   ],
+   "tldr": "A presumption, not a rule of obedience.",
+   "steps": [
+    {
+     "label": "Map",
+     "body": "P1 doctrine and rationale; P2 objection and reply; P3 when overruling happens; P4 the presumption view."
+    },
+    {
+     "label": "Main point",
+     "body": "P4 states it."
+    }
+   ],
+   "takeaway": "A final paragraph that begins \"Seen this way\" often states the main point.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0061",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p10",
+   "position": 2,
+   "type": "rc_detail",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-detail"
+   ],
+   "difficulty": 1,
+   "rating": 2.25,
+   "rank": 12,
+   "targetSec": 78,
+   "prompt": "According to the passage, high courts tend to overrule earlier decisions when the earlier decision",
+   "options": [
+    {
+     "id": "A",
+     "text": "was decided by a narrow margin, with several judges writing strong dissents that later courts cited",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The margin of the earlier decision isn't mentioned."
+    },
+    {
+     "id": "B",
+     "text": "was made by a lower court",
+     "correct": false,
+     "trap": "distortion",
+     "why": "The passage concerns high courts' own decisions."
+    },
+    {
+     "id": "C",
+     "text": "rested on factual assumptions that no longer hold",
+     "correct": true,
+     "trap": null,
+     "why": "This is one of the three conditions listed in P3."
+    },
+    {
+     "id": "D",
+     "text": "is more than a century old",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Age isn't a condition."
+    },
+    {
+     "id": "E",
+     "text": "was criticized by legal scholars",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Scholarly criticism isn't listed."
+    }
+   ],
+   "tldr": "Factual assumptions that no longer hold.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P3 lists three conditions."
+    },
+    {
+     "label": "Match",
+     "body": "Only one option appears there."
+    }
+   ],
+   "takeaway": "For list-based detail questions, check each option against the list.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0062",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p10",
+   "position": 3,
+   "type": "rc_function",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-function"
+   ],
+   "difficulty": 3,
+   "rating": 3.4,
+   "rank": 54,
+   "targetSec": 78,
+   "prompt": "The author's statement that legal questions reaching high courts \"are usually hard ones on which thoughtful people differ\" functions primarily to",
+   "options": [
+    {
+     "id": "A",
+     "text": "answer the critics by suggesting that judges seldom agree that an earlier decision was mistaken",
+     "correct": true,
+     "trap": null,
+     "why": "It explains why freeing judges to decide anew would make the law unstable rather than correct."
+    },
+    {
+     "id": "B",
+     "text": "list the conditions for overruling",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Those conditions come in P3."
+    },
+    {
+     "id": "C",
+     "text": "explain why lower courts follow higher courts",
+     "correct": false,
+     "trap": "distortion",
+     "why": "The point concerns judges' disagreement, not hierarchy."
+    },
+    {
+     "id": "D",
+     "text": "support the critics' objection",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "It's part of the reply to the critics."
+    },
+    {
+     "id": "E",
+     "text": "show that high courts make more mistakes than lower courts, because the questions they hear are harder",
+     "correct": false,
+     "trap": "not_present",
+     "why": "No such comparison is made."
+    }
+   ],
+   "tldr": "Disagreement is normal, so \"fixing mistakes\" would mean constant change.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P2, after \"The objection has force, but...\""
+    },
+    {
+     "label": "Role",
+     "body": "A reply to the critics."
+    }
+   ],
+   "takeaway": "Claims after \"but it overlooks\" are the author's reply.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0063",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p10",
+   "position": 4,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference"
+   ],
+   "difficulty": 4,
+   "rating": 3.9,
+   "rank": 83,
+   "targetSec": 78,
+   "prompt": "It can be inferred from the passage that the author would regard which one of the following as the weakest reason for overruling a precedent?",
+   "options": [
+    {
+     "id": "A",
+     "text": "The facts the precedent assumed are no longer true.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "This is a listed condition."
+    },
+    {
+     "id": "B",
+     "text": "Keeping the precedent now costs more than changing it.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "The author says this is what the conditions ask."
+    },
+    {
+     "id": "C",
+     "text": "The precedent has proved unworkable in practice, leading lower courts to reach conflicting results in similar cases.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "This is a listed condition."
+    },
+    {
+     "id": "D",
+     "text": "A majority of the current judges think the earlier case was wrongly decided.",
+     "correct": true,
+     "trap": null,
+     "why": "P3 says the conditions don't ask whether the earlier court was wrong in the abstract."
+    },
+    {
+     "id": "E",
+     "text": "Later decisions have undermined the precedent's legal foundations.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "This is one of the listed conditions."
+    }
+   ],
+   "tldr": "Mere disagreement isn't enough.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P3 and P4 on what justifies change."
+    },
+    {
+     "label": "Infer",
+     "body": "\"Could have gone the other way\" is not enough."
+    }
+   ],
+   "takeaway": "\"Weakest reason\" questions look for what the author explicitly sets aside.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0064",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p10",
+   "position": 5,
+   "type": "rc_attitude",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-tone"
+   ],
+   "difficulty": 2,
+   "rating": 3.1,
+   "rank": 32,
+   "targetSec": 78,
+   "prompt": "The author's attitude toward the doctrine of precedent is best described as",
+   "options": [
+    {
+     "id": "A",
+     "text": "supportive, while acknowledging its limits",
+     "correct": true,
+     "trap": null,
+     "why": "The author defends precedent and explains when it gives way."
+    },
+    {
+     "id": "B",
+     "text": "uncritically enthusiastic, regarding it as the single most important principle of the legal system",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author acknowledges the critics' point and the doctrine's limits."
+    },
+    {
+     "id": "C",
+     "text": "hostile toward its critics",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author grants that the objection \"has force.\""
+    },
+    {
+     "id": "D",
+     "text": "deeply skeptical",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "The author defends it."
+    },
+    {
+     "id": "E",
+     "text": "neutral and uninterested",
+     "correct": false,
+     "trap": "distortion",
+     "why": "The author argues for a view."
+    }
+   ],
+   "tldr": "Supportive with qualifications.",
+   "steps": [
+    {
+     "label": "Evidence",
+     "body": "Defends it against critics; describes its limits."
+    },
+    {
+     "label": "Tone",
+     "body": "Qualified support."
+    }
+   ],
+   "takeaway": "Authors who say \"the objection has force, but\" are usually qualified supporters.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0065",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p10",
+   "position": 6,
+   "type": "rc_application",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-analogy"
+   ],
+   "difficulty": 5,
+   "rating": 4.15,
+   "rank": 91,
+   "targetSec": 78,
+   "prompt": "Which one of the following is most analogous to the view of precedent described in the last paragraph?",
+   "options": [
+    {
+     "id": "A",
+     "text": "A club asks outside experts to write its rules.",
+     "correct": false,
+     "trap": "out_of_scope",
+     "why": "Authorship of rules isn't the point."
+    },
+    {
+     "id": "B",
+     "text": "A club never changes its rules.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "Precedent allows change."
+    },
+    {
+     "id": "C",
+     "text": "A club keeps its rules unless a member shows that changing one would clearly do more good than the disruption it causes.",
+     "correct": true,
+     "trap": null,
+     "why": "Like precedent, it places the burden on those seeking change and weighs it against stability."
+    },
+    {
+     "id": "D",
+     "text": "A club changes its rules every year to keep them fresh.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "This values change for its own sake."
+    },
+    {
+     "id": "E",
+     "text": "A club lets any member change a rule at any meeting, as long as the change is announced in advance.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "This lacks the burden on change."
+    }
+   ],
+   "tldr": "A presumption for the status quo, rebuttable by a strong case.",
+   "steps": [
+    {
+     "label": "Principle",
+     "body": "Burden on change; stability weighed."
+    },
+    {
+     "label": "Match",
+     "body": "Keep rules unless change clearly outweighs disruption."
+    }
+   ],
+   "takeaway": "Match the structure (presumption plus burden), not the setting.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0066",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p10",
+   "position": 7,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference",
+    "kp-rc-viewpoints"
+   ],
+   "difficulty": 4,
+   "rating": 3.9,
+   "rank": 79,
+   "targetSec": 78,
+   "prompt": "The passage suggests that the author would most likely agree that the reliance precedent protects",
+   "options": [
+    {
+     "id": "A",
+     "text": "applies only to lower courts",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The author discusses high courts following their own decisions."
+    },
+    {
+     "id": "B",
+     "text": "is the reason courts never overrule decisions",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Courts do overrule decisions."
+    },
+    {
+     "id": "C",
+     "text": "is rarely important in practice",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The author treats reliance as a central value."
+    },
+    {
+     "id": "D",
+     "text": "matters more than every other legal value, including fairness to the parties before the court",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author weighs stability against the case for change."
+    },
+    {
+     "id": "E",
+     "text": "would be undermined if the law changed whenever a court's membership changed",
+     "correct": true,
+     "trap": null,
+     "why": "P2 says reliance would become impossible if the law shifted with each change in membership."
+    }
+   ],
+   "tldr": "Shifting law would undo reliance.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "End of P2."
+    },
+    {
+     "label": "Match",
+     "body": "Membership changes would destroy reliance."
+    }
+   ],
+   "takeaway": "Check the exact claim in the passage before choosing a strong answer.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0067",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p11",
+   "position": 1,
+   "type": "rc_main_point",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-main-point"
+   ],
+   "difficulty": 2,
+   "rating": 3.05,
+   "rank": 28,
+   "targetSec": 78,
+   "prompt": "The primary purpose of the passage is to",
+   "options": [
+    {
+     "id": "A",
+     "text": "consider explanations of tipping and suggest that a combination of them accounts for the practice best",
+     "correct": true,
+     "trap": null,
+     "why": "The passage examines two explanations and ends by combining them."
+    },
+    {
+     "id": "B",
+     "text": "argue that tipping should be abolished in favor of higher wages for servers, which would make service more predictable",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The passage makes no policy argument."
+    },
+    {
+     "id": "C",
+     "text": "report studies on service quality",
+     "correct": false,
+     "trap": "too_narrow",
+     "why": "Those studies are one piece of evidence."
+    },
+    {
+     "id": "D",
+     "text": "show that diners who never return to a restaurant don't tip",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The passage says most do tip."
+    },
+    {
+     "id": "E",
+     "text": "defend the view that tipping is irrational",
+     "correct": false,
+     "trap": "distortion",
+     "why": "The passage explains tipping rather than condemning it."
+    }
+   ],
+   "tldr": "Weigh explanations, then combine them.",
+   "steps": [
+    {
+     "label": "Map",
+     "body": "P1 puzzle; P2 norms; P3 monitoring; P4 a combined account."
+    },
+    {
+     "label": "Purpose",
+     "body": "Explain the practice."
+    }
+   ],
+   "takeaway": "\"Primary purpose\" answers describe what the whole passage does.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0068",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p11",
+   "position": 2,
+   "type": "rc_detail",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-detail"
+   ],
+   "difficulty": 1,
+   "rating": 2.2,
+   "rank": 6,
+   "targetSec": 78,
+   "prompt": "According to the passage, studies of tipping have found that",
+   "options": [
+    {
+     "id": "A",
+     "text": "tips are higher in restaurants that diners visit often",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Repeat visits aren't compared."
+    },
+    {
+     "id": "B",
+     "text": "diners who receive poor service usually leave no tip at all, especially in countries where tipping is optional",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "They still tend to tip, nearly as much."
+    },
+    {
+     "id": "C",
+     "text": "tipping is declining in most countries",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Trends aren't mentioned."
+    },
+    {
+     "id": "D",
+     "text": "tips differ only modestly between diners who rate service poorly and those who rate it highly",
+     "correct": true,
+     "trap": null,
+     "why": "P3 reports this finding."
+    },
+    {
+     "id": "E",
+     "text": "servers prefer fixed wages to tips",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Servers' preferences aren't reported."
+    }
+   ],
+   "tldr": "Tips barely track service.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "End of P3."
+    },
+    {
+     "label": "Match",
+     "body": "Only modest variation."
+    }
+   ],
+   "takeaway": "Watch for answers that turn \"modest\" differences into large ones.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0069",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p11",
+   "position": 3,
+   "type": "rc_function",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-function"
+   ],
+   "difficulty": 3,
+   "rating": 3.4,
+   "rank": 52,
+   "targetSec": 78,
+   "prompt": "The author says the social-norms explanation \"moves the puzzle back a step\" in order to suggest that it",
+   "options": [
+    {
+     "id": "A",
+     "text": "is false, since most diners feel no guilt or embarrassment about leaving without tipping",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The author calls it plausible."
+    },
+    {
+     "id": "B",
+     "text": "leaves unexplained why a costly norm began and why it lasts",
+     "correct": true,
+     "trap": null,
+     "why": "The next sentence says norms that cost money still need an account of their origin and persistence."
+    },
+    {
+     "id": "C",
+     "text": "fully solves the puzzle",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The author says it doesn't solve it."
+    },
+    {
+     "id": "D",
+     "text": "applies only to restaurants",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Scope isn't the issue raised."
+    },
+    {
+     "id": "E",
+     "text": "is the same as the monitoring explanation",
+     "correct": false,
+     "trap": "distortion",
+     "why": "They're presented as different explanations."
+    }
+   ],
+   "tldr": "Norms need their own explanation.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P2, last two sentences."
+    },
+    {
+     "label": "Role",
+     "body": "A limitation, not a refutation."
+    }
+   ],
+   "takeaway": "Distinguish \"incomplete\" from \"wrong\" when an author criticizes an explanation.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0070",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p11",
+   "position": 4,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference"
+   ],
+   "difficulty": 4,
+   "rating": 3.9,
+   "rank": 82,
+   "targetSec": 78,
+   "prompt": "Which one of the following findings would the author most likely regard as consistent with the combined account in the last paragraph?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Tipping began in countries without restaurants.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Origins outside restaurants aren't discussed."
+    },
+    {
+     "id": "B",
+     "text": "Tips were more closely tied to service quality when tipping first became common than they are today.",
+     "correct": true,
+     "trap": null,
+     "why": "The combined account says the norm began as monitoring and later took on a life of its own."
+    },
+    {
+     "id": "C",
+     "text": "Restaurants that abolish tipping lose all their customers.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "This has nothing to do with the combined account."
+    },
+    {
+     "id": "D",
+     "text": "Tips have always been unrelated to service quality, even in the earliest records of the practice.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The combined account says tipping began partly to motivate servers."
+    },
+    {
+     "id": "E",
+     "text": "Diners who expect to return tip far more than others.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The account doesn't address repeat visits."
+    }
+   ],
+   "tldr": "Monitoring first, habit later.",
+   "steps": [
+    {
+     "label": "Account",
+     "body": "Origin in monitoring, persistence through habit and fairness."
+    },
+    {
+     "label": "Match",
+     "body": "A once-tighter link that has loosened."
+    }
+   ],
+   "takeaway": "Test findings against each part of a two-stage account.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0071",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p11",
+   "position": 5,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference",
+    "kp-rc-viewpoints"
+   ],
+   "difficulty": 4,
+   "rating": 3.9,
+   "rank": 80,
+   "targetSec": 78,
+   "prompt": "The passage suggests that the economists described in the first paragraph regard tipping as puzzling because",
+   "options": [
+    {
+     "id": "A",
+     "text": "a one-time diner seems to gain nothing for himself by tipping after the meal",
+     "correct": true,
+     "trap": null,
+     "why": "P1 explains that no future service depends on the tip."
+    },
+    {
+     "id": "B",
+     "text": "servers don't need tips to make a living",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Servers' needs aren't mentioned."
+    },
+    {
+     "id": "C",
+     "text": "tipping is illegal in many countries",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Legality isn't mentioned."
+    },
+    {
+     "id": "D",
+     "text": "restaurants discourage tipping",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "P4 suggests restaurants benefited from tipping."
+    },
+    {
+     "id": "E",
+     "text": "tips are usually larger than the cost of the meal, especially in expensive restaurants",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Tip size isn't discussed."
+    }
+   ],
+   "tldr": "No selfish reason to tip.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P1."
+    },
+    {
+     "label": "Match",
+     "body": "The service is done, and nothing future depends on the tip."
+    }
+   ],
+   "takeaway": "\"Puzzling to X\" questions ask what X's framework predicts.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0072",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p11",
+   "position": 6,
+   "type": "rc_function",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-function",
+    "kp-rc-structure"
+   ],
+   "difficulty": 4,
+   "rating": 3.8,
+   "rank": 73,
+   "targetSec": 78,
+   "prompt": "In the last paragraph, the author's treatment of the weak link between tips and service quality serves to",
+   "options": [
+    {
+     "id": "A",
+     "text": "show that diners are dishonest about service quality",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Honesty isn't discussed."
+    },
+    {
+     "id": "B",
+     "text": "introduce new evidence for the norms explanation",
+     "correct": false,
+     "trap": "distortion",
+     "why": "No new evidence is introduced."
+    },
+    {
+     "id": "C",
+     "text": "summarize the economists' original puzzle",
+     "correct": false,
+     "trap": "distortion",
+     "why": "The puzzle is from P1; this addresses P3's evidence."
+    },
+    {
+     "id": "D",
+     "text": "reinterpret evidence that seemed to count against the monitoring explanation",
+     "correct": true,
+     "trap": null,
+     "why": "The author says the weak link isn't evidence against monitoring but a sign the norm took on its own life."
+    },
+    {
+     "id": "E",
+     "text": "reject the monitoring explanation entirely in favor of the social-norms explanation, which the author had earlier called plausible",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The author combines the explanations."
+    }
+   ],
+   "tldr": "Turning an objection into support.",
+   "steps": [
+    {
+     "label": "Earlier",
+     "body": "P3 treated the weak link as a problem for monitoring."
+    },
+    {
+     "label": "Now",
+     "body": "P4 reinterprets it."
+    }
+   ],
+   "takeaway": "Authors often reinterpret problematic evidence to fit their final view.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0073",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p11",
+   "position": 7,
+   "type": "rc_application",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-strengthen"
+   ],
+   "difficulty": 5,
+   "rating": 4.45,
+   "rank": 97,
+   "targetSec": 78,
+   "prompt": "Which one of the following, if true, would most weaken the monitoring explanation as it is presented in the third paragraph?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Restaurants where owners closely supervise every table have tipping customs just like those where owners can't.",
+     "correct": true,
+     "trap": null,
+     "why": "If tipping is the same where owners already monitor, tipping isn't needed for monitoring."
+    },
+    {
+     "id": "B",
+     "text": "Tipping is customary in many countries.",
+     "correct": false,
+     "trap": "true_irrelevant",
+     "why": "This doesn't bear on the monitoring explanation."
+    },
+    {
+     "id": "C",
+     "text": "Diners usually tip about the same percentage of the bill.",
+     "correct": false,
+     "trap": "too_weak",
+     "why": "This is close to what P3 reports and doesn't add much."
+    },
+    {
+     "id": "D",
+     "text": "Servers in restaurants with good service earn somewhat higher tips on average, though the difference is small.",
+     "correct": false,
+     "trap": "restates_premise",
+     "why": "This matches the modest link the passage already reports."
+    },
+    {
+     "id": "E",
+     "text": "Some diners feel guilty if they don't tip.",
+     "correct": false,
+     "trap": "out_of_scope",
+     "why": "This supports the norms explanation without weakening monitoring."
+    }
+   ],
+   "tldr": "Tipping persists where monitoring isn't needed.",
+   "steps": [
+    {
+     "label": "Monitoring claim",
+     "body": "Tips let customers monitor what owners can't."
+    },
+    {
+     "label": "Weaken",
+     "body": "Show the same tipping where owners already monitor."
+    }
+   ],
+   "takeaway": "A functional explanation is weakened if the practice persists where the function is already served.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0074",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p12",
+   "position": 1,
+   "type": "rc_main_point",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-main-point"
+   ],
+   "difficulty": 2,
+   "rating": 3.05,
+   "rank": 29,
+   "targetSec": 78,
+   "prompt": "Which one of the following most accurately expresses the main point of the passage?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Fungal networks don't exist, and the idea that trees share resources through them has been disproven by recent experiments using tracer compounds.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The author says the idea isn't shown to be wrong."
+    },
+    {
+     "id": "B",
+     "text": "Mother trees send sugars to their seedlings.",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "That's the popular account the author questions."
+    },
+    {
+     "id": "C",
+     "text": "Mycorrhizal associations are ancient.",
+     "correct": false,
+     "trap": "too_narrow",
+     "why": "This is background from P1."
+    },
+    {
+     "id": "D",
+     "text": "Old trees shouldn't be protected.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The author says arguments for protecting them can stand on firmer ground."
+    },
+    {
+     "id": "E",
+     "text": "The popular picture of forests as resource-sharing networks goes beyond the evidence, though more modest claims about fungi are well supported.",
+     "correct": true,
+     "trap": null,
+     "why": "The passage separates the overstated popular claims from the well-supported modest ones."
+    }
+   ],
+   "tldr": "Popular claims outrun the evidence; modest ones hold.",
+   "steps": [
+    {
+     "label": "Map",
+     "body": "P1 established partnership; P2 network idea; P3 caution; P4 hypothesis treated as fact."
+    },
+    {
+     "label": "Main point",
+     "body": "Separate the overstated from the supported."
+    }
+   ],
+   "takeaway": "Main points in \"caution\" passages keep both the doubt and what survives it.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0075",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p12",
+   "position": 2,
+   "type": "rc_detail",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-detail"
+   ],
+   "difficulty": 1,
+   "rating": 2.3,
+   "rank": 13,
+   "targetSec": 78,
+   "prompt": "According to the passage, in a mycorrhizal association the plant provides the fungus with",
+   "options": [
+    {
+     "id": "A",
+     "text": "signals warning of insect attacks",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "That's a claim from popular accounts, and it concerns trees warning trees."
+    },
+    {
+     "id": "B",
+     "text": "tracer compounds",
+     "correct": false,
+     "trap": "distortion",
+     "why": "Tracers were used in experiments."
+    },
+    {
+     "id": "C",
+     "text": "water and minerals gathered from deep in the soil, which the fungus cannot reach",
+     "correct": false,
+     "trap": "reversal",
+     "why": "The fungus provides water and minerals to the plant."
+    },
+    {
+     "id": "D",
+     "text": "protection from drought",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Drought protection isn't mentioned."
+    },
+    {
+     "id": "E",
+     "text": "sugars made by photosynthesis",
+     "correct": true,
+     "trap": null,
+     "why": "P1 says the plant supplies sugars in return."
+    }
+   ],
+   "tldr": "Sugars.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P1 describes the exchange."
+    },
+    {
+     "label": "Match",
+     "body": "The plant gives sugars."
+    }
+   ],
+   "takeaway": "Exchange questions test direction; don't swap who gives what.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0076",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p12",
+   "position": 3,
+   "type": "rc_function",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-function"
+   ],
+   "difficulty": 3,
+   "rating": 3.4,
+   "rank": 51,
+   "targetSec": 78,
+   "prompt": "The author mentions that \"some of the tracer may have traveled through soil\" primarily in order to",
+   "options": [
+    {
+     "id": "A",
+     "text": "show that soil is more important than fungi to forest health, especially in dry years",
+     "correct": false,
+     "trap": "not_present",
+     "why": "No such comparison is made."
+    },
+    {
+     "id": "B",
+     "text": "suggest that some evidence for transfer through fungi may have another explanation",
+     "correct": true,
+     "trap": null,
+     "why": "If tracers moved through soil, the experiments don't show fungal transfer."
+    },
+    {
+     "id": "C",
+     "text": "explain why old trees should be protected",
+     "correct": false,
+     "trap": "distortion",
+     "why": "Protection is discussed in P4 for other reasons."
+    },
+    {
+     "id": "D",
+     "text": "prove that the network idea is false",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author says it isn't shown to be wrong."
+    },
+    {
+     "id": "E",
+     "text": "describe how mycorrhizal associations form",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Formation isn't discussed here."
+    }
+   ],
+   "tldr": "An alternative route for the tracer.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P3, the experiments."
+    },
+    {
+     "label": "Role",
+     "body": "An alternative explanation for the evidence."
+    }
+   ],
+   "takeaway": "\"May have\" phrasing signals the author is raising an alternative, not refuting.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0077",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p12",
+   "position": 4,
+   "type": "rc_attitude",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-tone"
+   ],
+   "difficulty": 2,
+   "rating": 3.1,
+   "rank": 34,
+   "targetSec": 78,
+   "prompt": "The author's attitude toward the popular account of \"mother trees\" is best described as",
+   "options": [
+    {
+     "id": "A",
+     "text": "wholehearted acceptance",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "The author urges caution."
+    },
+    {
+     "id": "B",
+     "text": "skeptical of how it has been presented as established fact",
+     "correct": true,
+     "trap": null,
+     "why": "The author says a plausible hypothesis has been treated as fact."
+    },
+    {
+     "id": "C",
+     "text": "indifference",
+     "correct": false,
+     "trap": "distortion",
+     "why": "The author takes a clear position."
+    },
+    {
+     "id": "D",
+     "text": "dismissive of it as obviously absurd, unworthy of the attention scientists have given it",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author calls the hypothesis plausible."
+    },
+    {
+     "id": "E",
+     "text": "admiration for its scientific rigor",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The author questions its evidence."
+    }
+   ],
+   "tldr": "Skeptical of the certainty, not the idea.",
+   "steps": [
+    {
+     "label": "Evidence",
+     "body": "Plausible hypothesis... treated as an established fact."
+    },
+    {
+     "label": "Tone",
+     "body": "Measured skepticism."
+    }
+   ],
+   "takeaway": "Distinguish skepticism about certainty from rejection of the idea.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0078",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p12",
+   "position": 5,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference",
+    "kp-rc-extreme-language"
+   ],
+   "difficulty": 4,
+   "rating": 3.9,
+   "rank": 77,
+   "targetSec": 78,
+   "prompt": "The author would be most likely to agree with which one of the following?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Fungi harm trees more than they help them, since they take sugars that trees could otherwise use for growth.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The author says fungi matter enormously to forests."
+    },
+    {
+     "id": "B",
+     "text": "Tracer experiments are worthless.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author says they've often been small, not worthless."
+    },
+    {
+     "id": "C",
+     "text": "Every forest is linked by a single continuous network.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author says continuity is hard to show."
+    },
+    {
+     "id": "D",
+     "text": "Old trees play no role in forests other than sharing resources.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "P4 mentions the many other roles old trees play."
+    },
+    {
+     "id": "E",
+     "text": "Showing that resources move between trees wouldn't by itself show that the movement benefits the receiving tree.",
+     "correct": true,
+     "trap": null,
+     "why": "P3 says it isn't clear that movement benefits the receiver enough to matter."
+    }
+   ],
+   "tldr": "Movement isn't the same as benefit.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P3, last sentence."
+    },
+    {
+     "label": "Match",
+     "body": "Benefit isn't established."
+    }
+   ],
+   "takeaway": "Look for answers that echo the author's distinctions.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0079",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p12",
+   "position": 6,
+   "type": "rc_function",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-structure"
+   ],
+   "difficulty": 2,
+   "rating": 3.35,
+   "rank": 41,
+   "targetSec": 78,
+   "prompt": "Which one of the following best describes the function of the last paragraph?",
+   "options": [
+    {
+     "id": "A",
+     "text": "It draws a measured conclusion from the doubts raised and notes which claims remain well supported.",
+     "correct": true,
+     "trap": null,
+     "why": "P4 says the idea isn't shown wrong, identifies the firmer claims, and applies them to conservation."
+    },
+    {
+     "id": "B",
+     "text": "It refutes the doubts raised in the third paragraph.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "It builds on those doubts."
+    },
+    {
+     "id": "C",
+     "text": "It introduces a new hypothesis about how fungal networks work underground, drawing on recent experiments.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "No new hypothesis appears."
+    },
+    {
+     "id": "D",
+     "text": "It argues that public discussion of science is always misleading.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "It addresses one case."
+    },
+    {
+     "id": "E",
+     "text": "It describes the history of mycorrhizal research.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "History isn't discussed."
+    }
+   ],
+   "tldr": "A measured conclusion.",
+   "steps": [
+    {
+     "label": "P4",
+     "body": "Not wrong; overstated; modest claims hold; conservation can rest on them."
+    },
+    {
+     "label": "Eliminate",
+     "body": "It neither adds a hypothesis nor rejects the doubts; it weighs them."
+    }
+   ],
+   "takeaway": "Final paragraphs in critical passages often salvage what's well supported.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0080",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p12",
+   "position": 7,
+   "type": "rc_application",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-analogy"
+   ],
+   "difficulty": 5,
+   "rating": 4.51,
+   "rank": 100,
+   "targetSec": 78,
+   "prompt": "The author's criticism of public discussion of fungal networks is most similar to which one of the following criticisms?",
+   "options": [
+    {
+     "id": "A",
+     "text": "A diet was rejected because its inventor was unpopular.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The author's criticism isn't about personal attacks."
+    },
+    {
+     "id": "B",
+     "text": "A diet's benefits were understated by cautious researchers.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "The author's criticism concerns overstatement."
+    },
+    {
+     "id": "C",
+     "text": "A diet that had been proven to work was ignored by the public because it was difficult to follow and required expensive ingredients.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "The fault here is neglecting a proven claim, not overstating an unproven one."
+    },
+    {
+     "id": "D",
+     "text": "A promising early study of a diet was reported as proof that the diet works, though only modest benefits were well established.",
+     "correct": true,
+     "trap": null,
+     "why": "As with fungal networks, a plausible hypothesis was presented as fact while the firmer claims were more modest."
+    },
+    {
+     "id": "E",
+     "text": "A diet was tested on too many people.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Sample size in that sense isn't the concern."
+    }
+   ],
+   "tldr": "A hypothesis reported as fact.",
+   "steps": [
+    {
+     "label": "Criticism",
+     "body": "Plausible hypothesis treated as established; modest claims are what's supported."
+    },
+    {
+     "label": "Match",
+     "body": "An early study reported as proof."
+    }
+   ],
+   "takeaway": "Analogy answers must share the specific error, not just the subject.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0081",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p13",
+   "position": 1,
+   "type": "rc_main_point",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-main-point"
+   ],
+   "difficulty": 2,
+   "rating": 3.01,
+   "rank": 27,
+   "targetSec": 78,
+   "prompt": "Which one of the following most accurately expresses the main point of the passage?",
+   "options": [
+    {
+     "id": "A",
+     "text": "The availability heuristic usually leads people astray.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The author says it usually serves people well."
+    },
+    {
+     "id": "B",
+     "text": "Better information will correct all misjudgments of risk.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The author says information alone won't change value-based fears."
+    },
+    {
+     "id": "C",
+     "text": "People are rational about risk, and the apparent errors psychologists describe disappear once their values about control are taken into account.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author accepts that the availability heuristic distorts estimates."
+    },
+    {
+     "id": "D",
+     "text": "Misjudged risks come partly from vivid examples distorting estimates and partly from values that information alone may not change.",
+     "correct": true,
+     "trap": null,
+     "why": "The passage presents the availability explanation, adds the values point, and draws the policy lesson."
+    },
+    {
+     "id": "E",
+     "text": "Driving is more dangerous than flying.",
+     "correct": false,
+     "trap": "too_narrow",
+     "why": "This is an example, not the main point."
+    }
+   ],
+   "tldr": "Two sources of misjudged risk, with policy implications.",
+   "steps": [
+    {
+     "label": "Map",
+     "body": "P1 errors; P2 availability; P3 values; P4 policy."
+    },
+    {
+     "label": "Main point",
+     "body": "Both sources, and why the distinction matters."
+    }
+   ],
+   "takeaway": "When a passage adds a second explanation, the main point usually includes both.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0082",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p13",
+   "position": 2,
+   "type": "rc_detail",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-detail"
+   ],
+   "difficulty": 1,
+   "rating": 2.2,
+   "rank": 8,
+   "targetSec": 78,
+   "prompt": "According to the passage, ease of recall is a rough guide to how often events occur because",
+   "options": [
+    {
+     "id": "A",
+     "text": "psychologists have trained people to recall events",
+     "correct": false,
+     "trap": "not_present",
+     "why": "No training is mentioned."
+    },
+    {
+     "id": "B",
+     "text": "memory is perfectly accurate",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The passage describes memory as distorted by vividness."
+    },
+    {
+     "id": "C",
+     "text": "dramatic events are common",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The passage calls them unusual."
+    },
+    {
+     "id": "D",
+     "text": "events that happen often are, in general, easy to recall",
+     "correct": true,
+     "trap": null,
+     "why": "P2 states this directly."
+    },
+    {
+     "id": "E",
+     "text": "people pay close attention to the news, which reports events roughly in proportion to how often they happen",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The passage says news coverage overrepresents dramatic events."
+    }
+   ],
+   "tldr": "Frequent events are usually easy to recall.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P2, second sentence."
+    },
+    {
+     "label": "Match",
+     "body": "Frequency tends to produce easy recall."
+    }
+   ],
+   "takeaway": "\"Because\" detail questions ask for the stated reason.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0083",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p13",
+   "position": 3,
+   "type": "rc_function",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-function"
+   ],
+   "difficulty": 3,
+   "rating": 3.4,
+   "rank": 49,
+   "targetSec": 78,
+   "prompt": "The discussion of a driver and a passenger in the third paragraph serves primarily to",
+   "options": [
+    {
+     "id": "A",
+     "text": "prove that drivers are safer than passengers, since a skilled driver can avoid most of the dangers on the road",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The author says the driver's feeling may be right or wrong."
+    },
+    {
+     "id": "B",
+     "text": "show that plane crashes are more common than car accidents",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "The passage says driving is more dangerous."
+    },
+    {
+     "id": "C",
+     "text": "recommend that people drive rather than fly",
+     "correct": false,
+     "trap": "not_present",
+     "why": "No recommendation is made."
+    },
+    {
+     "id": "D",
+     "text": "illustrate how a sense of control can shape fear apart from judgments of probability",
+     "correct": true,
+     "trap": null,
+     "why": "The contrast shows why passengers may fear flying more for reasons other than misjudged odds."
+    },
+    {
+     "id": "E",
+     "text": "support the availability heuristic",
+     "correct": false,
+     "trap": "distortion",
+     "why": "It illustrates a different explanation."
+    }
+   ],
+   "tldr": "Control, not just probability.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P3, after \"a dislike of risks that people cannot control.\""
+    },
+    {
+     "label": "Role",
+     "body": "An illustration of that point."
+    }
+   ],
+   "takeaway": "Examples placed right after a claim usually illustrate it.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0084",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p13",
+   "position": 4,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference"
+   ],
+   "difficulty": 4,
+   "rating": 3.9,
+   "rank": 81,
+   "targetSec": 78,
+   "prompt": "The passage suggests that a public campaign publishing accurate statistics about air travel would most likely",
+   "options": [
+    {
+     "id": "A",
+     "text": "increase fear of flying",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Nothing suggests information would increase fear."
+    },
+    {
+     "id": "B",
+     "text": "make people more afraid of driving",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Effects on fear of driving aren't discussed."
+    },
+    {
+     "id": "C",
+     "text": "eliminate fear of flying entirely, as long as the statistics were presented clearly and often enough",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "Value-based fears would remain."
+    },
+    {
+     "id": "D",
+     "text": "reduce only the part of people's fear of flying that comes from distorted estimates",
+     "correct": true,
+     "trap": null,
+     "why": "P4 says information corrects distorted estimates but not fears that express values."
+    },
+    {
+     "id": "E",
+     "text": "have no effect at all on fear of flying",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "Information should correct the distorted part."
+    }
+   ],
+   "tldr": "Information fixes the estimate, not the values.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P4's two cases."
+    },
+    {
+     "label": "Apply",
+     "body": "A partial effect."
+    }
+   ],
+   "takeaway": "Apply both halves of a two-part claim.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0085",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p13",
+   "position": 5,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference",
+    "kp-rc-viewpoints"
+   ],
+   "difficulty": 4,
+   "rating": 3.9,
+   "rank": 76,
+   "targetSec": 78,
+   "prompt": "The researchers mentioned in the third paragraph would most likely agree that",
+   "options": [
+    {
+     "id": "A",
+     "text": "drivers have more control than they think",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The passage says the feeling may be right or wrong."
+    },
+    {
+     "id": "B",
+     "text": "people should fear catastrophes less",
+     "correct": false,
+     "trap": "not_present",
+     "why": "They don't say what people should fear."
+    },
+    {
+     "id": "C",
+     "text": "the availability heuristic doesn't exist, and errors attributed to it are really expressions of people's values",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "They caution against treating errors as simple, not against the heuristic itself."
+    },
+    {
+     "id": "D",
+     "text": "some fears that seem irrational reflect attitudes rather than mistakes in estimating probability",
+     "correct": true,
+     "trap": null,
+     "why": "They say such attitudes may be debatable but aren't errors of calculation."
+    },
+    {
+     "id": "E",
+     "text": "news coverage of plane crashes is unfair",
+     "correct": false,
+     "trap": "not_present",
+     "why": "They don't address news coverage."
+    }
+   ],
+   "tldr": "Some fears express values.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P3."
+    },
+    {
+     "label": "Match",
+     "body": "Attitudes, not calculation errors."
+    }
+   ],
+   "takeaway": "Don't attribute the author's earlier points to a group introduced later.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0086",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p13",
+   "position": 6,
+   "type": "rc_attitude",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-tone"
+   ],
+   "difficulty": 2,
+   "rating": 3.1,
+   "rank": 36,
+   "targetSec": 78,
+   "prompt": "The author's attitude toward the view that misjudged risks are \"simple failures of reasoning\" is best described as",
+   "options": [
+    {
+     "id": "A",
+     "text": "scorn for those who hold it",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "No scorn is expressed."
+    },
+    {
+     "id": "B",
+     "text": "qualified disagreement",
+     "correct": true,
+     "trap": null,
+     "why": "The author accepts that some errors occur but argues they aren't the whole story."
+    },
+    {
+     "id": "C",
+     "text": "indifference",
+     "correct": false,
+     "trap": "distortion",
+     "why": "The author draws policy lessons from the distinction."
+    },
+    {
+     "id": "D",
+     "text": "confusion about what it means",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The author explains it clearly."
+    },
+    {
+     "id": "E",
+     "text": "complete endorsement of the view, together with the claim that values play no role in fear",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "The author argues values play a role."
+    }
+   ],
+   "tldr": "Partly right, not the whole story.",
+   "steps": [
+    {
+     "label": "Evidence",
+     "body": "Accepts availability, adds values."
+    },
+    {
+     "label": "Tone",
+     "body": "Qualified disagreement."
+    }
+   ],
+   "takeaway": "\"Not only... but also\" suggests a qualified view.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0087",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p13",
+   "position": 7,
+   "type": "rc_application",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-analogy"
+   ],
+   "difficulty": 5,
+   "rating": 4.55,
+   "rank": 101,
+   "targetSec": 78,
+   "prompt": "Which one of the following is most analogous to the policy concern described in the last paragraph?",
+   "options": [
+    {
+     "id": "A",
+     "text": "A town shows that a new power plant is statistically safe but meets opposition from residents who dislike having no say over the risk.",
+     "correct": true,
+     "trap": null,
+     "why": "The information addresses probability, while the resistance comes from values about control."
+    },
+    {
+     "id": "B",
+     "text": "A town closes a power plant because it is dangerous.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The concern is about policies that reduce harm meeting resistance."
+    },
+    {
+     "id": "C",
+     "text": "A town builds a power plant without studying its safety.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The concern isn't about missing studies."
+    },
+    {
+     "id": "D",
+     "text": "A town publishes accurate data about a power plant, and residents' fears disappear once they read the reports in the local newspaper.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "This is the case where information works, not the concern raised."
+    },
+    {
+     "id": "E",
+     "text": "A town's residents ask for more data about a power plant.",
+     "correct": false,
+     "trap": "too_weak",
+     "why": "This doesn't show resistance rooted in values."
+    }
+   ],
+   "tldr": "Safe by the numbers, resisted on values.",
+   "steps": [
+    {
+     "label": "Concern",
+     "body": "Policies that ignore values meet resistance even if they reduce harm."
+    },
+    {
+     "label": "Match",
+     "body": "Data doesn't overcome a dislike of uncontrolled risk."
+    }
+   ],
+   "takeaway": "Match the specific mechanism of resistance, not just the topic.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0088",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p14",
+   "position": 1,
+   "type": "rc_main_point",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-main-point"
+   ],
+   "difficulty": 2,
+   "rating": 3,
+   "rank": 26,
+   "targetSec": 78,
+   "prompt": "Which one of the following most accurately expresses the main point of the passage?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Translated fiction should not be read.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Nothing suggests this."
+    },
+    {
+     "id": "B",
+     "text": "Fluent translation is always superior, since readers deserve a book that reads as though it were written in their own language.",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "This is the view Venuti criticizes, and the author doesn't endorse it fully."
+    },
+    {
+     "id": "C",
+     "text": "Venuti's foreignizing approach is the only faithful method of translation.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author notes its risks."
+    },
+    {
+     "id": "D",
+     "text": "Fluent and foreignizing translation each risk distortion, and the best translators balance the two.",
+     "correct": true,
+     "trap": null,
+     "why": "The passage presents both views and concludes that good translators work between them."
+    },
+    {
+     "id": "E",
+     "text": "Idioms are impossible to translate.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author discusses how to translate them, not their impossibility."
+    }
+   ],
+   "tldr": "Both extremes distort; balance is best.",
+   "steps": [
+    {
+     "label": "Map",
+     "body": "P1 fluency ideal; P2 Venuti's critique; P3 critics' reply; P4 balance."
+    },
+    {
+     "label": "Main point",
+     "body": "P4."
+    }
+   ],
+   "takeaway": "\"Both positions capture something\" usually introduces the main point.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0089",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p14",
+   "position": 2,
+   "type": "rc_detail",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-detail"
+   ],
+   "difficulty": 1,
+   "rating": 2.2,
+   "rank": 9,
+   "targetSec": 78,
+   "prompt": "According to the passage, a fluent translation tends to smooth away which one of the following features of the original?",
+   "options": [
+    {
+     "id": "A",
+     "text": "references to customs unfamiliar to English-speaking readers",
+     "correct": true,
+     "trap": null,
+     "why": "P2 lists rhythms, idioms and references to unfamiliar customs."
+    },
+    {
+     "id": "B",
+     "text": "the translator's own opinions",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The translator's opinions aren't mentioned."
+    },
+    {
+     "id": "C",
+     "text": "the names of the characters",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Names aren't mentioned."
+    },
+    {
+     "id": "D",
+     "text": "the length of the original",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Length isn't mentioned."
+    },
+    {
+     "id": "E",
+     "text": "the plot of the novel, including its major events and the order in which they happen",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Plot isn't mentioned."
+    }
+   ],
+   "tldr": "Unfamiliar customs, among others.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P2's list."
+    },
+    {
+     "label": "Match",
+     "body": "One item from the list."
+    }
+   ],
+   "takeaway": "Match the passage's list exactly.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0090",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p14",
+   "position": 3,
+   "type": "rc_function",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-function",
+    "kp-rc-viewpoints"
+   ],
+   "difficulty": 3,
+   "rating": 3.45,
+   "rank": 55,
+   "targetSec": 78,
+   "prompt": "The third paragraph functions primarily to",
+   "options": [
+    {
+     "id": "A",
+     "text": "present an objection to the foreignizing approach described in the second paragraph",
+     "correct": true,
+     "trap": null,
+     "why": "Critics argue that preserved strangeness can misrepresent the original."
+    },
+    {
+     "id": "B",
+     "text": "explain how fluent translations are produced",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Methods of fluent translation aren't described."
+    },
+    {
+     "id": "C",
+     "text": "define the term \"foreignizing\"",
+     "correct": false,
+     "trap": "distortion",
+     "why": "The term is defined in P2."
+    },
+    {
+     "id": "D",
+     "text": "state the author's own conclusion",
+     "correct": false,
+     "trap": "distortion",
+     "why": "That comes in P4."
+    },
+    {
+     "id": "E",
+     "text": "support Venuti's argument with additional examples drawn from Russian and Japanese novels",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "It presents critics of Venuti's approach."
+    }
+   ],
+   "tldr": "The critics' objection.",
+   "steps": [
+    {
+     "label": "Signal",
+     "body": "Critics of this approach reply..."
+    },
+    {
+     "label": "Role",
+     "body": "Objection."
+    }
+   ],
+   "takeaway": "\"Critics reply\" paragraphs usually object to the view just described.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0091",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p14",
+   "position": 4,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference"
+   ],
+   "difficulty": 4,
+   "rating": 3.95,
+   "rank": 84,
+   "targetSec": 78,
+   "prompt": "The critics described in the third paragraph would most likely object to a translation that",
+   "options": [
+    {
+     "id": "A",
+     "text": "is published long after the original",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Timing isn't discussed."
+    },
+    {
+     "id": "B",
+     "text": "makes a novel sound as though it were written in English, smoothing over its unfamiliar features",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "That's Venuti's concern, not the critics'."
+    },
+    {
+     "id": "C",
+     "text": "renders an ordinary idiom word for word, making it sound strange in English",
+     "correct": true,
+     "trap": null,
+     "why": "They say such renderings misrepresent originals that weren't odd to their first readers."
+    },
+    {
+     "id": "D",
+     "text": "preserves the original's plot",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Plot isn't at issue."
+    },
+    {
+     "id": "E",
+     "text": "uses footnotes to explain customs",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Footnotes aren't discussed."
+    }
+   ],
+   "tldr": "Word-for-word idioms that sound odd.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "P3's example."
+    },
+    {
+     "label": "Apply",
+     "body": "A literal idiom that misleads."
+    }
+   ],
+   "takeaway": "Apply each group's specific complaint, not the author's overall view.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0092",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p14",
+   "position": 5,
+   "type": "rc_attitude",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-tone"
+   ],
+   "difficulty": 2,
+   "rating": 3.1,
+   "rank": 31,
+   "targetSec": 78,
+   "prompt": "The author's attitude toward Venuti's argument is best described as",
+   "options": [
+    {
+     "id": "A",
+     "text": "uncritical admiration, together with the view that every translator should adopt his method",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author notes its risks."
+    },
+    {
+     "id": "B",
+     "text": "respectful agreement with part of it, combined with recognition of its limits",
+     "correct": true,
+     "trap": null,
+     "why": "The author says both positions capture something and that foreignizing can trade one distortion for another."
+    },
+    {
+     "id": "C",
+     "text": "amusement",
+     "correct": false,
+     "trap": "not_present",
+     "why": "No amusement is expressed."
+    },
+    {
+     "id": "D",
+     "text": "indifference",
+     "correct": false,
+     "trap": "distortion",
+     "why": "The author engages with it seriously."
+    },
+    {
+     "id": "E",
+     "text": "outright rejection",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author accepts part of it."
+    }
+   ],
+   "tldr": "Partial agreement.",
+   "steps": [
+    {
+     "label": "Evidence",
+     "body": "Both positions capture something important."
+    },
+    {
+     "label": "Tone",
+     "body": "Qualified agreement."
+    }
+   ],
+   "takeaway": "Look for the word the author uses to evaluate each side.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0093",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p14",
+   "position": 6,
+   "type": "rc_application",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-analogy"
+   ],
+   "difficulty": 5,
+   "rating": 4.2,
+   "rank": 94,
+   "targetSec": 78,
+   "prompt": "Which one of the following practices is most consistent with the approach the author attributes to \"the best translators\"?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Letting readers choose which version to read",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Reader choice isn't discussed."
+    },
+    {
+     "id": "B",
+     "text": "Keeping a culturally significant greeting in the original language while translating ordinary phrases into natural English",
+     "correct": true,
+     "trap": null,
+     "why": "It preserves strangeness where it matters and drops it where it would only distract."
+    },
+    {
+     "id": "C",
+     "text": "Refusing to translate idioms at all",
+     "correct": false,
+     "trap": "not_present",
+     "why": "This isn't a translation approach discussed."
+    },
+    {
+     "id": "D",
+     "text": "Replacing all foreign references with English equivalents",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "This erases every trace of origins."
+    },
+    {
+     "id": "E",
+     "text": "Translating every phrase word for word, even when the results sound odd, so that no feature of the original is lost",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "This keeps every unfamiliar feature, which the author says can distort."
+    }
+   ],
+   "tldr": "Keep strangeness where it matters.",
+   "steps": [
+    {
+     "label": "Approach",
+     "body": "Between the poles; selective strangeness."
+    },
+    {
+     "label": "Match",
+     "body": "Keep the meaningful, smooth the incidental."
+    }
+   ],
+   "takeaway": "\"Between the poles\" answers are selective, not extreme.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0094",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p14",
+   "position": 7,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference",
+    "kp-rc-extreme-language"
+   ],
+   "difficulty": 5,
+   "rating": 4.25,
+   "rank": 95,
+   "targetSec": 78,
+   "prompt": "Which one of the following can most reasonably be inferred from the passage?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Russian and Japanese are especially hard to translate.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Those languages are examples, not compared."
+    },
+    {
+     "id": "B",
+     "text": "Readers of translated fiction are usually unaware that they are reading a translation, even when the original's setting is unfamiliar.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "The passage doesn't say this."
+    },
+    {
+     "id": "C",
+     "text": "Venuti prefers fluent translations.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "He criticizes fluency."
+    },
+    {
+     "id": "D",
+     "text": "A translation can misrepresent its original by making it seem either more familiar or more exotic than it is.",
+     "correct": true,
+     "trap": null,
+     "why": "Venuti warns against excess familiarity, the critics against excess strangeness, and the author accepts both risks."
+    },
+    {
+     "id": "E",
+     "text": "All good translations sound foreign.",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "The author favors balance."
+    }
+   ],
+   "tldr": "Distortion runs both ways.",
+   "steps": [
+    {
+     "label": "Combine",
+     "body": "P2 and P3 each warn of one distortion."
+    },
+    {
+     "label": "Infer",
+     "body": "Both are possible."
+    }
+   ],
+   "takeaway": "Inferences can combine the warnings from two paragraphs.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0095",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p15",
+   "position": 1,
+   "type": "rc_comparative",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-comparative"
+   ],
+   "difficulty": 3,
+   "rating": 3.75,
+   "rank": 70,
+   "targetSec": 78,
+   "prompt": "The authors of the two passages would most likely disagree about whether",
+   "options": [
+    {
+     "id": "A",
+     "text": "prosecutors should be elected",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Neither passage discusses this."
+    },
+    {
+     "id": "B",
+     "text": "victims should testify at every trial",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Neither passage says this."
+    },
+    {
+     "id": "C",
+     "text": "plea bargaining serves the interests of everyone involved in the criminal justice system",
+     "correct": true,
+     "trap": null,
+     "why": "Passage A says it serves everyone; passage B says it pressures some innocent defendants into pleading guilty."
+    },
+    {
+     "id": "D",
+     "text": "trials are slow and costly",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "Passage B's last sentence implies trials strain the system."
+    },
+    {
+     "id": "E",
+     "text": "most criminal convictions in the United States result from guilty pleas rather than from trials",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "Passage B doesn't dispute this, and its argument assumes plea bargaining is common."
+    }
+   ],
+   "tldr": "Does plea bargaining serve everyone?",
+   "steps": [
+    {
+     "label": "Passage A",
+     "body": "It serves everyone."
+    },
+    {
+     "label": "Passage B",
+     "body": "It pressures the innocent."
+    }
+   ],
+   "takeaway": "Disagreement answers come from each passage's conclusion.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0096",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p15",
+   "position": 2,
+   "type": "rc_comparative",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-comparative"
+   ],
+   "difficulty": 5,
+   "rating": 4.15,
+   "rank": 92,
+   "targetSec": 78,
+   "prompt": "Which one of the following is a claim made in passage A that the author of passage B would most likely challenge?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Guilty defendants gain certainty and lesser punishment from plea bargains.",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "Passage B's concern is innocent defendants, and it doesn't deny this benefit to the guilty."
+    },
+    {
+     "id": "B",
+     "text": "A system that tried every case would collapse under its own weight, given how slow and costly trials are.",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "Passage B seems to accept that the system can't try every case."
+    },
+    {
+     "id": "C",
+     "text": "Plea bargaining serves everyone involved.",
+     "correct": true,
+     "trap": null,
+     "why": "Passage B argues that some innocent people are harmed by pleading guilty."
+    },
+    {
+     "id": "D",
+     "text": "Victims are spared the ordeal of testifying.",
+     "correct": false,
+     "trap": "true_irrelevant",
+     "why": "Passage B doesn't address victims."
+    },
+    {
+     "id": "E",
+     "text": "Courts have limited time.",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "Passage B doesn't dispute this."
+    }
+   ],
+   "tldr": "The \"everyone\" claim.",
+   "steps": [
+    {
+     "label": "Passage B's point",
+     "body": "Some innocent people plead guilty."
+    },
+    {
+     "label": "Target",
+     "body": "The claim that the practice serves everyone."
+    }
+   ],
+   "takeaway": "Look for the passage A claim that passage B's evidence directly contradicts.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0097",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p15",
+   "position": 3,
+   "type": "rc_function",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-function"
+   ],
+   "difficulty": 2,
+   "rating": 3.35,
+   "rank": 42,
+   "targetSec": 78,
+   "prompt": "In passage B, the reference to a defendant \"with a reasonable chance of acquittal\" serves to",
+   "options": [
+    {
+     "id": "A",
+     "text": "explain why victims prefer plea bargains",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Victims aren't mentioned in passage B."
+    },
+    {
+     "id": "B",
+     "text": "support passage A's claim about efficiency",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "It's part of passage B's critique."
+    },
+    {
+     "id": "C",
+     "text": "describe how trials are conducted",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Trial procedure isn't described."
+    },
+    {
+     "id": "D",
+     "text": "argue that most defendants are innocent, and that prosecutors usually know this when they offer plea bargains",
+     "correct": false,
+     "trap": "too_strong",
+     "why": "Passage B claims only that some innocent people plead guilty."
+    },
+    {
+     "id": "E",
+     "text": "show that the pressure to plead guilty can affect people who might win at trial",
+     "correct": true,
+     "trap": null,
+     "why": "Even such a defendant may plead guilty because of the sentencing gap."
+    }
+   ],
+   "tldr": "Pressure reaches even strong defendants.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "Middle of passage B."
+    },
+    {
+     "label": "Role",
+     "body": "An illustration of the pressure."
+    }
+   ],
+   "takeaway": "Examples in a critique show how widely the problem reaches.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0098",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p15",
+   "position": 4,
+   "type": "rc_comparative",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-comparative",
+    "kp-rc-structure"
+   ],
+   "difficulty": 4,
+   "rating": 4.05,
+   "rank": 89,
+   "targetSec": 78,
+   "prompt": "Which one of the following best describes the relationship between the two passages?",
+   "options": [
+    {
+     "id": "A",
+     "text": "The two passages discuss different legal systems.",
+     "correct": false,
+     "trap": "contradicts",
+     "why": "Both discuss the same practice."
+    },
+    {
+     "id": "B",
+     "text": "Passage B argues that the efficiency passage A praises comes at a hidden cost.",
+     "correct": true,
+     "trap": null,
+     "why": "Passage B grants efficiency is the defense but says it depends on pressure that harms some innocent people."
+    },
+    {
+     "id": "C",
+     "text": "Both passages call for abolishing plea bargaining.",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "Passage A defends it."
+    },
+    {
+     "id": "D",
+     "text": "Passage A responds to the specific objections raised in passage B.",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Passage A mentions critics only in general."
+    },
+    {
+     "id": "E",
+     "text": "Passage B agrees with passage A and offers further reasons, drawn from the experience of judges and prosecutors, to support it.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "Passage B criticizes the practice."
+    }
+   ],
+   "tldr": "Efficiency's hidden cost.",
+   "steps": [
+    {
+     "label": "Passage A",
+     "body": "Efficient and beneficial."
+    },
+    {
+     "label": "Passage B",
+     "body": "Efficient because of coercive pressure."
+    }
+   ],
+   "takeaway": "Relationship answers describe what the second passage does to the first.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0099",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p15",
+   "position": 5,
+   "type": "rc_inference",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-inference"
+   ],
+   "difficulty": 4,
+   "rating": 3.95,
+   "rank": 86,
+   "targetSec": 78,
+   "prompt": "The author of passage B would be most likely to agree that the problem plea bargaining \"has hidden\" is",
+   "options": [
+    {
+     "id": "A",
+     "text": "that prosecutors are often dishonest about the evidence they have and threaten charges they cannot prove",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Dishonesty isn't alleged."
+    },
+    {
+     "id": "B",
+     "text": "that defendants prefer trials",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Defendants' preferences aren't the hidden problem."
+    },
+    {
+     "id": "C",
+     "text": "that the system lacks the resources to give every defendant a fair trial",
+     "correct": true,
+     "trap": null,
+     "why": "Passage B says a system that can't afford trials hides that problem by bargaining cases away."
+    },
+    {
+     "id": "D",
+     "text": "that trials are too short",
+     "correct": false,
+     "trap": "not_present",
+     "why": "Trial length isn't discussed."
+    },
+    {
+     "id": "E",
+     "text": "that victims dislike testifying",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "This is passage A's point, and it isn't a hidden problem."
+    }
+   ],
+   "tldr": "The system can't afford fair trials for all.",
+   "steps": [
+    {
+     "label": "Locate",
+     "body": "Passage B's last sentence."
+    },
+    {
+     "label": "Infer",
+     "body": "The problem is the inability to try cases."
+    }
+   ],
+   "takeaway": "Trace pronouns like \"the problem\" back to their antecedent.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0100",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p15",
+   "position": 6,
+   "type": "rc_attitude",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-tone",
+    "kp-rc-comparative"
+   ],
+   "difficulty": 2,
+   "rating": 3.2,
+   "rank": 39,
+   "targetSec": 78,
+   "prompt": "The attitude of the author of passage A toward plea bargaining is best described as",
+   "options": [
+    {
+     "id": "A",
+     "text": "uncertain",
+     "correct": false,
+     "trap": "distortion",
+     "why": "Passage A takes a clear position."
+    },
+    {
+     "id": "B",
+     "text": "hostile",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "Passage A defends it."
+    },
+    {
+     "id": "C",
+     "text": "reluctant acceptance of a practice the author regards as unjust but unavoidable",
+     "correct": false,
+     "trap": "wrong_viewpoint",
+     "why": "Passage A doesn't call it unjust."
+    },
+    {
+     "id": "D",
+     "text": "approving, on the grounds of its benefits to all parties",
+     "correct": true,
+     "trap": null,
+     "why": "Passage A says it serves everyone and lists benefits."
+    },
+    {
+     "id": "E",
+     "text": "indifferent",
+     "correct": false,
+     "trap": "distortion",
+     "why": "Passage A argues for it."
+    }
+   ],
+   "tldr": "Approving.",
+   "steps": [
+    {
+     "label": "Evidence",
+     "body": "It serves everyone involved."
+    },
+    {
+     "label": "Tone",
+     "body": "Approval."
+    }
+   ],
+   "takeaway": "Tone follows the passage's conclusion and its supporting language.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
+   "id": "lsat-rc-0101",
+   "version": 1,
+   "exam": "LSAT",
+   "section": "RC",
+   "passageId": "lsat-rc-p15",
+   "position": 7,
+   "type": "rc_application",
+   "family": "reading",
+   "knowledgePoints": [
+    "kp-rc-comparative",
+    "kp-rc-strengthen"
+   ],
+   "difficulty": 5,
+   "rating": 4.45,
+   "rank": 96,
+   "targetSec": 78,
+   "prompt": "Which one of the following, if true, would most strengthen the argument in passage B?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Judges sometimes reject plea bargains.",
+     "correct": false,
+     "trap": "too_weak",
+     "why": "Occasional rejection doesn't address the pressure."
+    },
+    {
+     "id": "B",
+     "text": "Some victims prefer to testify.",
+     "correct": false,
+     "trap": "out_of_scope",
+     "why": "Victims aren't part of passage B's argument."
+    },
+    {
+     "id": "C",
+     "text": "Many people later cleared by new evidence had pleaded guilty when offered much lighter sentences than they faced at trial.",
+     "correct": true,
+     "trap": null,
+     "why": "This directly supports passage B's claim that pressure leads some innocent people to plead guilty."
+    },
+    {
+     "id": "D",
+     "text": "Trials cost far more than plea bargains.",
+     "correct": false,
+     "trap": "restates_premise",
+     "why": "Both passages accept that trials are costly."
+    },
+    {
+     "id": "E",
+     "text": "Most defendants who accept plea bargains are guilty of the charges to which they plead, according to studies of their cases.",
+     "correct": false,
+     "trap": "wrong_direction",
+     "why": "This, if anything, softens passage B's concern."
+    }
+   ],
+   "tldr": "Evidence that innocent people plead guilty under pressure.",
+   "steps": [
+    {
+     "label": "Passage B's claim",
+     "body": "The sentencing gap leads some innocent people to plead guilty."
+    },
+    {
+     "label": "Strengthen",
+     "body": "Evidence of exactly that."
+    }
+   ],
+   "takeaway": "Strengthen a passage's argument with evidence for its central causal claim.",
+   "siblings": [],
+   "status": "review"
+  },
+  {
    "id": "lsat-rc-0001",
    "version": 1,
    "exam": "LSAT",
@@ -50698,7 +55060,7 @@
    ],
    "difficulty": 2,
    "rating": 2.78,
-   "rank": 17,
+   "rank": 25,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -50771,7 +55133,7 @@
    ],
    "difficulty": 3,
    "rating": 3.4,
-   "rank": 24,
+   "rank": 53,
    "targetSec": 78,
    "prompt": "The author mentions that many supposedly settled phrases \"had in fact been litigated repeatedly\" (second paragraph) primarily in order to",
    "options": [
@@ -50838,9 +55200,9 @@
    "knowledgePoints": [
     "kp-rc-extreme-language"
    ],
-   "difficulty": 2,
+   "difficulty": 1,
    "rating": 2.7,
-   "rank": 11,
+   "rank": 19,
    "targetSec": 78,
    "prompt": "The author's attitude toward the critics described in the third paragraph can most accurately be described as",
    "options": [
@@ -50909,7 +55271,7 @@
    ],
    "difficulty": 1,
    "rating": 1.9,
-   "rank": 3,
+   "rank": 4,
    "targetSec": 78,
    "prompt": "According to the passage, defenders of the traditional style argued that",
    "options": [
@@ -50976,9 +55338,9 @@
    "knowledgePoints": [
     "kp-rc-extreme-language"
    ],
-   "difficulty": 4,
+   "difficulty": 3,
    "rating": 3.65,
-   "rank": 33,
+   "rank": 66,
    "targetSec": 78,
    "prompt": "The author would be most likely to agree with which one of the following statements?",
    "options": [
@@ -51051,7 +55413,7 @@
    ],
    "difficulty": 1,
    "rating": 2.67,
-   "rank": 7,
+   "rank": 14,
    "targetSec": 78,
    "prompt": "Which one of the following most accurately expresses the main point of the passage?",
    "options": [
@@ -51120,7 +55482,7 @@
    ],
    "difficulty": 3,
    "rating": 3.45,
-   "rank": 25,
+   "rank": 57,
    "targetSec": 78,
    "prompt": "The author mentions that birds' orientation is disrupted by weak radio-frequency noise primarily in order to",
    "options": [
@@ -51189,7 +55551,7 @@
    ],
    "difficulty": 1,
    "rating": 2.25,
-   "rank": 5,
+   "rank": 10,
    "targetSec": 78,
    "prompt": "According to the passage, skeptics of the light-sensitive-protein hypothesis point out that",
    "options": [
@@ -51256,9 +55618,9 @@
    "knowledgePoints": [
     "kp-rc-extreme-language"
    ],
-   "difficulty": 4,
+   "difficulty": 3,
    "rating": 3.55,
-   "rank": 29,
+   "rank": 61,
    "targetSec": 78,
    "prompt": "The passage most strongly suggests that the researchers who suspect a role for iron-containing structures would agree that",
    "options": [
@@ -51325,9 +55687,9 @@
    "knowledgePoints": [
     "kp-rc-extreme-language"
    ],
-   "difficulty": 2,
+   "difficulty": 1,
    "rating": 2.7,
-   "rank": 9,
+   "rank": 16,
    "targetSec": 78,
    "prompt": "The author's attitude toward the light-sensitive-protein hypothesis can most accurately be described as",
    "options": [
@@ -51476,6 +55838,213 @@
     "lsat-rc-0036",
     "lsat-rc-0037",
     "lsat-rc-0038"
+   ]
+  },
+  {
+   "id": "lsat-rc-p07",
+   "exam": "LSAT",
+   "section": "RC",
+   "title": "The jury's quiet power",
+   "domain": "law",
+   "paragraphs": [
+    "In most common-law systems, a jury that acquits a defendant cannot be overruled, and its members cannot be punished for their verdict. One consequence is that juries hold a power that the law does not officially acknowledge: they can acquit a defendant whom they believe to be guilty because they regard the law itself, or its application in the case before them, as unjust. Legal scholars call this jury nullification.",
+    "Courts have long been uneasy with the practice. Judges generally do not tell jurors that nullification is possible, and in many jurisdictions a defense lawyer who urges jurors to disregard the law may be reprimanded. The reasoning is straightforward. If each jury may decide which laws deserve enforcement, the same conduct could lead to conviction in one courtroom and acquittal in the next, and the law would lose the predictability that fairness requires.",
+    "Defenders of nullification reply that predictability is not the only value at stake. A jury drawn from the community is a check on officials, and it can soften the harshness of a law that legislators wrote with circumstances other than the defendant's in mind. Historically, they note, juries refused to convict people charged under laws that much of the public considered oppressive, and those refusals helped to bring the laws into disrepute.",
+    "Yet the same power can be used for ends its defenders would reject. A jury moved by prejudice may acquit a defendant whose victim it holds in contempt. The power to refuse enforcement is not, in itself, a power to do justice; it is only a power to decide, and its value depends entirely on the judgment of those who exercise it. That is perhaps why the law has settled on an uneasy compromise: it protects the jury's verdict while declining to tell jurors that they may disregard the law."
+   ],
+   "mini": false,
+   "itemIds": [
+    "lsat-rc-0039",
+    "lsat-rc-0040",
+    "lsat-rc-0041",
+    "lsat-rc-0042",
+    "lsat-rc-0043",
+    "lsat-rc-0044",
+    "lsat-rc-0045"
+   ]
+  },
+  {
+   "id": "lsat-rc-p08",
+   "exam": "LSAT",
+   "section": "RC",
+   "title": "Why zebras wear stripes",
+   "domain": "natural science",
+   "paragraphs": [
+    "Few questions in natural history have drawn as many answers as the question of why zebras are striped. Over the past century and a half, naturalists have proposed that stripes confuse predators, help zebras recognize one another, cool the animal by setting up small air currents, and deter biting insects. Each hypothesis has had its champions, and for a long time none could be confirmed.",
+    "The difficulty is partly practical. Zebras live in open grasslands where controlled experiments are hard to run, and an explanation that sounds plausible is not easily tested. The confusion hypothesis, for example, holds that a fleeing herd of striped animals makes it hard for a lion to single out one target. But lions hunt mostly at dusk and at night, when stripes would be hard to see, and observers have not found that lions catch zebras less often than they catch similar prey.",
+    "The insect hypothesis has proved more amenable to testing. In several studies, researchers dressed horses in striped and plain coats and filmed the horseflies that approached them. Flies approached both kinds of coat, but they were much less likely to land on the striped ones, often overshooting or bumping into them as if they could not judge the distance. Horseflies carry diseases that can be dangerous to the animals they bite, which gives a plausible reason why selection might favor stripes in regions where such flies are common.",
+    "This does not mean that the case is closed. Stripes might serve more than one purpose, and evidence for one function does not rule out others. Nor do the studies explain exactly how stripes disrupt a fly's approach. But they illustrate a point worth remembering: in evolutionary biology, the best-supported explanation is not always the most dramatic one, but the one that can be put to a test."
+   ],
+   "mini": false,
+   "itemIds": [
+    "lsat-rc-0046",
+    "lsat-rc-0047",
+    "lsat-rc-0048",
+    "lsat-rc-0049",
+    "lsat-rc-0050",
+    "lsat-rc-0051",
+    "lsat-rc-0052"
+   ]
+  },
+  {
+   "id": "lsat-rc-p09",
+   "exam": "LSAT",
+   "section": "RC",
+   "title": "Cleaning old paintings",
+   "domain": "humanities",
+   "paragraphs": [
+    "Passage A",
+    "Over centuries, the varnish that protects an oil painting yellows and darkens, and grime settles on its surface. Conservators who remove these layers often reveal colors far brighter than viewers had known. To some museum visitors the result looks garish, but the objection mistakes familiarity for authenticity. A painting seen for generations through brown varnish has shaped our sense of what old paintings look like; it has not shown us what the painter made. The conservator's task is to recover, as nearly as possible, the surface the artist intended, and where the evidence permits, cleaning is the best way to do so.",
+    "Passage B",
+    "No one wishes to see a masterpiece obscured by dirt. But the case for thorough cleaning assumes we can know what the artist intended, and often we cannot. Painters sometimes applied thin, tinted glazes to soften their colors, and these glazes can be hard to tell apart from later varnish. A conservator who removes too much may erase part of the work itself, and that loss cannot be undone. Because the evidence about an artist's intentions is usually incomplete, a cautious approach, removing grime but leaving uncertain layers in place, is the more responsible course."
+   ],
+   "mini": false,
+   "itemIds": [
+    "lsat-rc-0053",
+    "lsat-rc-0054",
+    "lsat-rc-0055",
+    "lsat-rc-0056",
+    "lsat-rc-0057",
+    "lsat-rc-0058",
+    "lsat-rc-0059"
+   ]
+  },
+  {
+   "id": "lsat-rc-p10",
+   "exam": "LSAT",
+   "section": "RC",
+   "title": "Bound by the past",
+   "domain": "law",
+   "paragraphs": [
+    "Under the doctrine of precedent, courts are expected to follow the decisions of earlier courts on the same legal question. A lower court must follow the rulings of the courts above it, and even a high court will usually follow its own earlier decisions. The doctrine is often defended on grounds of fairness: people who arrange their affairs in reliance on the law as courts have stated it should not be surprised by sudden changes, and like cases should be decided alike.",
+    "Critics object that precedent asks judges to repeat mistakes. If an earlier court reasoned badly, why should a later court, seeing the error, be bound by it? The objection has force, but it overlooks how rarely judges agree that an error has been made. Legal questions that reach high courts are usually hard ones on which thoughtful people differ. If every judge were free to decide such questions anew, the law would shift with each change in a court's membership, and the reliance that precedent protects would become impossible.",
+    "Precedent is not, however, absolute. High courts do overrule their earlier decisions, though they tend to do so only when the earlier ruling has proved unworkable in practice, when its legal foundations have been eroded by later decisions, or when it rested on factual assumptions that no longer hold. These conditions do not ask whether the earlier court was wrong in some abstract sense; they ask whether keeping its ruling has come to cost more than changing it.",
+    "Seen this way, the doctrine is less a rule of obedience than a presumption. It places the burden on those who would change the law to show not merely that a past decision could have gone the other way, but that the case for change outweighs the value of stability. That burden is heavy, but it is not impossible to meet, and it ensures that change, when it comes, is deliberate rather than accidental."
+   ],
+   "mini": false,
+   "itemIds": [
+    "lsat-rc-0060",
+    "lsat-rc-0061",
+    "lsat-rc-0062",
+    "lsat-rc-0063",
+    "lsat-rc-0064",
+    "lsat-rc-0065",
+    "lsat-rc-0066"
+   ]
+  },
+  {
+   "id": "lsat-rc-p11",
+   "exam": "LSAT",
+   "section": "RC",
+   "title": "The puzzle of tipping",
+   "domain": "social science",
+   "paragraphs": [
+    "To many economists, tipping looks like a puzzle. A diner who will never return to a restaurant has no selfish reason to leave a tip after the meal is over, since the service has already been delivered and no future service is at stake. Yet in countries where tipping is customary, most diners tip even in places they will never visit again.",
+    "One explanation appeals to social norms. People tip, on this view, because they would feel guilty or embarrassed not to, and because tipping is simply what one does. The explanation is plausible, but it moves the puzzle back a step rather than solving it. Norms that cost people money still need some account of how they arose and why they persist.",
+    "A second explanation treats tipping as a way of monitoring service. A restaurant owner cannot watch every table, but customers can, and by making part of a server's pay depend on customers' judgment, the restaurant puts that judgment to work. If this were the whole story, though, tips would vary closely with the quality of service. Studies in several countries have found that they vary only modestly: diners who rate their service as poor still tend to leave tips not far below those left by diners who rate it as excellent.",
+    "Perhaps the best answer combines the two. A norm of tipping may have begun because it served restaurants' interest in motivating servers, and it may persist now partly through habit and the wish to be seen as fair. On this account, the weak link between tips and service quality is not evidence against the monitoring story but a sign that the norm has taken on a life of its own."
+   ],
+   "mini": false,
+   "itemIds": [
+    "lsat-rc-0067",
+    "lsat-rc-0068",
+    "lsat-rc-0069",
+    "lsat-rc-0070",
+    "lsat-rc-0071",
+    "lsat-rc-0072",
+    "lsat-rc-0073"
+   ]
+  },
+  {
+   "id": "lsat-rc-p12",
+   "exam": "LSAT",
+   "section": "RC",
+   "title": "The wood wide web",
+   "domain": "natural science",
+   "paragraphs": [
+    "Most trees and many other plants live in partnership with fungi. Fine fungal threads wrap around or penetrate a plant's roots and extend far into the surrounding soil, gathering water and minerals that the plant could not reach on its own. In return, the plant supplies the fungus with sugars made by photosynthesis. This exchange, called a mycorrhizal association, is ancient and widespread, and few biologists doubt its importance.",
+    "Because a single fungus can connect to the roots of several trees, some researchers have proposed that forests are linked by vast underground networks through which trees share resources and even signals. In popular accounts, large old \"mother trees\" send sugars to their seedlings through these networks and warn neighbors of insect attacks. The image has captured the public imagination, and it has been used to argue for forest management that protects old trees.",
+    "Recent reviews of the evidence have urged caution. Researchers agree that fungal threads can link the roots of different trees, but showing that a network is continuous across a whole stand of forest is difficult. Experiments in which tracer compounds moved from one tree to another have often been small, and some of the tracer may have traveled through soil rather than through fungi. And where resources do move, it is not clear that the movement benefits the receiving tree enough to matter, or that it reflects anything like preferential treatment of offspring.",
+    "None of this shows that the network idea is wrong. It shows that a plausible hypothesis has, in public discussion, been treated as an established fact. The more modest claims, that mycorrhizal fungi matter enormously to forests and that they sometimes link trees, rest on strong evidence. Arguments for protecting old trees can stand on that firmer ground, as well as on the many other roles old trees play."
+   ],
+   "mini": false,
+   "itemIds": [
+    "lsat-rc-0074",
+    "lsat-rc-0075",
+    "lsat-rc-0076",
+    "lsat-rc-0077",
+    "lsat-rc-0078",
+    "lsat-rc-0079",
+    "lsat-rc-0080"
+   ]
+  },
+  {
+   "id": "lsat-rc-p13",
+   "exam": "LSAT",
+   "section": "RC",
+   "title": "Fearing the wrong things",
+   "domain": "social science",
+   "paragraphs": [
+    "People are notoriously poor judges of risk. Many worry more about dying in a plane crash than in a car accident, though driving is far more dangerous per mile traveled, and many fear shark attacks more than drowning, which is vastly more common. Psychologists have offered several explanations for such errors, but one of the most influential holds that people judge how likely an event is by how easily examples of it come to mind.",
+    "This tendency, often called the availability heuristic, usually serves people well. Events that happen often are, in general, easy to recall, so ease of recall is a rough guide to frequency. The trouble arises when something other than frequency makes an event memorable. A plane crash is reported for days and accompanied by vivid images; the thousands of car accidents that occur in the same week pass almost unnoticed. Dramatic, unusual events are overrepresented in memory precisely because they are dramatic and unusual.",
+    "Some researchers caution against treating these errors as simple failures of reasoning. Fear of a plane crash may reflect not only a misjudged probability but also a dislike of risks that people cannot control. A driver feels, rightly or wrongly, that her own skill affects her safety; a passenger has no such sense. People may also weigh catastrophes that kill many at once more heavily than the same number of deaths spread out over time. These attitudes may be open to debate, but they are not errors of calculation.",
+    "The distinction matters for public policy. If people misjudge risks only because vivid examples distort their estimates, better information should correct them. If their fears also express values about control and catastrophe, information alone will not change those fears, and policies that ignore those values are likely to meet resistance even when they reduce overall harm."
+   ],
+   "mini": false,
+   "itemIds": [
+    "lsat-rc-0081",
+    "lsat-rc-0082",
+    "lsat-rc-0083",
+    "lsat-rc-0084",
+    "lsat-rc-0085",
+    "lsat-rc-0086",
+    "lsat-rc-0087"
+   ]
+  },
+  {
+   "id": "lsat-rc-p14",
+   "exam": "LSAT",
+   "section": "RC",
+   "title": "The visible translator",
+   "domain": "humanities",
+   "paragraphs": [
+    "Readers of translated fiction often praise a translation by saying that it does not read like a translation. The highest compliment, on this view, is that a novel translated from Russian or Japanese reads as though it had been written in English. The translator's skill is measured by how completely the translator disappears.",
+    "The translation scholar Lawrence Venuti has argued that this ideal of fluency carries hidden costs. A translation that sounds entirely natural in English must smooth away much of what is distinctive in the original: its rhythms, its idioms, its references to customs unfamiliar to English-speaking readers. What remains is a text that confirms the reader's expectations rather than challenging them. Venuti called the alternative \"foreignizing\" translation, which deliberately preserves some of the strangeness of the source.",
+    "Critics of this approach reply that strangeness is not the same as fidelity. An idiom that sounds natural to a speaker of the original language may sound odd when rendered word for word in English, and the oddness then misrepresents the original, which was not odd to its first readers. A translator who preserves such features may make a novel seem more exotic, and less ordinary, than it really is.",
+    "Both positions capture something important. A translation that erases every trace of its origins risks presenting foreign literature as a version of our own, but one that keeps every unfamiliar feature may trade one distortion for another. The best translators seem to work between these poles, keeping strangeness where it matters to the work and letting it go where it would only call attention to itself."
+   ],
+   "mini": false,
+   "itemIds": [
+    "lsat-rc-0088",
+    "lsat-rc-0089",
+    "lsat-rc-0090",
+    "lsat-rc-0091",
+    "lsat-rc-0092",
+    "lsat-rc-0093",
+    "lsat-rc-0094"
+   ]
+  },
+  {
+   "id": "lsat-rc-p15",
+   "exam": "LSAT",
+   "section": "RC",
+   "title": "Bargaining for justice",
+   "domain": "law",
+   "paragraphs": [
+    "Passage A",
+    "In the United States, the great majority of criminal convictions result not from trials but from guilty pleas, most of them negotiated. A defendant agrees to plead guilty, often to a reduced charge, and the prosecutor agrees to recommend a lighter sentence. Critics deplore the practice, but it serves everyone involved. Trials are slow and costly, and a system that tried every case would collapse under its own weight. Defendants who are guilty gain certainty and a lesser punishment; victims are spared the ordeal of testifying; and courts can devote their limited time to the cases that truly require it.",
+    "Passage B",
+    "Plea bargaining is defended as efficient, but its efficiency depends on pressure. Prosecutors can offer a modest sentence for a guilty plea while threatening a far harsher one if the defendant insists on trial and loses. Faced with such a gap, even a defendant with a reasonable chance of acquittal may decide that pleading guilty is the safer course. The result is that some people plead guilty to crimes they did not commit. A system that cannot afford to try its cases has not solved a problem by bargaining them away; it has hidden the problem from view."
+   ],
+   "mini": false,
+   "itemIds": [
+    "lsat-rc-0095",
+    "lsat-rc-0096",
+    "lsat-rc-0097",
+    "lsat-rc-0098",
+    "lsat-rc-0099",
+    "lsat-rc-0100",
+    "lsat-rc-0101"
    ]
   },
   {

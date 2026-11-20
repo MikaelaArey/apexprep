@@ -1,0 +1,718 @@
+# LSAT Reading Comprehension: original passages for ApexPrep. Not official LSAC content.
+# The correct option is listed first; the build shuffles answer order.
+
+- passage:
+    id: lsat-rc-p13
+    title: Fearing the wrong things
+    domain: social science
+    paragraphs:
+      - >-
+        People are notoriously poor judges of risk. Many worry more about dying
+        in a plane crash than in a car accident, though driving is far more
+        dangerous per mile traveled, and many fear shark attacks more than
+        drowning, which is vastly more common. Psychologists have offered
+        several explanations for such errors, but one of the most influential
+        holds that people judge how likely an event is by how easily examples
+        of it come to mind.
+      - >-
+        This tendency, often called the availability heuristic, usually serves
+        people well. Events that happen often are, in general, easy to recall,
+        so ease of recall is a rough guide to frequency. The trouble arises when
+        something other than frequency makes an event memorable. A plane crash
+        is reported for days and accompanied by vivid images; the thousands of
+        car accidents that occur in the same week pass almost unnoticed.
+        Dramatic, unusual events are overrepresented in memory precisely because
+        they are dramatic and unusual.
+      - >-
+        Some researchers caution against treating these errors as simple
+        failures of reasoning. Fear of a plane crash may reflect not only a
+        misjudged probability but also a dislike of risks that people cannot
+        control. A driver feels, rightly or wrongly, that her own skill affects
+        her safety; a passenger has no such sense. People may also weigh
+        catastrophes that kill many at once more heavily than the same number
+        of deaths spread out over time. These attitudes may be open to debate,
+        but they are not errors of calculation.
+      - >-
+        The distinction matters for public policy. If people misjudge risks
+        only because vivid examples distort their estimates, better information
+        should correct them. If their fears also express values about control
+        and catastrophe, information alone will not change those fears, and
+        policies that ignore those values are likely to meet resistance even
+        when they reduce overall harm.
+  items:
+    - id: lsat-rc-0081
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: Which one of the following most accurately expresses the main point of the passage?
+      options:
+        - text: Misjudged risks come partly from vivid examples distorting estimates and partly from values that information alone may not change.
+          correct: true
+          why: The passage presents the availability explanation, adds the values point, and draws the policy lesson.
+        - text: People are rational about risk, and the apparent errors psychologists describe disappear once their values about control are taken into account.
+          trap: too_strong
+          why: The author accepts that the availability heuristic distorts estimates.
+        - text: Driving is more dangerous than flying.
+          trap: too_narrow
+          why: This is an example, not the main point.
+        - text: Better information will correct all misjudgments of risk.
+          trap: contradicts
+          why: The author says information alone won't change value-based fears.
+        - text: The availability heuristic usually leads people astray.
+          trap: contradicts
+          why: The author says it usually serves people well.
+      tldr: Two sources of misjudged risk, with policy implications.
+      steps:
+        - label: Map
+          body: P1 errors; P2 availability; P3 values; P4 policy.
+        - label: Main point
+          body: Both sources, and why the distinction matters.
+      takeaway: When a passage adds a second explanation, the main point usually includes both.
+
+    - id: lsat-rc-0082
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, ease of recall is a rough guide to how often events occur because
+      options:
+        - text: events that happen often are, in general, easy to recall
+          correct: true
+          why: P2 states this directly.
+        - text: people pay close attention to the news, which reports events roughly in proportion to how often they happen
+          trap: contradicts
+          why: The passage says news coverage overrepresents dramatic events.
+        - text: dramatic events are common
+          trap: contradicts
+          why: The passage calls them unusual.
+        - text: memory is perfectly accurate
+          trap: too_strong
+          why: The passage describes memory as distorted by vividness.
+        - text: psychologists have trained people to recall events
+          trap: not_present
+          why: No training is mentioned.
+      tldr: Frequent events are usually easy to recall.
+      steps:
+        - label: Locate
+          body: P2, second sentence.
+        - label: Match
+          body: Frequency tends to produce easy recall.
+      takeaway: >-
+        "Because" detail questions ask for the stated reason.
+
+    - id: lsat-rc-0083
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The discussion of a driver and a passenger in the third paragraph serves primarily to
+      options:
+        - text: illustrate how a sense of control can shape fear apart from judgments of probability
+          correct: true
+          why: The contrast shows why passengers may fear flying more for reasons other than misjudged odds.
+        - text: prove that drivers are safer than passengers, since a skilled driver can avoid most of the dangers on the road
+          trap: not_present
+          why: The author says the driver's feeling may be right or wrong.
+        - text: support the availability heuristic
+          trap: distortion
+          why: It illustrates a different explanation.
+        - text: show that plane crashes are more common than car accidents
+          trap: contradicts
+          why: The passage says driving is more dangerous.
+        - text: recommend that people drive rather than fly
+          trap: not_present
+          why: No recommendation is made.
+      tldr: Control, not just probability.
+      steps:
+        - label: Locate
+          body: P3, after "a dislike of risks that people cannot control."
+        - label: Role
+          body: An illustration of that point.
+      takeaway: Examples placed right after a claim usually illustrate it.
+
+    - id: lsat-rc-0084
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: The passage suggests that a public campaign publishing accurate statistics about air travel would most likely
+      options:
+        - text: reduce only the part of people's fear of flying that comes from distorted estimates
+          correct: true
+          why: P4 says information corrects distorted estimates but not fears that express values.
+        - text: eliminate fear of flying entirely, as long as the statistics were presented clearly and often enough
+          trap: too_strong
+          why: Value-based fears would remain.
+        - text: increase fear of flying
+          trap: not_present
+          why: Nothing suggests information would increase fear.
+        - text: have no effect at all on fear of flying
+          trap: too_strong
+          why: Information should correct the distorted part.
+        - text: make people more afraid of driving
+          trap: not_present
+          why: Effects on fear of driving aren't discussed.
+      tldr: Information fixes the estimate, not the values.
+      steps:
+        - label: Locate
+          body: P4's two cases.
+        - label: Apply
+          body: A partial effect.
+      takeaway: Apply both halves of a two-part claim.
+
+    - id: lsat-rc-0085
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-viewpoints]
+      difficulty: 4
+      prompt: The researchers mentioned in the third paragraph would most likely agree that
+      options:
+        - text: some fears that seem irrational reflect attitudes rather than mistakes in estimating probability
+          correct: true
+          why: They say such attitudes may be debatable but aren't errors of calculation.
+        - text: the availability heuristic doesn't exist, and errors attributed to it are really expressions of people's values
+          trap: contradicts
+          why: They caution against treating errors as simple, not against the heuristic itself.
+        - text: people should fear catastrophes less
+          trap: not_present
+          why: They don't say what people should fear.
+        - text: drivers have more control than they think
+          trap: not_present
+          why: The passage says the feeling may be right or wrong.
+        - text: news coverage of plane crashes is unfair
+          trap: not_present
+          why: They don't address news coverage.
+      tldr: Some fears express values.
+      steps:
+        - label: Locate
+          body: P3.
+        - label: Match
+          body: Attitudes, not calculation errors.
+      takeaway: Don't attribute the author's earlier points to a group introduced later.
+
+    - id: lsat-rc-0086
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The author's attitude toward the view that misjudged risks are "simple failures of reasoning" is best described as
+      options:
+        - text: qualified disagreement
+          correct: true
+          why: The author accepts that some errors occur but argues they aren't the whole story.
+        - text: complete endorsement of the view, together with the claim that values play no role in fear
+          trap: wrong_direction
+          why: The author argues values play a role.
+        - text: scorn for those who hold it
+          trap: too_strong
+          why: No scorn is expressed.
+        - text: confusion about what it means
+          trap: not_present
+          why: The author explains it clearly.
+        - text: indifference
+          trap: distortion
+          why: The author draws policy lessons from the distinction.
+      tldr: Partly right, not the whole story.
+      steps:
+        - label: Evidence
+          body: Accepts availability, adds values.
+        - label: Tone
+          body: Qualified disagreement.
+      takeaway: >-
+        "Not only... but also" suggests a qualified view.
+
+    - id: lsat-rc-0087
+      type: rc_application
+      kps: [kp-rc-analogy]
+      difficulty: 5
+      prompt: Which one of the following is most analogous to the policy concern described in the last paragraph?
+      options:
+        - text: A town shows that a new power plant is statistically safe but meets opposition from residents who dislike having no say over the risk.
+          correct: true
+          why: The information addresses probability, while the resistance comes from values about control.
+        - text: A town publishes accurate data about a power plant, and residents' fears disappear once they read the reports in the local newspaper.
+          trap: wrong_direction
+          why: This is the case where information works, not the concern raised.
+        - text: A town builds a power plant without studying its safety.
+          trap: not_present
+          why: The concern isn't about missing studies.
+        - text: A town's residents ask for more data about a power plant.
+          trap: too_weak
+          why: This doesn't show resistance rooted in values.
+        - text: A town closes a power plant because it is dangerous.
+          trap: not_present
+          why: The concern is about policies that reduce harm meeting resistance.
+      tldr: Safe by the numbers, resisted on values.
+      steps:
+        - label: Concern
+          body: Policies that ignore values meet resistance even if they reduce harm.
+        - label: Match
+          body: Data doesn't overcome a dislike of uncontrolled risk.
+      takeaway: Match the specific mechanism of resistance, not just the topic.
+
+- passage:
+    id: lsat-rc-p14
+    title: The visible translator
+    domain: humanities
+    paragraphs:
+      - >-
+        Readers of translated fiction often praise a translation by saying that
+        it does not read like a translation. The highest compliment, on this
+        view, is that a novel translated from Russian or Japanese reads as
+        though it had been written in English. The translator's skill is
+        measured by how completely the translator disappears.
+      - >-
+        The translation scholar Lawrence Venuti has argued that this ideal of
+        fluency carries hidden costs. A translation that sounds entirely
+        natural in English must smooth away much of what is distinctive in the
+        original: its rhythms, its idioms, its references to customs unfamiliar
+        to English-speaking readers. What remains is a text that confirms the
+        reader's expectations rather than challenging them. Venuti called the
+        alternative "foreignizing" translation, which deliberately preserves
+        some of the strangeness of the source.
+      - >-
+        Critics of this approach reply that strangeness is not the same as
+        fidelity. An idiom that sounds natural to a speaker of the original
+        language may sound odd when rendered word for word in English, and the
+        oddness then misrepresents the original, which was not odd to its first
+        readers. A translator who preserves such features may make a novel
+        seem more exotic, and less ordinary, than it really is.
+      - >-
+        Both positions capture something important. A translation that erases
+        every trace of its origins risks presenting foreign literature as a
+        version of our own, but one that keeps every unfamiliar feature may
+        trade one distortion for another. The best translators seem to work
+        between these poles, keeping strangeness where it matters to the work
+        and letting it go where it would only call attention to itself.
+  items:
+    - id: lsat-rc-0088
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: Which one of the following most accurately expresses the main point of the passage?
+      options:
+        - text: Fluent and foreignizing translation each risk distortion, and the best translators balance the two.
+          correct: true
+          why: The passage presents both views and concludes that good translators work between them.
+        - text: Fluent translation is always superior, since readers deserve a book that reads as though it were written in their own language.
+          trap: wrong_viewpoint
+          why: This is the view Venuti criticizes, and the author doesn't endorse it fully.
+        - text: Venuti's foreignizing approach is the only faithful method of translation.
+          trap: too_strong
+          why: The author notes its risks.
+        - text: Translated fiction should not be read.
+          trap: not_present
+          why: Nothing suggests this.
+        - text: Idioms are impossible to translate.
+          trap: too_strong
+          why: The author discusses how to translate them, not their impossibility.
+      tldr: Both extremes distort; balance is best.
+      steps:
+        - label: Map
+          body: P1 fluency ideal; P2 Venuti's critique; P3 critics' reply; P4 balance.
+        - label: Main point
+          body: P4.
+      takeaway: >-
+        "Both positions capture something" usually introduces the main point.
+
+    - id: lsat-rc-0089
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, a fluent translation tends to smooth away which one of the following features of the original?
+      options:
+        - text: references to customs unfamiliar to English-speaking readers
+          correct: true
+          why: P2 lists rhythms, idioms and references to unfamiliar customs.
+        - text: the plot of the novel, including its major events and the order in which they happen
+          trap: not_present
+          why: Plot isn't mentioned.
+        - text: the names of the characters
+          trap: not_present
+          why: Names aren't mentioned.
+        - text: the translator's own opinions
+          trap: not_present
+          why: The translator's opinions aren't mentioned.
+        - text: the length of the original
+          trap: not_present
+          why: Length isn't mentioned.
+      tldr: Unfamiliar customs, among others.
+      steps:
+        - label: Locate
+          body: P2's list.
+        - label: Match
+          body: One item from the list.
+      takeaway: Match the passage's list exactly.
+
+    - id: lsat-rc-0090
+      type: rc_function
+      kps: [kp-rc-function, kp-rc-viewpoints]
+      difficulty: 3
+      prompt: The third paragraph functions primarily to
+      options:
+        - text: present an objection to the foreignizing approach described in the second paragraph
+          correct: true
+          why: Critics argue that preserved strangeness can misrepresent the original.
+        - text: support Venuti's argument with additional examples drawn from Russian and Japanese novels
+          trap: wrong_direction
+          why: It presents critics of Venuti's approach.
+        - text: explain how fluent translations are produced
+          trap: not_present
+          why: Methods of fluent translation aren't described.
+        - text: state the author's own conclusion
+          trap: distortion
+          why: That comes in P4.
+        - text: define the term "foreignizing"
+          trap: distortion
+          why: The term is defined in P2.
+      tldr: The critics' objection.
+      steps:
+        - label: Signal
+          body: "Critics of this approach reply..."
+        - label: Role
+          body: Objection.
+      takeaway: >-
+        "Critics reply" paragraphs usually object to the view just described.
+
+    - id: lsat-rc-0091
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: The critics described in the third paragraph would most likely object to a translation that
+      options:
+        - text: renders an ordinary idiom word for word, making it sound strange in English
+          correct: true
+          why: They say such renderings misrepresent originals that weren't odd to their first readers.
+        - text: makes a novel sound as though it were written in English, smoothing over its unfamiliar features
+          trap: wrong_viewpoint
+          why: That's Venuti's concern, not the critics'.
+        - text: preserves the original's plot
+          trap: not_present
+          why: Plot isn't at issue.
+        - text: uses footnotes to explain customs
+          trap: not_present
+          why: Footnotes aren't discussed.
+        - text: is published long after the original
+          trap: not_present
+          why: Timing isn't discussed.
+      tldr: Word-for-word idioms that sound odd.
+      steps:
+        - label: Locate
+          body: P3's example.
+        - label: Apply
+          body: A literal idiom that misleads.
+      takeaway: Apply each group's specific complaint, not the author's overall view.
+
+    - id: lsat-rc-0092
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The author's attitude toward Venuti's argument is best described as
+      options:
+        - text: respectful agreement with part of it, combined with recognition of its limits
+          correct: true
+          why: The author says both positions capture something and that foreignizing can trade one distortion for another.
+        - text: uncritical admiration, together with the view that every translator should adopt his method
+          trap: too_strong
+          why: The author notes its risks.
+        - text: outright rejection
+          trap: too_strong
+          why: The author accepts part of it.
+        - text: amusement
+          trap: not_present
+          why: No amusement is expressed.
+        - text: indifference
+          trap: distortion
+          why: The author engages with it seriously.
+      tldr: Partial agreement.
+      steps:
+        - label: Evidence
+          body: "Both positions capture something important."
+        - label: Tone
+          body: Qualified agreement.
+      takeaway: Look for the word the author uses to evaluate each side.
+
+    - id: lsat-rc-0093
+      type: rc_application
+      kps: [kp-rc-analogy]
+      difficulty: 4
+      prompt: Which one of the following practices is most consistent with the approach the author attributes to "the best translators"?
+      options:
+        - text: Keeping a culturally significant greeting in the original language while translating ordinary phrases into natural English
+          correct: true
+          why: It preserves strangeness where it matters and drops it where it would only distract.
+        - text: Translating every phrase word for word, even when the results sound odd, so that no feature of the original is lost
+          trap: wrong_viewpoint
+          why: This keeps every unfamiliar feature, which the author says can distort.
+        - text: Replacing all foreign references with English equivalents
+          trap: wrong_viewpoint
+          why: This erases every trace of origins.
+        - text: Refusing to translate idioms at all
+          trap: not_present
+          why: This isn't a translation approach discussed.
+        - text: Letting readers choose which version to read
+          trap: not_present
+          why: Reader choice isn't discussed.
+      tldr: Keep strangeness where it matters.
+      steps:
+        - label: Approach
+          body: Between the poles; selective strangeness.
+        - label: Match
+          body: Keep the meaningful, smooth the incidental.
+      takeaway: >-
+        "Between the poles" answers are selective, not extreme.
+
+    - id: lsat-rc-0094
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-extreme-language]
+      difficulty: 5
+      prompt: Which one of the following can most reasonably be inferred from the passage?
+      options:
+        - text: A translation can misrepresent its original by making it seem either more familiar or more exotic than it is.
+          correct: true
+          why: Venuti warns against excess familiarity, the critics against excess strangeness, and the author accepts both risks.
+        - text: Readers of translated fiction are usually unaware that they are reading a translation, even when the original's setting is unfamiliar.
+          trap: not_present
+          why: The passage doesn't say this.
+        - text: Venuti prefers fluent translations.
+          trap: contradicts
+          why: He criticizes fluency.
+        - text: Russian and Japanese are especially hard to translate.
+          trap: not_present
+          why: Those languages are examples, not compared.
+        - text: All good translations sound foreign.
+          trap: too_strong
+          why: The author favors balance.
+      tldr: Distortion runs both ways.
+      steps:
+        - label: Combine
+          body: P2 and P3 each warn of one distortion.
+        - label: Infer
+          body: Both are possible.
+      takeaway: Inferences can combine the warnings from two paragraphs.
+
+- passage:
+    id: lsat-rc-p15
+    title: Bargaining for justice
+    domain: law
+    paragraphs:
+      - Passage A
+      - >-
+        In the United States, the great majority of criminal convictions result
+        not from trials but from guilty pleas, most of them negotiated. A
+        defendant agrees to plead guilty, often to a reduced charge, and the
+        prosecutor agrees to recommend a lighter sentence. Critics deplore the
+        practice, but it serves everyone involved. Trials are slow and costly,
+        and a system that tried every case would collapse under its own weight.
+        Defendants who are guilty gain certainty and a lesser punishment;
+        victims are spared the ordeal of testifying; and courts can devote their
+        limited time to the cases that truly require it.
+      - Passage B
+      - >-
+        Plea bargaining is defended as efficient, but its efficiency depends on
+        pressure. Prosecutors can offer a modest sentence for a guilty plea
+        while threatening a far harsher one if the defendant insists on trial
+        and loses. Faced with such a gap, even a defendant with a reasonable
+        chance of acquittal may decide that pleading guilty is the safer course.
+        The result is that some people plead guilty to crimes they did not
+        commit. A system that cannot afford to try its cases has not solved a
+        problem by bargaining them away; it has hidden the problem from view.
+  items:
+    - id: lsat-rc-0095
+      type: rc_comparative
+      kps: [kp-rc-comparative]
+      difficulty: 3
+      prompt: The authors of the two passages would most likely disagree about whether
+      options:
+        - text: plea bargaining serves the interests of everyone involved in the criminal justice system
+          correct: true
+          why: Passage A says it serves everyone; passage B says it pressures some innocent defendants into pleading guilty.
+        - text: most criminal convictions in the United States result from guilty pleas rather than from trials
+          trap: wrong_viewpoint
+          why: Passage B doesn't dispute this, and its argument assumes plea bargaining is common.
+        - text: trials are slow and costly
+          trap: wrong_viewpoint
+          why: Passage B's last sentence implies trials strain the system.
+        - text: prosecutors should be elected
+          trap: not_present
+          why: Neither passage discusses this.
+        - text: victims should testify at every trial
+          trap: not_present
+          why: Neither passage says this.
+      tldr: Does plea bargaining serve everyone?
+      steps:
+        - label: Passage A
+          body: It serves everyone.
+        - label: Passage B
+          body: It pressures the innocent.
+      takeaway: Disagreement answers come from each passage's conclusion.
+
+    - id: lsat-rc-0096
+      type: rc_comparative
+      kps: [kp-rc-comparative]
+      difficulty: 4
+      prompt: Which one of the following is a claim made in passage A that the author of passage B would most likely challenge?
+      options:
+        - text: Guilty defendants gain certainty and lesser punishment from plea bargains.
+          correct: false
+          trap: wrong_viewpoint
+          why: Passage B's concern is innocent defendants, and it doesn't deny this benefit to the guilty.
+        - text: Plea bargaining serves everyone involved.
+          correct: true
+          why: Passage B argues that some innocent people are harmed by pleading guilty.
+        - text: A system that tried every case would collapse under its own weight, given how slow and costly trials are.
+          trap: wrong_viewpoint
+          why: Passage B seems to accept that the system can't try every case.
+        - text: Victims are spared the ordeal of testifying.
+          trap: true_irrelevant
+          why: Passage B doesn't address victims.
+        - text: Courts have limited time.
+          trap: wrong_viewpoint
+          why: Passage B doesn't dispute this.
+      tldr: The "everyone" claim.
+      steps:
+        - label: Passage B's point
+          body: Some innocent people plead guilty.
+        - label: Target
+          body: The claim that the practice serves everyone.
+      takeaway: Look for the passage A claim that passage B's evidence directly contradicts.
+
+    - id: lsat-rc-0097
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: In passage B, the reference to a defendant "with a reasonable chance of acquittal" serves to
+      options:
+        - text: show that the pressure to plead guilty can affect people who might win at trial
+          correct: true
+          why: Even such a defendant may plead guilty because of the sentencing gap.
+        - text: argue that most defendants are innocent, and that prosecutors usually know this when they offer plea bargains
+          trap: too_strong
+          why: Passage B claims only that some innocent people plead guilty.
+        - text: support passage A's claim about efficiency
+          trap: wrong_direction
+          why: It's part of passage B's critique.
+        - text: describe how trials are conducted
+          trap: not_present
+          why: Trial procedure isn't described.
+        - text: explain why victims prefer plea bargains
+          trap: not_present
+          why: Victims aren't mentioned in passage B.
+      tldr: Pressure reaches even strong defendants.
+      steps:
+        - label: Locate
+          body: Middle of passage B.
+        - label: Role
+          body: An illustration of the pressure.
+      takeaway: Examples in a critique show how widely the problem reaches.
+
+    - id: lsat-rc-0098
+      type: rc_comparative
+      kps: [kp-rc-comparative, kp-rc-structure]
+      difficulty: 4
+      prompt: Which one of the following best describes the relationship between the two passages?
+      options:
+        - text: Passage B argues that the efficiency passage A praises comes at a hidden cost.
+          correct: true
+          why: Passage B grants efficiency is the defense but says it depends on pressure that harms some innocent people.
+        - text: Passage B agrees with passage A and offers further reasons, drawn from the experience of judges and prosecutors, to support it.
+          trap: wrong_direction
+          why: Passage B criticizes the practice.
+        - text: Passage A responds to the specific objections raised in passage B.
+          trap: not_present
+          why: Passage A mentions critics only in general.
+        - text: The two passages discuss different legal systems.
+          trap: contradicts
+          why: Both discuss the same practice.
+        - text: Both passages call for abolishing plea bargaining.
+          trap: wrong_viewpoint
+          why: Passage A defends it.
+      tldr: Efficiency's hidden cost.
+      steps:
+        - label: Passage A
+          body: Efficient and beneficial.
+        - label: Passage B
+          body: Efficient because of coercive pressure.
+      takeaway: Relationship answers describe what the second passage does to the first.
+
+    - id: lsat-rc-0099
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: The author of passage B would be most likely to agree that the problem plea bargaining "has hidden" is
+      options:
+        - text: that the system lacks the resources to give every defendant a fair trial
+          correct: true
+          why: Passage B says a system that can't afford trials hides that problem by bargaining cases away.
+        - text: that prosecutors are often dishonest about the evidence they have and threaten charges they cannot prove
+          trap: not_present
+          why: Dishonesty isn't alleged.
+        - text: that victims dislike testifying
+          trap: wrong_viewpoint
+          why: This is passage A's point, and it isn't a hidden problem.
+        - text: that trials are too short
+          trap: not_present
+          why: Trial length isn't discussed.
+        - text: that defendants prefer trials
+          trap: not_present
+          why: Defendants' preferences aren't the hidden problem.
+      tldr: The system can't afford fair trials for all.
+      steps:
+        - label: Locate
+          body: Passage B's last sentence.
+        - label: Infer
+          body: The problem is the inability to try cases.
+      takeaway: Trace pronouns like "the problem" back to their antecedent.
+
+    - id: lsat-rc-0100
+      type: rc_attitude
+      kps: [kp-rc-tone, kp-rc-comparative]
+      difficulty: 3
+      prompt: The attitude of the author of passage A toward plea bargaining is best described as
+      options:
+        - text: approving, on the grounds of its benefits to all parties
+          correct: true
+          why: Passage A says it serves everyone and lists benefits.
+        - text: reluctant acceptance of a practice the author regards as unjust but unavoidable
+          trap: wrong_viewpoint
+          why: Passage A doesn't call it unjust.
+        - text: hostile
+          trap: wrong_direction
+          why: Passage A defends it.
+        - text: uncertain
+          trap: distortion
+          why: Passage A takes a clear position.
+        - text: indifferent
+          trap: distortion
+          why: Passage A argues for it.
+      tldr: Approving.
+      steps:
+        - label: Evidence
+          body: "It serves everyone involved."
+        - label: Tone
+          body: Approval.
+      takeaway: Tone follows the passage's conclusion and its supporting language.
+
+    - id: lsat-rc-0101
+      type: rc_application
+      kps: [kp-rc-comparative, kp-rc-strengthen]
+      difficulty: 5
+      prompt: Which one of the following, if true, would most strengthen the argument in passage B?
+      options:
+        - text: Many people later cleared by new evidence had pleaded guilty when offered much lighter sentences than they faced at trial.
+          correct: true
+          why: This directly supports passage B's claim that pressure leads some innocent people to plead guilty.
+        - text: Most defendants who accept plea bargains are guilty of the charges to which they plead, according to studies of their cases.
+          trap: wrong_direction
+          why: This, if anything, softens passage B's concern.
+        - text: Trials cost far more than plea bargains.
+          trap: restates_premise
+          why: Both passages accept that trials are costly.
+        - text: Some victims prefer to testify.
+          trap: out_of_scope
+          why: Victims aren't part of passage B's argument.
+        - text: Judges sometimes reject plea bargains.
+          trap: too_weak
+          why: Occasional rejection doesn't address the pressure.
+      tldr: Evidence that innocent people plead guilty under pressure.
+      steps:
+        - label: Passage B's claim
+          body: The sentencing gap leads some innocent people to plead guilty.
+        - label: Strengthen
+          body: Evidence of exactly that.
+      takeaway: Strengthen a passage's argument with evidence for its central causal claim.

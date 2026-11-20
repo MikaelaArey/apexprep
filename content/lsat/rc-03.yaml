@@ -1,0 +1,714 @@
+# LSAT Reading Comprehension: original passages for ApexPrep. Not official LSAC content.
+# The correct option is listed first; the build shuffles answer order.
+
+- passage:
+    id: lsat-rc-p07
+    title: The jury's quiet power
+    domain: law
+    paragraphs:
+      - >-
+        In most common-law systems, a jury that acquits a defendant cannot be
+        overruled, and its members cannot be punished for their verdict. One
+        consequence is that juries hold a power that the law does not officially
+        acknowledge: they can acquit a defendant whom they believe to be guilty
+        because they regard the law itself, or its application in the case before
+        them, as unjust. Legal scholars call this jury nullification.
+      - >-
+        Courts have long been uneasy with the practice. Judges generally do not
+        tell jurors that nullification is possible, and in many jurisdictions a
+        defense lawyer who urges jurors to disregard the law may be reprimanded.
+        The reasoning is straightforward. If each jury may decide which laws
+        deserve enforcement, the same conduct could lead to conviction in one
+        courtroom and acquittal in the next, and the law would lose the
+        predictability that fairness requires.
+      - >-
+        Defenders of nullification reply that predictability is not the only
+        value at stake. A jury drawn from the community is a check on officials,
+        and it can soften the harshness of a law that legislators wrote with
+        circumstances other than the defendant's in mind. Historically, they
+        note, juries refused to convict people charged under laws that much of
+        the public considered oppressive, and those refusals helped to bring the
+        laws into disrepute.
+      - >-
+        Yet the same power can be used for ends its defenders would reject. A
+        jury moved by prejudice may acquit a defendant whose victim it holds in
+        contempt. The power to refuse enforcement is not, in itself, a power to
+        do justice; it is only a power to decide, and its value depends entirely
+        on the judgment of those who exercise it. That is perhaps why the law has
+        settled on an uneasy compromise: it protects the jury's verdict while
+        declining to tell jurors that they may disregard the law.
+  items:
+    - id: lsat-rc-0039
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: Which one of the following most accurately expresses the main point of the passage?
+      options:
+        - text: Jury nullification can serve or undermine justice, which helps explain why the law protects acquittals without endorsing the practice.
+          correct: true
+          why: The passage presents both sides and ends by explaining the law's compromise.
+        - text: Jury nullification should be abolished because it makes the law unpredictable.
+          trap: wrong_viewpoint
+          why: That's the courts' concern, and the author doesn't call for abolition.
+        - text: Juries have historically used nullification to resist oppressive laws, and that record shows the practice deserves the law's open endorsement in every jurisdiction.
+          trap: too_strong
+          why: The author notes risks and doesn't call for endorsement.
+        - text: Judges should tell jurors that they may disregard the law.
+          trap: not_present
+          why: The author describes the current practice without recommending this.
+        - text: Defense lawyers are often reprimanded for urging nullification.
+          trap: too_narrow
+          why: This is one detail from the second paragraph.
+      tldr: Nullification cuts both ways, explaining the law's uneasy compromise.
+      steps:
+        - label: Map
+          body: P1 defines it; P2 courts' worry; P3 defenders' reply; P4 risks and the compromise.
+        - label: Main point
+          body: Combine the two-sidedness with the compromise.
+      takeaway: When a passage weighs two sides and ends with an explanation, the main point usually includes both.
+
+    - id: lsat-rc-0040
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 1
+      prompt: According to the passage, which one of the following is true of jury acquittals in most common-law systems?
+      options:
+        - text: They can't be overruled, and jurors can't be punished for them.
+          correct: true
+          why: The first sentence states both points.
+        - text: They must be explained in writing by the jury foreperson, who files the explanation with the court.
+          trap: not_present
+          why: No such requirement is mentioned.
+        - text: They are reviewed by an appeals court.
+          trap: contradicts
+          why: The passage says they can't be overruled.
+        - text: They are rare in criminal cases.
+          trap: not_present
+          why: Frequency isn't discussed.
+        - text: They require a unanimous vote.
+          trap: not_present
+          why: Voting rules aren't mentioned.
+      tldr: Unreviewable, and jurors are protected.
+      steps:
+        - label: Locate
+          body: The opening sentence of P1.
+        - label: Match
+          body: Both protections appear there.
+      takeaway: Detail questions reward going back to the exact sentence.
+
+    - id: lsat-rc-0041
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The author mentions a jury "moved by prejudice" primarily in order to
+      options:
+        - text: show that the power defenders praise can also produce unjust results
+          correct: true
+          why: The example illustrates how the same power can serve ends its defenders would reject.
+        - text: argue that juries are usually prejudiced, especially in cases that attract publicity
+          trap: too_strong
+          why: The author offers one possibility, not a claim about most juries.
+        - text: support the defenders' view that juries check officials
+          trap: wrong_direction
+          why: The example cuts against the defenders.
+        - text: explain why judges reprimand defense lawyers
+          trap: distortion
+          why: Reprimands are discussed in P2 for a different reason.
+        - text: illustrate a historical case of nullification
+          trap: not_present
+          why: It's a hypothetical, not a historical case.
+      tldr: The same power can serve prejudice.
+      steps:
+        - label: Locate
+          body: P4, "Yet the same power can be used for ends its defenders would reject."
+        - label: Role
+          body: An example of misuse.
+      takeaway: An example right after "yet" usually complicates the view just presented.
+
+    - id: lsat-rc-0042
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 3
+      prompt: It can be inferred from the passage that courts' unease with nullification is based mainly on concern for
+      options:
+        - text: treating similar conduct the same way in different trials
+          correct: true
+          why: P2 says the same conduct could lead to conviction in one courtroom and acquittal in the next.
+        - text: protecting jurors from pressure by prosecutors, who may resent an unexpected acquittal
+          trap: not_present
+          why: Prosecutorial pressure isn't mentioned.
+        - text: keeping trials short
+          trap: not_present
+          why: Trial length isn't discussed.
+        - text: preventing juries from convicting innocent people
+          trap: distortion
+          why: The concern is inconsistency, especially in acquittals.
+        - text: preserving the authority of defense lawyers
+          trap: wrong_direction
+          why: Defense lawyers who urge nullification may be reprimanded.
+      tldr: Courts fear inconsistency.
+      steps:
+        - label: Locate
+          body: P2 explains the reasoning.
+        - label: Infer
+          body: Predictability and like treatment.
+      takeaway: Inference answers paraphrase the passage's stated reasoning.
+
+    - id: lsat-rc-0043
+      type: rc_attitude
+      kps: [kp-rc-tone, kp-rc-viewpoints]
+      difficulty: 3
+      prompt: The author's attitude toward jury nullification is best described as
+      options:
+        - text: balanced, recognizing both its value and its dangers
+          correct: true
+          why: The author presents defenders' points and the risk of prejudice without taking a side.
+        - text: enthusiastic support, tempered only by minor doubts about how often juries actually use the power
+          trap: too_strong
+          why: The author's concerns in P4 aren't minor.
+        - text: firm opposition
+          trap: too_strong
+          why: The author doesn't reject the practice.
+        - text: indifference
+          trap: distortion
+          why: The author engages seriously with both sides.
+        - text: open contempt for the courts' position
+          trap: too_strong
+          why: The courts' reasoning is called "straightforward," not contemptible.
+      tldr: Balanced.
+      steps:
+        - label: Evidence
+          body: Defenders' case in P3; dangers in P4; the compromise described neutrally.
+        - label: Tone
+          body: Balanced.
+      takeaway: Authors who end by explaining a compromise are usually balanced.
+
+    - id: lsat-rc-0044
+      type: rc_application
+      kps: [kp-rc-analogy]
+      difficulty: 4
+      prompt: Which one of the following situations is most analogous to the "uneasy compromise" described in the last paragraph?
+      options:
+        - text: A school doesn't punish teachers who skip a rigid rule in rare cases, but it never tells them that skipping the rule is allowed.
+          correct: true
+          why: Like the law, the school protects an outcome while declining to endorse the practice openly.
+        - text: A school openly lets teachers ignore any rule they consider unfair, and it lists those rules in the staff handbook.
+          trap: distortion
+          why: Open permission is the opposite of the law's silence.
+        - text: A school punishes teachers who break any rule.
+          trap: wrong_direction
+          why: This lacks the protection part of the compromise.
+        - text: A school asks parents to vote on its rules.
+          trap: out_of_scope
+          why: Voting isn't part of the compromise.
+        - text: A school hires inspectors to review teachers' grades.
+          trap: out_of_scope
+          why: Review is the opposite of protection from being overruled.
+      tldr: Protect the result, don't advertise the power.
+      steps:
+        - label: Compromise
+          body: Protect the verdict; don't tell jurors they may disregard the law.
+        - label: Match
+          body: Protection plus silence.
+      takeaway: For analogy questions, match both parts of a two-part structure.
+
+    - id: lsat-rc-0045
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-viewpoints]
+      difficulty: 4
+      prompt: The defenders of nullification described in the passage would be most likely to agree with which one of the following?
+      options:
+        - text: Juries can sometimes see injustices in applying a law that its drafters didn't foresee.
+          correct: true
+          why: They say juries can soften laws written with other circumstances in mind.
+        - text: Predictability is the most important value in criminal law, more important even than mercy toward individual defendants.
+          trap: wrong_viewpoint
+          why: They say predictability isn't the only value.
+        - text: Judges should be allowed to overrule acquittals.
+          trap: contradicts
+          why: That would remove the jury's check.
+        - text: Prejudiced juries are rare.
+          trap: not_present
+          why: The defenders don't address prejudice; the author raises it.
+        - text: Legislators always write unjust laws.
+          trap: too_strong
+          why: They speak of some laws, not all.
+      tldr: Juries can correct laws that don't fit the case.
+      steps:
+        - label: Locate
+          body: P3, the defenders' reply.
+        - label: Match
+          body: Softening laws written for other circumstances.
+      takeaway: Attribute views carefully; don't mix the defenders' claims with the author's.
+
+- passage:
+    id: lsat-rc-p08
+    title: Why zebras wear stripes
+    domain: natural science
+    paragraphs:
+      - >-
+        Few questions in natural history have drawn as many answers as the
+        question of why zebras are striped. Over the past century and a half,
+        naturalists have proposed that stripes confuse predators, help zebras
+        recognize one another, cool the animal by setting up small air currents,
+        and deter biting insects. Each hypothesis has had its champions, and for
+        a long time none could be confirmed.
+      - >-
+        The difficulty is partly practical. Zebras live in open grasslands where
+        controlled experiments are hard to run, and an explanation that sounds
+        plausible is not easily tested. The confusion hypothesis, for example,
+        holds that a fleeing herd of striped animals makes it hard for a lion to
+        single out one target. But lions hunt mostly at dusk and at night, when
+        stripes would be hard to see, and observers have not found that lions
+        catch zebras less often than they catch similar prey.
+      - >-
+        The insect hypothesis has proved more amenable to testing. In several
+        studies, researchers dressed horses in striped and plain coats and
+        filmed the horseflies that approached them. Flies approached both kinds
+        of coat, but they were much less likely to land on the striped ones,
+        often overshooting or bumping into them as if they could not judge the
+        distance. Horseflies carry diseases that can be dangerous to the animals
+        they bite, which gives a plausible reason why selection might favor
+        stripes in regions where such flies are common.
+      - >-
+        This does not mean that the case is closed. Stripes might serve more
+        than one purpose, and evidence for one function does not rule out
+        others. Nor do the studies explain exactly how stripes disrupt a fly's
+        approach. But they illustrate a point worth remembering: in evolutionary
+        biology, the best-supported explanation is not always the most dramatic
+        one, but the one that can be put to a test.
+  items:
+    - id: lsat-rc-0046
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 2
+      prompt: Which one of the following most accurately expresses the main point of the passage?
+      options:
+        - text: Of the many explanations for zebra stripes, the insect hypothesis has the strongest experimental support, though the question isn't fully settled.
+          correct: true
+          why: The passage surveys hypotheses, favors the testable insect one, and adds that the case isn't closed.
+        - text: Zebra stripes evolved to confuse predators such as lions.
+          trap: contradicts
+          why: The passage casts doubt on the confusion hypothesis.
+        - text: Zebra stripes serve no purpose at all, and they persist only because they have never been strongly selected against in the grasslands where zebras live.
+          trap: not_present
+          why: The passage never suggests stripes are useless.
+        - text: Controlled experiments are impossible in natural history.
+          trap: too_strong
+          why: The insect studies were controlled experiments.
+        - text: Horseflies carry diseases dangerous to horses.
+          trap: too_narrow
+          why: This is one supporting detail.
+      tldr: The testable insect hypothesis has the best support, for now.
+      steps:
+        - label: Map
+          body: P1 many hypotheses; P2 testing is hard, confusion doubtful; P3 insect studies; P4 caution and lesson.
+        - label: Main point
+          body: Insect hypothesis best supported, case not closed.
+      takeaway: Keep the author's qualification when it's part of the conclusion.
+
+    - id: lsat-rc-0047
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, horseflies approaching striped coats were observed to
+      options:
+        - text: land on them less often than on plain coats
+          correct: true
+          why: P3 says flies were much less likely to land on striped coats.
+        - text: avoid approaching them altogether, turning away well before they reached the horses
+          trap: contradicts
+          why: Flies approached both kinds of coat.
+        - text: bite through them more easily
+          trap: not_present
+          why: Biting through coats isn't mentioned.
+        - text: carry fewer diseases
+          trap: not_present
+          why: The flies' diseases didn't vary with coat.
+        - text: approach only at night
+          trap: not_present
+          why: Timing of approach isn't mentioned.
+      tldr: They approached but landed less.
+      steps:
+        - label: Locate
+          body: P3 describes the studies.
+        - label: Match
+          body: Less likely to land.
+      takeaway: Watch for answers that exaggerate a finding ("avoid altogether").
+
+    - id: lsat-rc-0048
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The author mentions that lions hunt mostly at dusk and at night in order to
+      options:
+        - text: cast doubt on the hypothesis that stripes confuse predators
+          correct: true
+          why: Stripes would be hard to see in low light, which weakens the confusion hypothesis.
+        - text: explain why zebras live in open grasslands, where they can see predators approaching from far away
+          trap: not_present
+          why: Habitat isn't explained by lions' hunting times.
+        - text: support the insect hypothesis
+          trap: distortion
+          why: It weakens a rival hypothesis but doesn't directly support the insect one.
+        - text: show that lions rarely hunt zebras
+          trap: contradicts
+          why: Lions do hunt zebras; the point concerns visibility.
+        - text: describe how researchers filmed horseflies
+          trap: not_present
+          why: Filming is in P3.
+      tldr: Stripes are hard to see when lions hunt.
+      steps:
+        - label: Locate
+          body: P2, after the confusion hypothesis.
+        - label: Role
+          body: Evidence against that hypothesis.
+      takeaway: A fact introduced with "but" right after a hypothesis is usually evidence against it.
+
+    - id: lsat-rc-0049
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: The passage suggests that selection would be most likely to favor stripes in a population of zebras that
+      options:
+        - text: lives where disease-carrying horseflies are common
+          correct: true
+          why: P3 says this gives a reason selection might favor stripes in such regions.
+        - text: lives where lions hunt during the day, when stripes are most visible to predators
+          trap: distortion
+          why: The passage links stripes to flies, not to daytime hunting.
+        - text: lives in a cool climate
+          trap: not_present
+          why: The cooling hypothesis isn't supported in the passage.
+        - text: is unusually large
+          trap: not_present
+          why: Herd size isn't discussed.
+        - text: has no contact with horses
+          trap: true_irrelevant
+          why: Horses were only the experimental subjects.
+      tldr: Where biting flies are common.
+      steps:
+        - label: Locate
+          body: End of P3.
+        - label: Infer
+          body: Regions with many disease-carrying flies.
+      takeaway: Inference answers often restate a conditional the passage gives.
+
+    - id: lsat-rc-0050
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-extreme-language]
+      difficulty: 4
+      prompt: The author would be most likely to agree with which one of the following statements?
+      options:
+        - text: Support for one function of stripes doesn't show stripes have no other function.
+          correct: true
+          why: P4 says evidence for one function doesn't rule out others.
+        - text: The insect hypothesis has been conclusively proven, and further research on the question would be of little value.
+          trap: too_strong
+          why: The author says the case isn't closed.
+        - text: The confusion hypothesis has been conclusively disproven.
+          trap: too_strong
+          why: The author casts doubt on it without claiming disproof.
+        - text: Dramatic explanations are usually correct.
+          trap: contradicts
+          why: The author says the best-supported explanation isn't always the most dramatic.
+        - text: Experiments on horses tell us nothing about zebras.
+          trap: contradicts
+          why: The author treats the horse studies as informative.
+      tldr: Stripes might do more than one thing.
+      steps:
+        - label: Locate
+          body: P4's caution.
+        - label: Match
+          body: One function doesn't exclude others.
+      takeaway: Moderate claims that echo the author's hedges are usually right.
+
+    - id: lsat-rc-0051
+      type: rc_function
+      kps: [kp-rc-structure]
+      difficulty: 3
+      prompt: Which one of the following best describes the organization of the passage?
+      options:
+        - text: A puzzle is introduced, hypotheses are weighed, one is favored on the evidence, and a general lesson is drawn.
+          correct: true
+          why: This tracks P1 through P4.
+        - text: A theory is stated, defended against objections, and declared proven.
+          trap: too_strong
+          why: The author says the case isn't closed.
+        - text: Two hypotheses are compared, and both are rejected in favor of a third, which the author proposes in the last paragraph.
+          trap: not_present
+          why: The author doesn't propose a new hypothesis.
+        - text: A history of zebra research is presented in chronological order.
+          trap: distortion
+          why: The passage is organized by argument, not chronology.
+        - text: An experiment is described and its methods criticized.
+          trap: not_present
+          why: The methods aren't criticized.
+      tldr: Puzzle, hypotheses, evidence, lesson.
+      steps:
+        - label: Map
+          body: P1 puzzle; P2 obstacles and doubts; P3 evidence; P4 caution and lesson.
+        - label: Match
+          body: Find the description that covers all four.
+      takeaway: Structure answers must fit every paragraph, including the ending.
+
+    - id: lsat-rc-0052
+      type: rc_application
+      kps: [kp-rc-strengthen]
+      difficulty: 5
+      prompt: Which one of the following findings, if true, would most strengthen the insect hypothesis as presented in the passage?
+      options:
+        - text: Across Africa, zebra populations living where biting flies are most common tend to have the boldest stripes.
+          correct: true
+          why: Stripes tracking fly abundance fits the idea that selection by flies favors stripes.
+        - text: Zebras in captivity, where they are kept away from both predators and biting flies, live longer than zebras in the wild.
+          trap: true_irrelevant
+          why: Captive lifespan doesn't link stripes to flies.
+        - text: Lions catch zebras as often as they catch similar prey.
+          trap: restates_premise
+          why: This repeats the evidence against the confusion hypothesis.
+        - text: Horseflies are attracted to warm-bodied animals.
+          trap: too_weak
+          why: This doesn't connect stripes to fly behavior.
+        - text: Some unstriped animals live in fly-rich regions.
+          trap: wrong_direction
+          why: This slightly undercuts the link between flies and stripes.
+      tldr: Stripes tracking fly density supports the hypothesis.
+      steps:
+        - label: Hypothesis
+          body: Flies drove selection for stripes.
+        - label: Strengthen
+          body: Find a pattern only that hypothesis predicts.
+      takeaway: A geographic correlation between a trait and its proposed cause strengthens an evolutionary explanation.
+
+- passage:
+    id: lsat-rc-p09
+    title: Cleaning old paintings
+    domain: humanities
+    paragraphs:
+      - Passage A
+      - >-
+        Over centuries, the varnish that protects an oil painting yellows and
+        darkens, and grime settles on its surface. Conservators who remove these
+        layers often reveal colors far brighter than viewers had known. To some
+        museum visitors the result looks garish, but the objection mistakes
+        familiarity for authenticity. A painting seen for generations through
+        brown varnish has shaped our sense of what old paintings look like; it
+        has not shown us what the painter made. The conservator's task is to
+        recover, as nearly as possible, the surface the artist intended, and
+        where the evidence permits, cleaning is the best way to do so.
+      - Passage B
+      - >-
+        No one wishes to see a masterpiece obscured by dirt. But the case for
+        thorough cleaning assumes we can know what the artist intended, and
+        often we cannot. Painters sometimes applied thin, tinted glazes to soften
+        their colors, and these glazes can be hard to tell apart from later
+        varnish. A conservator who removes too much may erase part of the work
+        itself, and that loss cannot be undone. Because the evidence about an
+        artist's intentions is usually incomplete, a cautious approach, removing
+        grime but leaving uncertain layers in place, is the more responsible
+        course.
+  items:
+    - id: lsat-rc-0053
+      type: rc_comparative
+      kps: [kp-rc-comparative]
+      difficulty: 3
+      prompt: The authors of the two passages would most likely disagree over whether
+      options:
+        - text: conservators can usually tell what surface an artist intended
+          correct: true
+          why: Passage A thinks the evidence often permits recovering it; passage B says the evidence is usually incomplete.
+        - text: dirt and grime should be removed from old paintings
+          trap: wrong_viewpoint
+          why: Both accept removing grime.
+        - text: old paintings yellow over time as their varnish ages and darkens
+          trap: wrong_viewpoint
+          why: Both accept this.
+        - text: museum visitors' preferences should guide conservation
+          trap: not_present
+          why: Passage B doesn't address visitors, and passage A rejects their objection.
+        - text: glazes are the most important part of a painting
+          trap: not_present
+          why: Neither makes this claim.
+      tldr: Can we know the artist's intended surface?
+      steps:
+        - label: A
+          body: Recover the intended surface; cleaning does it.
+        - label: B
+          body: We often can't know it, so be cautious.
+      takeaway: Disagreement questions need a claim both passages address from opposite sides.
+
+    - id: lsat-rc-0054
+      type: rc_comparative
+      kps: [kp-rc-comparative]
+      difficulty: 3
+      prompt: Both passages accept which one of the following?
+      options:
+        - text: Grime on the surface of a painting should be removed.
+          correct: true
+          why: Passage A favors cleaning; passage B says "no one wishes to see a masterpiece obscured by dirt" and endorses removing grime.
+        - text: Thin glazes are usually indistinguishable from varnish, even with the most advanced imaging techniques.
+          trap: half_right
+          why: Only passage B discusses glazes, and it says they "can be" hard to tell apart, not usually.
+        - text: Museum visitors are wrong to find cleaned paintings garish.
+          trap: half_right
+          why: Only passage A makes this claim.
+        - text: Cleaning should be avoided whenever possible.
+          trap: wrong_viewpoint
+          why: Passage A supports cleaning.
+        - text: Artists' intentions don't matter.
+          trap: contradicts
+          why: Both treat intentions as important.
+      tldr: Both accept removing grime.
+      steps:
+        - label: Common ground
+          body: Passage A cleans; passage B removes grime but keeps uncertain layers.
+        - label: Eliminate
+          body: Claims only one passage makes, like the glaze point or the visitors, are out.
+      takeaway: Agreement answers are often the modest point both passages concede.
+
+    - id: lsat-rc-0055
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: In passage A, the remark that the visitors' objection "mistakes familiarity for authenticity" serves to
+      options:
+        - text: suggest that what viewers are used to seeing isn't necessarily what the painter made
+          correct: true
+          why: The author explains that generations of brown varnish shaped expectations, not the original work.
+        - text: argue that museum visitors shouldn't be allowed to see cleaned paintings until conservators have finished every stage of the work
+          trap: not_present
+          why: Access isn't discussed.
+        - text: concede that cleaning damages paintings
+          trap: contradicts
+          why: The author defends cleaning.
+        - text: explain how varnish yellows
+          trap: distortion
+          why: The yellowing is described earlier; this remark addresses the objection.
+        - text: show that old paintings were originally dark
+          trap: contradicts
+          why: The author says the originals were brighter.
+      tldr: Familiar isn't the same as authentic.
+      steps:
+        - label: Locate
+          body: Right after the visitors' objection.
+        - label: Role
+          body: Passage A rebuttal to that objection.
+      takeaway: Passage A phrase that names an error in an objection is the author's rebuttal.
+
+    - id: lsat-rc-0056
+      type: rc_comparative
+      kps: [kp-rc-comparative]
+      difficulty: 4
+      prompt: The author of passage B would most likely respond to passage A's claim that cleaning recovers "the surface the artist intended" by pointing out that
+      options:
+        - text: some layers removed in cleaning may be part of what the artist intended
+          correct: true
+          why: Passage B warns that glazes the artist applied can be mistaken for varnish and removed.
+        - text: artists never intended their paintings to be cleaned, since they expected the varnish to protect the paint forever
+          trap: not_present
+          why: Passage B doesn't claim this.
+        - text: museum visitors prefer darker paintings
+          trap: wrong_viewpoint
+          why: That's the visitors' view, which passage B doesn't adopt.
+        - text: grime is part of the artist's intention
+          trap: contradicts
+          why: Passage B endorses removing grime.
+        - text: varnish doesn't darken over time
+          trap: contradicts
+          why: Passage B doesn't dispute this.
+      tldr: Cleaning may remove the artist's own glazes.
+      steps:
+        - label: A's claim
+          body: Cleaning recovers the intended surface.
+        - label: B's reply
+          body: Some removed layers may be the artist's.
+      takeaway: Predict how one author answers the other by using that author's main reason.
+
+    - id: lsat-rc-0057
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The attitude of the author of passage B toward thorough cleaning is best described as
+      options:
+        - text: wary, because its risks are permanent and the evidence is uncertain
+          correct: true
+          why: Passage B stresses irreversible loss and incomplete evidence and urges caution.
+        - text: hostile to all forms of conservation, including the removal of surface grime and dirt
+          trap: too_strong
+          why: Passage B supports removing grime.
+        - text: enthusiastic, despite minor reservations
+          trap: wrong_direction
+          why: Passage B's reservations are central.
+        - text: indifferent
+          trap: distortion
+          why: Passage B clearly cares about the outcome.
+        - text: amused by its supporters
+          trap: not_present
+          why: No amusement is expressed.
+      tldr: Cautious, not hostile.
+      steps:
+        - label: Evidence
+          body: >-
+            "Cannot be undone"; "cautious approach"; "more responsible."
+        - label: Tone
+          body: Wary.
+      takeaway: Pick moderate tone words unless the author is truly extreme.
+
+    - id: lsat-rc-0058
+      type: rc_comparative
+      kps: [kp-rc-comparative, kp-rc-structure]
+      difficulty: 4
+      prompt: Which one of the following most accurately describes how the two passages relate?
+      options:
+        - text: Passage B questions an assumption that the argument in passage A relies on.
+          correct: true
+          why: Passage A assumes the intended surface can often be known; passage B questions that.
+        - text: Passage B provides new evidence that supports passage A's conclusion, drawn from recent technical studies of paintings.
+          trap: wrong_direction
+          why: Passage B argues for a more cautious approach than passage A.
+        - text: Passage A responds directly to passage B.
+          trap: not_present
+          why: Passage A doesn't address passage B's argument.
+        - text: The passages discuss unrelated topics.
+          trap: contradicts
+          why: Both concern cleaning paintings.
+        - text: Both passages reject cleaning.
+          trap: contradicts
+          why: Passage A favors cleaning.
+      tldr: Passage B challenges passage A's key assumption.
+      steps:
+        - label: A's assumption
+          body: We can know the intended surface.
+        - label: B
+          body: Often we can't.
+      takeaway: Relationship questions often turn on one passage challenging the other's assumption.
+
+    - id: lsat-rc-0059
+      type: rc_application
+      kps: [kp-rc-analogy, kp-rc-comparative]
+      difficulty: 5
+      prompt: Which one of the following practices would the author of passage B be most likely to endorse?
+      options:
+        - text: An editor restoring an old manuscript fixes obvious later errors but keeps uncertain variants in place.
+          correct: true
+          why: Like passage B's approach, it removes clear later additions while preserving what might be original.
+        - text: An editor rewrites an old manuscript in modern language so that it can be read more easily by today's readers.
+          trap: wrong_direction
+          why: This changes the original, the opposite of passage B's caution.
+        - text: An editor removes every passage whose authorship is uncertain.
+          trap: wrong_direction
+          why: Removing uncertain material is what passage B warns against.
+        - text: An editor leaves all later errors in place to preserve history.
+          trap: too_strong
+          why: Passage B favors removing clear additions like grime.
+        - text: An editor publishes the manuscript without examining it.
+          trap: not_present
+          why: Passage B's approach involves careful judgment, not neglect.
+      tldr: Remove the clearly added, keep the uncertain.
+      steps:
+        - label: B's principle
+          body: Remove grime; leave uncertain layers.
+        - label: Match
+          body: Fix clear errors; keep uncertain variants.
+      takeaway: Translate the author's principle into the new domain, keeping both halves.
