@@ -1,0 +1,802 @@
+# LSAT Logical Reasoning: Strengthen questions. Original items written for ApexPrep.
+# The correct option is listed first; the build shuffles answer order.
+
+- id: lsat-lr-0700
+  type: strengthen
+  kps: [kp-lsat-rival-cause, kp-lsat-strengthen-causal]
+  difficulty: 2
+  stimulus: >-
+    After the town library extended its weekend hours, the number of books
+    checked out on weekends rose sharply. The librarian concluded that the
+    longer hours caused the increase.
+  prompt: Which one of the following, if true, most strengthens the librarian's conclusion?
+  options:
+    - text: The library added no new books, programs or promotions that year.
+      correct: true
+      why: It rules out the most obvious rival causes of the rise in weekend checkouts.
+    - text: In a survey taken that year, many patrons said they would prefer the library to open earlier on weekday mornings.
+      trap: out_of_scope
+      why: Preferences about weekday hours say nothing about what caused the weekend increase.
+    - text: Weekday checkouts also rose sharply during the same period.
+      trap: wrong_direction
+      why: A rise across the whole week suggests a cause other than the weekend hours.
+    - text: The town council increased the library's budget specifically to pay staff for the longer weekend hours.
+      trap: true_irrelevant
+      why: How the hours were funded doesn't bear on whether they caused the rise.
+    - text: Some patrons who visit on weekends also visit on weekdays.
+      trap: too_weak
+      why: Overlap between the groups doesn't help show what caused the change.
+  tldr: Ruling out other changes at the same time strengthens the causal claim.
+  steps:
+    - label: Argument
+      body: Hours went up, then checkouts went up, so the hours caused it.
+    - label: Gap
+      body: Something else that changed at the same time could explain the rise.
+    - label: Strengthen
+      body: Eliminate the rival causes.
+  takeaway: To strengthen a causal claim, rule out alternative causes.
+
+- id: lsat-lr-0701
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap]
+  difficulty: 2
+  stimulus: >-
+    Marisol has worked at the bakery longer than anyone else on staff. So she
+    should be the one to train the new employees.
+  prompt: Which one of the following, if true, most strengthens the argument?
+  options:
+    - text: Whoever knows the bakery's procedures best should train new staff, and no one knows them better than its longest-serving employee.
+      correct: true
+      why: It links her long service to the quality that makes someone the right trainer.
+    - text: Marisol has said that she enjoys working at the bakery.
+      trap: out_of_scope
+      why: Enjoying the job doesn't show she's the best choice to train others.
+    - text: Some of the new employees have worked at other bakeries before.
+      trap: true_irrelevant
+      why: The trainees' backgrounds don't tell us who should train them.
+    - text: Several other employees have worked at the bakery for nearly as long as Marisol has, some of them in more than one role.
+      trap: wrong_direction
+      why: If others are close in experience, her edge in seniority matters less.
+    - text: The bakery's owner has trained new employees in the past.
+      trap: irrelevant_comparison
+      why: What the owner did before doesn't show Marisol should do it now.
+  tldr: Connect "longest-serving" to "best trainer."
+  steps:
+    - label: Gap
+      body: Premise is about seniority; conclusion is about who should train. Nothing links them.
+    - label: Strengthen
+      body: Supply the link that seniority brings the knowledge a trainer needs.
+  takeaway: When a premise and conclusion use different ideas, the best strengthener connects them.
+
+- id: lsat-lr-0702
+  type: strengthen
+  kps: [kp-lsat-strengthen-causal]
+  difficulty: 3
+  stimulus: >-
+    Researchers found that office workers who took short walking breaks every
+    hour reported fewer back problems than those who did not. The researchers
+    concluded that hourly walking breaks help prevent back problems.
+  prompt: Which one of the following, if true, most strengthens the researchers' conclusion?
+  options:
+    - text: Before the study, both groups reported back problems at about the same rate.
+      correct: true
+      why: A shared baseline makes it less likely the groups differed for some other reason, such as healthier workers choosing to walk.
+    - text: Some workers who took walking breaks still reported back problems.
+      trap: too_weak
+      why: A preventive effect doesn't have to be perfect, so this neither helps nor hurts much.
+    - text: Workers with back problems were more likely to avoid walking breaks because walking was painful for them.
+      trap: wrong_direction
+      why: This suggests back problems caused fewer walks, the reverse of the conclusion.
+    - text: Walking breaks have also been linked to improved mood among office workers.
+      trap: out_of_scope
+      why: Other benefits of walking don't support the claim about back problems.
+    - text: Office workers today spend considerably more hours sitting at their desks each day than office workers did a decade ago.
+      trap: true_irrelevant
+      why: A general trend in sitting doesn't distinguish the two groups in the study.
+  tldr: Equal starting points rule out the idea that the groups were already different.
+  steps:
+    - label: Argument
+      body: Walkers had fewer back problems, so walking prevents them.
+    - label: Gaps
+      body: Reverse causation or a pre-existing difference between groups.
+    - label: Strengthen
+      body: Show the groups were alike before the walking started.
+  takeaway: A matched baseline is one of the strongest supports for a causal comparison.
+  siblings: [lsat-lr-0700]
+
+- id: lsat-lr-0703
+  type: strengthen
+  kps: [kp-lsat-plan]
+  difficulty: 3
+  stimulus: >-
+    To reduce the number of injuries at its warehouses, a shipping company plans
+    to replace its manual loading carts with motorized ones. Most injuries at
+    the warehouses occur when workers push heavily loaded carts up ramps.
+  prompt: Which one of the following, if true, most strongly supports the prediction that the plan will reduce injuries?
+  options:
+    - text: Motorized carts need no pushing, even on ramps, and take only a day to learn.
+      correct: true
+      why: It shows the plan removes the action that causes most injuries without adding a long learning period.
+    - text: The motorized carts cost more than the manual carts they will replace.
+      trap: out_of_scope
+      why: Cost doesn't affect whether the plan reduces injuries.
+    - text: Several of the company's competitors still use manual carts.
+      trap: irrelevant_comparison
+      why: What competitors do doesn't bear on whether this plan will work.
+    - text: Some injuries at the warehouses occur when workers lift boxes onto shelves.
+      trap: too_narrow
+      why: The plan doesn't address these injuries, so this doesn't support it.
+    - text: Motorized carts can carry heavier loads than manual carts, so workers will need to make fewer trips between the trucks and the shelves.
+      trap: too_weak
+      why: Heavier loads could even raise risk; it doesn't show pushing injuries will fall.
+  tldr: The plan works if motorized carts eliminate the pushing that causes injuries.
+  steps:
+    - label: Plan
+      body: Swap manual carts for motorized ones to cut injuries.
+    - label: Mechanism
+      body: Most injuries come from pushing loaded carts up ramps.
+    - label: Strengthen
+      body: Confirm the new carts remove that pushing without creating a new hazard.
+  takeaway: A plan is strengthened when its mechanism clearly reaches the cause of the problem.
+
+- id: lsat-lr-0704
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap]
+  difficulty: 2
+  stimulus: >-
+    The new highway bypass will reduce traffic in the town center. Currently,
+    most of the trucks that drive through the town center are simply passing
+    through on their way to the port.
+  prompt: Which one of the following, if true, most strengthens the argument?
+  options:
+    - text: For port-bound trucks, the bypass will be faster than the route through town.
+      correct: true
+      why: Trucks passing through will have a reason to switch, which removes them from the center.
+    - text: The town center has more traffic lights than most nearby towns.
+      trap: irrelevant_comparison
+      why: Comparisons with other towns don't show the bypass will draw traffic away.
+    - text: Some residents of the town drive through the center every day.
+      trap: true_irrelevant
+      why: Local drivers aren't the ones the bypass is meant to divert.
+    - text: The bypass will be expensive to build and maintain.
+      trap: out_of_scope
+      why: Cost is irrelevant to whether traffic will decrease.
+    - text: Truck traffic to the port has increased steadily in recent years and is expected to keep growing as the port expands its docks.
+      trap: too_weak
+      why: More port traffic doesn't show those trucks will use the bypass.
+  tldr: Trucks will only leave the center if the bypass is better for them.
+  steps:
+    - label: Gap
+      body: The argument assumes the through-trucks will actually use the bypass.
+    - label: Strengthen
+      body: Give them a reason to use it.
+  takeaway: Many arguments about plans assume people will respond as intended; support that assumption.
+
+- id: lsat-lr-0705
+  type: strengthen
+  kps: [kp-lsat-strengthen-causal, kp-lsat-reverse-causation]
+  difficulty: 4
+  stimulus: >-
+    Children who own pets score higher, on average, on tests of empathy than
+    children who do not. A psychologist argues that caring for a pet develops
+    a child's empathy.
+  prompt: Which one of the following, if true, most strengthens the psychologist's argument?
+  options:
+    - text: Children's empathy scores rose more in the year after their families got a pet than other children's scores rose.
+      correct: true
+      why: Measuring before and after shows the gain followed pet ownership, which counters reverse causation.
+    - text: Families whose children already show a great deal of empathy are more likely than other families to decide to get a pet.
+      trap: wrong_direction
+      why: This suggests empathy leads to pet ownership, which weakens the argument.
+    - text: Children who own dogs score about the same on empathy tests as children who own cats, birds or other small animals.
+      trap: irrelevant_comparison
+      why: The type of pet doesn't address whether owning one builds empathy.
+    - text: Some children who do not own pets score very high on tests of empathy.
+      trap: too_weak
+      why: The claim is about averages, so a few high scorers without pets don't matter.
+    - text: Empathy in childhood is associated with success in adult relationships.
+      trap: out_of_scope
+      why: The value of empathy is not what the argument is trying to establish.
+  tldr: A before-and-after comparison shows the empathy came after the pet.
+  steps:
+    - label: Argument
+      body: Pet owners are more empathetic, so pets build empathy.
+    - label: Gap
+      body: Maybe empathetic families get pets, the reverse direction.
+    - label: Strengthen
+      body: Show empathy rose after getting a pet, compared with a control group.
+  takeaway: Timing evidence (cause first, then effect) answers a reverse-causation worry.
+  siblings: [lsat-lr-0702]
+
+- id: lsat-lr-0706
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap]
+  difficulty: 3
+  stimulus: >-
+    Critic: The museum's new exhibit will attract few visitors. It consists
+    entirely of works by artists who are unknown to the general public.
+  prompt: Which one of the following, if true, most strengthens the critic's argument?
+  options:
+    - text: Visitors choose exhibits largely by whether they recognize the artists.
+      correct: true
+      why: It ties the artists' obscurity to low attendance, which is the gap in the argument.
+    - text: The works in the exhibit were chosen by a respected curator.
+      trap: wrong_direction
+      why: A respected curator, if anything, might draw visitors.
+    - text: The museum has had several popular exhibits in recent years.
+      trap: wrong_direction
+      why: A record of popular exhibits suggests visitors may come anyway.
+    - text: Several of the artists in the exhibit have won prizes awarded by panels of art critics, though none of these prizes is widely publicized.
+      trap: out_of_scope
+      why: Critical recognition isn't the same as recognition by the general public.
+    - text: The exhibit will run for only three months.
+      trap: true_irrelevant
+      why: A short run doesn't show the exhibit will attract few visitors while it's open.
+  tldr: The argument works if unknown names keep visitors away.
+  steps:
+    - label: Gap
+      body: From "artists are unknown" to "few visitors" needs a link.
+    - label: Strengthen
+      body: Show that visitors decide based on name recognition.
+  takeaway: Strengthen answers often supply the general rule connecting the evidence to the prediction.
+  siblings: [lsat-lr-0701]
+
+- id: lsat-lr-0707
+  type: strengthen
+  kps: [kp-lsat-sampling]
+  difficulty: 3
+  stimulus: >-
+    A survey of 400 randomly chosen voters in the district found that 62 percent
+    support building a new public pool. So most voters in the district support
+    the pool.
+  prompt: Which one of the following, if true, most strengthens the argument?
+  options:
+    - text: The survey's respondents resembled the district's voters in age, income and neighborhood.
+      correct: true
+      why: It supports the representativeness of the sample, the main thing the argument depends on.
+    - text: A similar survey conducted in a neighboring district last spring found that only 41 percent of voters there supported a new pool.
+      trap: irrelevant_comparison
+      why: Results in another district don't speak to this district's voters.
+    - text: Many voters who support the pool also support a new library.
+      trap: out_of_scope
+      why: Support for a library is a different issue.
+    - text: The pool would be the first public pool in the district.
+      trap: true_irrelevant
+      why: This is background, not evidence about voters' views.
+    - text: Some survey respondents said they would never use the pool.
+      trap: too_weak
+      why: Not using the pool is compatible with supporting it, and this doesn't affect the sample's reliability.
+  tldr: A survey supports a general claim only if the sample matches the population.
+  steps:
+    - label: Argument
+      body: 62% of a sample support the pool, so most voters do.
+    - label: Gap
+      body: The sample must represent the district.
+    - label: Strengthen
+      body: Confirm the sample resembles the population.
+  takeaway: For survey arguments, representativeness is the first thing to test or support.
+
+- id: lsat-lr-0708
+  type: strengthen
+  kps: [kp-lsat-rival-cause]
+  difficulty: 4
+  stimulus: >-
+    Archaeologist: The pottery found at this site was almost certainly made
+    locally rather than imported. The clay in the pots contains a rare mineral
+    that is also present in the riverbank clay a few kilometers from the site.
+  prompt: Which one of the following, if true, most strengthens the archaeologist's argument?
+  options:
+    - text: No other clay source within trading range contains the mineral.
+      correct: true
+      why: If no other source has the mineral, the local riverbank is the most likely source of the clay.
+    - text: Pottery from the same period, decorated in a very similar style, has been found at several other sites in the region.
+      trap: true_irrelevant
+      why: Other finds don't tell us where this pottery's clay came from.
+    - text: The riverbank clay is easy to dig and shape.
+      trap: too_weak
+      why: Convenience makes local production plausible but doesn't link these pots to that clay.
+    - text: The mineral is also found in clay deposits in a distant region known for exporting pottery.
+      trap: wrong_direction
+      why: This offers an alternative source and weakens the argument.
+    - text: The people who lived at the site also made baskets from local reeds.
+      trap: out_of_scope
+      why: Basket-making doesn't show where the pottery was made.
+  tldr: The mineral points to the local clay only if no other source has it.
+  steps:
+    - label: Argument
+      body: Rare mineral in the pots matches nearby clay, so the pots are local.
+    - label: Gap
+      body: Another source might have the same mineral.
+    - label: Strengthen
+      body: Rule out other sources.
+  takeaway: Matching evidence is strongest when the match is unique.
+
+- id: lsat-lr-0709
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap, kp-lsat-numbers-proportions]
+  difficulty: 4
+  stimulus: >-
+    Last year, the number of bicycle thefts in Riverton fell by 20 percent. The
+    police department credits its new program of free bicycle registration,
+    which helps officers return stolen bicycles and makes them harder to resell.
+  prompt: Which one of the following, if true, most strengthens the police department's position?
+  options:
+    - text: Thefts fell most sharply among the kinds of bicycles most often registered.
+      correct: true
+      why: The drop is concentrated where the program operates, which fits its mechanism and points to the program.
+    - text: Bicycle thefts also fell by about 20 percent last year in several nearby towns that have no registration program of any kind.
+      trap: wrong_direction
+      why: A similar drop elsewhere suggests a cause unrelated to the program.
+    - text: Some registered bicycles were stolen last year.
+      trap: too_weak
+      why: The program needn't prevent every theft to have reduced thefts overall.
+    - text: The registration program was more expensive than the department had expected.
+      trap: out_of_scope
+      why: Cost doesn't bear on whether the program reduced thefts.
+    - text: Most residents of Riverton own at least one bicycle.
+      trap: true_irrelevant
+      why: How common bikes are doesn't explain why thefts fell.
+  tldr: Rule out a smaller bike population and tie the drop to registered bikes.
+  steps:
+    - label: Argument
+      body: Thefts fell after the program began, so the program caused the drop.
+    - label: Gaps
+      body: Fewer bikes, or a regional trend, could explain it.
+    - label: Strengthen
+      body: Show the bike count held steady and the drop matches the program's reach.
+  takeaway: Evidence that the effect is largest where the cause operates most strongly is a powerful strengthener.
+
+- id: lsat-lr-0710
+  type: strengthen
+  kps: [kp-lsat-analogy]
+  difficulty: 3
+  stimulus: >-
+    A city that installed solar panels on all its school roofs cut its schools'
+    electricity costs by 30 percent. Our city should do the same, since it would
+    see similar savings.
+  prompt: Which one of the following, if true, most strengthens the argument?
+  options:
+    - text: The two cities get similar sunlight and pay similar electricity rates.
+      correct: true
+      why: It shows the two cities resemble each other in the ways that determine solar savings.
+    - text: The other city's schools are larger than our city's schools.
+      trap: irrelevant_comparison
+      why: A difference in size, if anything, weakens the analogy.
+    - text: Solar panels have become substantially less expensive to buy and install over the past five years, and prices are still falling.
+      trap: too_weak
+      why: Cheaper panels help a little but don't show savings would be similar.
+    - text: Many residents of our city support renewable energy.
+      trap: out_of_scope
+      why: Support for renewables doesn't affect the size of the savings.
+    - text: The other city also installed solar panels on its libraries.
+      trap: true_irrelevant
+      why: What it did with libraries doesn't bear on our schools' savings.
+  tldr: An analogy is stronger when the two cases share the features that matter.
+  steps:
+    - label: Argument
+      body: It worked there, so it will work here.
+    - label: Gap
+      body: The cities must be alike in relevant ways.
+    - label: Strengthen
+      body: Show they share sunlight and electricity prices.
+  takeaway: Strengthen an analogy by showing the cases match on the factors that produce the result.
+
+- id: lsat-lr-0711
+  type: strengthen
+  kps: [kp-lsat-strengthen-causal]
+  difficulty: 3
+  stimulus: >-
+    Ecologist: The decline of frogs in the valley's ponds is caused by a fungus.
+    Every pond where frogs have declined contains the fungus.
+  prompt: Which one of the following, if true, most strengthens the ecologist's argument?
+  options:
+    - text: The valley's ponds with stable frog populations lack the fungus.
+      correct: true
+      why: The fungus appears where frogs decline and is absent where they don't, so the link is much stronger.
+    - text: The fungus is found in many ponds outside the valley.
+      trap: true_irrelevant
+      why: Its presence elsewhere doesn't show it harms frogs here.
+    - text: The fungus spreads most rapidly in warm weather.
+      trap: out_of_scope
+      why: How it spreads doesn't show it causes the decline.
+    - text: Frogs in many of the valley's ponds also face competition for food from fish that were introduced there two decades ago.
+      trap: wrong_direction
+      why: Introduced fish offer a rival explanation for the decline.
+    - text: The valley's ponds have been studied by ecologists for decades.
+      trap: true_irrelevant
+      why: The length of study doesn't support any particular cause.
+  tldr: The fungus is absent where frogs are fine, so it tracks the decline.
+  steps:
+    - label: Argument
+      body: Fungus is in every declining pond, so fungus causes decline.
+    - label: Gap
+      body: The fungus might be everywhere, including healthy ponds.
+    - label: Strengthen
+      body: Show the fungus is missing where frogs aren't declining.
+  takeaway: A cause is better supported when the effect is absent where the cause is absent.
+  siblings: [lsat-lr-0700]
+
+- id: lsat-lr-0712
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap]
+  difficulty: 3
+  stimulus: >-
+    Editorial: The proposed tax on sugary drinks will improve public health.
+    When the price of a product rises, people buy less of it.
+  prompt: Which one of the following, if true, most strengthens the editorial's argument?
+  options:
+    - text: People who cut back on sugary drinks don't tend to eat more sugar instead.
+      correct: true
+      why: Without substitution, buying fewer sugary drinks actually reduces sugar intake, which links the tax to health.
+    - text: Sugary drinks are popular among teenagers.
+      trap: true_irrelevant
+      why: Popularity doesn't show the tax will improve health.
+    - text: The tax would raise revenue for the city's general budget.
+      trap: out_of_scope
+      why: Revenue isn't the health effect the editorial claims.
+    - text: Many people, especially heavy consumers, will continue to buy sugary drinks after the tax takes effect, though in smaller amounts.
+      trap: too_weak
+      why: The argument only needs purchases to fall, not stop.
+    - text: Diet drinks would also be taxed under the proposal.
+      trap: true_irrelevant
+      why: Taxing diet drinks doesn't strengthen the link from fewer sugary drinks to better health.
+  tldr: Fewer sugary drinks help health only if people don't swap in other sugar.
+  steps:
+    - label: Chain
+      body: Tax raises price, people buy less, health improves.
+    - label: Gap
+      body: People might substitute other sugary foods.
+    - label: Strengthen
+      body: Block the substitution.
+  takeaway: In a chain of reasoning, strengthen the weakest link.
+
+- id: lsat-lr-0713
+  type: strengthen
+  kps: [kp-lsat-rival-cause]
+  difficulty: 4
+  stimulus: >-
+    Sales of the company's flagship laptop dropped by half in the quarter after
+    a rival released a cheaper model with similar features. The company's
+    analyst concluded that the rival's model drew customers away.
+  prompt: Which one of the following, if true, most strengthens the analyst's conclusion?
+  options:
+    - text: Industry-wide laptop sales held steady that quarter.
+      correct: true
+      why: Steady industry sales rule out a general slump, leaving the rival's cheaper model as the likely draw.
+    - text: The company's flagship laptop had been on the market for three years.
+      trap: wrong_direction
+      why: An aging model suggests sales might have dropped anyway.
+    - text: The rival company spent heavily on television and online advertising for its new model during its launch.
+      trap: too_weak
+      why: Advertising alone doesn't show customers switched.
+    - text: Sales of laptops across the industry fell sharply during that quarter.
+      trap: wrong_direction
+      why: An industry-wide drop provides an alternative explanation.
+    - text: The company plans to release a cheaper model of its own next year, with many of the same features as the rival's model.
+      trap: out_of_scope
+      why: Future plans don't explain the past drop.
+  tldr: No market slump, and the rival sold well, so the rival likely took the sales.
+  steps:
+    - label: Argument
+      body: Rival model arrived, our sales halved, so the rival took our customers.
+    - label: Gap
+      body: A general market decline could explain it.
+    - label: Strengthen
+      body: Show the market was stable and the rival gained.
+  takeaway: Ruling out a general trend isolates the proposed cause.
+
+- id: lsat-lr-0714
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap]
+  difficulty: 2
+  stimulus: >-
+    The orchestra should move its summer concerts outdoors. Last summer, many
+    concertgoers complained that the concert hall was too hot.
+  prompt: Which one of the following, if true, most strengthens the argument?
+  options:
+    - text: The outdoor site is shaded and cooler on summer evenings than the hall.
+      correct: true
+      why: It shows the move would address the complaint the argument relies on.
+    - text: Some orchestras in other cities perform outdoors in the summer.
+      trap: irrelevant_comparison
+      why: Others' practice doesn't show this move would fix the heat problem.
+    - text: The concert hall is the oldest building in the city.
+      trap: true_irrelevant
+      why: Its age doesn't support moving the concerts.
+    - text: Many concertgoers praised the hall's acoustics.
+      trap: wrong_direction
+      why: Good acoustics are a reason to stay indoors.
+    - text: Despite the complaints, the orchestra's ticket sales were higher last summer than they had been the summer before.
+      trap: out_of_scope
+      why: Ticket sales don't bear on whether moving outdoors would help.
+  tldr: Moving outdoors helps only if it's cooler outdoors.
+  steps:
+    - label: Gap
+      body: The argument assumes outdoors would solve the heat problem.
+    - label: Strengthen
+      body: Confirm the outdoor site is cooler.
+  takeaway: A proposed fix is supported when it's shown to address the stated problem.
+
+- id: lsat-lr-0715
+  type: strengthen
+  kps: [kp-lsat-strengthen-causal, kp-lsat-rival-cause]
+  difficulty: 5
+  stimulus: >-
+    Hospitals that adopted a new checklist for surgical teams saw their rates
+    of post-surgical infection fall by a quarter over two years. Health
+    officials concluded that the checklist reduced infections. Critics noted
+    that hospitals choosing to adopt the checklist were generally those already
+    investing in safety improvements.
+  prompt: Which one of the following, if true, most strengthens the health officials' conclusion against the critics' objection?
+  options:
+    - text: Hospitals that regulators required to adopt the checklist saw a similar decline.
+      correct: true
+      why: Mandated adopters didn't select themselves, so their similar drop suggests the checklist itself made the difference.
+    - text: The hospitals that adopted the checklist already had lower infection rates than other hospitals before they adopted it.
+      trap: wrong_direction
+      why: This supports the critics' view that these hospitals were already different.
+    - text: Surgical teams at the adopting hospitals reported that the checklist took only a few minutes to complete before each operation.
+      trap: out_of_scope
+      why: Ease of use doesn't show the checklist reduced infections.
+    - text: Infection rates fell in some hospitals that did not adopt the checklist.
+      trap: wrong_direction
+      why: Declines without the checklist point to other causes.
+    - text: The checklist was developed by a team of experienced surgeons.
+      trap: too_weak
+      why: Expert authorship doesn't answer the self-selection objection.
+  tldr: Hospitals forced to adopt it improved too, so self-selection doesn't explain the drop.
+  steps:
+    - label: Objection
+      body: The adopters chose themselves and were already improving safety.
+    - label: Answer it
+      body: Find adopters who didn't choose. If they improved too, the checklist gets credit.
+  takeaway: Self-selection is answered by evidence from cases where the cause was assigned, not chosen.
+  siblings: [lsat-lr-0702]
+
+- id: lsat-lr-0716
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap]
+  difficulty: 3
+  stimulus: >-
+    Manager: We should switch our customer support to a chat-based system. Our
+    customers are increasingly young, and young people prefer to communicate by
+    text rather than by phone.
+  prompt: Which one of the following, if true, most strengthens the manager's argument?
+  options:
+    - text: Customers are more satisfied when support comes in the form they prefer.
+      correct: true
+      why: >-
+        It connects customer preference to a reason for the switch: better satisfaction.
+    - text: Chat-based systems are used by several of the company's competitors.
+      trap: irrelevant_comparison
+      why: Competitors' choices don't show the switch suits these customers.
+    - text: Some young customers have called the support line in the past year, and most of their calls were resolved quickly.
+      trap: too_weak
+      why: A few calls don't show anything about which system is better.
+    - text: The company's older customers prefer phone support.
+      trap: wrong_direction
+      why: This is a reason against switching entirely to chat.
+    - text: Training staff in the chat system would take several weeks.
+      trap: out_of_scope
+      why: Training time isn't evidence about whether the switch is a good idea.
+  tldr: Preference matters only if meeting it improves support.
+  steps:
+    - label: Gap
+      body: From "customers prefer text" to "we should switch" needs a link to the business goal.
+    - label: Strengthen
+      body: Show that matching preference improves satisfaction.
+  takeaway: Recommendations need a link between the facts given and the goal being served.
+  siblings: [lsat-lr-0706]
+
+- id: lsat-lr-0717
+  type: strengthen
+  kps: [kp-lsat-strengthen-causal]
+  difficulty: 4
+  stimulus: >-
+    Botanist: The unusually early flowering of cherry trees in the park this
+    spring was caused by the warm winter. Cherry trees begin to flower once
+    they have accumulated enough warm days after their winter dormancy.
+  prompt: Which one of the following, if true, most strengthens the botanist's argument?
+  options:
+    - text: Nearby cherry trees that had a normal winter flowered at the usual time.
+      correct: true
+      why: Similar trees without the warm winter didn't flower early, isolating the winter as the cause.
+    - text: Cherry trees are among the first trees to flower each spring.
+      trap: true_irrelevant
+      why: Their usual earliness doesn't explain this year's unusual timing.
+    - text: The park's cherry trees were planted more than fifty years ago.
+      trap: out_of_scope
+      why: The trees' age doesn't bear on the cause of this year's early flowering.
+    - text: Several other species of flowering trees in the park, including magnolias and plums, also flowered unusually early this spring.
+      trap: too_weak
+      why: It fits the botanist's account but is also consistent with other causes.
+    - text: The park's gardeners began a new fertilizing schedule last fall.
+      trap: wrong_direction
+      why: A new fertilizing schedule is a possible rival cause.
+  tldr: A comparison case without a warm winter flowered on time.
+  steps:
+    - label: Argument
+      body: Warm winter, then early flowering, so warmth caused it.
+    - label: Strengthen
+      body: Show trees that lacked the warm winter didn't flower early.
+  takeaway: A control case that lacks the cause and lacks the effect strongly supports causation.
+  siblings: [lsat-lr-0711]
+
+- id: lsat-lr-0718
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap, kp-lsat-scope-shift]
+  difficulty: 4
+  stimulus: >-
+    In a study of patients at one clinic, those who took the new allergy
+    medication reported fewer symptoms than those who took the standard one.
+    Therefore, the new medication would be more effective than the standard one
+    for allergy sufferers throughout the country.
+  prompt: Which one of the following, if true, most strengthens the argument?
+  options:
+    - text: The clinic's patients have the kinds of allergies typical nationwide.
+      correct: true
+      why: It closes the gap between the clinic's patients and allergy sufferers nationwide.
+    - text: The clinic has treated allergy patients for many years.
+      trap: true_irrelevant
+      why: Experience doesn't show its patients represent the country.
+    - text: The new medication costs more than the standard one.
+      trap: out_of_scope
+      why: Price doesn't bear on effectiveness.
+    - text: Some patients who took the new medication reported side effects.
+      trap: out_of_scope
+      why: Side effects are a separate question from reducing symptoms.
+    - text: The clinic is located in a region whose pollen counts are unusually high for much of the year.
+      trap: wrong_direction
+      why: An unusual region makes its patients less representative.
+  tldr: Results from one clinic generalize only if its patients are typical.
+  steps:
+    - label: Shift
+      body: Evidence about one clinic, conclusion about the whole country.
+    - label: Strengthen
+      body: Show the clinic's patients represent the national population.
+  takeaway: When the conclusion is broader than the evidence, show the evidence group is representative.
+
+- id: lsat-lr-0719
+  type: strengthen
+  kps: [kp-lsat-plan]
+  difficulty: 4
+  stimulus: >-
+    To attract more customers, a café plans to cut the price of its coffee by
+    a third. The owner reasons that the lower price will draw enough new
+    customers to increase the café's total profits.
+  prompt: Which one of the following, if true, most supports the owner's reasoning?
+  options:
+    - text: Most coffee buyers also buy food, which earns the café a high profit.
+      correct: true
+      why: New coffee customers bring high-margin food sales, so profits can rise even with cheaper coffee.
+    - text: The café's coffee is already cheaper than the coffee sold at most of the other cafés in the neighborhood.
+      trap: wrong_direction
+      why: If the coffee is already cheap, a further cut may draw few new customers.
+    - text: Customers have praised the café's coffee for its quality.
+      trap: too_weak
+      why: Quality is already priced in; it doesn't show a price cut will raise profit.
+    - text: The café's rent will increase next year.
+      trap: out_of_scope
+      why: Higher rent doesn't support the plan's effect on profits.
+    - text: Some customers visit the café only on weekends.
+      trap: true_irrelevant
+      why: Visiting patterns don't show the cut will increase profits.
+  tldr: Cheaper coffee can raise profits if it brings in profitable food sales.
+  steps:
+    - label: Plan
+      body: Cut coffee prices to draw customers and raise profit.
+    - label: Gap
+      body: Each coffee now earns less, so something must make up the loss.
+    - label: Strengthen
+      body: New customers also buy high-profit items.
+  takeaway: Profit plans that cut prices need a volume or cross-sales story to work.
+  siblings: [lsat-lr-0703]
+
+- id: lsat-lr-0720
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap]
+  difficulty: 3
+  stimulus: >-
+    Historian: The letter attributed to the general was probably written by his
+    secretary. The letter contains several phrases that appear frequently in the
+    secretary's own diary.
+  prompt: Which one of the following, if true, most strengthens the historian's argument?
+  options:
+    - text: None of the general's many surviving letters uses those phrases.
+      correct: true
+      why: If the phrases are distinctive of the secretary and absent from the general's writing, they point to the secretary.
+    - text: The general often dictated his letters to the secretary.
+      trap: wrong_direction
+      why: If he dictated, the phrases could still be the general's, so authorship stays his.
+    - text: The secretary kept a diary for more than twenty years.
+      trap: true_irrelevant
+      why: The diary's length doesn't make the phrases more distinctive.
+    - text: The letter was found among the general's personal papers.
+      trap: out_of_scope
+      why: Where the letter was kept says little about who wrote it.
+    - text: Many other secretaries of the period used similar phrases in the letters they wrote for their employers.
+      trap: wrong_direction
+      why: Common phrases are weak evidence of a particular author.
+  tldr: The phrases point to the secretary only if the general didn't use them.
+  steps:
+    - label: Argument
+      body: Phrases match the secretary's diary, so the secretary wrote it.
+    - label: Gap
+      body: The general might have used them too.
+    - label: Strengthen
+      body: Show the general never used them.
+  takeaway: Shared features identify a source only when they're distinctive of it.
+
+- id: lsat-lr-0721
+  type: strengthen
+  kps: [kp-lsat-rival-cause]
+  difficulty: 3
+  stimulus: >-
+    Since the company began offering employees flexible work hours, the number
+    of sick days taken has declined. The human resources director concludes that
+    flexible hours have reduced employee illness.
+  prompt: Which one of the following, if true, most strengthens the director's conclusion?
+  options:
+    - text: The sick-day policy and the staff size stayed the same.
+      correct: true
+      why: It rules out a policy change or a smaller staff as explanations for fewer sick days.
+    - text: Employees who use flexible hours report greater job satisfaction than employees who keep to the standard schedule.
+      trap: too_weak
+      why: Satisfaction doesn't establish that illness fell.
+    - text: Around the same time, the company began requiring a doctor's note for every sick day.
+      trap: wrong_direction
+      why: A stricter note rule is a rival explanation for fewer sick days.
+    - text: Flexible hours are common at companies in the same industry.
+      trap: irrelevant_comparison
+      why: Industry practice doesn't show what caused this company's decline.
+    - text: Some employees who use flexible hours still take sick days.
+      trap: too_weak
+      why: A decline doesn't require that sick days disappear.
+  tldr: With policy and staffing unchanged, the hours remain the best explanation.
+  steps:
+    - label: Argument
+      body: Flexible hours, then fewer sick days, so less illness.
+    - label: Gap
+      body: Policy changes or fewer employees could explain the drop.
+    - label: Strengthen
+      body: Rule those out.
+  takeaway: Holding other conditions constant is how you strengthen before-and-after arguments.
+  siblings: [lsat-lr-0700]
+
+- id: lsat-lr-0722
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap]
+  difficulty: 5
+  stimulus: >-
+    Philosopher: Some argue that because a work of art can be appreciated
+    without knowing who made it, the artist's intentions are irrelevant to the
+    work's meaning. But we cannot understand irony in a painting without some
+    sense of what the painter meant to convey. So the artist's intentions are
+    sometimes relevant to a work's meaning.
+  prompt: Which one of the following, if true, most strengthens the philosopher's argument?
+  options:
+    - text: A painting's irony is part of its meaning.
+      correct: true
+      why: If irony belongs to the meaning, and irony needs the painter's intent, then intent is sometimes relevant to meaning.
+    - text: Most viewers who look at paintings in museums fail to notice irony in them.
+      trap: out_of_scope
+      why: How often viewers notice irony doesn't affect whether intent is relevant to meaning.
+    - text: Some artists have written explanations of their own works.
+      trap: true_irrelevant
+      why: The existence of explanations doesn't show intent shapes meaning.
+    - text: A work of art can be appreciated without knowing who made it.
+      trap: restates_premise
+      why: This repeats the opposing view's premise and does nothing for the philosopher.
+    - text: Every painting expresses its painter's intentions.
+      trap: too_strong
+      why: Expressing intentions isn't the same as those intentions mattering to meaning.
+  tldr: Irony must count as part of meaning for the argument to reach its conclusion.
+  steps:
+    - label: Premise
+      body: Understanding irony requires knowing what the painter meant.
+    - label: Conclusion
+      body: Intentions are sometimes relevant to meaning.
+    - label: Gap
+      body: Irony has to be part of the work's meaning.
+  takeaway: When a premise is about X and the conclusion about Y, show that X is a kind of Y.
+  siblings: [lsat-lr-0701]

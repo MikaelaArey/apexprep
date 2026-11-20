@@ -1,0 +1,70 @@
+# LSAT concept cards added with the 2026-11 LR and RC expansion.
+
+- id: kp-lsat-strengthen-gap
+  section: LR
+  title: Strengthening by closing the gap
+  front: What does the best Strengthen answer usually do?
+  back: >-
+    It closes the gap between the premises and the conclusion, often by stating
+    part of the missing assumption. It doesn't have to prove the conclusion, just
+    make it more likely.
+
+- id: kp-lsat-principle-justify
+  section: LR
+  title: A principle that justifies
+  front: What must a principle do to justify an argument?
+  back: >-
+    Its condition must fit the facts in the premises, and its result must be the
+    conclusion. A principle about a different situation, or one that leads to a
+    weaker or different result, doesn't justify it.
+
+- id: kp-lsat-why-test
+  section: LR
+  title: The "why" test
+  front: Two claims in an argument look like conclusions. How do you tell which is the main one?
+  back: >-
+    Put "because" between them. The main conclusion is the claim the other one
+    gives a reason for, the one that's supported but supports nothing else.
+
+- id: kp-lsat-opposing-view
+  section: LR
+  title: The view being answered
+  front: An argument opens with "Some people claim..." or "It is often said...". What role does that claim usually play?
+  back: >-
+    It's usually the position the author goes on to reject. The author's own
+    conclusion often follows a contrast word like "but" or "however."
+
+- id: kp-lsat-scope-shift
+  section: LR
+  title: Scope shift
+  front: The evidence is about one group or thing, and the conclusion is about another. What's the flaw?
+  back: >-
+    A scope shift. Evidence about city drivers, last year or one product line
+    doesn't by itself support a claim about all drivers, next year or the whole
+    company.
+
+- id: kp-lsat-relative-absolute
+  section: LR
+  title: Better isn't the same as good
+  front: An argument moves from "X is better than Y" to "X is good." What's wrong?
+  back: >-
+    A comparison only ranks things. X can beat Y and still be bad, and something
+    worse than Y can still be good enough. The same goes for "more" versus "many."
+
+- id: kp-rc-detail
+  section: RC
+  title: Detail questions
+  front: How do you answer "According to the passage..." questions?
+  back: >-
+    Find the line first. The answer restates what the passage says, often in
+    different words. Answers that reuse the passage's words but change the claim
+    are traps.
+
+- id: kp-rc-tone
+  section: RC
+  title: The author's attitude
+  front: How strong is the author's attitude usually?
+  back: >-
+    Usually moderate: qualified approval, measured skepticism, cautious
+    optimism. Pick extreme words such as "scornful" or "unreserved" only when
+    the passage is just as strong.

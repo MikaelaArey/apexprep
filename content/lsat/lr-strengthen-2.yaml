@@ -1,0 +1,815 @@
+# LSAT Logical Reasoning: Strengthen questions, part 2. Original items written for ApexPrep.
+# The correct option is listed first; the build shuffles answer order.
+
+- id: lsat-lr-0723
+  type: strengthen
+  kps: [kp-lsat-strengthen-causal]
+  difficulty: 3
+  stimulus: >-
+    Nutritionist: People who drink green tea daily have lower blood pressure, on
+    average, than people who don't. A compound in green tea relaxes blood
+    vessels, so drinking green tea lowers blood pressure.
+  prompt: Which one of the following, if true, most strengthens the nutritionist's argument?
+  options:
+    - text: Daily green tea drinkers do not differ from other people in diet, exercise or salt intake.
+      correct: true
+      why: It rules out the lifestyle differences that could otherwise explain the lower blood pressure.
+    - text: Green tea contains less caffeine than coffee, and caffeine can raise blood pressure in people who rarely consume it.
+      trap: irrelevant_comparison
+      why: The argument compares tea drinkers with everyone else, not with coffee drinkers, and this doesn't show tea itself lowers pressure.
+    - text: Some people who drink green tea every day still have high blood pressure.
+      trap: too_weak
+      why: The claim concerns averages, so individual exceptions don't matter much.
+    - text: Black tea is more popular than green tea in most countries.
+      trap: out_of_scope
+      why: Popularity has nothing to do with the effect on blood pressure.
+    - text: People with high blood pressure are often advised by doctors to avoid all caffeinated drinks, including tea.
+      trap: wrong_direction
+      why: This suggests high blood pressure leads people to avoid tea, a reverse-causation explanation.
+  tldr: If tea drinkers are otherwise similar, the tea is the likely cause.
+  steps:
+    - label: Argument
+      body: Tea drinkers have lower pressure, and a compound could explain why.
+    - label: Gap
+      body: Tea drinkers may differ in other healthy habits.
+    - label: Strengthen
+      body: Show the groups match on those habits.
+  takeaway: Correlations between groups are strengthened by showing the groups are otherwise alike.
+  siblings: [lsat-lr-0702]
+
+- id: lsat-lr-0724
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap]
+  difficulty: 3
+  stimulus: >-
+    Council member: We should not renew our contract with the waste-collection
+    company. Over the past year, complaints from residents about missed pickups
+    have tripled.
+  prompt: Which one of the following, if true, most strengthens the council member's argument?
+  options:
+    - text: The increase in complaints reflects an increase in missed pickups, not a new, easier way of filing complaints.
+      correct: true
+      why: It confirms that the complaints track a real decline in the company's performance.
+    - text: The waste-collection company has served the town for more than fifteen years and was praised in a survey taken five years ago.
+      trap: wrong_direction
+      why: A long, praised record is, if anything, a reason to keep the company.
+    - text: Some residents complain about missed pickups even when the pickups were made on schedule.
+      trap: wrong_direction
+      why: Unfounded complaints make the complaint count less reliable as evidence.
+    - text: Several nearby towns use the same waste-collection company.
+      trap: true_irrelevant
+      why: Other towns' use of the company says nothing about its recent performance here.
+    - text: The town's population grew by about two percent over the past year.
+      trap: too_weak
+      why: Slight growth neither explains nor confirms a tripling of complaints.
+  tldr: Complaints matter only if they reflect real missed pickups.
+  steps:
+    - label: Argument
+      body: Complaints tripled, so drop the company.
+    - label: Gap
+      body: The rise could reflect easier complaining, not worse service.
+    - label: Strengthen
+      body: Confirm the complaints track real failures.
+  takeaway: When evidence is a count of reports, check that the reports track the real thing.
+
+- id: lsat-lr-0725
+  type: strengthen
+  kps: [kp-lsat-strengthen-causal]
+  difficulty: 4
+  stimulus: >-
+    Geologist: The unusual layer of iridium-rich clay found worldwide in rocks
+    of the same age was deposited by a large asteroid impact. Asteroids
+    typically contain far more iridium than Earth's crust does.
+  prompt: Which one of the following, if true, most strengthens the geologist's argument?
+  options:
+    - text: The layer contains quartz grains fractured in a way only sudden, extreme pressure produces.
+      correct: true
+      why: Shock-fractured quartz is independent evidence of a violent impact, which supports the geologist's explanation.
+    - text: Volcanic eruptions can bring iridium from deep within the Earth to the surface.
+      trap: wrong_direction
+      why: Volcanism offers a rival source for the iridium.
+    - text: Iridium is one of the rarest elements in Earth's crust and is used in some industrial processes.
+      trap: true_irrelevant
+      why: Its rarity is already implied, and its industrial use is beside the point.
+    - text: Rocks of the same age in a few places lack the iridium-rich layer, possibly because of later erosion.
+      trap: too_weak
+      why: A few gaps with a possible explanation neither help nor hurt much.
+    - text: Some scientists believe the layer was deposited over many thousands of years.
+      trap: wrong_direction
+      why: A slow deposition is hard to square with a single sudden impact.
+  tldr: A second, independent sign of impact supports the impact explanation.
+  steps:
+    - label: Argument
+      body: Iridium-rich layer, and asteroids are iridium-rich, so an impact made it.
+    - label: Gap
+      body: Another source could explain the iridium.
+    - label: Strengthen
+      body: Add evidence that only an impact would produce.
+  takeaway: Independent evidence that fits only the proposed cause is a strong strengthener.
+
+- id: lsat-lr-0726
+  type: strengthen
+  kps: [kp-lsat-plan]
+  difficulty: 3
+  stimulus: >-
+    A school district plans to improve students' attendance by starting high
+    school classes an hour later. Surveys show that many high school students
+    miss morning classes because they oversleep.
+  prompt: Which one of the following, if true, most strongly supports the district's plan?
+  options:
+    - text: When classes begin later, students who oversleep don't simply go to bed later to make up the difference.
+      correct: true
+      why: If bedtimes stay put, a later start gives students more sleep and fewer missed mornings.
+    - text: Some parents worry that a later start will conflict with after-school jobs and sports practices.
+      trap: out_of_scope
+      why: Scheduling worries don't show whether attendance would improve.
+    - text: Elementary schools in the district already start an hour later than the high schools do.
+      trap: irrelevant_comparison
+      why: Elementary schedules say nothing about whether a later start helps teenagers attend.
+    - text: Students who miss morning classes tend to have lower grades.
+      trap: true_irrelevant
+      why: The cost of absence doesn't show the plan will reduce it.
+    - text: Bus routes for the high schools would need to be redesigned to accommodate the later start.
+      trap: out_of_scope
+      why: Logistics don't bear on whether the plan improves attendance.
+  tldr: Later starts help only if students don't shift their sleep later too.
+  steps:
+    - label: Plan
+      body: Start later so oversleepers get to class.
+    - label: Gap
+      body: Students might stay up later and oversleep anyway.
+    - label: Strengthen
+      body: Show bedtimes don't shift.
+  takeaway: Plans can fail when people adapt in ways that cancel the change; ruling that out strengthens them.
+  siblings: [lsat-lr-0703]
+
+- id: lsat-lr-0727
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap]
+  difficulty: 4
+  stimulus: >-
+    Economist: Raising the minimum wage in this region will not significantly
+    reduce employment. Most minimum-wage jobs here are in restaurants and
+    grocery stores, which cannot move their operations elsewhere.
+  prompt: Which one of the following, if true, most strengthens the economist's argument?
+  options:
+    - text: These employers are unlikely to replace workers with machines if wages rise.
+      correct: true
+      why: Employers that can't relocate could still cut jobs by automating, and this closes off that route.
+    - text: Some minimum-wage workers in the region hold more than one job at a time.
+      trap: true_irrelevant
+      why: Multiple jobs don't bear on whether employers will cut positions.
+    - text: Raising the minimum wage would substantially increase the incomes of many low-wage households in the region, especially those with children.
+      trap: out_of_scope
+      why: A benefit of the raise doesn't show it won't cost jobs.
+    - text: Manufacturing employers in the region frequently move production to areas with lower wages.
+      trap: irrelevant_comparison
+      why: Manufacturers aren't the main minimum-wage employers in the argument.
+    - text: Restaurants in the region already struggle to find enough workers to stay open full-time.
+      trap: too_weak
+      why: A labor shortage hints at resilience but doesn't rule out cuts after the raise.
+  tldr: Unable to move is not enough; employers also mustn't cut jobs another way.
+  steps:
+    - label: Argument
+      body: Employers can't relocate, so jobs won't be lost.
+    - label: Gap
+      body: They could cut jobs without moving, such as by automating.
+    - label: Strengthen
+      body: Close that alternative.
+  takeaway: An argument that rules out one way something could happen is strengthened by ruling out the others.
+
+- id: lsat-lr-0728
+  type: strengthen
+  kps: [kp-lsat-rival-cause]
+  difficulty: 3
+  stimulus: >-
+    In the five years since the state lowered its highway speed limit, highway
+    fatalities have declined by 15 percent. Officials argue that the lower
+    speed limit saved lives.
+  prompt: Which one of the following, if true, most strengthens the officials' argument?
+  options:
+    - text: The number of miles driven on the state's highways did not decrease during those five years.
+      correct: true
+      why: If driving didn't decline, fewer fatalities can't be explained by less driving.
+    - text: Neighboring states that did not lower their speed limits saw a similar decline in highway fatalities.
+      trap: wrong_direction
+      why: A similar decline without the change suggests another cause.
+    - text: Cars built in the past five years have more safety features than older cars.
+      trap: wrong_direction
+      why: Safer cars are a rival explanation for the decline.
+    - text: Many drivers in the state ignore the speed limit at least occasionally.
+      trap: too_weak
+      why: Occasional speeding doesn't show the limit had no effect.
+    - text: The lower speed limit was opposed by several trucking companies.
+      trap: out_of_scope
+      why: Opposition to the law doesn't show its effect on fatalities.
+  tldr: If people drove just as much, less driving can't explain the drop.
+  steps:
+    - label: Argument
+      body: Limit fell, then deaths fell, so the limit saved lives.
+    - label: Gap
+      body: Less driving or safer cars could explain it.
+    - label: Strengthen
+      body: Rule out the drop in driving.
+  takeaway: Holding exposure constant (miles driven, people at risk) supports a causal claim about rates.
+  siblings: [lsat-lr-0700]
+
+- id: lsat-lr-0729
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap]
+  difficulty: 2
+  stimulus: >-
+    The hiking club should cancel Saturday's trip to Eagle Peak. The forecast
+    calls for heavy rain on Saturday.
+  prompt: Which one of the following, if true, most strengthens the argument?
+  options:
+    - text: The trail to Eagle Peak becomes dangerously slippery in heavy rain.
+      correct: true
+      why: It explains why rain makes the trip a bad idea, linking the forecast to cancellation.
+    - text: The hiking club has made the trip to Eagle Peak every year for a decade.
+      trap: true_irrelevant
+      why: Tradition doesn't bear on whether this trip should be canceled.
+    - text: Some members of the club enjoy hiking in light rain and own good rain gear.
+      trap: wrong_direction
+      why: This suggests rain might not ruin the trip.
+    - text: Weather forecasts for the region have sometimes been wrong.
+      trap: wrong_direction
+      why: Doubting the forecast weakens the case for canceling.
+    - text: Eagle Peak offers the best views of any trail within a day's drive of the city.
+      trap: out_of_scope
+      why: The views don't show whether the trip should go ahead in rain.
+  tldr: Rain matters if it makes the trail unsafe.
+  steps:
+    - label: Gap
+      body: Rain is forecast; the argument needs a reason rain makes the trip unwise.
+    - label: Strengthen
+      body: Show rain makes the trail dangerous.
+  takeaway: A strengthener often explains why the evidence matters to the decision.
+
+- id: lsat-lr-0730
+  type: strengthen
+  kps: [kp-lsat-strengthen-causal]
+  difficulty: 4
+  stimulus: >-
+    Biologist: Birds of this species that live in cities sing at a higher pitch
+    than those in the countryside. I believe city birds raise their pitch so
+    that their songs can be heard over the low-frequency rumble of traffic.
+  prompt: Which one of the following, if true, most strengthens the biologist's hypothesis?
+  options:
+    - text: Within the city, birds near busy roads sing at a higher pitch than birds in quiet parks.
+      correct: true
+      why: Pitch tracks traffic noise even within the city, which fits the noise explanation and not other city-versus-country differences.
+    - text: City birds of this species have larger territories, on average, than country birds of the species.
+      trap: out_of_scope
+      why: Territory size doesn't relate to the noise hypothesis.
+    - text: Country birds of this species sing more often in the early morning than in the afternoon.
+      trap: true_irrelevant
+      why: Daily timing doesn't explain the pitch difference.
+    - text: Other species of birds that live in cities have not changed the pitch of their songs.
+      trap: wrong_direction
+      why: If traffic noise drove the change, other city species might be expected to show it too.
+    - text: Higher-pitched songs require more energy to produce than lower-pitched songs.
+      trap: too_weak
+      why: The energy cost doesn't show why city birds would pay it.
+  tldr: Pitch rises with traffic noise even inside the city.
+  steps:
+    - label: Hypothesis
+      body: Traffic noise drives the higher pitch.
+    - label: Strengthen
+      body: Show the effect varies with noise itself, not just with city versus country.
+  takeaway: A dose-response pattern (more cause, more effect) strongly supports a causal hypothesis.
+  siblings: [lsat-lr-0711]
+
+- id: lsat-lr-0731
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap, kp-lsat-necessary-vs-sufficient]
+  difficulty: 4
+  stimulus: >-
+    Lawyer: My client could not have committed the burglary. The burglary
+    occurred between 10 and 11 p.m., and my client was seen at a restaurant
+    across town at 10:30 p.m.
+  prompt: Which one of the following, if true, most strengthens the lawyer's argument?
+  options:
+    - text: The restaurant is more than an hour's drive from the burglary site.
+      correct: true
+      why: With the site over an hour away, someone at the restaurant at 10:30 couldn't also have been at the site between 10 and 11.
+    - text: The client has no previous criminal record.
+      trap: too_weak
+      why: A clean record doesn't make it impossible for the client to have done it.
+    - text: The witness who saw the client at the restaurant is the client's close friend.
+      trap: wrong_direction
+      why: A biased witness weakens the alibi.
+    - text: The burglary was committed by someone who knew the victim's alarm code.
+      trap: true_irrelevant
+      why: This narrows suspects only if the client didn't know the code, which isn't stated.
+    - text: Several other burglaries occurred in the same neighborhood that month.
+      trap: out_of_scope
+      why: Other burglaries don't affect the client's alibi.
+  tldr: The alibi works only if the client couldn't get there in time.
+  steps:
+    - label: Argument
+      body: Client was elsewhere at 10:30, so couldn't have done it.
+    - label: Gap
+      body: The client might have gone there before or after 10:30.
+    - label: Strengthen
+      body: Show there wasn't enough time either way.
+  takeaway: An alibi is only as strong as the impossibility it creates.
+
+- id: lsat-lr-0732
+  type: strengthen
+  kps: [kp-lsat-sampling]
+  difficulty: 3
+  stimulus: >-
+    Readers of a cooking magazine were asked to rate a new brand of olive oil.
+    Most rated it excellent. The magazine concluded that home cooks generally
+    will like the oil.
+  prompt: Which one of the following, if true, most strengthens the magazine's conclusion?
+  options:
+    - text: The raters tasted the oil unlabeled, and their tastes resemble those of home cooks generally.
+      correct: true
+      why: Unlabeled tasting removes brand bias, and similar tastes let the result generalize to home cooks.
+    - text: The magazine has a larger readership than any other cooking magazine.
+      trap: too_weak
+      why: A large readership doesn't make it representative.
+    - text: The olive oil is more expensive than most other brands on the market, and it is sold mainly in specialty food shops.
+      trap: out_of_scope
+      why: Price doesn't show home cooks will like the taste.
+    - text: Readers of the magazine cook at home more often, and with more expensive ingredients, than most people do.
+      trap: wrong_direction
+      why: It suggests the readers differ from home cooks generally.
+    - text: The magazine has published recipes using olive oil for many years.
+      trap: true_irrelevant
+      why: Its recipe history doesn't support the generalization.
+  tldr: Unbiased ratings from representative tasters support the generalization.
+  steps:
+    - label: Argument
+      body: Readers liked it, so home cooks will.
+    - label: Gaps
+      body: Readers may differ from home cooks, and brand may bias ratings.
+    - label: Strengthen
+      body: Address both.
+  takeaway: Survey conclusions are strengthened by representative samples and unbiased measurement.
+  siblings: [lsat-lr-0707]
+
+- id: lsat-lr-0733
+  type: strengthen
+  kps: [kp-lsat-rival-cause]
+  difficulty: 5
+  stimulus: >-
+    Medical researcher: Patients who received the new physical therapy program
+    after knee surgery recovered faster than patients who received standard
+    therapy. However, the patients in the new program were assigned to it by
+    their surgeons. So it is possible that surgeons chose patients they
+    expected to recover quickly. Still, I believe the program itself sped
+    recovery.
+  prompt: Which one of the following, if true, most strengthens the researcher's belief?
+  options:
+    - text: Surgeons predicted no faster recoveries for the patients they assigned to the new program.
+      correct: true
+      why: If surgeons didn't expect faster recoveries from the patients they chose, selection on expected recovery can't explain the result.
+    - text: The new program involves more hours of therapy each week than the standard program, and patients reported that it was more demanding.
+      trap: too_weak
+      why: More therapy is a possible mechanism, but it doesn't answer the selection worry.
+    - text: Some patients in the new program recovered more slowly than the average patient in the standard program.
+      trap: too_weak
+      why: Variation among individuals is expected and doesn't address the selection problem.
+    - text: The surgeons who assigned patients to the new program had helped design it.
+      trap: wrong_direction
+      why: Designers have reason to pick promising patients, which deepens the selection worry.
+    - text: Physical therapy after knee surgery is widely recommended by doctors.
+      trap: out_of_scope
+      why: General endorsement of therapy doesn't favor the new program.
+  tldr: The surgeons didn't expect their picks to do better, so selection isn't the explanation.
+  steps:
+    - label: Worry
+      body: Surgeons might have chosen fast healers for the new program.
+    - label: Answer
+      body: Show the chosen patients weren't expected to heal faster.
+  takeaway: When an argument concedes a selection problem, the strengthener defuses that specific problem.
+  siblings: [lsat-lr-0715]
+
+- id: lsat-lr-0734
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap]
+  difficulty: 3
+  stimulus: >-
+    Columnist: Our city's parks department should hire more gardeners. Over the
+    past decade, the area of parkland in the city has doubled, while the number
+    of gardeners has stayed the same.
+  prompt: Which one of the following, if true, most strengthens the columnist's argument?
+  options:
+    - text: The parks are now visibly less well maintained than they were ten years ago.
+      correct: true
+      why: It shows the staffing gap has produced a real problem that more gardeners would address.
+    - text: Most of the new parkland consists of wild meadows and woodland that need little regular care from gardeners.
+      trap: wrong_direction
+      why: Low-maintenance land wouldn't need many more gardeners.
+    - text: The parks department's budget has grown by about ten percent over the decade.
+      trap: too_weak
+      why: A modest budget increase neither shows the need nor that hiring is affordable.
+    - text: Gardeners in the city are paid more than gardeners in surrounding towns.
+      trap: irrelevant_comparison
+      why: Pay comparisons don't bear on whether more gardeners are needed.
+    - text: Many residents use the city's parks on weekends.
+      trap: true_irrelevant
+      why: Park use doesn't show maintenance is falling short.
+  tldr: Twice the land with the same staff matters if the parks are suffering.
+  steps:
+    - label: Argument
+      body: More land, same staff, so hire more.
+    - label: Gap
+      body: The current staff might still be enough.
+    - label: Strengthen
+      body: Show maintenance has declined.
+  takeaway: A ratio that has changed supports action only if the change has consequences.
+
+- id: lsat-lr-0735
+  type: strengthen
+  kps: [kp-lsat-strengthen-causal, kp-lsat-reverse-causation]
+  difficulty: 4
+  stimulus: >-
+    Students who participate in their school's debate team earn higher grades
+    in English than other students do. The debate coach argues that debate
+    training improves students' writing.
+  prompt: Which one of the following, if true, most strengthens the coach's argument?
+  options:
+    - text: Students' English grades typically rise after they join the debate team.
+      correct: true
+      why: Grades rising after joining suggests debate came first and the improvement followed.
+    - text: Students with high English grades are more likely to be invited to join the debate team.
+      trap: wrong_direction
+      why: This supports reverse causation, which weakens the argument.
+    - text: The debate team practices for several hours each week.
+      trap: too_weak
+      why: Practice time alone doesn't show the training improves writing.
+    - text: Some debate team members earn low grades in mathematics.
+      trap: out_of_scope
+      why: Math grades aren't the subject of the argument.
+    - text: The school's English teachers have praised the debate program.
+      trap: too_weak
+      why: Praise isn't evidence that debate improved writing.
+  tldr: Grades rising after joining show the order of cause and effect.
+  steps:
+    - label: Argument
+      body: Debaters get better English grades, so debate improves writing.
+    - label: Gap
+      body: Good writers may simply be the ones who join.
+    - label: Strengthen
+      body: Show grades rose after joining.
+  takeaway: Before-and-after data within the same people counters reverse causation.
+  siblings: [lsat-lr-0705]
+
+- id: lsat-lr-0736
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap]
+  difficulty: 4
+  stimulus: >-
+    The ancient city was abandoned because its water supply failed. Excavations
+    show that the city's main canal filled with silt in the same decade the
+    city was abandoned.
+  prompt: Which one of the following, if true, most strengthens the argument?
+  options:
+    - text: The canal, never cleared, was the city's only significant water source.
+      correct: true
+      why: If the canal was the only source and stayed blocked, its silting means the water supply failed.
+    - text: Many other ancient cities in the region were abandoned during the same century, some of them after long wars with their neighbors.
+      trap: too_weak
+      why: A regional pattern might point to a shared cause, but it doesn't link this city to water failure.
+    - text: The city's population had been growing steadily before it was abandoned.
+      trap: true_irrelevant
+      why: Prior growth doesn't explain why the city was abandoned.
+    - text: Evidence of a large fire has been found in the city's central market.
+      trap: wrong_direction
+      why: A fire is a rival explanation for the abandonment.
+    - text: Silt was common in the river that fed the canal.
+      trap: restates_premise
+      why: That the canal filled with silt is already given; this adds no link to the water supply failing.
+  tldr: A silted canal means a failed water supply only if the canal was the only source and stayed blocked.
+  steps:
+    - label: Argument
+      body: Canal silted up as the city emptied, so water failure caused it.
+    - label: Gaps
+      body: Other water sources, or clearing the canal, could have saved the city.
+    - label: Strengthen
+      body: Close both gaps.
+  takeaway: A coincidence in timing becomes a cause when the alternatives are closed off.
+
+- id: lsat-lr-0737
+  type: strengthen
+  kps: [kp-lsat-analogy]
+  difficulty: 3
+  stimulus: >-
+    A study found that mice given a certain dietary supplement lived longer than
+    mice that were not. A supplement company argues that the supplement will
+    extend human lifespans too.
+  prompt: Which one of the following, if true, most strengthens the company's argument?
+  options:
+    - text: The supplement works by slowing a cellular process that humans share with mice.
+      correct: true
+      why: A shared mechanism makes it more likely the effect carries over from mice to people.
+    - text: Mice in the study that received the supplement were also more active.
+      trap: true_irrelevant
+      why: Activity in mice doesn't show the effect transfers to humans.
+    - text: Many people already take dietary supplements, and the supplement is sold in pharmacies throughout the country.
+      trap: out_of_scope
+      why: How widely supplements are used doesn't show this one extends human life.
+    - text: The mice in the study were fed an unusually low-calorie diet.
+      trap: wrong_direction
+      why: An unusual diet raises doubts about whether the result generalizes.
+    - text: The study was funded by the supplement company.
+      trap: wrong_direction
+      why: Possible bias weakens confidence in the result.
+  tldr: A shared mechanism justifies extending results from mice to humans.
+  steps:
+    - label: Argument
+      body: Works in mice, so it will work in humans.
+    - label: Gap
+      body: Mice and humans may differ in the relevant way.
+    - label: Strengthen
+      body: Show the relevant mechanism is shared.
+  takeaway: Animal-to-human arguments rest on shared mechanisms.
+  siblings: [lsat-lr-0710]
+
+- id: lsat-lr-0738
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap]
+  difficulty: 3
+  stimulus: >-
+    Publisher: Our new edition of the textbook will sell well. The previous
+    edition was the best-selling textbook in its field, and the new edition
+    keeps all of its features while adding updated examples.
+  prompt: Which one of the following, if true, most strengthens the publisher's argument?
+  options:
+    - text: The previous edition sold well because of its features, not because it lacked competition.
+      correct: true
+      why: If the features made it sell, a new edition that keeps them should sell well too.
+    - text: Several new competing textbooks have been published since the previous edition appeared.
+      trap: wrong_direction
+      why: More competition makes strong sales less certain.
+    - text: The new edition will be priced slightly higher than the previous edition.
+      trap: wrong_direction
+      why: A higher price, if anything, could hurt sales.
+    - text: The authors of the textbook are respected professors who have taught the subject for many years at several well-known universities.
+      trap: too_weak
+      why: Respected authors were true of the previous edition too and don't show the new one will sell.
+    - text: Most textbooks are revised every few years.
+      trap: true_irrelevant
+      why: How often textbooks are revised doesn't bear on sales.
+  tldr: The new edition sells well only if the old one's success came from features it keeps.
+  steps:
+    - label: Argument
+      body: The old edition sold best, and the new one keeps its features.
+    - label: Gap
+      body: The old one's success might have come from weak competition.
+    - label: Strengthen
+      body: Credit its features.
+  takeaway: Past success predicts future success only if the cause of that success remains.
+
+- id: lsat-lr-0739
+  type: strengthen
+  kps: [kp-lsat-strengthen-causal]
+  difficulty: 4
+  stimulus: >-
+    In regions where farmers began planting a new drought-resistant variety of
+    wheat, average wheat yields rose by 18 percent over the next three years.
+    Agricultural officials attribute the rise to the new variety.
+  prompt: Which one of the following, if true, most strengthens the officials' attribution?
+  options:
+    - text: Rainfall in those regions was about the same as in the previous three years.
+      correct: true
+      why: Unchanged weather rules out better rainfall as the explanation for higher yields.
+    - text: In regions where farmers kept planting older varieties, yields also rose by about 18 percent.
+      trap: wrong_direction
+      why: Equal gains without the new variety point to another cause.
+    - text: The new variety of wheat is more expensive to plant than older varieties.
+      trap: out_of_scope
+      why: Cost doesn't bear on whether the variety raised yields.
+    - text: Farmers who planted the new variety also began using a new, more effective fertilizer.
+      trap: wrong_direction
+      why: The fertilizer is a rival explanation.
+    - text: The new variety was developed by a university research program.
+      trap: true_irrelevant
+      why: Its origin says nothing about its effect on yields.
+  tldr: Rainfall stayed the same, so better weather didn't raise yields.
+  steps:
+    - label: Argument
+      body: New variety, then higher yields.
+    - label: Gap
+      body: Weather or other practices might have changed.
+    - label: Strengthen
+      body: Show conditions were otherwise the same.
+  takeaway: For before-and-after claims, rule out changes in background conditions.
+  siblings: [lsat-lr-0717]
+
+- id: lsat-lr-0740
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap]
+  difficulty: 5
+  stimulus: >-
+    Ethicist: Some say that because a promise made under pressure is not freely
+    given, it creates no obligation. But a person who promises to repay a loan
+    because a bank insists on a written promise is under pressure, and that
+    person is clearly obligated to repay. So pressure alone does not cancel an
+    obligation created by a promise.
+  prompt: Which one of the following, if true, most strengthens the ethicist's argument?
+  options:
+    - text: A bank's insistence on a written promise is the kind of pressure the opposing view means.
+      correct: true
+      why: The counterexample defeats the opposing view only if the bank's pressure is the sort that view says cancels obligation.
+    - text: Most people who borrow money from banks repay their loans on time.
+      trap: out_of_scope
+      why: Repayment rates don't bear on whether the promise creates an obligation.
+    - text: Promises made under threat of violence create no obligation.
+      trap: wrong_direction
+      why: This concedes that some pressure does cancel obligations, which isn't what the ethicist needs.
+    - text: Banks insist on written promises because spoken promises are hard to prove in court.
+      trap: true_irrelevant
+      why: The reason for written promises doesn't affect the argument.
+    - text: A person who borrows money is obligated to repay it whether or not a promise is made.
+      trap: wrong_direction
+      why: If the obligation comes from borrowing, not the promise, the example doesn't show the promise created the obligation.
+  tldr: The counterexample works only if the bank's pressure counts as the relevant kind.
+  steps:
+    - label: Structure
+      body: The ethicist offers a counterexample to the claim that pressure cancels promissory obligation.
+    - label: Gap
+      body: The opponent could say bank pressure isn't real pressure.
+    - label: Strengthen
+      body: Confirm the example fits the opposing view's terms.
+  takeaway: A counterexample only refutes a claim if it truly falls under that claim.
+  siblings: [lsat-lr-0722]
+
+- id: lsat-lr-0741
+  type: strengthen
+  kps: [kp-lsat-plan]
+  difficulty: 3
+  stimulus: >-
+    To reduce litter on its beaches, a coastal town plans to place many more
+    trash cans along the shore. Town officials say that most litterers drop
+    trash because no trash can is nearby.
+  prompt: Which one of the following, if true, most strengthens the officials' expectation that the plan will reduce litter?
+  options:
+    - text: The town will empty the new cans often enough that they won't overflow.
+      correct: true
+      why: Overflowing cans would spill trash onto the beach, so regular emptying keeps the plan from backfiring.
+    - text: Beach visitors in the town are mostly tourists who come for a single day and are unfamiliar with local rules about litter.
+      trap: too_weak
+      why: Being unfamiliar with rules doesn't show whether more cans will reduce litter.
+    - text: Trash cans in the town are made from recycled materials.
+      trap: out_of_scope
+      why: What the cans are made of doesn't affect litter.
+    - text: Some residents think the beaches look less attractive with many trash cans.
+      trap: out_of_scope
+      why: Appearance doesn't bear on whether litter will decrease.
+    - text: Litter has increased on the town's beaches over the past several years.
+      trap: restates_premise
+      why: This describes the problem rather than supporting the solution.
+  tldr: More cans help only if they don't overflow onto the beach.
+  steps:
+    - label: Plan
+      body: More cans, less litter, because litterers lack nearby cans.
+    - label: Risk
+      body: Full cans could add to the litter.
+    - label: Strengthen
+      body: Show the cans will be maintained.
+  takeaway: Removing a way the plan could backfire strengthens it.
+  siblings: [lsat-lr-0726]
+
+- id: lsat-lr-0742
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap]
+  difficulty: 2
+  stimulus: >-
+    Our team should hire Dev as the new project manager. Dev successfully
+    managed three projects of similar size at his last company.
+  prompt: Which one of the following, if true, most strengthens the argument?
+  options:
+    - text: The projects at Dev's last company required the same skills as the projects our team manages.
+      correct: true
+      why: It ties his past success to the demands of this job.
+    - text: Dev is well liked by his former colleagues and has a reputation for punctuality.
+      trap: too_weak
+      why: Being liked and punctual doesn't show he'll manage these projects well.
+    - text: Our team has had three project managers in the past five years.
+      trap: true_irrelevant
+      why: Turnover history doesn't bear on whether Dev is the right choice.
+    - text: Dev's last company was larger than ours.
+      trap: irrelevant_comparison
+      why: Company size alone doesn't show his experience transfers.
+    - text: Several other candidates have also managed projects of similar size.
+      trap: wrong_direction
+      why: Equally qualified rivals make the case for Dev specifically weaker.
+  tldr: Past success predicts this job if the jobs demand the same skills.
+  steps:
+    - label: Gap
+      body: Success elsewhere matters only if the work is comparable.
+    - label: Strengthen
+      body: Show the skills match.
+  takeaway: Track records transfer when the conditions match.
+  siblings: [lsat-lr-0738]
+
+- id: lsat-lr-0743
+  type: strengthen
+  kps: [kp-lsat-rival-cause]
+  difficulty: 4
+  stimulus: >-
+    Astronomer: The star's brightness dims slightly every 37 days for about a
+    day. This is best explained by a planet passing in front of the star each
+    time it completes an orbit.
+  prompt: Which one of the following, if true, most strengthens the astronomer's explanation?
+  options:
+    - text: Each dip has the same depth and length, and the star shows no other variability.
+      correct: true
+      why: Regular, identical dips with no other variability fit a transiting planet and rule out the star's own fluctuations.
+    - text: Astronomers have found that many stars in the same region of the galaxy have one or more planets orbiting them.
+      trap: too_weak
+      why: Planets being common makes the explanation plausible but doesn't single it out here.
+    - text: Some stars dim irregularly because of changes on their surfaces.
+      trap: wrong_direction
+      why: This points to a rival explanation.
+    - text: The star is about the same size as the Sun.
+      trap: true_irrelevant
+      why: Size alone doesn't support a transit explanation.
+    - text: The telescope used to observe the star was recently upgraded to improve its sensitivity.
+      trap: out_of_scope
+      why: Better equipment doesn't explain the pattern.
+  tldr: Identical, regular dips and no other variability point to a transit.
+  steps:
+    - label: Explanation
+      body: A planet's orbit causes the regular dimming.
+    - label: Alternative
+      body: The star itself might vary.
+    - label: Strengthen
+      body: Show the pattern fits an orbit and the star is otherwise stable.
+  takeaway: Evidence that fits the explanation's predictions and rules out the rival is the best strengthener.
+  siblings: [lsat-lr-0708]
+
+- id: lsat-lr-0744
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap, kp-lsat-relative-absolute]
+  difficulty: 4
+  stimulus: >-
+    Of the three proposals for the new bridge, the suspension design has the
+    lowest estimated cost. So the city should choose the suspension design.
+  prompt: Which one of the following, if true, most strengthens the argument?
+  options:
+    - text: All three designs meet the city's safety and traffic requirements equally well.
+      correct: true
+      why: If the designs are equal in what matters besides cost, the cheapest is the best choice.
+    - text: The suspension design would take longer to build than either of the other designs.
+      trap: wrong_direction
+      why: A longer build is a drawback of the suspension design.
+    - text: The city has built a suspension bridge before.
+      trap: too_weak
+      why: Past experience helps a little but doesn't show this choice is best.
+    - text: Cost estimates for bridge projects are often exceeded.
+      trap: wrong_direction
+      why: If estimates are unreliable, the lowest estimate is less meaningful.
+    - text: The other two designs were submitted by firms with more experience.
+      trap: wrong_direction
+      why: More experienced firms suggest the other designs might be better.
+  tldr: Cheapest wins only if the options are otherwise equal.
+  steps:
+    - label: Argument
+      body: Lowest cost, so choose it.
+    - label: Gap
+      body: The cheaper option might be worse in other ways.
+    - label: Strengthen
+      body: Show the options are equal in everything else.
+  takeaway: Choosing by one factor is justified when the options are equal on the others.
+
+- id: lsat-lr-0745
+  type: strengthen
+  kps: [kp-lsat-strengthen-causal]
+  difficulty: 3
+  stimulus: >-
+    A company found that employees who completed its voluntary time-management
+    workshop met more of their deadlines afterward. The company concluded that
+    the workshop improved employees' time management.
+  prompt: Which one of the following, if true, most strengthens the company's conclusion?
+  options:
+    - text: Employees who signed up but were turned away because it was full didn't improve.
+      correct: true
+      why: Those who wanted to attend but didn't serve as a comparison group with similar motivation, and they didn't improve.
+    - text: The employees who chose to attend the workshop were already among the company's most motivated.
+      trap: wrong_direction
+      why: Motivated volunteers might have improved anyway, which weakens the conclusion.
+    - text: The workshop lasted only one afternoon.
+      trap: too_weak
+      why: A short workshop can still be effective; this neither helps nor hurts much.
+    - text: The company's deadlines were less demanding in the months after the workshop.
+      trap: wrong_direction
+      why: Easier deadlines offer a rival explanation.
+    - text: Participants rated the workshop highly in an anonymous survey.
+      trap: too_weak
+      why: Liking the workshop doesn't show it improved performance.
+  tldr: Equally motivated non-attendees didn't improve, so the workshop gets credit.
+  steps:
+    - label: Argument
+      body: Attendees met more deadlines afterward.
+    - label: Gaps
+      body: Volunteers may be more motivated; other conditions may have changed.
+    - label: Strengthen
+      body: Compare with people who wanted to attend but couldn't.
+  takeaway: A waitlist group is a natural control for self-selection.
+  siblings: [lsat-lr-0715]

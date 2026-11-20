@@ -1,0 +1,782 @@
+# LSAT Logical Reasoning: Strengthen questions, part 3. Original items written for ApexPrep.
+# The correct option is listed first; the build shuffles answer order.
+
+- id: lsat-lr-0746
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap]
+  difficulty: 3
+  stimulus: >-
+    Film critic: The director's new film will win over audiences who disliked
+    her previous one. Most complaints about the earlier film concerned its
+    slow pace, and the new film is less than half as long.
+  prompt: Which one of the following, if true, most strengthens the critic's argument?
+  options:
+    - text: The new film's shorter length comes from tighter pacing, not from cutting the action scenes.
+      correct: true
+      why: Being shorter answers the complaint only if the film actually moves faster.
+    - text: The director's previous film won several awards from critics' associations, though it did poorly at the box office.
+      trap: true_irrelevant
+      why: Awards for the earlier film don't show the new one fixes the audience's complaint.
+    - text: Some viewers who liked the previous film found its pace relaxing.
+      trap: out_of_scope
+      why: The argument concerns those who disliked it, not those who liked it.
+    - text: The new film was shot on a smaller budget than the earlier one.
+      trap: true_irrelevant
+      why: Budget doesn't bear on pacing or audience response.
+    - text: Long films have become less common in recent years, as studios try to fit more screenings into each day at theaters.
+      trap: too_weak
+      why: An industry trend doesn't show this film fixes the pacing problem.
+  tldr: Shorter fixes "slow" only if the film is actually faster-paced.
+  steps:
+    - label: Argument
+      body: The complaint was slow pace; the new film is shorter.
+    - label: Gap
+      body: Short isn't the same as fast-paced.
+    - label: Strengthen
+      body: Link the shorter length to quicker pacing.
+  takeaway: Watch for a near-synonym doing the work; the strengthener confirms the two match.
+
+- id: lsat-lr-0747
+  type: strengthen
+  kps: [kp-lsat-rival-cause]
+  difficulty: 4
+  stimulus: >-
+    Over the past decade, the number of reported cases of a certain tick-borne
+    disease in the state has tripled. Public health officials conclude that the
+    disease has become much more common.
+  prompt: Which one of the following, if true, most strengthens the officials' conclusion?
+  options:
+    - text: The tests and reporting rules for the disease haven't changed in that decade.
+      correct: true
+      why: Unchanged testing and reporting rule out the possibility that more cases are just being detected.
+    - text: Doctors in the state have become much more familiar with the disease's symptoms through a recent training campaign.
+      trap: wrong_direction
+      why: Better recognition suggests more cases are being caught, not that more people are sick.
+    - text: The disease can be treated effectively with antibiotics if caught early.
+      trap: out_of_scope
+      why: Treatability doesn't bear on whether the disease is more common.
+    - text: Ticks that carry the disease are found in every county of the state.
+      trap: too_weak
+      why: Widespread ticks don't show the number of infections has risen.
+    - text: The disease is more common in rural areas than in cities.
+      trap: irrelevant_comparison
+      why: Where the disease is common doesn't show it's increasing.
+  tldr: More reports reflect more disease only if detection hasn't changed.
+  steps:
+    - label: Argument
+      body: Reported cases tripled, so the disease is more common.
+    - label: Gap
+      body: Better detection could raise reports without more disease.
+    - label: Strengthen
+      body: Show detection stayed the same.
+  takeaway: A rise in reported cases may reflect a rise in reporting; ruling that out strengthens the claim.
+
+- id: lsat-lr-0748
+  type: strengthen
+  kps: [kp-lsat-strengthen-causal]
+  difficulty: 3
+  stimulus: >-
+    Plants grown in the greenhouse under red light grew taller than identical
+    plants grown under blue light. The horticulturist concluded that red light
+    promotes stem growth in these plants.
+  prompt: Which one of the following, if true, most strengthens the horticulturist's conclusion?
+  options:
+    - text: Both groups of plants received the same amounts of water, nutrients and light intensity.
+      correct: true
+      why: With everything else equal, the color of the light is the remaining explanation.
+    - text: The plants under blue light had darker, thicker leaves than the plants under red light by the end of the experiment.
+      trap: true_irrelevant
+      why: Leaf differences don't strengthen the claim about stem growth.
+    - text: Red light is more common in sunlight at dawn and dusk.
+      trap: out_of_scope
+      why: When red light occurs in nature doesn't bear on this experiment.
+    - text: The plants under red light were placed nearer the greenhouse's heaters.
+      trap: wrong_direction
+      why: Warmth is a rival explanation for faster growth.
+    - text: Some plants under red light grew no taller than the average plant under blue light.
+      trap: too_weak
+      why: Individual variation is expected and doesn't affect the average result.
+  tldr: Controlled conditions leave light color as the cause.
+  steps:
+    - label: Argument
+      body: Red-light plants grew taller, so red light promotes growth.
+    - label: Strengthen
+      body: Show nothing else differed between the groups.
+  takeaway: In an experiment, equal conditions isolate the variable being tested.
+  siblings: [lsat-lr-0717]
+
+- id: lsat-lr-0749
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap]
+  difficulty: 4
+  stimulus: >-
+    Some say the new law requiring cyclists to wear helmets has failed, since
+    the number of cycling injuries reported to hospitals has not fallen. But the
+    law is working: the share of those injuries that are head injuries has
+    dropped sharply.
+  prompt: Which one of the following, if true, most strengthens the argument that the law is working?
+  options:
+    - text: The law was meant mainly to reduce head injuries, which are cyclists' most serious injuries.
+      correct: true
+      why: If the law's goal is fewer serious head injuries, the drop shows it's succeeding even if total injuries are flat.
+    - text: More people have started cycling since the law took effect, especially in the city's central districts.
+      trap: too_weak
+      why: More cyclists could explain steady injury totals, but it doesn't show the law is working.
+    - text: Some cyclists do not obey the helmet law.
+      trap: too_weak
+      why: Imperfect compliance doesn't undermine or support the claim much.
+    - text: Helmets are inexpensive and widely available.
+      trap: out_of_scope
+      why: Price and availability don't bear on whether the law is working.
+    - text: Cycling injuries are more common in summer than in winter.
+      trap: true_irrelevant
+      why: Seasonal patterns don't affect the argument.
+  tldr: If the law's goal is fewer head injuries, the drop means it's working.
+  steps:
+    - label: Dispute
+      body: Critics look at total injuries; the arguer looks at head injuries.
+    - label: Gap
+      body: Head injuries must be what the law is meant to reduce.
+    - label: Strengthen
+      body: Say so.
+  takeaway: Whether a policy "works" depends on its goal; tying the evidence to the goal strengthens the claim.
+
+- id: lsat-lr-0750
+  type: strengthen
+  kps: [kp-lsat-sampling, kp-lsat-scope-shift]
+  difficulty: 3
+  stimulus: >-
+    Of the employees who responded to the company's email survey, 80 percent
+    said they were satisfied with their benefits. So most of the company's
+    employees are satisfied with their benefits.
+  prompt: Which one of the following, if true, most strengthens the argument?
+  options:
+    - text: Nearly every employee responded to the survey.
+      correct: true
+      why: With almost everyone responding, the sample is essentially the whole workforce.
+    - text: The company has recently improved its health benefits and added a retirement plan for part-time workers.
+      trap: too_weak
+      why: Improvements make satisfaction plausible but don't make the survey representative.
+    - text: Employees who are satisfied with their benefits are more likely than others to reply to surveys.
+      trap: wrong_direction
+      why: If satisfied employees answer more often, the survey overstates satisfaction.
+    - text: The survey also asked employees about their satisfaction with their managers.
+      trap: true_irrelevant
+      why: Other survey questions don't affect this result's reliability.
+    - text: Other companies in the same industry offer similar benefits.
+      trap: irrelevant_comparison
+      why: Other companies' benefits don't bear on this survey's representativeness.
+  tldr: A near-complete response rate removes the worry about who answered.
+  steps:
+    - label: Argument
+      body: 80% of respondents are satisfied, so most employees are.
+    - label: Gap
+      body: Respondents might differ from non-respondents.
+    - label: Strengthen
+      body: Show nearly everyone responded.
+  takeaway: Response bias disappears when nearly everyone responds.
+  siblings: [lsat-lr-0732]
+
+- id: lsat-lr-0751
+  type: strengthen
+  kps: [kp-lsat-strengthen-causal]
+  difficulty: 5
+  stimulus: >-
+    Psychologist: People who keep a daily gratitude journal report greater
+    happiness than people who don't. But this is not just because happy people
+    are more inclined to keep such journals. Keeping a gratitude journal
+    actually increases happiness.
+  prompt: Which one of the following, if true, most strengthens the psychologist's argument?
+  options:
+    - text: In a study, randomly chosen people who were asked to keep gratitude journals became happier than those asked to keep ordinary diaries.
+      correct: true
+      why: Random assignment removes self-selection, and the diary group controls for the act of writing itself.
+    - text: People who stop keeping gratitude journals often report being less happy afterward.
+      trap: too_weak
+      why: Stopping might itself follow from becoming unhappy, so the direction is unclear.
+    - text: Many self-help books recommend keeping a gratitude journal.
+      trap: out_of_scope
+      why: Popular advice isn't evidence that the practice works.
+    - text: Happy people are more likely than unhappy people to take up new daily habits.
+      trap: wrong_direction
+      why: This supports the self-selection explanation the psychologist rejects.
+    - text: Most people who start gratitude journals keep them for less than a month.
+      trap: true_irrelevant
+      why: How long people keep journals doesn't show the journals cause happiness.
+  tldr: A randomized study with a writing control isolates the journal's effect.
+  steps:
+    - label: Argument
+      body: Journals cause happiness, not the reverse.
+    - label: Strengthen
+      body: Find evidence where people didn't choose to journal.
+    - label: Bonus
+      body: The diary group rules out writing in general as the cause.
+  takeaway: Random assignment is the cleanest answer to "maybe the effect caused the behavior."
+  siblings: [lsat-lr-0705]
+
+- id: lsat-lr-0752
+  type: strengthen
+  kps: [kp-lsat-plan]
+  difficulty: 4
+  stimulus: >-
+    A city plans to reduce the number of stray cats by trapping them,
+    sterilizing them and returning them to where they were caught. Officials
+    predict the stray population will shrink over the next several years.
+  prompt: Which one of the following, if true, most strongly supports the officials' prediction?
+  options:
+    - text: The program will reach most of the strays, and few new cats join the population from outside.
+      correct: true
+      why: A shrinking population needs most strays to stop breeding and few newcomers to replace them.
+    - text: Sterilized cats tend to be less aggressive toward other cats.
+      trap: out_of_scope
+      why: Behavior doesn't affect whether the population shrinks.
+    - text: Volunteers have offered to help trap cats in several neighborhoods, though most have no experience handling animals.
+      trap: too_weak
+      why: Some volunteer help doesn't show the program will reach enough cats.
+    - text: Residents frequently abandon unwanted pet cats in the city's parks and alleys.
+      trap: wrong_direction
+      why: A steady supply of new cats would offset the program.
+    - text: Stray cats in the city live, on average, only a few years.
+      trap: too_weak
+      why: Short lives help only if the cats don't breed or get replaced.
+  tldr: The population shrinks if most cats stop breeding and few new ones arrive.
+  steps:
+    - label: Plan
+      body: Sterilize strays so they stop breeding.
+    - label: Gaps
+      body: Unreached cats keep breeding; new cats arrive.
+    - label: Strengthen
+      body: Close both gaps.
+  takeaway: Population plans depend on reach and on inflow; supporting both strengthens them.
+  siblings: [lsat-lr-0741]
+
+- id: lsat-lr-0753
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap]
+  difficulty: 3
+  stimulus: >-
+    Collector: This painting must be a forgery. The canvas it is painted on was
+    manufactured using a process invented decades after the artist died.
+  prompt: Which one of the following, if true, most strengthens the collector's argument?
+  options:
+    - text: The painting was not transferred onto a new canvas after it was made.
+      correct: true
+      why: Old paintings are sometimes moved to new canvases, and ruling that out leaves forgery as the explanation.
+    - text: The artist's paintings sell for very high prices, which gives forgers a strong motive to copy them.
+      trap: too_weak
+      why: A motive for forgery doesn't show this painting is one.
+    - text: The painting's style closely resembles the artist's known works.
+      trap: wrong_direction
+      why: A close match in style, if anything, suggests it's genuine.
+    - text: Several of the artist's genuine works have been damaged by poor storage.
+      trap: true_irrelevant
+      why: Damage to other works doesn't bear on this painting.
+    - text: The process used to make the canvas is still in use today.
+      trap: true_irrelevant
+      why: That the process is still used doesn't affect when this canvas was made.
+  tldr: A later canvas means forgery unless the paint was moved to it.
+  steps:
+    - label: Argument
+      body: The canvas postdates the artist, so the painting is fake.
+    - label: Gap
+      body: The original might have been transferred to a newer canvas.
+    - label: Strengthen
+      body: Rule out the transfer.
+  takeaway: Strengtheners often rule out the one innocent explanation of damning evidence.
+  siblings: [lsat-lr-0720]
+
+- id: lsat-lr-0754
+  type: strengthen
+  kps: [kp-lsat-strengthen-causal, kp-lsat-numbers-proportions]
+  difficulty: 4
+  stimulus: >-
+    Since a ban on smoking in restaurants took effect, the city's restaurants
+    have earned more in total revenue. A restaurant association concludes that
+    the ban did not hurt restaurant business.
+  prompt: Which one of the following, if true, most strengthens the association's conclusion?
+  options:
+    - text: Restaurant revenue grew faster in the city than in similar cities without a ban.
+      correct: true
+      why: Comparing with similar cities without a ban controls for general economic growth.
+    - text: The city's population and average income grew rapidly during the same period, especially in neighborhoods with many restaurants.
+      trap: wrong_direction
+      why: Growth in people and income could explain higher revenue despite harm from the ban.
+    - text: Many restaurant owners initially opposed the ban.
+      trap: out_of_scope
+      why: Prior opposition doesn't show whether the ban hurt business.
+    - text: Some restaurants in the city closed after the ban took effect.
+      trap: too_weak
+      why: Some closures happen in any period and don't decide the question.
+    - text: Nonsmokers outnumber smokers among the city's residents.
+      trap: too_weak
+      why: This makes the result plausible but doesn't control for other causes of growth.
+  tldr: Comparing with similar cities rules out general growth as the cause.
+  steps:
+    - label: Argument
+      body: Revenue rose after the ban, so the ban didn't hurt.
+    - label: Gap
+      body: Revenue might have risen even more without the ban.
+    - label: Strengthen
+      body: Compare with cities that had no ban.
+  takeaway: >-
+    "Rose after X" needs a comparison group to rule out rising for other reasons.
+  siblings: [lsat-lr-0739]
+
+- id: lsat-lr-0755
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap]
+  difficulty: 2
+  stimulus: >-
+    The company should move its headquarters to Lakeview. Office space there
+    costs about half as much as office space in the company's current city.
+  prompt: Which one of the following, if true, most strengthens the argument?
+  options:
+    - text: Moving to Lakeview wouldn't cause the company to lose key employees or clients.
+      correct: true
+      why: Cheaper space is a good reason to move only if the move doesn't bring larger costs.
+    - text: Lakeview has a lower average temperature than the company's current city.
+      trap: true_irrelevant
+      why: Climate doesn't bear on the business case.
+    - text: Office space in Lakeview has become more expensive in the past year, though it remains well below prices in the current city.
+      trap: too_weak
+      why: The gap remains large, so this changes little either way.
+    - text: Several of the company's competitors have headquarters in the current city.
+      trap: irrelevant_comparison
+      why: Where competitors sit doesn't show the move is wise.
+    - text: The company's current lease expires in five years.
+      trap: true_irrelevant
+      why: The lease date doesn't show whether moving is better.
+  tldr: Lower rent justifies moving only if the move doesn't cost more in other ways.
+  steps:
+    - label: Gap
+      body: Savings on rent could be outweighed by losses elsewhere.
+    - label: Strengthen
+      body: Rule out the big hidden costs.
+  takeaway: A single benefit supports a decision best when the main costs are ruled out.
+  siblings: [lsat-lr-0744]
+
+- id: lsat-lr-0756
+  type: strengthen
+  kps: [kp-lsat-rival-cause]
+  difficulty: 4
+  stimulus: >-
+    Paleontologist: The dinosaur species had feathers. Fossil impressions of its
+    skin show structures nearly identical to the feather follicles of modern
+    birds.
+  prompt: Which one of the following, if true, most strengthens the paleontologist's argument?
+  options:
+    - text: No known animal has structures like these without also having feathers.
+      correct: true
+      why: If such structures always come with feathers, their presence strongly indicates feathers.
+    - text: Several other dinosaur species are known to have had feathers.
+      trap: too_weak
+      why: Feathers in relatives make it plausible but don't confirm this species had them.
+    - text: Feathers are rarely preserved directly in fossils, because they break down quickly unless buried in very fine sediment.
+      trap: true_irrelevant
+      why: This explains missing direct evidence but doesn't strengthen the inference.
+    - text: Some reptiles have skin structures that resemble feather follicles but produce scales.
+      trap: wrong_direction
+      why: This offers a non-feather explanation for the structures.
+    - text: The species lived in a cold climate.
+      trap: too_weak
+      why: A cold climate makes insulation useful but doesn't show feathers.
+  tldr: If such structures never occur without feathers, they point to feathers.
+  steps:
+    - label: Argument
+      body: Follicle-like structures, so feathers.
+    - label: Gap
+      body: Similar structures might occur without feathers.
+    - label: Strengthen
+      body: Show they never do.
+  takeaway: Evidence is strongest when it occurs only with the thing it's taken to indicate.
+  siblings: [lsat-lr-0743]
+
+- id: lsat-lr-0757
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap]
+  difficulty: 3
+  stimulus: >-
+    Teacher: Students should be allowed to retake any test on which they score
+    below 70 percent. The purpose of testing is to make sure students learn the
+    material.
+  prompt: Which one of the following, if true, most strengthens the teacher's argument?
+  options:
+    - text: Students who retake tests usually study the material again first and end up learning it better.
+      correct: true
+      why: If retakes lead to real learning, they serve the purpose the teacher says testing has.
+    - text: Some students would rather not retake tests even when they are allowed to do so.
+      trap: too_weak
+      why: Some students opting out doesn't affect whether retakes serve learning.
+    - text: Students who score below 70 percent sometimes do so because of illness or other circumstances on the test day.
+      trap: too_weak
+      why: This is a separate fairness point and doesn't show retakes promote learning.
+    - text: Retakes would require teachers to write additional versions of each test.
+      trap: wrong_direction
+      why: Extra work is a cost of the policy.
+    - text: Most students in the school score above 70 percent on most tests.
+      trap: true_irrelevant
+      why: How many students qualify doesn't show the policy serves learning.
+  tldr: Retakes serve testing's purpose if they lead students to learn.
+  steps:
+    - label: Gap
+      body: The argument assumes retakes promote learning.
+    - label: Strengthen
+      body: Show they do.
+  takeaway: An argument from purpose is strengthened by showing the proposal serves that purpose.
+
+- id: lsat-lr-0758
+  type: strengthen
+  kps: [kp-lsat-strengthen-causal]
+  difficulty: 4
+  stimulus: >-
+    Economist: Countries with more independent central banks tend to have lower
+    inflation. This suggests that making a central bank independent of
+    politicians helps keep inflation low.
+  prompt: Which one of the following, if true, most strengthens the economist's reasoning?
+  options:
+    - text: In countries that made their central banks independent, inflation fell afterward, and it fell more than in comparable countries that didn't.
+      correct: true
+      why: A before-and-after drop, larger than in comparison countries, supports independence as the cause.
+    - text: Countries whose citizens strongly dislike inflation are more likely to make their central banks independent.
+      trap: wrong_direction
+      why: Public aversion to inflation could explain both independence and low inflation.
+    - text: Central bankers are usually trained economists.
+      trap: out_of_scope
+      why: Training doesn't show independence causes lower inflation.
+    - text: Some countries with independent central banks have experienced high inflation.
+      trap: too_weak
+      why: A tendency allows exceptions.
+    - text: Inflation rates vary widely from year to year, especially in countries whose economies depend heavily on oil exports.
+      trap: true_irrelevant
+      why: General variability doesn't support or undermine the link.
+  tldr: Inflation fell after independence, more than in comparison countries.
+  steps:
+    - label: Argument
+      body: Independence correlates with low inflation, so it causes it.
+    - label: Gap
+      body: A third factor, such as public attitudes, might cause both.
+    - label: Strengthen
+      body: Show change after independence relative to a comparison.
+  takeaway: Change over time, compared with a control, is stronger than a one-time correlation.
+  siblings: [lsat-lr-0751]
+
+- id: lsat-lr-0759
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap]
+  difficulty: 4
+  stimulus: >-
+    Some critics claim that the novelist's books are too difficult to be
+    popular. But her latest novel has been on the best-seller list for six
+    months. So the difficulty of her books does not prevent them from being
+    popular.
+  prompt: Which one of the following, if true, most strengthens the argument?
+  options:
+    - text: Her latest novel is at least as difficult as her earlier books.
+      correct: true
+      why: If the best seller is just as difficult, its success shows difficulty doesn't block popularity.
+    - text: Her earlier books were also praised by critics, several of whom compared her to the great modernist writers.
+      trap: out_of_scope
+      why: Critical praise isn't popularity.
+    - text: Her latest novel was promoted heavily by her publisher.
+      trap: wrong_direction
+      why: Heavy promotion offers another explanation for sales.
+    - text: Many readers say they prefer novels that are easy to read.
+      trap: wrong_direction
+      why: This supports the critics' view.
+    - text: The best-seller list is compiled from sales at bookstores across the country.
+      trap: too_weak
+      why: How the list is compiled doesn't address whether this book is difficult.
+  tldr: The counterexample works only if the best seller is itself difficult.
+  steps:
+    - label: Structure
+      body: A best seller is offered against "too difficult to be popular."
+    - label: Gap
+      body: The latest novel might be easier than the others.
+    - label: Strengthen
+      body: Confirm it's just as difficult.
+  takeaway: A counterexample must actually have the property in question.
+  siblings: [lsat-lr-0740]
+
+- id: lsat-lr-0760
+  type: strengthen
+  kps: [kp-lsat-rival-cause]
+  difficulty: 3
+  stimulus: >-
+    Soon after a gym began playing faster music, members started spending more
+    time exercising on each visit. The gym's manager concluded that the faster
+    music caused members to exercise longer.
+  prompt: Which one of the following, if true, most strengthens the manager's conclusion?
+  options:
+    - text: The gym made no other changes to its equipment, hours or classes at the time.
+      correct: true
+      why: Ruling out other changes leaves the music as the likely cause.
+    - text: Members who use headphones at the gym also spent more time exercising after the change.
+      trap: wrong_direction
+      why: Members who can't hear the gym's music also changed, which points away from the music.
+    - text: Most members said they prefer the new music to the old music.
+      trap: too_weak
+      why: Liking the music doesn't show it changed exercise time.
+    - text: The gym's membership fees were unchanged.
+      trap: too_weak
+      why: Unchanged fees rule out only one minor alternative.
+    - text: Studies have found that music can affect people's moods, and fast music is often described as energizing.
+      trap: too_weak
+      why: General mood effects make the claim plausible but don't rule out rival causes here.
+  tldr: Nothing else changed, so the music is the likely cause.
+  steps:
+    - label: Argument
+      body: New music, then longer workouts.
+    - label: Strengthen
+      body: Rule out other changes made at the same time.
+  takeaway: Holding everything else constant isolates the proposed cause.
+  siblings: [lsat-lr-0721]
+
+- id: lsat-lr-0761
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap]
+  difficulty: 5
+  stimulus: >-
+    Historian: The medieval chronicle claims the king died of a fever. But the
+    chronicle was written by a monk who depended on the new king's favor, and
+    the new king had reason to hide any role he played in his predecessor's
+    death. So the chronicle's account of the king's death should not be
+    trusted.
+  prompt: Which one of the following, if true, most strengthens the historian's argument?
+  options:
+    - text: The monk's chronicle is known to have altered other events to flatter the new king.
+      correct: true
+      why: A record of distorting events for the new king shows the monk acted on that motive.
+    - text: Fevers were a common cause of death in the period.
+      trap: wrong_direction
+      why: Fever being common makes the chronicle's account more plausible.
+    - text: The chronicle was copied many times in the centuries after it was written, and several of those copies survive today in different libraries.
+      trap: true_irrelevant
+      why: How often it was copied doesn't bear on its accuracy.
+    - text: The new king was the old king's son.
+      trap: too_weak
+      why: Being the heir is consistent with either an innocent or a suspicious death.
+    - text: Other chronicles from the period describe the king's death in less detail.
+      trap: irrelevant_comparison
+      why: Less detail elsewhere neither confirms nor contradicts the account.
+  tldr: A motive matters more when the source has acted on it before.
+  steps:
+    - label: Argument
+      body: The monk had a motive to lie, so distrust his account.
+    - label: Gap
+      body: A motive doesn't show he acted on it.
+    - label: Strengthen
+      body: Show he distorted other events for the same patron.
+  takeaway: Doubts about a source are strengthened by evidence it has actually been unreliable in the same way.
+
+- id: lsat-lr-0762
+  type: strengthen
+  kps: [kp-lsat-plan]
+  difficulty: 3
+  stimulus: >-
+    To reduce the time patients wait in its emergency room, a hospital plans to
+    add a nurse who will assess each patient on arrival and send those with
+    minor problems to a separate urgent-care clinic in the same building.
+  prompt: Which one of the following, if true, most strongly supports the plan's chance of success?
+  options:
+    - text: A large share of emergency-room patients have minor problems the urgent-care clinic can treat.
+      correct: true
+      why: If many patients can be redirected, the emergency room's line gets much shorter.
+    - text: The urgent-care clinic has a better patient-satisfaction rating than the emergency room, according to a recent survey of patients at both.
+      trap: true_irrelevant
+      why: Satisfaction doesn't show the plan will cut waiting times.
+    - text: Nurses at the hospital have extensive training in assessing patients.
+      trap: too_weak
+      why: Skill helps, but the plan works only if enough patients can be redirected.
+    - text: Emergency rooms at other hospitals have longer wait times.
+      trap: irrelevant_comparison
+      why: Comparisons with other hospitals don't support this plan.
+    - text: Some patients with minor problems prefer to wait for the emergency room.
+      trap: wrong_direction
+      why: Patients who refuse redirection limit the plan's effect.
+  tldr: Redirecting helps if many patients have minor problems.
+  steps:
+    - label: Plan
+      body: Send minor cases elsewhere to shorten the line.
+    - label: Gap
+      body: The plan matters only if minor cases are a big share.
+    - label: Strengthen
+      body: Show they are.
+  takeaway: A plan that targets part of a problem is supported by showing that part is large.
+  siblings: [lsat-lr-0752]
+
+- id: lsat-lr-0763
+  type: strengthen
+  kps: [kp-lsat-strengthen-causal]
+  difficulty: 3
+  stimulus: >-
+    After a coastal town banned plastic shopping bags, the number of plastic
+    bags found during beach cleanups dropped by 60 percent. The town council
+    credits the ban.
+  prompt: Which one of the following, if true, most strengthens the council's view?
+  options:
+    - text: Beach cleanups covered the same stretch of shore and drew similar numbers of volunteers before and after the ban.
+      correct: true
+      why: The same cleanup effort before and after makes the drop a real change, not a measurement difference.
+    - text: Volunteers at the cleanups also found fewer plastic bottles after the ban.
+      trap: wrong_direction
+      why: Fewer bottles, which the ban didn't cover, suggests a broader cause.
+    - text: Many residents supported the ban when it was proposed.
+      trap: too_weak
+      why: Support doesn't show the ban caused the drop.
+    - text: Plastic bags can take hundreds of years to break down.
+      trap: true_irrelevant
+      why: This explains why bags matter, not why fewer were found.
+    - text: Neighboring towns are considering similar bans, and one has already scheduled a public hearing on the question for next spring.
+      trap: out_of_scope
+      why: Other towns' plans don't bear on this town's result.
+  tldr: Equal cleanup effort makes the drop real.
+  steps:
+    - label: Argument
+      body: Fewer bags found after the ban, so the ban worked.
+    - label: Gap
+      body: Smaller cleanups would also find fewer bags.
+    - label: Strengthen
+      body: Show the cleanup effort was constant.
+  takeaway: A change in a measurement counts only if the measuring method stayed the same.
+  siblings: [lsat-lr-0748]
+
+- id: lsat-lr-0764
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap]
+  difficulty: 4
+  stimulus: >-
+    Food scientist: Consumers will accept the new plant-based cheese as a
+    substitute for dairy cheese. In blind taste tests, most participants could
+    not tell the two apart.
+  prompt: Which one of the following, if true, most strengthens the food scientist's argument?
+  options:
+    - text: Consumers who know a product is plant-based judge its taste much as they do in blind tests.
+      correct: true
+      why: The tests were blind, so they predict real buying only if labels don't change how people judge.
+    - text: The plant-based cheese is somewhat cheaper to produce than dairy cheese.
+      trap: too_weak
+      why: Lower cost may help sales but doesn't show consumers will accept it as a substitute.
+    - text: Some participants in the taste tests correctly identified which cheese was which.
+      trap: too_weak
+      why: The claim is about most participants, so a few correct guesses don't matter much.
+    - text: Plant-based milk has become popular over the past decade, and grocery stores now give it as much shelf space as dairy milk.
+      trap: irrelevant_comparison
+      why: Milk's popularity doesn't show this cheese will be accepted.
+    - text: The plant-based cheese melts differently from dairy cheese when used in cooking.
+      trap: wrong_direction
+      why: A difference in cooking is a reason consumers might reject it.
+  tldr: Blind tests predict real choices only if labels don't change perception.
+  steps:
+    - label: Argument
+      body: People couldn't tell them apart blind, so they'll accept it.
+    - label: Gap
+      body: In stores, people know which is plant-based.
+    - label: Strengthen
+      body: Show knowing doesn't change their judgment.
+  takeaway: Results under special test conditions transfer only if the real conditions don't change the outcome.
+  siblings: [lsat-lr-0718]
+
+- id: lsat-lr-0765
+  type: strengthen
+  kps: [kp-lsat-rival-cause, kp-lsat-strengthen-causal]
+  difficulty: 5
+  stimulus: >-
+    Two neighboring lakes were once equally clear. Ten years ago, a resort was
+    built on the shore of Lake Arden, and Lake Arden is now much cloudier than
+    Lake Birch. An environmental group argues that runoff from the resort made
+    Lake Arden cloudy.
+  prompt: Which one of the following, if true, most strengthens the environmental group's argument?
+  options:
+    - text: The cloudiness is worst near the resort's drainage outlets and decreases with distance from them.
+      correct: true
+      why: Cloudiness concentrated at the outlets and fading with distance traces it to the resort's runoff.
+    - text: Lake Arden is deeper than Lake Birch.
+      trap: irrelevant_comparison
+      why: A depth difference doesn't support the runoff explanation and might suggest another one.
+    - text: The resort attracts thousands of visitors each summer, many of whom swim in Lake Arden.
+      trap: too_weak
+      why: Visitors are another way the resort could matter, but this doesn't support runoff specifically.
+    - text: Over the past ten years, farms near Lake Arden have greatly increased their use of fertilizer.
+      trap: wrong_direction
+      why: Fertilizer runoff from farms is a rival explanation.
+    - text: Lake Birch has also become slightly cloudier over the past decade.
+      trap: too_weak
+      why: A slight change at Birch hints at a shared cause but doesn't decide much.
+  tldr: Cloudiness fading with distance from the outlets points to the resort's runoff.
+  steps:
+    - label: Argument
+      body: Resort built, Arden got cloudy, so the resort's runoff did it.
+    - label: Strengthen
+      body: Find a pattern only the runoff explanation predicts.
+  takeaway: A spatial gradient centered on the proposed source is strong evidence of cause.
+  siblings: [lsat-lr-0730]
+
+- id: lsat-lr-0766
+  type: strengthen
+  kps: [kp-lsat-strengthen-gap]
+  difficulty: 3
+  stimulus: >-
+    Mayor: We should replace the city's streetlights with LED lights. LED lights
+    use far less electricity than the lights we have now.
+  prompt: Which one of the following, if true, most strengthens the mayor's argument?
+  options:
+    - text: Over their lifetime, the LED lights' electricity savings would exceed what they cost to buy and install.
+      correct: true
+      why: Lower electricity use justifies replacement only if the savings outweigh the cost of switching.
+    - text: LED lights produce a whiter light than the city's current streetlights, which some residents find harsh.
+      trap: wrong_direction
+      why: Complaints about the light are a reason against the switch.
+    - text: Several nearby cities have announced plans to study LED streetlights.
+      trap: irrelevant_comparison
+      why: Others studying LEDs doesn't show the switch is wise here.
+    - text: The city's electricity rates have been stable for years.
+      trap: too_weak
+      why: Stable rates don't show the savings justify the switch.
+    - text: The city's current streetlights were installed about thirty years ago.
+      trap: too_weak
+      why: Age alone doesn't show replacement with LEDs is worth it.
+  tldr: Lower electricity use pays off only if the savings exceed the switching cost.
+  steps:
+    - label: Gap
+      body: Saving electricity doesn't by itself make replacement worth it.
+    - label: Strengthen
+      body: Show the savings outweigh the cost.
+  takeaway: Cost-saving recommendations need the savings to exceed the cost of the change.
+  siblings: [lsat-lr-0755]
+
+- id: lsat-lr-0767
+  type: strengthen
+  kps: [kp-lsat-analogy]
+  difficulty: 4
+  stimulus: >-
+    Linguist: Children who grow up speaking two languages often learn a third
+    language more easily than children who grow up speaking one. So adults who
+    learned a second language as adults will also find a third language easier
+    to learn.
+  prompt: Which one of the following, if true, most strengthens the linguist's argument?
+  options:
+    - text: The advantage comes from skills that learning any second language builds, whatever the learner's age.
+      correct: true
+      why: If the advantage doesn't depend on childhood exposure, adult second-language learners should share it.
+    - text: Children learn languages more easily than adults do in general, especially when it comes to pronunciation and accent.
+      trap: wrong_direction
+      why: This highlights a way children and adults differ, which weakens the analogy.
+    - text: Many adults learn a second language for work.
+      trap: true_irrelevant
+      why: Why adults learn doesn't show the advantage transfers.
+    - text: Bilingual children often mix their two languages in conversation.
+      trap: out_of_scope
+      why: Language mixing doesn't bear on learning a third language.
+    - text: Some monolingual children learn a second language very quickly.
+      trap: too_weak
+      why: Individual exceptions don't affect the comparison.
+  tldr: The advantage transfers if it comes from second-language learning itself, not childhood.
+  steps:
+    - label: Argument
+      body: Bilingual children learn a third language easily, so bilingual adults will too.
+    - label: Gap
+      body: The advantage might depend on learning young.
+    - label: Strengthen
+      body: Show it doesn't.
+  takeaway: Extending a finding to a new group needs the cause to be present in that group.
+  siblings: [lsat-lr-0737]

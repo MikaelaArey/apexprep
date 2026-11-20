@@ -408,9 +408,21 @@ for (const pack of packs) {
     .join(' ');
   const levels = [1, 2, 3, 4, 5].map((l) => pack.items.filter((i) => i.difficulty === l).length).join('/');
   const generated = pack.items.filter((i) => i.model).length;
+  // "Pick the longest answer" shouldn't work: report how often the key is the
+  // strictly longest or shortest option in hand-written questions.
+  const words = (o) => o.text.split(/\s+/).length;
+  const written = pack.items.filter((i) => !i.model);
+  const extreme = (pickMax) =>
+    written.filter((i) => {
+      const key = words(i.options.find((o) => o.correct));
+      const rest = i.options.filter((o) => !o.correct).map(words);
+      return pickMax ? key > Math.max(...rest) : key < Math.min(...rest);
+    }).length;
+  const pct = (n) => Math.round((100 * n) / Math.max(1, written.length));
   console.log(
     `${pack.exam}: ${pack.items.length} questions (${summary}${generated ? `; ${generated} from item models` : ''}), ` +
-      `${pack.passages.length} passages, ${pack.knowledgePoints.length} concept cards · levels ${levels} · answers ${spread} · v${pack.version}`,
+      `${pack.passages.length} passages, ${pack.knowledgePoints.length} concept cards · levels ${levels} · answers ${spread} · ` +
+      `key longest ${pct(extreme(true))}% shortest ${pct(extreme(false))}% · v${pack.version}`,
   );
 }
 console.log(checkOnly ? 'Content is valid.' : `Wrote ${packs.length} packs to src/content/generated/.`);

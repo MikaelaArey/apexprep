@@ -1,0 +1,780 @@
+# LSAT Logical Reasoning: Principle questions. Original items written for ApexPrep.
+# The correct option is listed first; the build shuffles answer order.
+
+- id: lsat-lr-0900
+  type: principle
+  kps: [kp-lsat-principle-justify]
+  difficulty: 2
+  stimulus: >-
+    Rosa promised to help her neighbor move on Saturday. On Friday, her sister
+    was rushed to the hospital, and Rosa spent Saturday with her instead. Rosa
+    was right to break her promise.
+  prompt: Which one of the following principles, if valid, most helps to justify the reasoning above?
+  options:
+    - text: A promise may be broken when keeping it would mean neglecting a serious, unforeseen need of a family member.
+      correct: true
+      why: Its condition fits Rosa's situation, and its result is the conclusion that breaking the promise was right.
+    - text: People should not make promises they might be unable to keep.
+      trap: wrong_direction
+      why: This would criticize Rosa for promising, not justify breaking the promise.
+    - text: Promises to neighbors are less binding than promises to family members.
+      trap: not_present
+      why: Rosa made no promise to her sister, so this doesn't fit the situation.
+    - text: A person who breaks a promise should apologize and offer to make up for it later.
+      trap: out_of_scope
+      why: This says what to do after breaking a promise, not whether breaking it was right.
+    - text: A promise should be kept unless the person to whom it was made agrees to release the promiser from it.
+      trap: wrong_direction
+      why: The neighbor didn't release Rosa, so this would make breaking the promise wrong.
+  tldr: The principle must cover Rosa's case and deliver "breaking the promise was right."
+  steps:
+    - label: Conclusion
+      body: Rosa was right to break her promise.
+    - label: Facts
+      body: An unforeseen, serious family emergency.
+    - label: Principle
+      body: Find one whose condition matches the facts and whose result is the conclusion.
+  takeaway: A justifying principle connects the case's facts to the argument's conclusion.
+
+- id: lsat-lr-0901
+  type: principle
+  kps: [kp-lsat-principle-apply]
+  difficulty: 2
+  stimulus: >-
+    Principle: A company should recall a product if it has been shown to cause
+    injuries when used as intended.
+  prompt: Which one of the following judgments most closely conforms to the principle above?
+  options:
+    - text: The maker of a space heater should recall it, because tests showed it can start fires during normal use.
+      correct: true
+      why: The heater causes harm when used as intended, which triggers the principle's recall requirement.
+    - text: The maker of a kitchen knife should recall it, because some people have cut themselves while using it carelessly.
+      trap: not_present
+      why: Careless use isn't use as intended, so the principle doesn't apply.
+    - text: The maker of a toy should not recall it, even though it has been shown to injure children who play with it normally.
+      trap: contradicts
+      why: Normal use causing injury is exactly when the principle requires a recall.
+    - text: The maker of a bicycle helmet should recall it, because a competitor has introduced a safer helmet.
+      trap: out_of_scope
+      why: A safer competing product isn't evidence that this one causes injuries.
+    - text: The maker of a ladder should recall it because a few customers complained that it was heavier than advertised.
+      trap: out_of_scope
+      why: Weight complaints aren't injuries during intended use.
+  tldr: The heater injures when used normally, so recall it.
+  steps:
+    - label: Condition
+      body: Shown to cause injuries when used as intended.
+    - label: Result
+      body: Recall.
+    - label: Match
+      body: Find a case meeting the condition with that result.
+  takeaway: Apply a principle by checking each condition, word by word, against the case.
+
+- id: lsat-lr-0902
+  type: principle
+  kps: [kp-lsat-principle-justify]
+  difficulty: 3
+  stimulus: >-
+    The city should not approve the proposed apartment tower. Although the
+    tower would add much-needed housing, it would block the afternoon sun from
+    the city's only public garden, which hundreds of residents use every day.
+  prompt: Which one of the following principles, if valid, most helps to justify the argument?
+  options:
+    - text: A development should be rejected if it would seriously harm a public resource that many residents rely on, even if it has other benefits.
+      correct: true
+      why: Harm to a widely used public resource outweighs the benefit, which yields rejection.
+    - text: A city should approve any development that adds much-needed housing.
+      trap: wrong_direction
+      why: This would require approving the tower.
+    - text: Tall buildings should not be built in residential neighborhoods unless the residents who live nearest to them have been consulted beforehand.
+      trap: not_present
+      why: The argument doesn't say the tower is in a residential neighborhood, and its reason is the garden.
+    - text: Public gardens should be built in every neighborhood of a city.
+      trap: out_of_scope
+      why: Building more gardens isn't the issue.
+    - text: A development should be rejected if a majority of nearby residents vote against it in a public referendum.
+      trap: not_present
+      why: No vote or objection is mentioned; the argument rests on harm to the garden.
+  tldr: Harm to a heavily used public resource outweighs the housing benefit.
+  steps:
+    - label: Conclusion
+      body: Reject the tower.
+    - label: Reason
+      body: It harms a public garden many residents use, despite the housing benefit.
+    - label: Principle
+      body: Match both the harm and the weighing.
+  takeaway: When the argument weighs a benefit against a harm, the right principle does the same weighing.
+  siblings: [lsat-lr-0900]
+
+- id: lsat-lr-0903
+  type: principle
+  kps: [kp-lsat-principle-apply]
+  difficulty: 3
+  stimulus: >-
+    Principle: An employee should be given credit for an idea only if the
+    employee came up with the idea and the idea contributed to the project's
+    success.
+  prompt: Which one of the following judgments most closely conforms to the principle above?
+  options:
+    - text: Lena shouldn't be credited for the new filing system, because although she proposed it, the team never used it.
+      correct: true
+      why: Her idea didn't contribute to the project, so a necessary condition for credit fails.
+    - text: Tom should be credited for the new logo, because he presented it to the client, though a coworker designed it.
+      trap: reversal
+      why: Tom didn't come up with the idea, so the principle forbids crediting him.
+    - text: Ana should be credited for the marketing plan because she worked longer hours than anyone else on the project.
+      trap: out_of_scope
+      why: Hours worked aren't a condition in the principle.
+    - text: Kai should be credited for every idea his team came up with, because he led the team.
+      trap: out_of_scope
+      why: Leading the team doesn't mean he came up with the ideas.
+    - text: Mei should be credited for the scheduling software, since it was used throughout the project and helped it succeed.
+      trap: half_right
+      why: It meets the contribution condition but doesn't say Mei came up with the idea.
+  tldr: Lena's idea didn't contribute, so she fails a required condition.
+  steps:
+    - label: Principle
+      body: Credit only if (1) you came up with it and (2) it contributed.
+    - label: Logic
+      body: >-
+        "Only if" sets necessary conditions. Failing either one rules out credit.
+    - label: Match
+      body: Lena fails condition 2, so no credit.
+  takeaway: An "only if" principle tells you when something must not happen; look for a case that fails a condition.
+  siblings: [lsat-lr-0901]
+
+- id: lsat-lr-0904
+  type: principle
+  kps: [kp-lsat-principle-justify]
+  difficulty: 3
+  stimulus: >-
+    Journalist: I should not publish the name of the source who gave me the
+    documents. She asked to remain anonymous, and revealing her name would
+    put her job at risk.
+  prompt: Which one of the following principles, if valid, most helps to justify the journalist's reasoning?
+  options:
+    - text: A journalist should not reveal the identity of a source who has asked for anonymity, if revealing it would expose the source to harm.
+      correct: true
+      why: Both conditions match the facts, and the result is not publishing the name.
+    - text: A journalist should verify every document a source provides, preferably with a second independent source, before publishing a story based on it.
+      trap: out_of_scope
+      why: Verification is unrelated to whether to name the source.
+    - text: Sources who provide documents should be paid for the risks they take.
+      trap: out_of_scope
+      why: Payment isn't the issue.
+    - text: A journalist should reveal a source's identity whenever readers need it to judge the source's reliability.
+      trap: wrong_direction
+      why: This principle could require naming her.
+    - text: A journalist should protect a source's anonymity only if the source's documents prove to be authentic.
+      trap: not_present
+      why: Nothing says the documents were verified, and "only if" never by itself requires protection.
+  tldr: Anonymity requested plus risk of harm means don't publish the name.
+  steps:
+    - label: Facts
+      body: She asked for anonymity; naming her risks her job.
+    - label: Conclusion
+      body: Don't publish her name.
+    - label: Principle
+      body: Its conditions and result should line up with these.
+  takeaway: The best justifying principle uses the argument's own reasons as its conditions.
+  siblings: [lsat-lr-0902]
+
+- id: lsat-lr-0905
+  type: principle
+  kps: [kp-lsat-principle-apply]
+  difficulty: 3
+  stimulus: >-
+    Principle: A scientist should share her data with other researchers
+    unless sharing it would violate the privacy of people who took part in
+    the study.
+  prompt: Which one of the following judgments most closely conforms to the principle above?
+  options:
+    - text: Dr. Okafor should share her soil samples' chemical measurements with other researchers, since no people took part in that study.
+      correct: true
+      why: No participants means no privacy concern, so the principle requires sharing.
+    - text: Dr. Lin shouldn't share his data on patients' medical histories, because his results haven't been published yet.
+      trap: out_of_scope
+      why: Publication status isn't the exception the principle allows; privacy is.
+    - text: Dr. Ruiz should share her survey data, including participants' names and home addresses, with any researcher who asks.
+      trap: contradicts
+      why: Sharing names and addresses would violate privacy, which the principle forbids.
+    - text: Dr. Park should share his data only with researchers at his own university.
+      trap: not_present
+      why: The principle doesn't limit sharing by institution.
+    - text: Dr. Haas need not share her data with other researchers, because they could collect similar data themselves at little cost and in a few months.
+      trap: out_of_scope
+      why: The principle's only exception is privacy, not whether others could gather data.
+  tldr: No privacy issue, so the data should be shared.
+  steps:
+    - label: Principle
+      body: Share, unless sharing violates participants' privacy.
+    - label: Logic
+      body: Without a privacy problem, sharing is required.
+    - label: Match
+      body: Soil data has no participants.
+  takeaway: >-
+    "A unless B" means that if B doesn't hold, A is required.
+  siblings: [lsat-lr-0903]
+
+- id: lsat-lr-0906
+  type: principle
+  kps: [kp-lsat-principle-justify]
+  difficulty: 4
+  stimulus: >-
+    Art teacher: Our school should not have entered Kim's painting in the
+    regional competition. Kim had painted it with substantial help from a
+    professional artist, while the other entries were painted by students
+    working on their own.
+  prompt: Which one of the following principles most helps to justify the art teacher's reasoning?
+  options:
+    - text: Work should not be entered in a competition if the conditions under which it was produced gave it an unfair advantage over the other entries.
+      correct: true
+      why: Professional help is an advantage the other students lacked, so the principle says not to enter it.
+    - text: Students should be encouraged to seek help from professionals when developing their skills.
+      trap: wrong_direction
+      why: This praises getting help rather than faulting the entry.
+    - text: A school should enter in regional competitions only the student work that its own art teachers judge to be the strongest of the year.
+      trap: out_of_scope
+      why: The objection is about fairness, not quality.
+    - text: Competitions should be open only to students who have studied art for several years.
+      trap: out_of_scope
+      why: Years of study aren't the issue.
+    - text: Professional artists should not judge student competitions.
+      trap: not_present
+      why: The artist helped paint the entry; judging isn't mentioned.
+  tldr: Professional help gave an unfair advantage over solo entries.
+  steps:
+    - label: Conclusion
+      body: The painting shouldn't have been entered.
+    - label: Reason
+      body: It had help the other entries didn't.
+    - label: Principle
+      body: Unfair advantage disqualifies an entry.
+  takeaway: Name the value behind the argument's reason, here fairness among competitors.
+  siblings: [lsat-lr-0904]
+
+- id: lsat-lr-0907
+  type: principle
+  kps: [kp-lsat-principle-apply, kp-lsat-necessary-vs-sufficient]
+  difficulty: 4
+  stimulus: >-
+    Principle: Any public official who accepts a gift worth more than $100 from
+    someone with business before the official's agency must report the gift.
+  prompt: Which one of the following is a situation in which the principle requires that a gift be reported?
+  options:
+    - text: A building inspector accepts a $300 watch from a contractor whose project the inspector's department is reviewing.
+      correct: true
+      why: An official, a gift over $100, and a giver with business before the agency all match.
+    - text: A city clerk accepts a $250 dinner from an old friend who has no dealings with the city.
+      trap: half_right
+      why: The gift exceeds $100, but the giver has no business before the agency.
+    - text: A school board member accepts a $50 book from a company bidding for a school contract.
+      trap: half_right
+      why: The giver has business before the board, but the gift is worth less than $100.
+    - text: A private consultant accepts a $500 gift from a client with business before a state agency.
+      trap: not_present
+      why: A private consultant isn't a public official.
+    - text: A judge declines a $200 bottle of wine offered by a lawyer with a case before the court.
+      trap: not_present
+      why: The gift was declined, not accepted.
+  tldr: Official, over $100, giver with business before the agency, accepted. All four conditions fit.
+  steps:
+    - label: Conditions
+      body: Public official, accepts, worth more than $100, giver has business before the agency.
+    - label: Check
+      body: Rule out options missing any one condition.
+  takeaway: For multi-part principles, the right answer meets every part; wrong answers usually miss exactly one.
+  siblings: [lsat-lr-0905]
+
+- id: lsat-lr-0908
+  type: principle
+  kps: [kp-lsat-principle-justify]
+  difficulty: 4
+  stimulus: >-
+    Ethicist: When the town's only pharmacist raised the price of a common
+    medication fivefold during a flu outbreak, he acted wrongly. Though he
+    broke no law, residents had nowhere else to buy the medicine and needed it
+    urgently.
+  prompt: Which one of the following principles, if valid, most helps to justify the ethicist's judgment?
+  options:
+    - text: It is wrong to take advantage of people's urgent need for a good when they have no reasonable alternative source for it.
+      correct: true
+      why: The residents' urgent need and lack of alternatives match its conditions, and it labels the price rise wrong.
+    - text: Any action that breaks no law is morally permissible.
+      trap: wrong_direction
+      why: This would make the pharmacist's action acceptable.
+    - text: Prices should always be set by the government.
+      trap: too_strong
+      why: This sweeps far beyond the case and doesn't explain why this rise was wrong.
+    - text: Businesses should raise prices when demand rises.
+      trap: wrong_direction
+      why: This would endorse the price rise.
+    - text: Pharmacists should stock enough of each common medication to meet the increased demand that can be expected during an outbreak of illness.
+      trap: out_of_scope
+      why: Stocking isn't the issue; pricing is.
+  tldr: Exploiting urgent need without alternatives is wrong, even if legal.
+  steps:
+    - label: Judgment
+      body: The price rise was wrong.
+    - label: Reasons
+      body: Urgent need, no alternative, legal anyway.
+    - label: Principle
+      body: Make urgent need without alternatives the wrong-making feature.
+  takeaway: The justifying principle turns the argument's reasons into a general rule.
+  siblings: [lsat-lr-0906]
+
+- id: lsat-lr-0909
+  type: principle
+  kps: [kp-lsat-principle-match]
+  difficulty: 4
+  stimulus: >-
+    A good teacher doesn't simply give students the answers to hard problems;
+    she gives them enough guidance that they can find the answers themselves.
+    In the same way, a good manager doesn't solve every problem her employees
+    bring to her.
+  prompt: Which one of the following principles is best illustrated by the reasoning above?
+  options:
+    - text: People in charge of others' development should help them build the ability to solve problems on their own.
+      correct: true
+      why: It covers both the teacher and the manager, each building others' independence rather than solving for them.
+    - text: Managers should be trained in the same way as teachers.
+      trap: distortion
+      why: The analogy concerns how they guide others, not how they are trained.
+    - text: Students learn more from teachers than employees learn from managers.
+      trap: irrelevant_comparison
+      why: The passage doesn't compare how much each group learns.
+    - text: Hard problems should be avoided whenever possible.
+      trap: out_of_scope
+      why: The passage is about how to help with hard problems, not avoiding them.
+    - text: A good manager should never help employees with the problems they bring to her, since doing so keeps them from learning.
+      trap: too_strong
+      why: The passage says she shouldn't solve every problem, not that she should never help.
+  tldr: Both cases show guiding others to independence instead of solving for them.
+  steps:
+    - label: Cases
+      body: Teacher guides rather than answers; manager doesn't solve everything.
+    - label: Principle
+      body: Find the general idea both share.
+  takeaway: When two cases are compared, the principle is what they have in common.
+
+- id: lsat-lr-0910
+  type: principle
+  kps: [kp-lsat-principle-apply]
+  difficulty: 3
+  stimulus: >-
+    Principle: A library should remove a book from its collection only if the
+    book is badly damaged or no one has borrowed it in the past ten years.
+  prompt: The principle above most strongly supports which one of the following?
+  options:
+    - text: The library shouldn't remove an undamaged book borrowed last year, even though some patrons find it offensive.
+      correct: true
+      why: Neither removal condition is met, and "only if" means removal isn't permitted without one.
+    - text: The library should remove any book that hasn't been borrowed in the past ten years.
+      trap: reversal
+      why: The principle says when removal is allowed, not that it's required.
+    - text: The library should remove a badly damaged book even if it is borrowed often.
+      trap: reversal
+      why: Damage makes removal permissible, but "only if" doesn't make it required.
+    - text: The library should keep every book in its collection that has been borrowed at least once during the past ten years, whatever its condition.
+      trap: too_strong
+      why: A badly damaged book could still be removed even if it was borrowed.
+    - text: Books that patrons find offensive should be removed if a committee agrees.
+      trap: contradicts
+      why: Offensiveness isn't a permitted reason, so the principle rules this out.
+  tldr: Without damage or ten unborrowed years, removal isn't allowed.
+  steps:
+    - label: Logic
+      body: Remove only if (damaged or unborrowed 10 years). These are necessary conditions.
+    - label: Apply
+      body: A book meeting neither condition can't be removed.
+    - label: Trap
+      body: Meeting a condition doesn't require removal.
+  takeaway: An "only if" principle can forbid an action, but it never by itself requires one.
+  siblings: [lsat-lr-0903]
+
+- id: lsat-lr-0911
+  type: principle
+  kps: [kp-lsat-principle-justify]
+  difficulty: 3
+  stimulus: >-
+    Coach: Jordan should start in Saturday's game instead of Casey. Casey has
+    scored more points this season, but Jordan has been far better at
+    following the team's defensive plan, and Saturday's opponent has the
+    league's strongest offense.
+  prompt: Which one of the following principles, if valid, most helps to justify the coach's reasoning?
+  options:
+    - text: When choosing a starter, a coach should favor the player whose strengths best fit the challenges of the particular game.
+      correct: true
+      why: Jordan's defensive strength fits a game against a strong offense, which justifies starting Jordan.
+    - text: The player who has scored the most points in a season should always start.
+      trap: wrong_direction
+      why: This would favor Casey.
+    - text: Coaches should give every player an equal chance to start.
+      trap: out_of_scope
+      why: Equal chances don't explain choosing Jordan here.
+    - text: A player who doesn't follow the team's offensive plan during games should be benched until she shows in practice that she can follow it.
+      trap: not_present
+      why: The issue is the defensive plan, and Casey isn't said to ignore any plan.
+    - text: The player who has worked hardest in practice during the week should start the next game.
+      trap: not_present
+      why: Nothing is said about practice effort.
+  tldr: Pick the player whose strengths fit this game's challenge.
+  steps:
+    - label: Reasons
+      body: Jordan defends better, and the opponent's offense is strong.
+    - label: Principle
+      body: Favor the player who fits the specific game.
+  takeaway: A principle that matches the argument's specific reasons beats a sweeping general rule.
+  siblings: [lsat-lr-0908]
+
+- id: lsat-lr-0912
+  type: principle
+  kps: [kp-lsat-principle-apply]
+  difficulty: 4
+  stimulus: >-
+    Principle: If a tenant has paid rent on time for at least two years, the
+    landlord should not raise the rent by more than the rate of inflation when
+    renewing the lease.
+  prompt: Which one of the following is most clearly a violation of the principle?
+  options:
+    - text: A landlord raises a tenant's rent by 8 percent at renewal, when inflation was 3 percent, though the tenant has paid on time for five years.
+      correct: true
+      why: The tenant meets the condition, so a raise above inflation violates the principle.
+    - text: A landlord raises a tenant's rent by 8 percent at renewal, when inflation was 3 percent, though the tenant has often paid late.
+      trap: not_present
+      why: The tenant doesn't meet the on-time condition, so the principle doesn't apply.
+    - text: A landlord raises a tenant's rent by 2 percent at renewal, after the tenant has paid on time for three years.
+      trap: not_present
+      why: The text doesn't say inflation, and a small raise could easily be within it.
+    - text: A landlord keeps a long-time tenant's rent exactly the same at renewal, even though inflation was 4 percent and the landlord's own costs rose.
+      trap: wrong_direction
+      why: Keeping rent the same never exceeds inflation.
+    - text: A landlord raises a new tenant's rent by 10 percent after six months.
+      trap: not_present
+      why: A six-month tenant hasn't met the two-year condition.
+  tldr: Two years on time and a raise above inflation is the violation.
+  steps:
+    - label: Condition
+      body: On time for at least two years.
+    - label: Rule
+      body: No raise above inflation at renewal.
+    - label: Violation
+      body: Condition met and rule broken.
+  takeaway: A violation needs the principle to apply (condition met) and then to be broken.
+  siblings: [lsat-lr-0907]
+
+- id: lsat-lr-0913
+  type: principle
+  kps: [kp-lsat-principle-justify]
+  difficulty: 5
+  stimulus: >-
+    Critic: The museum was wrong to sell a minor painting from its collection to
+    pay for repairs to its roof. The painting was donated on the understanding
+    that it would remain in the museum, and the roof could have been repaired
+    with funds from a fundraising campaign the museum chose not to hold.
+  prompt: Which one of the following principles, if valid, most helps to justify the critic's position?
+  options:
+    - text: An institution shouldn't break an understanding with a donor to meet a need that it had another reasonable way to meet.
+      correct: true
+      why: >-
+        Both of the critic's reasons appear: an understanding broken and an available alternative not used.
+    - text: A museum may sell a work from its collection if the proceeds go toward caring for the collection.
+      trap: wrong_direction
+      why: Roof repairs protect the collection, so this would permit the sale.
+    - text: Donors should not place conditions on the works they give to museums, because conditions limit a museum's ability to manage its collection.
+      trap: wrong_direction
+      why: This would fault the donor, not the museum.
+    - text: A museum's first duty is to maintain its buildings.
+      trap: wrong_direction
+      why: This would support spending on the roof by whatever means.
+    - text: Minor works of art are less important to a museum than major works.
+      trap: wrong_direction
+      why: This would make selling a minor work easier to defend.
+  tldr: Broke a donor understanding when another reasonable option existed.
+  steps:
+    - label: Reasons
+      body: (1) Donor understanding broken. (2) A fundraising alternative existed.
+    - label: Principle
+      body: Find one that uses both reasons.
+  takeaway: The strongest justifying principle captures every reason the argument gives.
+  siblings: [lsat-lr-0911]
+
+- id: lsat-lr-0914
+  type: principle
+  kps: [kp-lsat-principle-apply]
+  difficulty: 3
+  stimulus: >-
+    Principle: Physicians should tell patients about every treatment option
+    that has a reasonable chance of helping them, including options the
+    physician does not personally recommend.
+  prompt: Which one of the following judgments most closely conforms to the principle?
+  options:
+    - text: Dr. Patel should mention physical therapy to his patient, though he prefers surgery, because therapy often helps patients with her condition.
+      correct: true
+      why: Therapy has a reasonable chance of helping, so it must be mentioned even though the doctor doesn't prefer it.
+    - text: Dr. Gomez need not mention a new drug that has a reasonable chance of helping, since she recommends an older one.
+      trap: contradicts
+      why: The principle requires mentioning options the physician doesn't recommend.
+    - text: Dr. Wu should mention an herbal remedy that has never been shown to help with the condition.
+      trap: not_present
+      why: The principle covers only options with a reasonable chance of helping.
+    - text: Dr. Abara should recommend whichever treatment her patient prefers.
+      trap: out_of_scope
+      why: The principle is about informing patients, not following their preferences.
+    - text: Dr. Kim should tell patients about the risks of every treatment.
+      trap: out_of_scope
+      why: Risks aren't what the principle addresses.
+  tldr: Therapy can help, so mention it even though it isn't the doctor's choice.
+  steps:
+    - label: Rule
+      body: Mention every option with a reasonable chance of helping.
+    - label: Match
+      body: Find a case where an unpreferred but promising option is mentioned.
+  takeaway: Watch for the principle's scope words, here "reasonable chance of helping."
+  siblings: [lsat-lr-0910]
+
+- id: lsat-lr-0915
+  type: principle
+  kps: [kp-lsat-principle-justify]
+  difficulty: 3
+  stimulus: >-
+    Kenji found a wallet on the sidewalk containing $200 and the owner's
+    identification. He kept the money but mailed the wallet back with the
+    identification. Kenji acted wrongly, even though the owner got back the
+    item that mattered most to her.
+  prompt: Which one of the following principles most helps to justify the conclusion above?
+  options:
+    - text: A person who finds lost property and can identify its owner should return all of it.
+      correct: true
+      why: Kenji could identify the owner and returned only part, so the principle makes his action wrong.
+    - text: A finder may keep money from lost property as a reward.
+      trap: wrong_direction
+      why: This would excuse Kenji's keeping the money.
+    - text: Lost property that is found in a public place should be turned over to the police, who are best placed to find its owner.
+      trap: out_of_scope
+      why: This doesn't explain what was wrong with returning the wallet without the money.
+    - text: The value of a lost item to its owner determines whether it must be returned.
+      trap: wrong_direction
+      why: If only the ID mattered most, this could excuse keeping the cash.
+    - text: People should check lost wallets for identification.
+      trap: true_irrelevant
+      why: Kenji did find the identification; this doesn't show he acted wrongly.
+  tldr: Kenji could identify the owner and still kept part of her property.
+  steps:
+    - label: Conclusion
+      body: Kenji acted wrongly despite returning the ID.
+    - label: Principle
+      body: Require returning all identifiable lost property.
+  takeaway: The principle must make the specific act wrong, not just describe good behavior generally.
+  siblings: [lsat-lr-0913]
+
+- id: lsat-lr-0916
+  type: principle
+  kps: [kp-lsat-principle-match]
+  difficulty: 4
+  stimulus: >-
+    A judge should not rule on a case in which she has a financial interest,
+    even if she believes she could decide it fairly, because the public's
+    confidence in the courts depends on decisions appearing impartial as well
+    as being impartial.
+  prompt: Which one of the following most closely conforms to the principle illustrated above?
+  options:
+    - text: An auditor should not audit a company in which she owns stock, even if she is confident her work would be unaffected.
+      correct: true
+      why: Like the judge, she should step aside to preserve the appearance of impartiality, not just impartiality itself.
+    - text: A referee should be removed from a game only if there is proof that he favored one team.
+      trap: wrong_direction
+      why: This requires actual bias, ignoring the appearance that the principle stresses.
+    - text: A teacher who grades fairly need not worry about how students perceive her grading.
+      trap: wrong_direction
+      why: This dismisses the appearance of fairness.
+    - text: A doctor should not treat members of her own family, because her feelings for them could affect her medical judgment.
+      trap: distortion
+      why: Treating family raises concerns about judgment, not public confidence in impartial decisions.
+    - text: An editor should disclose her political views to readers.
+      trap: half_right
+      why: Disclosure responds to perceived bias, but the principle calls for stepping aside, not disclosure.
+  tldr: Step aside when a conflict would undermine the appearance of impartiality.
+  steps:
+    - label: Principle
+      body: Avoid deciding where you have an interest, because appearances matter for public trust.
+    - label: Match
+      body: Find a role where someone recuses despite confidence in her own fairness.
+  takeaway: Match the principle's core reason, not just its surface situation.
+  siblings: [lsat-lr-0909]
+
+- id: lsat-lr-0917
+  type: principle
+  kps: [kp-lsat-principle-apply]
+  difficulty: 4
+  stimulus: >-
+    Principle: A city should fund an arts program if, and only if, the program
+    is open to all residents and has shown that it attracts participants from
+    many neighborhoods.
+  prompt: Which one of the following judgments most closely conforms to the principle?
+  options:
+    - text: The city should not fund a mural project that has drawn participants from many neighborhoods but is open only to professional artists.
+      correct: true
+      why: It isn't open to all residents, so funding is ruled out.
+    - text: The city should fund a youth theater program open to all residents, even though all its participants so far come from one neighborhood.
+      trap: half_right
+      why: It's open to all but lacks the broad participation the principle requires.
+    - text: The city should fund any program that is popular with residents.
+      trap: out_of_scope
+      why: Popularity isn't one of the principle's conditions.
+    - text: The city should not fund a dance program that is open to all residents and attracts participants from across the city.
+      trap: contradicts
+      why: Meeting both conditions means the principle requires funding.
+    - text: The city should fund a music program because it is inexpensive to run.
+      trap: out_of_scope
+      why: Cost isn't a condition.
+  tldr: Not open to all, so not funded.
+  steps:
+    - label: Logic
+      body: Fund exactly when both conditions hold.
+    - label: Apply
+      body: Fails either one, no funding. Meets both, funding.
+  takeaway: >-
+    An "if and only if" principle settles every case: both conditions mean yes, missing either means no.
+  siblings: [lsat-lr-0914]
+
+- id: lsat-lr-0918
+  type: principle
+  kps: [kp-lsat-principle-justify]
+  difficulty: 4
+  stimulus: >-
+    Planner: The county should build the new school on the north site rather
+    than the south site. The south site would be slightly cheaper, but most of
+    the students who would attend the school live near the north site.
+  prompt: Which one of the following principles most helps to justify the planner's recommendation?
+  options:
+    - text: Public facilities should be placed near the people who will use them, unless doing so costs far more than the alternatives.
+      correct: true
+      why: The north site is near the users and only slightly more expensive, so the principle favors it.
+    - text: The county should always choose the less expensive site for a public building.
+      trap: wrong_direction
+      why: This favors the south site.
+    - text: Schools should be built only in areas with growing populations.
+      trap: out_of_scope
+      why: Population growth isn't part of the planner's reasoning.
+    - text: Students should be able to walk to school.
+      trap: too_strong
+      why: Being near students needn't mean within walking distance, and the planner says nothing about walking.
+    - text: Public facilities such as schools and libraries should be distributed equally among a county's regions, whatever each region's population.
+      trap: out_of_scope
+      why: Equal distribution isn't the planner's concern.
+  tldr: Near users wins unless it costs far more, and it costs only slightly more.
+  steps:
+    - label: Reasons
+      body: North is near most students; south is slightly cheaper.
+    - label: Principle
+      body: Favor nearness unless the cost difference is large.
+  takeaway: When an argument concedes a drawback, the justifying principle explains why the drawback isn't decisive.
+  siblings: [lsat-lr-0911]
+
+- id: lsat-lr-0919
+  type: principle
+  kps: [kp-lsat-principle-apply]
+  difficulty: 2
+  stimulus: >-
+    Principle: Whenever a restaurant changes a dish's ingredients, it should
+    update the menu description so that diners with allergies are not misled.
+  prompt: Which one of the following is most clearly a violation of the principle?
+  options:
+    - text: A café adds walnuts to its banana bread but keeps the old menu description, which doesn't mention nuts.
+      correct: true
+      why: The ingredients changed and the description wasn't updated.
+    - text: A bistro removes a dish from its menu entirely.
+      trap: not_present
+      why: Removing a dish isn't changing its ingredients.
+    - text: A diner changes its menu's typeface but keeps all its dishes the same.
+      trap: not_present
+      why: No ingredients changed.
+    - text: A bakery adds sesame to its rolls and adds "contains sesame" to the menu.
+      trap: wrong_direction
+      why: Updating the description follows the principle.
+    - text: A restaurant raises the price of a popular dish by several dollars without changing its ingredients or updating its menu description.
+      trap: not_present
+      why: A price change doesn't trigger the principle.
+  tldr: New ingredient, same old description.
+  steps:
+    - label: Trigger
+      body: An ingredient change.
+    - label: Requirement
+      body: Update the description.
+    - label: Violation
+      body: Change made, update missing.
+  takeaway: Violations need the trigger to occur and the requirement to go unmet.
+  siblings: [lsat-lr-0912]
+
+- id: lsat-lr-0920
+  type: principle
+  kps: [kp-lsat-principle-justify]
+  difficulty: 5
+  stimulus: >-
+    Philosopher: Some argue that zoos are justified because they help preserve
+    endangered species. But most animals in zoos belong to species that are
+    not endangered. So that argument cannot justify keeping most of the
+    animals that zoos actually hold.
+  prompt: Which one of the following principles, if valid, most helps to justify the philosopher's reasoning?
+  options:
+    - text: A practice can be justified by a benefit only to the extent that the benefit actually results from that practice.
+      correct: true
+      why: Keeping non-endangered animals doesn't produce the preservation benefit, so that benefit can't justify keeping them.
+    - text: Zoos should not keep animals of any species that is not endangered, unless those animals are used in the zoo's educational programs.
+      trap: too_strong
+      why: The philosopher only says one argument fails, not that such animals shouldn't be kept.
+    - text: The preservation of endangered species is the most important goal of zoos.
+      trap: wrong_direction
+      why: This, if anything, supports zoos' defenders.
+    - text: Arguments for a practice should consider the practice's costs as well as its benefits.
+      trap: not_present
+      why: The philosopher doesn't discuss costs.
+    - text: Animals should be kept only in conditions that resemble their natural habitats.
+      trap: out_of_scope
+      why: Living conditions aren't the issue.
+  tldr: A benefit justifies only the parts of a practice that produce it.
+  steps:
+    - label: Conclusion
+      body: The preservation argument can't justify keeping most zoo animals.
+    - label: Reason
+      body: Most zoo animals aren't endangered.
+    - label: Principle
+      body: A benefit justifies only what produces it.
+  takeaway: Watch for conclusions that limit an argument's reach rather than reject a practice.
+  siblings: [lsat-lr-0918]
+
+- id: lsat-lr-0921
+  type: principle
+  kps: [kp-lsat-principle-apply]
+  difficulty: 4
+  stimulus: >-
+    Principle: An employer may monitor employees' work email, but only if the
+    employees have been told in advance that their email may be monitored and
+    the monitoring serves a legitimate business purpose.
+  prompt: Which one of the following judgments most closely conforms to the principle?
+  options:
+    - text: A firm wasn't entitled to read employees' email to investigate a leak, because it had never told them their email might be monitored.
+      correct: true
+      why: Investigating a leak is legitimate, but no advance notice was given, so the monitoring wasn't permitted.
+    - text: A firm was entitled to read an employee's email out of curiosity, because all employees had been told their email might be monitored.
+      trap: half_right
+      why: Notice was given, but curiosity isn't a legitimate business purpose.
+    - text: A firm was required to monitor all employee email once it had notified employees.
+      trap: reversal
+      why: The principle permits monitoring under conditions; it never requires it.
+    - text: A firm was entitled to read employees' personal phone messages, since it had notified them about email monitoring.
+      trap: not_present
+      why: The principle covers work email, not personal phone messages.
+    - text: A firm wasn't entitled to monitor email even though it had notified employees and was investigating fraud.
+      trap: contradicts
+      why: Both conditions are met, so monitoring is permitted.
+  tldr: A legitimate purpose without advance notice still fails.
+  steps:
+    - label: Conditions
+      body: Advance notice AND legitimate purpose; both are needed.
+    - label: Apply
+      body: Missing notice means no permission.
+  takeaway: >-
+    "May ... only if" gives necessary conditions for permission; one missing condition removes it.
+  siblings: [lsat-lr-0917]

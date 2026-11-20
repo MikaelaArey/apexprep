@@ -1,0 +1,775 @@
+# LSAT Logical Reasoning: Principle questions, part 2. Original items written for ApexPrep.
+# The correct option is listed first; the build shuffles answer order.
+
+- id: lsat-lr-0922
+  type: principle
+  kps: [kp-lsat-principle-justify]
+  difficulty: 3
+  stimulus: >-
+    Editor: We should not run the photograph of the accident victim on the
+    front page. Readers would learn nothing from it that the article doesn't
+    already tell them, and printing it would cause the victim's family
+    needless distress.
+  prompt: Which one of the following principles most helps to justify the editor's reasoning?
+  options:
+    - text: A newspaper shouldn't publish an image that adds no information and would cause needless distress.
+      correct: true
+      why: Both of the editor's reasons are its conditions, and its result is not running the photograph.
+    - text: A newspaper should publish whatever images will attract the most readers to its front page, since a newspaper that loses readers cannot inform anyone.
+      trap: wrong_direction
+      why: A dramatic photograph might attract readers, so this could favor running it.
+    - text: Photographs of accidents should be published only with the permission of the photographer.
+      trap: out_of_scope
+      why: The photographer's permission isn't the editor's concern.
+    - text: A newspaper should run a photograph that adds no new information only if the people shown in it have consented.
+      trap: not_present
+      why: Consent isn't mentioned, and "only if" never by itself rules a photograph out unless we know consent is missing.
+    - text: Newspapers should place their most important stories on the front page.
+      trap: out_of_scope
+      why: Story placement doesn't bear on whether to run the photo.
+  tldr: No added information plus needless distress means don't run it.
+  steps:
+    - label: Reasons
+      body: No new information; distress to the family.
+    - label: Principle
+      body: Use both reasons as conditions.
+  takeaway: When an argument gives two reasons, the best principle requires both.
+  siblings: [lsat-lr-0904]
+
+- id: lsat-lr-0923
+  type: principle
+  kps: [kp-lsat-principle-apply]
+  difficulty: 3
+  stimulus: >-
+    Principle: A government agency should release a report to the public unless
+    releasing it would endanger national security or reveal private information
+    about individuals.
+  prompt: Which one of the following judgments most closely conforms to the principle?
+  options:
+    - text: The transportation agency should release its report on bridge safety, which contains no security or personal information.
+      correct: true
+      why: Neither exception applies, so the principle requires release.
+    - text: The health agency should release its report on a disease outbreak, even though the report lists the names and addresses of every patient who was treated.
+      trap: contradicts
+      why: Patients' names and addresses are private, so the principle forbids release.
+    - text: The defense agency should withhold a report because it is embarrassing to agency officials.
+      trap: out_of_scope
+      why: Embarrassment isn't one of the principle's exceptions.
+    - text: The parks agency should release a report only if the public has requested it.
+      trap: not_present
+      why: Public requests aren't a condition in the principle.
+    - text: The tax agency should release any report that would interest the public, regardless of what information it contains about individual taxpayers.
+      trap: contradicts
+      why: Private information about individuals is an exception.
+  tldr: No exception applies, so release it.
+  steps:
+    - label: Logic
+      body: Release unless (security or private information).
+    - label: Apply
+      body: With neither exception, release is required.
+  takeaway: In an "unless" principle, the default applies whenever the exceptions don't.
+  siblings: [lsat-lr-0905]
+
+- id: lsat-lr-0924
+  type: principle
+  kps: [kp-lsat-principle-justify]
+  difficulty: 4
+  stimulus: >-
+    Consumer advocate: The phone company acted wrongly when it charged
+    customers a new "service fee" without telling them in advance. Even though
+    the fee was small and disclosed in the fine print of the original contract,
+    most customers had no realistic way to know it was coming.
+  prompt: Which one of the following principles most helps to justify the consumer advocate's judgment?
+  options:
+    - text: A company acts wrongly if it imposes a charge that customers had no realistic way to anticipate, even if the charge was technically disclosed.
+      correct: true
+      why: It makes the lack of realistic notice decisive despite technical disclosure, which matches the advocate's reasoning.
+    - text: Any charge disclosed in a contract is fair to impose.
+      trap: wrong_direction
+      why: The fee was in the contract, so this would excuse the company.
+    - text: Small fees are never wrong to impose on customers.
+      trap: wrong_direction
+      why: The fee was small, so this would excuse it.
+    - text: Companies should simplify their contracts so that customers can read them without legal help, using plain language and large type.
+      trap: out_of_scope
+      why: This recommends a reform but doesn't make the fee wrong.
+    - text: A company may add a fee only if the fee covers a real cost of providing service.
+      trap: not_present
+      why: Nothing says whether the fee covered a real cost, so this can't show the company acted wrongly.
+  tldr: Technical disclosure isn't enough without realistic notice.
+  steps:
+    - label: Judgment
+      body: Charging the fee was wrong.
+    - label: Concessions
+      body: Small fee, disclosed in fine print.
+    - label: Principle
+      body: Make realistic notice the requirement, despite those concessions.
+  takeaway: A good justifying principle explains why the argument's concessions don't change the result.
+  siblings: [lsat-lr-0908]
+
+- id: lsat-lr-0925
+  type: principle
+  kps: [kp-lsat-principle-apply]
+  difficulty: 4
+  stimulus: >-
+    Principle: A student who submits work copied from another source without
+    credit should fail the assignment, unless the student can show that the
+    copying was an honest mistake in citation.
+  prompt: Which one of the following judgments most closely conforms to the principle?
+  options:
+    - text: Ravi copied a paragraph without credit and gave no evidence the omission was accidental, so he should fail the assignment.
+      correct: true
+      why: Copying without credit triggers failure, and the exception for an honest mistake wasn't shown.
+    - text: Elena copied a paragraph without credit, but she should pass because her essay was otherwise excellent.
+      trap: out_of_scope
+      why: The quality of the rest of the essay isn't an exception.
+    - text: Sam cited every source correctly, but he should fail because he relied too heavily on one book.
+      trap: not_present
+      why: The principle concerns uncredited copying, which Sam didn't do.
+    - text: Mira should fail because she showed that her missing citation was an honest mistake she made while formatting her bibliography late at night.
+      trap: contradicts
+      why: Showing an honest mistake is exactly the exception that prevents failure.
+    - text: Leo should fail every assignment in the course after copying once.
+      trap: too_strong
+      why: The principle concerns failing the assignment, not the whole course.
+  tldr: Copying without credit, and no honest-mistake showing, means failure.
+  steps:
+    - label: Rule
+      body: Copy without credit, fail.
+    - label: Exception
+      body: Unless an honest mistake is shown.
+    - label: Apply
+      body: Ravi showed no mistake.
+  takeaway: Check whether the exception is actually established, not merely possible.
+  siblings: [lsat-lr-0923]
+
+- id: lsat-lr-0926
+  type: principle
+  kps: [kp-lsat-principle-match]
+  difficulty: 4
+  stimulus: >-
+    A homeowner who plants a tree that will someday shade a neighbor's
+    vegetable garden should consider the neighbor's interests now, while the
+    tree is small and can be moved easily, rather than wait until the shade
+    becomes a problem.
+  prompt: Which one of the following most closely conforms to the principle illustrated above?
+  options:
+    - text: A city should plan for future traffic when it designs a new road, while changes are still inexpensive to make.
+      correct: true
+      why: Like the tree, it addresses a foreseeable future harm while fixing it is still easy.
+    - text: A driver who damages another car should pay for the repairs immediately, before the other driver has to ask, and should apologize to the owner in person.
+      trap: distortion
+      why: This is about responding to harm already done, not preventing foreseeable harm.
+    - text: People should plant trees that grow slowly.
+      trap: out_of_scope
+      why: The principle isn't about choosing slow-growing trees.
+    - text: A homeowner should never plant a tree near a property line.
+      trap: too_strong
+      why: The principle asks for consideration of the neighbor, not a ban.
+    - text: A neighbor whose garden is shaded should be compensated by the tree's owner.
+      trap: not_present
+      why: Compensation after the fact is the opposite of acting early.
+  tldr: Act on a foreseeable harm early, while it's cheap to prevent.
+  steps:
+    - label: Principle
+      body: Address foreseeable future harms to others while they're easy to prevent.
+    - label: Match
+      body: Find another case of early, low-cost prevention.
+  takeaway: Strip the example to its structure, then look for that structure elsewhere.
+  siblings: [lsat-lr-0916]
+
+- id: lsat-lr-0927
+  type: principle
+  kps: [kp-lsat-principle-justify]
+  difficulty: 4
+  stimulus: >-
+    Some scientists oppose publishing a study that found a widely used
+    pesticide harms bees, because the study's sample size was small. But the
+    study should be published. Its methods were sound, and if its finding is
+    correct, beekeepers need to know about it as soon as possible.
+  prompt: Which one of the following principles most helps to justify the argument that the study should be published?
+  options:
+    - text: A methodologically sound study should be published if its findings, should they hold up, would matter urgently to others.
+      correct: true
+      why: Sound methods and urgency are the argument's two reasons, and the result is publication.
+    - text: Studies with small samples should never be published.
+      trap: wrong_direction
+      why: This supports the opposing scientists.
+    - text: A study whose findings are disputed by other scientists should be published only after an independent team has tried to replicate them.
+      trap: wrong_direction
+      why: No replication is mentioned, so this would delay publication.
+    - text: Beekeepers should stop using any pesticide that might harm bees.
+      trap: out_of_scope
+      why: The question is about publishing the study, not what beekeepers should do.
+    - text: Scientists should repeat any study before publishing it.
+      trap: wrong_direction
+      why: This would delay publication.
+  tldr: Sound methods plus urgency justify publishing.
+  steps:
+    - label: Conclusion
+      body: Publish the study.
+    - label: Reasons
+      body: Sound methods; urgent if correct.
+    - label: Principle
+      body: Match both.
+  takeaway: Prefer the principle that uses the argument's actual reasons over a sweeping rule that ignores them.
+  siblings: [lsat-lr-0922]
+
+- id: lsat-lr-0928
+  type: principle
+  kps: [kp-lsat-principle-apply]
+  difficulty: 2
+  stimulus: >-
+    Principle: Pets should not be left alone in parked cars when the outside
+    temperature is above 70 degrees.
+  prompt: Which one of the following is most clearly a violation of the principle?
+  options:
+    - text: On an 85-degree afternoon, a man leaves his dog in his parked car while he shops.
+      correct: true
+      why: Above 70 degrees, a pet alone in a parked car violates the principle.
+    - text: On a 60-degree evening, a woman leaves her dog in her parked car for twenty minutes while she picks up dinner at a restaurant.
+      trap: not_present
+      why: At 60 degrees, the principle doesn't apply.
+    - text: On a 90-degree day, a family drives with their cat in the car.
+      trap: not_present
+      why: The car isn't parked, and the cat isn't alone.
+    - text: On an 80-degree day, a man brings his dog into a store.
+      trap: not_present
+      why: The dog isn't in a parked car.
+    - text: On a 75-degree day, a woman stays in her parked car with her dog.
+      trap: not_present
+      why: The dog isn't alone.
+  tldr: Alone, in a parked car, above 70 degrees.
+  steps:
+    - label: Conditions
+      body: Pet alone, parked car, above 70.
+    - label: Violation
+      body: All three conditions present.
+  takeaway: Violations require every condition of the rule to be present.
+  siblings: [lsat-lr-0919]
+
+- id: lsat-lr-0929
+  type: principle
+  kps: [kp-lsat-principle-justify]
+  difficulty: 5
+  stimulus: >-
+    Economist: The government should not bail out the failing car company.
+    Saving it would cost billions, and although thousands of jobs would be lost
+    if it failed, its factories and workers would largely be absorbed by
+    competitors within a few years.
+  prompt: Which one of the following principles most helps to justify the economist's argument?
+  options:
+    - text: A government shouldn't rescue a failing firm when the harm of its failure would be largely temporary and the rescue would be very costly.
+      correct: true
+      why: High cost and mostly temporary harm match the economist's reasons, and the result is no rescue.
+    - text: A government should rescue any firm whose failure would cost thousands of jobs, since lost jobs harm whole communities as well as the workers themselves.
+      trap: wrong_direction
+      why: Thousands of jobs would be lost, so this would support the bailout.
+    - text: A government should rescue a failing firm only if the firm's managers agree to resign.
+      trap: not_present
+      why: The managers aren't mentioned, and "only if" alone doesn't rule out a rescue.
+    - text: Competitors should be encouraged to hire workers from failing companies.
+      trap: out_of_scope
+      why: This recommends a policy but doesn't justify refusing the bailout.
+    - text: Car companies are more important to the economy than other businesses.
+      trap: wrong_direction
+      why: This would, if anything, favor saving the company.
+  tldr: Costly rescue plus temporary harm means no rescue.
+  steps:
+    - label: Reasons
+      body: Billions in cost; job losses largely recovered in a few years.
+    - label: Principle
+      body: Weigh cost against temporary harm.
+  takeaway: The principle should explain why the argument's concession (job losses) doesn't change the conclusion.
+  siblings: [lsat-lr-0918]
+
+- id: lsat-lr-0930
+  type: principle
+  kps: [kp-lsat-principle-apply, kp-lsat-necessary-vs-sufficient]
+  difficulty: 4
+  stimulus: >-
+    Principle: A worker is entitled to overtime pay if she works more than 40
+    hours in a week, unless she is a manager who sets her own schedule.
+  prompt: According to the principle, which one of the following workers is entitled to overtime pay?
+  options:
+    - text: A cashier who worked 45 hours last week on a schedule set by her supervisor.
+      correct: true
+      why: She worked over 40 hours and isn't a manager setting her own schedule.
+    - text: A store manager who sets her own schedule and worked 50 hours last week, many of them covering shifts for absent employees.
+      trap: not_present
+      why: She falls within the exception.
+    - text: A part-time clerk who worked 30 hours last week.
+      trap: not_present
+      why: She didn't work more than 40 hours.
+    - text: A warehouse worker who worked exactly 40 hours last week, including a weekend shift.
+      trap: not_present
+      why: Exactly 40 isn't more than 40.
+    - text: A manager whose schedule is set by the regional office and who worked 38 hours.
+      trap: half_right
+      why: She isn't excluded, but she didn't exceed 40 hours.
+  tldr: Over 40 hours and not a self-scheduling manager.
+  steps:
+    - label: Conditions
+      body: More than 40 hours, not a self-scheduling manager.
+    - label: Check
+      body: Eliminate each option that misses one.
+  takeaway: Precise numbers matter; "more than 40" excludes exactly 40.
+  siblings: [lsat-lr-0907]
+
+- id: lsat-lr-0931
+  type: principle
+  kps: [kp-lsat-principle-justify]
+  difficulty: 3
+  stimulus: >-
+    The committee was right to choose Aiko's design for the memorial over
+    Ben's, even though Ben's design was more striking. The families of those
+    being honored overwhelmingly preferred Aiko's design, and the memorial is
+    meant above all to comfort them.
+  prompt: Which one of the following principles most helps to justify the reasoning above?
+  options:
+    - text: A memorial's design should be chosen mainly by how well it serves its main purpose, even over other merits.
+      correct: true
+      why: Comforting the families is the main purpose, and Aiko's design serves it best despite Ben's striking look.
+    - text: The most visually striking design should be chosen for any public monument, because such monuments are meant to be seen by many people.
+      trap: wrong_direction
+      why: This favors Ben's design.
+    - text: Committees should defer to experts on matters of design.
+      trap: out_of_scope
+      why: Experts aren't mentioned; the families' preference is the reason.
+    - text: Families should design memorials to their loved ones.
+      trap: too_strong
+      why: The argument says the committee chose well, not that families should do the designing.
+    - text: A memorial should be simple rather than striking.
+      trap: not_present
+      why: Simplicity isn't the reason given; serving the families is.
+  tldr: Serve the memorial's main purpose, even over striking design.
+  steps:
+    - label: Reason
+      body: The memorial's purpose is comforting families, who prefer Aiko's design.
+    - label: Principle
+      body: Choose by main purpose.
+  takeaway: Arguments that appeal to purpose are justified by principles about serving that purpose.
+  siblings: [lsat-lr-0927]
+
+- id: lsat-lr-0932
+  type: principle
+  kps: [kp-lsat-principle-apply]
+  difficulty: 4
+  stimulus: >-
+    Principle: A doctor should prescribe a brand-name drug rather than its
+    cheaper generic version only when there is evidence that the brand-name
+    drug works better for the particular patient.
+  prompt: Which one of the following judgments most closely conforms to the principle?
+  options:
+    - text: Dr. Ortiz should prescribe the generic version, since there's no evidence the brand-name drug would work better for this patient.
+      correct: true
+      why: Without evidence of a patient-specific advantage, the principle rules out the brand-name drug.
+    - text: Dr. Bell should prescribe the brand-name drug because the patient prefers its packaging.
+      trap: out_of_scope
+      why: Packaging preference isn't evidence the drug works better.
+    - text: Dr. Ito should prescribe the brand-name drug because it has been on the market longer than the generic version and is more familiar to most of the doctors at her clinic.
+      trap: out_of_scope
+      why: Familiarity isn't evidence that it works better for this patient.
+    - text: Dr. Lee should prescribe the generic version, even though this patient had a bad reaction to it and did well on the brand-name drug.
+      trap: contradicts
+      why: That history is evidence the brand-name drug works better for this patient.
+    - text: Dr. Ngo should never prescribe brand-name drugs.
+      trap: too_strong
+      why: The principle allows brand-name drugs when the evidence supports them.
+  tldr: No evidence of a patient-specific advantage, so generic.
+  steps:
+    - label: Rule
+      body: Brand name only when there's evidence it works better for this patient.
+    - label: Apply
+      body: No such evidence, no brand name.
+  takeaway: >-
+    "Only when" sets a necessary condition; without it, the action is ruled out.
+  siblings: [lsat-lr-0921]
+
+- id: lsat-lr-0933
+  type: principle
+  kps: [kp-lsat-principle-justify]
+  difficulty: 4
+  stimulus: >-
+    Mia borrowed her roommate's bicycle without asking and returned it
+    undamaged an hour later. Her roommate was upset, but Mia argued that she
+    did nothing wrong, because her roommate was not using the bicycle and lost
+    nothing.
+  prompt: Which one of the following principles, if valid, most helps to justify Mia's argument?
+  options:
+    - text: Using someone's property without permission is not wrong if the owner suffers no loss or inconvenience from it.
+      correct: true
+      why: Mia's reasons, no loss and no use, match its condition, and it makes her action not wrong.
+    - text: People should always ask permission before using property that belongs to someone else, even when they are sure the owner would not mind.
+      trap: wrong_direction
+      why: This would make Mia's action wrong.
+    - text: Roommates should share their possessions freely.
+      trap: too_weak
+      why: An ideal of sharing doesn't establish that borrowing without asking is acceptable.
+    - text: A person who damages borrowed property must pay for repairs.
+      trap: not_present
+      why: The bicycle wasn't damaged.
+    - text: Whether an action is wrong depends on how the people affected feel about it.
+      trap: wrong_direction
+      why: The roommate was upset, so this would suggest Mia acted wrongly.
+  tldr: No loss to the owner makes unpermitted use acceptable.
+  steps:
+    - label: Conclusion
+      body: Mia did nothing wrong.
+    - label: Reasons
+      body: Roommate wasn't using it and lost nothing.
+    - label: Principle
+      body: Make no loss the deciding factor.
+  takeaway: A justifying principle can support a conclusion you disagree with; judge fit, not morality.
+  siblings: [lsat-lr-0915]
+
+- id: lsat-lr-0934
+  type: principle
+  kps: [kp-lsat-principle-apply]
+  difficulty: 3
+  stimulus: >-
+    Principle: Any building open to the public must have at least one entrance
+    that wheelchair users can use without assistance.
+  prompt: Which one of the following buildings is in violation of the principle?
+  options:
+    - text: A public library whose only ramp leads to a door that must be opened by a staff member.
+      correct: true
+      why: Wheelchair users can't enter without assistance, so no entrance meets the requirement.
+    - text: A private home with steps at every entrance.
+      trap: not_present
+      why: A private home isn't open to the public.
+    - text: A museum with one accessible entrance at the back and stairs at the front.
+      trap: not_present
+      why: One accessible entrance satisfies the principle.
+    - text: A post office whose accessible entrance is locked after hours when the building is closed to everyone.
+      trap: not_present
+      why: When the building is closed, it isn't open to the public.
+    - text: A theater with three entrances, two of which have automatic doors and ramps that lead directly to the lobby.
+      trap: not_present
+      why: It has accessible entrances, so it complies.
+  tldr: A ramp to a door that needs a staff member doesn't count.
+  steps:
+    - label: Requirement
+      body: At least one entrance usable without assistance.
+    - label: Check
+      body: The library's only accessible route requires help.
+  takeaway: Read qualifiers like "without assistance" closely; they often decide the case.
+  siblings: [lsat-lr-0928]
+
+- id: lsat-lr-0935
+  type: principle
+  kps: [kp-lsat-principle-match]
+  difficulty: 5
+  stimulus: >-
+    When a contest's judges discover after the winner has been announced that
+    they mis-added the scores, they should correct the result, even though
+    doing so will disappoint the person who was announced as the winner. A
+    result that rests on an error has no claim to stand merely because it was
+    announced.
+  prompt: Which one of the following most closely conforms to the principle illustrated above?
+  options:
+    - text: A bank that mistakenly credits money to a customer's account may reverse the credit, even though the customer has seen it.
+      correct: true
+      why: The mistaken credit, like the announced result, gains no standing just from being shown.
+    - text: A referee who makes a bad call should not change it after the game has ended, because changing results after the fact undermines confidence in the sport.
+      trap: wrong_direction
+      why: This lets an error stand once announced, the opposite of the principle.
+    - text: Judges should double-check their scores before announcing a winner.
+      trap: out_of_scope
+      why: The principle is about correcting errors already announced, not preventing them.
+    - text: A person who is disappointed by a decision should be compensated.
+      trap: not_present
+      why: Compensation isn't part of the principle.
+    - text: Announced results should be corrected whenever anyone complains about them.
+      trap: too_strong
+      why: The principle requires an actual error, not just a complaint.
+  tldr: An error doesn't become valid just because it was announced or seen.
+  steps:
+    - label: Principle
+      body: Correct results based on errors, even after announcement and disappointment.
+    - label: Match
+      body: The bank corrects its error despite the customer having seen it.
+  takeaway: Identify what the principle says doesn't matter (here, the announcement) and look for a parallel case.
+  siblings: [lsat-lr-0926]
+
+- id: lsat-lr-0936
+  type: principle
+  kps: [kp-lsat-principle-justify]
+  difficulty: 3
+  stimulus: >-
+    Restaurant critic: Although Café Luna's food is excellent, I cannot
+    recommend it. On each of my three visits, I waited more than an hour for a
+    table despite having a reservation.
+  prompt: Which one of the following principles most helps to justify the critic's position?
+  options:
+    - text: A restaurant shouldn't be recommended if it consistently fails to honor reservations, however good its food.
+      correct: true
+      why: Repeated long waits despite reservations meet its condition, and it overrides the excellent food.
+    - text: A restaurant should be recommended if its food is excellent, because food is the main reason people go to restaurants in the first place.
+      trap: wrong_direction
+      why: Café Luna's food is excellent, so this would favor recommending it.
+    - text: Critics should visit a restaurant at least three times before reviewing it.
+      trap: out_of_scope
+      why: This concerns reviewing practice, not whether to recommend.
+    - text: Restaurants should not accept reservations.
+      trap: out_of_scope
+      why: This doesn't bear on whether Café Luna deserves a recommendation.
+    - text: Restaurants with long waits are usually popular.
+      trap: true_irrelevant
+      why: Popularity doesn't justify withholding a recommendation.
+  tldr: Consistently broken reservations override excellent food.
+  steps:
+    - label: Conclusion
+      body: Can't recommend it.
+    - label: Reasons
+      body: Long waits despite reservations, every time; food is excellent.
+    - label: Principle
+      body: Reliability failures outweigh food quality.
+  takeaway: When the argument concedes a strength, the principle must explain why that strength isn't enough.
+  siblings: [lsat-lr-0924]
+
+- id: lsat-lr-0937
+  type: principle
+  kps: [kp-lsat-principle-apply]
+  difficulty: 4
+  stimulus: >-
+    Principle: A legislator should vote for a bill she personally opposes only
+    if a clear majority of her constituents support it and the bill does not
+    violate anyone's fundamental rights.
+  prompt: Which one of the following judgments most closely conforms to the principle?
+  options:
+    - text: Senator Ames, who opposes the bill, shouldn't vote for it, since most of her constituents oppose it too.
+      correct: true
+      why: Without majority support among constituents, the principle rules out voting for a bill she opposes.
+    - text: Senator Choi should vote for a bill she opposes because her party's leaders support it.
+      trap: out_of_scope
+      why: Party leaders' support isn't one of the principle's conditions.
+    - text: Senator Diaz must vote for every bill that most of her constituents support.
+      trap: reversal
+      why: The principle gives conditions under which she may vote for a bill she opposes; it never requires a vote.
+    - text: Senator Evans should vote for a bill she opposes that most of her constituents support, even though it would deny some citizens the right to a fair trial.
+      trap: contradicts
+      why: Violating a fundamental right rules out voting for it.
+    - text: Senator Fox, who supports a bill, should vote against it because some constituents oppose it.
+      trap: not_present
+      why: The principle covers bills she opposes, not bills she supports.
+  tldr: No majority support, so she shouldn't vote for a bill she opposes.
+  steps:
+    - label: Logic
+      body: Vote for an opposed bill only if (majority supports and no rights violated).
+    - label: Apply
+      body: Missing majority support rules it out.
+  takeaway: Necessary conditions can tell you what not to do; they rarely tell you what you must do.
+  siblings: [lsat-lr-0932]
+
+- id: lsat-lr-0938
+  type: principle
+  kps: [kp-lsat-principle-justify]
+  difficulty: 4
+  stimulus: >-
+    Some argue that schools should drop handwriting instruction because
+    students now do most of their writing on computers. But studies show that
+    writing by hand helps young children learn to recognize letters. So schools
+    should continue to teach handwriting in the early grades.
+  prompt: Which one of the following principles most helps to justify the argument's conclusion?
+  options:
+    - text: A school should keep teaching a skill that helps children learn something important, even if they'll rarely use the skill itself later.
+      correct: true
+      why: Handwriting aids letter recognition, so the principle supports keeping it despite rare later use.
+    - text: Schools should teach only skills that students will use as adults.
+      trap: wrong_direction
+      why: This supports dropping handwriting.
+    - text: Computers should not be used in early-grade classrooms.
+      trap: too_strong
+      why: The argument doesn't oppose computers; it defends handwriting.
+    - text: Schools should base their curricula on what parents want, since parents know best what their own children need to learn in the early grades.
+      trap: out_of_scope
+      why: Parents' wishes aren't part of the argument.
+    - text: Schools should teach handwriting only if students will need it in their later schooling.
+      trap: wrong_direction
+      why: The argument concedes students mostly write on computers, so this tends to support dropping it.
+  tldr: Keep a skill that serves learning, even if it's rarely used later.
+  steps:
+    - label: Opposing view
+      body: Drop handwriting because students use computers.
+    - label: Response
+      body: Handwriting helps children learn letters.
+    - label: Principle
+      body: Value skills for the learning they support.
+  takeaway: When an argument answers an objection, the principle should explain why the objection fails.
+  siblings: [lsat-lr-0931]
+
+- id: lsat-lr-0939
+  type: principle
+  kps: [kp-lsat-principle-apply]
+  difficulty: 3
+  stimulus: >-
+    Principle: A contractor should tell a client about any problem discovered
+    during a job that will significantly raise the cost of the work, before
+    doing work that adds that cost.
+  prompt: Which one of the following judgments most closely conforms to the principle?
+  options:
+    - text: A plumber who found corroded pipes that would double the repair cost was right to tell the homeowner before replacing them.
+      correct: true
+      why: A significant cost-raising problem was disclosed before the costly work, as the principle requires.
+    - text: An electrician who found faulty wiring that would triple the cost was right to fix it first and tell the homeowner afterward, since the repair was clearly necessary.
+      trap: contradicts
+      why: The principle requires telling the client before doing the costly work.
+    - text: A painter who found a small crack that added nothing to the cost was wrong not to mention it.
+      trap: not_present
+      why: The principle covers only problems that significantly raise the cost.
+    - text: A roofer should give every client a written estimate.
+      trap: out_of_scope
+      why: Estimates aren't what the principle addresses.
+    - text: A carpenter who finished a job under budget should refund the difference.
+      trap: out_of_scope
+      why: Refunds aren't part of the principle.
+  tldr: Big added cost, disclosed before the work.
+  steps:
+    - label: Trigger
+      body: A discovered problem that significantly raises cost.
+    - label: Requirement
+      body: Tell the client before doing that work.
+  takeaway: Timing words like "before" are part of the rule; violating the timing violates the rule.
+  siblings: [lsat-lr-0934]
+
+- id: lsat-lr-0940
+  type: principle
+  kps: [kp-lsat-principle-justify]
+  difficulty: 5
+  stimulus: >-
+    Philosopher: It is often said that we should not judge historical figures
+    by today's moral standards. But some people in every era recognized and
+    condemned slavery. So it is fair to criticize historical figures who
+    defended slavery.
+  prompt: Which one of the following principles most helps to justify the philosopher's reasoning?
+  options:
+    - text: It's fair to criticize someone for a moral failing if people of the same era could and did recognize it as one.
+      correct: true
+      why: Contemporaries condemned slavery, so the principle makes criticizing its defenders fair without applying today's standards.
+    - text: People should always be judged by the moral standards of the present, since those standards reflect the most careful moral thinking anyone has done.
+      trap: wrong_direction
+      why: The philosopher sidesteps present standards rather than endorsing them.
+    - text: Historical figures should be judged only by their achievements, not by their moral views.
+      trap: wrong_direction
+      why: This rules out the criticism the philosopher defends.
+    - text: Historical figures should be praised for views that were ahead of their time.
+      trap: out_of_scope
+      why: Praise for progressive views doesn't justify criticizing those who defended slavery.
+    - text: It's unfair to criticize anyone who lived long ago.
+      trap: wrong_direction
+      why: This contradicts the conclusion.
+  tldr: Criticism is fair when contemporaries recognized the wrong.
+  steps:
+    - label: Objection
+      body: Don't judge the past by today's standards.
+    - label: Reply
+      body: Some people then condemned slavery.
+    - label: Principle
+      body: Judging by what contemporaries could recognize is fair.
+  takeaway: The justifying principle shows how the reply escapes the objection.
+  siblings: [lsat-lr-0938]
+
+- id: lsat-lr-0941
+  type: principle
+  kps: [kp-lsat-principle-apply]
+  difficulty: 4
+  stimulus: >-
+    Principle: A newspaper should correct an error in a published article if
+    the error is factual and readers could be misled by it, but it need not
+    correct mere differences of interpretation.
+  prompt: Which one of the following judgments most closely conforms to the principle?
+  options:
+    - text: The paper should correct an article that gave the wrong date for a city council vote, which led some readers to miss the meeting.
+      correct: true
+      why: A wrong date is factual and misled readers, so a correction is required.
+    - text: The paper should correct an article because a reader disagreed with the reporter's interpretation of a court ruling and wrote a long letter explaining why.
+      trap: contradicts
+      why: Differences of interpretation need not be corrected.
+    - text: The paper need not correct an article that misspelled a source's name in a way no reader would notice.
+      trap: half_right
+      why: The principle doesn't say whether minor errors that mislead no one must be corrected, so it doesn't support this judgment.
+    - text: The paper should never publish opinion columns.
+      trap: out_of_scope
+      why: Opinion columns aren't the subject.
+    - text: The paper should correct only errors that a reader reports.
+      trap: not_present
+      why: Reader reports aren't a condition.
+  tldr: Factual and misleading, so correct it.
+  steps:
+    - label: Must correct
+      body: Factual errors that could mislead.
+    - label: Need not
+      body: Interpretive differences.
+    - label: Match
+      body: A wrong date that misled readers.
+  takeaway: Some principles leave cases unaddressed; don't pick an answer that needs the principle to say more than it does.
+  siblings: [lsat-lr-0939]
+
+- id: lsat-lr-0942
+  type: principle
+  kps: [kp-lsat-principle-justify]
+  difficulty: 3
+  stimulus: >-
+    Parent: My son should not be allowed to drop his piano lessons now. He
+    asked to start them, he has been taking them for only a month, and he
+    agreed at the start to try them for a full year.
+  prompt: Which one of the following principles most helps to justify the parent's position?
+  options:
+    - text: A child who agrees to try an activity for a set period should be held to that agreement.
+      correct: true
+      why: The son agreed to a year and has done a month, so the principle requires him to continue.
+    - text: Children should be allowed to drop any activity they no longer enjoy, since forcing them to continue can make them dislike the activity even more.
+      trap: wrong_direction
+      why: This would let him quit.
+    - text: Music lessons are more valuable than other after-school activities.
+      trap: out_of_scope
+      why: The parent's reasons are the agreement and the short time, not music's value.
+    - text: Parents should choose their children's activities.
+      trap: not_present
+      why: The son asked to start, so choice by parents isn't the reason.
+    - text: Children should practice an instrument every day.
+      trap: out_of_scope
+      why: Practice schedules aren't at issue.
+  tldr: He agreed to a year and should be held to it.
+  steps:
+    - label: Reasons
+      body: He asked to start, agreed to a year, has done one month.
+    - label: Principle
+      body: Hold him to the agreed period.
+  takeaway: The best principle uses the decisive fact, here the agreement.
+  siblings: [lsat-lr-0936]
+
+- id: lsat-lr-0943
+  type: principle
+  kps: [kp-lsat-principle-match]
+  difficulty: 4
+  stimulus: >-
+    A gardener who notices the first signs of a pest should treat it right
+    away. A small infestation can be stopped with little effort, but once it
+    spreads, even great effort may fail.
+  prompt: Which one of the following most closely conforms to the principle illustrated above?
+  options:
+    - text: A company should respond to the first customer complaints about a defect before the problem spreads to many products.
+      correct: true
+      why: Like the pest, a small problem addressed early prevents a larger one that may be impossible to fix.
+    - text: A doctor should prescribe the strongest medication available for every infection, since a weaker medication might fail to clear it completely.
+      trap: distortion
+      why: The principle is about acting early, not choosing the strongest response.
+    - text: A homeowner should wait until a roof leak is serious before repairing it.
+      trap: wrong_direction
+      why: Waiting is the opposite of the principle.
+    - text: A teacher should focus on students who are failing rather than those who are doing well.
+      trap: out_of_scope
+      why: This is about where to focus, not acting early.
+    - text: A farmer should rotate crops each season.
+      trap: out_of_scope
+      why: Rotation is routine practice, not responding early to a spreading problem.
+  tldr: Small spreading problems should be handled early.
+  steps:
+    - label: Principle
+      body: Address spreading problems at first sign, when it's easy.
+    - label: Match
+      body: Defects caught early before they spread.
+  takeaway: Look for the same logic of timing, not the same subject.
+  siblings: [lsat-lr-0935]
