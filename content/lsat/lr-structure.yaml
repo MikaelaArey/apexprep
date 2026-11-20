@@ -1,0 +1,1038 @@
+# LSAT Logical Reasoning: Main Conclusion questions. Original items written for ApexPrep.
+# The correct option is listed first; the build shuffles answer order.
+
+- id: lsat-lr-1000
+  type: main_conclusion
+  kps: [kp-lsat-why-test, kp-lsat-conclusion-signals]
+  difficulty: 2
+  stimulus: >-
+    The city should extend the subway line to the airport. Travelers now face
+    long, unpredictable taxi rides to reach their flights, and an extension
+    would give them a fast, reliable alternative. Moreover, the airport is the
+    region's largest employer, so thousands of workers would benefit too.
+  prompt: Which one of the following most accurately expresses the main conclusion of the argument?
+  options:
+    - text: The city should extend the subway line to the airport.
+      correct: true
+      why: Every other claim gives a reason for the extension.
+    - text: An extension would give travelers to the airport a fast, reliable alternative to taxis.
+      trap: restates_premise
+      why: This supports the recommendation; it isn't the recommendation itself.
+    - text: The airport is the region's largest employer, with thousands of workers who commute there every day from across the region.
+      trap: restates_premise
+      why: This is a supporting fact.
+    - text: Taxi rides to the airport are long and unpredictable.
+      trap: restates_premise
+      why: This describes the problem the extension would solve.
+    - text: Airport workers would benefit more from the extension than travelers would.
+      trap: distortion
+      why: The argument never compares the two groups' benefits.
+  tldr: The recommendation is the conclusion; the rest supports it.
+  steps:
+    - label: Find claims
+      body: Recommendation, problem, benefit, second benefit.
+    - label: Why test
+      body: Why extend the line? Because of the others. So the extension is the conclusion.
+  takeaway: Recommendations ("should") are often the main conclusion, but check with the why test.
+
+- id: lsat-lr-1001
+  type: main_conclusion
+  kps: [kp-lsat-opposing-view, kp-lsat-why-test]
+  difficulty: 3
+  stimulus: >-
+    Many people believe that reading in dim light damages the eyes. But this
+    belief is mistaken. Reading in dim light can cause temporary eyestrain,
+    and that strain is uncomfortable. Yet studies have found no lasting harm to
+    the eyes from the practice.
+  prompt: Which one of the following most accurately expresses the main conclusion of the argument?
+  options:
+    - text: The belief that reading in dim light damages the eyes is mistaken.
+      correct: true
+      why: The author rejects the common belief, and the studies are offered to support that rejection.
+    - text: Reading in dim light damages the eyes.
+      trap: wrong_viewpoint
+      why: This is the belief the author rejects.
+    - text: Reading in dim light can cause temporary eyestrain, which many readers find uncomfortable enough to stop.
+      trap: restates_premise
+      why: This is a concession, not the main point.
+    - text: Studies have found no lasting harm from reading in dim light.
+      trap: restates_premise
+      why: This is the evidence for the conclusion.
+    - text: People should avoid reading in dim light because of eyestrain.
+      trap: not_present
+      why: The author doesn't make this recommendation.
+  tldr: The author rejects the common belief.
+  steps:
+    - label: Opposing view
+      body: Many believe dim light damages eyes.
+    - label: Pivot
+      body: >-
+        "But this belief is mistaken" is the author's claim, supported by the studies.
+  takeaway: After "many people believe...", the author's rejection of that belief is usually the conclusion.
+
+- id: lsat-lr-1002
+  type: main_conclusion
+  kps: [kp-lsat-why-test, kp-lsat-intermediate]
+  difficulty: 4
+  stimulus: >-
+    The council's plan to ban leaf blowers will not reduce noise complaints
+    much. Most complaints in the city concern late-night parties and
+    construction, not yard work. So the plan addresses the wrong problem, and
+    the council should focus its efforts elsewhere.
+  prompt: Which one of the following most accurately expresses the main conclusion of the argument?
+  options:
+    - text: The council should direct its efforts at noise sources other than leaf blowers.
+      correct: true
+      why: The rest of the argument builds to this recommendation.
+    - text: The plan to ban leaf blowers will not reduce noise complaints much.
+      trap: restates_premise
+      why: This is an intermediate conclusion that supports the final recommendation.
+    - text: Most noise complaints in the city concern late-night parties and construction, which are hard to regulate because they happen at unpredictable times.
+      trap: restates_premise
+      why: This is the evidence.
+    - text: Leaf blowers are not noisy.
+      trap: not_present
+      why: The argument doesn't say this.
+    - text: The council should ban late-night parties.
+      trap: too_strong
+      why: The argument says to focus elsewhere, not to ban parties.
+  tldr: The final recommendation is supported by the intermediate claim.
+  steps:
+    - label: Chain
+      body: Complaints are about other noise, so the ban won't help, so focus elsewhere.
+    - label: Main
+      body: The last link, which supports nothing further.
+  takeaway: An intermediate conclusion supports the main one; the main one supports nothing else.
+
+- id: lsat-lr-1003
+  type: main_conclusion
+  kps: [kp-lsat-why-test]
+  difficulty: 3
+  stimulus: >-
+    Although the novel won a major literary prize, it is unlikely to become a
+    classic. Classics are works that later generations continue to read, and
+    the novel's humor depends so heavily on references to current events that
+    readers fifty years from now will miss most of its jokes.
+  prompt: Which one of the following most accurately expresses the main conclusion of the argument?
+  options:
+    - text: The novel is unlikely to become a classic.
+      correct: true
+      why: The definition of a classic and the point about dated humor both support this claim.
+    - text: The novel won a major literary prize.
+      trap: restates_premise
+      why: This is a concession introduced by "although."
+    - text: Future readers will miss most of the novel's jokes.
+      trap: restates_premise
+      why: This is a premise.
+    - text: Classics are works that later generations continue to read long after the events and fashions of their own time are forgotten.
+      trap: restates_premise
+      why: This is a definition used as a premise.
+    - text: Novels that win literary prizes rarely become classics.
+      trap: too_strong
+      why: The argument concerns this novel, not prizewinners in general.
+  tldr: Despite the prize, it won't become a classic.
+  steps:
+    - label: Signal
+      body: >-
+        "Although X, Y": X is a concession; Y is often the conclusion.
+    - label: Check
+      body: The other claims explain why it won't last.
+  takeaway: >-
+    "Although" marks a concession; the claim after it is often the conclusion.
+
+- id: lsat-lr-1004
+  type: main_conclusion
+  kps: [kp-lsat-why-test, kp-lsat-conclusion-signals]
+  difficulty: 2
+  stimulus: >-
+    Dogs should not be fed chocolate. Chocolate contains theobromine, a
+    compound that dogs metabolize very slowly. As a result, even a small amount
+    can build up to toxic levels in a dog's body.
+  prompt: The main conclusion of the argument is that
+  options:
+    - text: dogs should not be fed chocolate
+      correct: true
+      why: The facts about theobromine explain why dogs shouldn't eat chocolate.
+    - text: chocolate contains theobromine
+      trap: restates_premise
+      why: This is a supporting fact.
+    - text: dogs metabolize theobromine very slowly, more slowly than humans and most other mammals
+      trap: restates_premise
+      why: This is a supporting fact.
+    - text: small amounts of chocolate can be toxic to dogs
+      trap: restates_premise
+      why: This supports the recommendation.
+    - text: theobromine is toxic to all animals
+      trap: too_strong
+      why: The argument concerns dogs only.
+  tldr: The recommendation is supported by the chemistry.
+  steps:
+    - label: Why test
+      body: Why not feed dogs chocolate? Because of theobromine and slow metabolism.
+    - label: Check
+      body: Theobromine, slow metabolism and toxicity are reasons; none of them is supported by the recommendation.
+  takeaway: The conclusion is often stated first, with the evidence following.
+
+- id: lsat-lr-1005
+  type: main_conclusion
+  kps: [kp-lsat-opposing-view, kp-lsat-why-test]
+  difficulty: 4
+  stimulus: >-
+    Some economists argue that the recent rise in housing prices shows the
+    market is overheated and due for a crash. This reasoning is too hasty.
+    Prices have risen mostly because few new homes have been built while the
+    population has grown. Since that shortage will persist for years, prices
+    are unlikely to fall sharply.
+  prompt: Which one of the following most accurately expresses the main conclusion of the argument?
+  options:
+    - text: The reasoning that rising prices signal a coming crash is too hasty.
+      correct: true
+      why: The rest of the argument explains why the economists' inference fails, so rejecting it is the main point.
+    - text: Housing prices are unlikely to fall sharply.
+      trap: restates_premise
+      why: This supports the claim that the economists' reasoning is too hasty.
+    - text: Few new homes have been built while the population has grown steadily over the past decade, mostly because of new jobs in the region.
+      trap: restates_premise
+      why: This is evidence.
+    - text: The housing market is overheated and due for a crash.
+      trap: wrong_viewpoint
+      why: This is the economists' view, which the author rejects.
+    - text: More homes should be built to bring prices down.
+      trap: not_present
+      why: The argument makes no recommendation.
+  tldr: The author's rejection of the economists' reasoning is the main point.
+  steps:
+    - label: Opposing view
+      body: Rising prices mean a crash.
+    - label: Response
+      body: >-
+        "Too hasty," supported by the shortage explanation and the forecast.
+    - label: Why test
+      body: Why too hasty? Because prices rose for another reason and won't fall.
+  takeaway: The prediction can be a premise when it serves to refute someone else's reasoning.
+  siblings: [lsat-lr-1001]
+
+- id: lsat-lr-1006
+  type: main_conclusion
+  kps: [kp-lsat-why-test]
+  difficulty: 3
+  stimulus: >-
+    Learning to play a musical instrument benefits children in ways that go
+    well beyond music. Practicing an instrument requires sustained attention,
+    and children who take music lessons develop better concentration.
+    Performing for others also helps children manage nervousness.
+  prompt: Which one of the following most accurately expresses the main conclusion of the argument?
+  options:
+    - text: Learning an instrument benefits children in ways beyond music.
+      correct: true
+      why: Concentration and managing nerves are examples of benefits beyond music, supporting this claim.
+    - text: Children who take music lessons develop better concentration than children who spend the same time on sports or other hobbies.
+      trap: restates_premise
+      why: This is one supporting example, and the comparison with sports isn't in the argument.
+    - text: Performing for others helps children manage nervousness.
+      trap: restates_premise
+      why: This is another supporting example.
+    - text: All children should learn to play an instrument.
+      trap: too_strong
+      why: The argument describes benefits but doesn't make this recommendation.
+    - text: Practicing an instrument requires sustained attention.
+      trap: restates_premise
+      why: This supports the concentration point.
+  tldr: The general claim is supported by specific benefits.
+  steps:
+    - label: Structure
+      body: A general claim, then examples.
+    - label: Main
+      body: The general claim the examples illustrate.
+  takeaway: When examples follow a general claim, the general claim is the conclusion.
+
+- id: lsat-lr-1007
+  type: main_conclusion
+  kps: [kp-lsat-why-test, kp-lsat-concession]
+  difficulty: 4
+  stimulus: >-
+    It is true that the new software will take employees several weeks to
+    learn, and some productivity will be lost during that time. Even so, the
+    company should adopt it. Once learned, it will cut the time spent on
+    routine reports in half, more than making up for the lost weeks within a
+    year.
+  prompt: Which one of the following most accurately expresses the main conclusion of the argument?
+  options:
+    - text: The company should adopt the new software.
+      correct: true
+      why: The time savings support it, and the training cost is conceded.
+    - text: The new software will take employees several weeks to learn, and some of them will need extra training sessions.
+      trap: restates_premise
+      why: This is a concession.
+    - text: The software will cut the time spent on routine reports in half.
+      trap: restates_premise
+      why: This is evidence for adopting it.
+    - text: The software's benefits will make up for lost productivity within a year.
+      trap: restates_premise
+      why: This supports the recommendation.
+    - text: Some productivity will be lost while employees learn the software.
+      trap: restates_premise
+      why: This is part of the concession.
+  tldr: >-
+    "Even so" introduces the conclusion after a concession.
+  steps:
+    - label: Signals
+      body: >-
+        "It is true... Even so" marks a concession, then the author's position.
+    - label: Main
+      body: Adopt the software.
+  takeaway: Phrases like "even so" and "nonetheless" often introduce the main conclusion.
+  siblings: [lsat-lr-1003]
+
+- id: lsat-lr-1008
+  type: main_conclusion
+  kps: [kp-lsat-why-test, kp-lsat-intermediate]
+  difficulty: 5
+  stimulus: >-
+    Critic: The museum's decision to charge admission will reduce attendance
+    among low-income residents. Since the museum receives public funds on the
+    condition that it serve the whole community, this decision undermines the
+    basis for its public funding. That is why the city should reconsider its
+    grant to the museum.
+  prompt: Which one of the following most accurately expresses the main conclusion of the critic's argument?
+  options:
+    - text: The city should reconsider its grant to the museum.
+      correct: true
+      why: >-
+        "That is why" signals this as the final conclusion, supported by the other claims.
+    - text: The museum's decision undermines the basis for its public funding.
+      trap: restates_premise
+      why: This is an intermediate conclusion supporting the final one.
+    - text: Charging admission will reduce attendance among low-income residents, many of whom already visit the museum only on free days.
+      trap: restates_premise
+      why: This is the first premise.
+    - text: The museum receives public funds on the condition that it serve the whole community.
+      trap: restates_premise
+      why: This is a premise.
+    - text: The museum should not charge admission.
+      trap: not_present
+      why: The critic's conclusion is about the city's grant, not the museum's policy.
+  tldr: The grant recommendation is the end of the chain.
+  steps:
+    - label: Chain
+      body: Admission cuts low-income attendance, so it undermines funding, so reconsider the grant.
+    - label: Main
+      body: The final link.
+  takeaway: In a chain, the main conclusion is the claim nothing else is drawn from.
+  siblings: [lsat-lr-1002]
+
+- id: lsat-lr-1009
+  type: main_conclusion
+  kps: [kp-lsat-opposing-view]
+  difficulty: 3
+  stimulus: >-
+    Some say that cities should not build bike lanes until more people ride
+    bicycles. But this gets things backward. Many people say they would ride
+    if they felt safe doing so, and protected bike lanes are what make riders
+    feel safe.
+  prompt: Which one of the following most accurately expresses the main conclusion?
+  options:
+    - text: Holding off on bike lanes until more people ride gets things backward.
+      correct: true
+      why: The author rejects the opposing view, and the rest explains why.
+    - text: Cities should not build bike lanes until more people ride bicycles.
+      trap: wrong_viewpoint
+      why: This is the view the author rejects.
+    - text: Many people would ride bicycles if they felt safe doing so, according to surveys conducted in several large cities.
+      trap: restates_premise
+      why: This is a premise.
+    - text: Protected bike lanes make riders feel safe.
+      trap: restates_premise
+      why: This is a premise.
+    - text: Every city should build protected bike lanes immediately.
+      trap: too_strong
+      why: The argument rejects a reason for waiting but doesn't demand immediate building everywhere.
+  tldr: The author's rejection of the "wait" view is the main point.
+  steps:
+    - label: Opposing view
+      body: Wait until more people ride.
+    - label: Response
+      body: That's backward; lanes create riders.
+  takeaway: The conclusion is often the author's verdict on a view described at the start.
+  siblings: [lsat-lr-1005]
+
+- id: lsat-lr-1010
+  type: main_conclusion
+  kps: [kp-lsat-why-test]
+  difficulty: 3
+  stimulus: >-
+    Researchers who claim that a single gene determines intelligence are
+    mistaken. Intelligence is influenced by thousands of genes, each with a
+    tiny effect, as well as by nutrition, education and many other features of
+    a person's environment.
+  prompt: Which one of the following most accurately expresses the main conclusion?
+  options:
+    - text: Researchers who claim a single gene determines intelligence are mistaken.
+      correct: true
+      why: The facts about many genes and the environment support this rejection.
+    - text: Intelligence is influenced by thousands of genes.
+      trap: restates_premise
+      why: This is a premise.
+    - text: Nutrition and education affect intelligence, especially in early childhood, when the brain is developing fastest.
+      trap: restates_premise
+      why: This is a premise.
+    - text: Intelligence is determined entirely by the environment.
+      trap: contradicts
+      why: The argument says genes also play a role.
+    - text: No gene has any effect on intelligence.
+      trap: contradicts
+      why: The argument says many genes each have small effects.
+  tldr: The single-gene claim is wrong.
+  steps:
+    - label: Why test
+      body: Why are they mistaken? Because many genes and the environment matter.
+    - label: Check
+      body: The facts about genes and environment give reasons; the rejection is what they support.
+  takeaway: A rejection of someone's claim is often the main conclusion, with the facts as support.
+
+- id: lsat-lr-1011
+  type: main_conclusion
+  kps: [kp-lsat-why-test, kp-lsat-concession]
+  difficulty: 4
+  stimulus: >-
+    Our department's budget request should include funds for a second
+    translator. Granted, the current translator has handled the workload so
+    far. But the number of documents needing translation has doubled in the
+    past year, and she has had to work many evenings to keep up.
+  prompt: Which one of the following most accurately expresses the main conclusion?
+  options:
+    - text: The budget request should include funds for a second translator.
+      correct: true
+      why: The growing workload supports it, and the current translator's success is conceded.
+    - text: The current translator has handled the workload so far, though not without some delays on longer documents.
+      trap: restates_premise
+      why: This is a concession introduced by "granted."
+    - text: The number of documents needing translation has doubled.
+      trap: restates_premise
+      why: This is evidence.
+    - text: The current translator has had to work many evenings.
+      trap: restates_premise
+      why: This is evidence.
+    - text: The current translator should be replaced.
+      trap: not_present
+      why: The argument calls for a second translator, not a replacement.
+  tldr: The recommendation for a second translator is the conclusion.
+  steps:
+    - label: Structure
+      body: Recommendation; concession ("granted"); reasons ("but").
+    - label: Main
+      body: The recommendation.
+  takeaway: A concession doesn't change the conclusion; it anticipates an objection.
+  siblings: [lsat-lr-1007]
+
+- id: lsat-lr-1012
+  type: main_conclusion
+  kps: [kp-lsat-why-test, kp-lsat-intermediate]
+  difficulty: 5
+  stimulus: >-
+    Ethicist: Lying is wrong because it treats others merely as tools for one's
+    own purposes. But not all deception is lying; a magician deceives an
+    audience that has agreed to be deceived. Since the audience consents, the
+    magician does not treat them merely as tools. So the magician's deception
+    is not wrong.
+  prompt: Which one of the following most accurately expresses the main conclusion of the ethicist's argument?
+  options:
+    - text: The magician's deception is not wrong.
+      correct: true
+      why: >-
+        "So" introduces it, and the claims about consent and treating people as tools support it.
+    - text: Lying is wrong because it treats others merely as tools for one's own purposes.
+      trap: restates_premise
+      why: This is the principle the argument relies on.
+    - text: The magician does not treat the audience merely as tools.
+      trap: restates_premise
+      why: This is an intermediate step supporting the final claim.
+    - text: Not all deception is lying, since some deception, like a magician's, is agreed to by the people deceived.
+      trap: restates_premise
+      why: This sets up the example.
+    - text: All deception is wrong.
+      trap: contradicts
+      why: The argument concludes that some deception is not wrong.
+  tldr: The magician's consented deception isn't wrong.
+  steps:
+    - label: Chain
+      body: Wrongness comes from using people as tools; consent removes that; so the magician isn't wrong.
+    - label: Main
+      body: The final claim.
+  takeaway: Arguments that apply a principle to a case conclude about the case.
+
+- id: lsat-lr-1013
+  type: main_conclusion
+  kps: [kp-lsat-opposing-view]
+  difficulty: 3
+  stimulus: >-
+    It is often said that the pyramids of Egypt were built by slaves. Yet
+    archaeologists have found the workers' tombs near the pyramids, built with
+    care and stocked with goods for the afterlife, and records showing that
+    workers were paid in bread and beer. The pyramids were most likely built
+    by paid laborers.
+  prompt: Which one of the following most accurately expresses the main conclusion?
+  options:
+    - text: The pyramids were most likely built by paid laborers.
+      correct: true
+      why: The tombs and pay records support this.
+    - text: The pyramids were built by slaves.
+      trap: wrong_viewpoint
+      why: This is the common claim the author argues against.
+    - text: The workers' tombs were built with care and stocked with goods for the afterlife, often including tools from their trade.
+      trap: restates_premise
+      why: This is evidence.
+    - text: Records show that the workers were paid in bread and beer.
+      trap: restates_premise
+      why: This is evidence.
+    - text: Archaeologists have learned everything about how the pyramids were built.
+      trap: too_strong
+      why: The argument draws one cautious conclusion.
+  tldr: Evidence points to paid laborers.
+  steps:
+    - label: Opposing view
+      body: Slaves built the pyramids.
+    - label: Evidence
+      body: Tombs and pay records.
+    - label: Conclusion
+      body: Paid laborers built them.
+  takeaway: The conclusion can come at the end, after the evidence.
+  siblings: [lsat-lr-1009]
+
+- id: lsat-lr-1014
+  type: main_conclusion
+  kps: [kp-lsat-why-test]
+  difficulty: 4
+  stimulus: >-
+    The survey's finding that most residents oppose the new stadium cannot be
+    trusted. The survey was conducted by phone during working hours, so it
+    reached mostly retirees, who are less likely than other residents to
+    attend games.
+  prompt: Which one of the following most accurately expresses the main conclusion?
+  options:
+    - text: The survey's finding that most residents oppose the stadium cannot be trusted.
+      correct: true
+      why: The facts about the survey's timing and sample support this.
+    - text: Most residents oppose the new stadium.
+      trap: wrong_viewpoint
+      why: This is the finding the author doubts.
+    - text: The survey reached mostly retirees.
+      trap: restates_premise
+      why: This is evidence.
+    - text: Retirees are less likely than other residents to attend games, especially games held on weekday evenings.
+      trap: restates_premise
+      why: This is a premise.
+    - text: Most residents support the new stadium.
+      trap: too_strong
+      why: The author says the survey is unreliable, not that support is in the majority.
+  tldr: The survey is untrustworthy.
+  steps:
+    - label: Why test
+      body: Why can't the survey be trusted? Because of who it reached.
+    - label: Check
+      body: The survey timing and the retirees are reasons; the distrust is what they support.
+  takeaway: Rejecting evidence is not the same as asserting its opposite.
+
+- id: lsat-lr-1015
+  type: main_conclusion
+  kps: [kp-lsat-why-test, kp-lsat-intermediate]
+  difficulty: 4
+  stimulus: >-
+    Farmers in the valley should switch from corn to sorghum. Sorghum needs
+    far less water than corn, and the valley's water supply is shrinking. So
+    sorghum is more likely than corn to remain profitable there. And a
+    profitable crop is what the valley's farms need to survive.
+  prompt: Which one of the following most accurately expresses the main conclusion?
+  options:
+    - text: Farmers in the valley should switch from corn to sorghum.
+      correct: true
+      why: The other claims, including the claim about profitability, support this recommendation.
+    - text: Sorghum is more likely than corn to remain profitable in the valley.
+      trap: restates_premise
+      why: This is an intermediate conclusion supporting the recommendation.
+    - text: The valley's water supply is shrinking, mostly because of growing demand from cities downstream.
+      trap: restates_premise
+      why: This is evidence.
+    - text: Sorghum needs far less water than corn.
+      trap: restates_premise
+      why: This is evidence.
+    - text: The valley's farms will not survive.
+      trap: not_present
+      why: The argument says what the farms need to survive, not that they won't.
+  tldr: The recommendation is supported by the profitability argument.
+  steps:
+    - label: Chain
+      body: Less water and shrinking supply, so sorghum stays profitable, so switch.
+    - label: Main
+      body: The recommendation at the top.
+  takeaway: The main conclusion can come first even when an intermediate conclusion appears later.
+  siblings: [lsat-lr-1008]
+
+- id: lsat-lr-1016
+  type: main_conclusion
+  kps: [kp-lsat-why-test]
+  difficulty: 2
+  stimulus: >-
+    The library should stay open later on weeknights. Many students have
+    nowhere quiet to study at home, and the library currently closes at 6 p.m.,
+    before most of them finish their after-school jobs.
+  prompt: The main conclusion of the argument is that
+  options:
+    - text: the library should stay open later on weeknights
+      correct: true
+      why: The facts about students support this recommendation.
+    - text: many students have nowhere quiet to study at home, especially those who share bedrooms with younger siblings
+      trap: restates_premise
+      why: This is a premise.
+    - text: the library currently closes at 6 p.m.
+      trap: restates_premise
+      why: This is a premise.
+    - text: most students have after-school jobs
+      trap: distortion
+      why: The argument says most students who lack quiet space finish jobs after 6, not that most students work.
+    - text: students should quit their after-school jobs
+      trap: not_present
+      why: The argument says nothing of the kind.
+  tldr: Stay open later; the reasons follow.
+  steps:
+    - label: Why test
+      body: Why stay open later? Because students need quiet space after work.
+    - label: Check
+      body: The quiet-space and job-timing facts are reasons, not the point.
+  takeaway: A "should" claim with reasons attached is usually the conclusion.
+  siblings: [lsat-lr-1000]
+
+- id: lsat-lr-1017
+  type: main_conclusion
+  kps: [kp-lsat-opposing-view, kp-lsat-why-test]
+  difficulty: 5
+  stimulus: >-
+    Historian: Some scholars hold that the revolt failed because its leaders
+    were divided. But the leaders' quarrels began only after the decisive
+    battle had been lost. Their divisions were a consequence of the revolt's
+    failure, not its cause.
+  prompt: Which one of the following most accurately expresses the main conclusion of the historian's argument?
+  options:
+    - text: The leaders' divisions were a consequence of the revolt's failure, not its cause.
+      correct: true
+      why: The timing of the quarrels supports this claim, which answers the scholars' view.
+    - text: The revolt failed because its leaders were divided.
+      trap: wrong_viewpoint
+      why: This is the view the historian rejects.
+    - text: The leaders' quarrels began only after the decisive battle was lost.
+      trap: restates_premise
+      why: This is the evidence.
+    - text: The revolt failed because it lost the decisive battle, which it fought against a much larger and better-supplied army.
+      trap: not_present
+      why: The historian doesn't say what caused the failure, only what didn't.
+    - text: Scholars have misunderstood every aspect of the revolt.
+      trap: too_strong
+      why: The historian disputes one claim.
+  tldr: The divisions came after the failure, so they didn't cause it.
+  steps:
+    - label: Opposing view
+      body: Division caused failure.
+    - label: Evidence
+      body: Quarrels started after the decisive loss.
+    - label: Conclusion
+      body: Division was a result, not a cause.
+  takeaway: Arguments about reversed causation conclude that the supposed cause is really an effect.
+  siblings: [lsat-lr-1013]
+
+- id: lsat-lr-1018
+  type: main_conclusion
+  kps: [kp-lsat-why-test, kp-lsat-concession]
+  difficulty: 3
+  stimulus: >-
+    Admittedly, solar panels are expensive to install. But for our school, the
+    investment makes sense. The panels would cut our electricity bills by about
+    $20,000 a year, and a state grant would cover half the installation cost.
+  prompt: Which one of the following most accurately expresses the main conclusion?
+  options:
+    - text: For the school, investing in solar panels makes sense.
+      correct: true
+      why: The savings and grant support it, and the cost is conceded.
+    - text: Solar panels are expensive to install, especially on older buildings like the school's.
+      trap: restates_premise
+      why: This is a concession.
+    - text: The panels would cut the school's electricity bills by about $20,000 a year.
+      trap: restates_premise
+      why: This is evidence.
+    - text: A state grant would cover half the installation cost.
+      trap: restates_premise
+      why: This is evidence.
+    - text: Every school should install solar panels.
+      trap: too_strong
+      why: The argument is about this school.
+  tldr: The investment makes sense for this school.
+  steps:
+    - label: Signals
+      body: >-
+        "Admittedly... But" marks a concession, then the claim.
+    - label: Main
+      body: The investment makes sense.
+  takeaway: After "admittedly," expect the author to push back with the real conclusion.
+  siblings: [lsat-lr-1011]
+
+- id: lsat-lr-1019
+  type: main_conclusion
+  kps: [kp-lsat-why-test]
+  difficulty: 4
+  stimulus: >-
+    The claim that this painting is by Vermeer rests on a single feature: the
+    distinctive blue pigment Vermeer favored. But that pigment was available to
+    many painters of the period. The attribution to Vermeer is therefore poorly
+    supported.
+  prompt: Which one of the following most accurately expresses the main conclusion?
+  options:
+    - text: The attribution of the painting to Vermeer is poorly supported.
+      correct: true
+      why: >-
+        "Therefore" introduces it, and the facts about the pigment support it.
+    - text: The painting is not by Vermeer.
+      trap: too_strong
+      why: The argument says the attribution is poorly supported, not that it's false.
+    - text: The blue pigment was available to many painters of the period, who used it mainly for skies and clothing.
+      trap: restates_premise
+      why: This is evidence.
+    - text: The claim rests on a single feature.
+      trap: restates_premise
+      why: This is a premise.
+    - text: Vermeer favored a distinctive blue pigment.
+      trap: restates_premise
+      why: This is background.
+  tldr: The attribution is weakly supported, not disproved.
+  steps:
+    - label: Why test
+      body: Why is it poorly supported? Because the pigment isn't unique to Vermeer.
+    - label: Caution
+      body: Weak evidence for X isn't evidence against X.
+  takeaway: Don't confuse "poorly supported" with "false."
+  siblings: [lsat-lr-1014]
+
+- id: lsat-lr-1020
+  type: main_conclusion
+  kps: [kp-lsat-why-test, kp-lsat-intermediate]
+  difficulty: 4
+  stimulus: >-
+    Because the river now floods every spring, the town's riverside homes are
+    increasingly hard to insure. Insurers have raised premiums sharply, and some
+    have stopped covering the area altogether. So the town should help
+    riverside homeowners relocate, since uninsurable homes will soon be
+    impossible to sell.
+  prompt: Which one of the following most accurately expresses the main conclusion?
+  options:
+    - text: The town should help riverside homeowners relocate.
+      correct: true
+      why: The insurance problems and the point about resale support this recommendation.
+    - text: The town's riverside homes are increasingly hard to insure.
+      trap: restates_premise
+      why: This supports the recommendation.
+    - text: Uninsurable homes will soon be impossible to sell, even at prices well below their earlier values.
+      trap: restates_premise
+      why: This is a reason for the recommendation.
+    - text: The river now floods every spring.
+      trap: restates_premise
+      why: This is background evidence.
+    - text: Insurers should be required to cover riverside homes.
+      trap: not_present
+      why: The argument doesn't propose this.
+  tldr: Help homeowners relocate.
+  steps:
+    - label: Signal
+      body: >-
+        "So" introduces the recommendation; "since" adds a reason for it.
+    - label: Main
+      body: Relocation help.
+  takeaway: A conclusion can have a reason attached right after it with "since."
+  siblings: [lsat-lr-1015]
+
+- id: lsat-lr-1021
+  type: main_conclusion
+  kps: [kp-lsat-opposing-view]
+  difficulty: 4
+  stimulus: >-
+    Nutritionists once warned that eggs raise blood cholesterol and should be
+    eaten sparingly. That warning was overstated. For most people, the
+    cholesterol in food has little effect on blood cholesterol, which depends
+    much more on saturated fat and genetics.
+  prompt: Which one of the following most accurately expresses the main conclusion?
+  options:
+    - text: The nutritionists' warning about eggs was overstated.
+      correct: true
+      why: The facts about dietary cholesterol support this judgment.
+    - text: Eggs should be eaten sparingly.
+      trap: wrong_viewpoint
+      why: This is the old warning the author calls overstated.
+    - text: For most people, dietary cholesterol has little effect on blood cholesterol.
+      trap: restates_premise
+      why: This is evidence.
+    - text: Blood cholesterol depends mostly on saturated fat and genetics, which is why doctors ask about family history.
+      trap: restates_premise
+      why: This is evidence.
+    - text: Eggs are good for everyone.
+      trap: too_strong
+      why: The author says the warning was overstated, not that eggs benefit everyone.
+  tldr: The old warning went too far.
+  steps:
+    - label: Opposing view
+      body: Eat eggs sparingly.
+    - label: Verdict
+      body: >-
+        "Overstated," supported by the cholesterol facts.
+  takeaway: >-
+    Correct answers often keep the author's degree: "overstated," not "wrong."
+  siblings: [lsat-lr-1017]
+
+- id: lsat-lr-1022
+  type: main_conclusion
+  kps: [kp-lsat-why-test]
+  difficulty: 3
+  stimulus: >-
+    The proposed tax credit for electric cars would mostly benefit the wealthy.
+    Electric cars cost more than comparable gasoline cars, so most of the
+    people who buy them have high incomes, and the credit would go only to
+    buyers.
+  prompt: Which one of the following most accurately expresses the main conclusion?
+  options:
+    - text: The proposed tax credit would mostly benefit the wealthy.
+      correct: true
+      why: The facts about prices and buyers support it.
+    - text: Electric cars cost more than comparable gasoline cars.
+      trap: restates_premise
+      why: This is a premise.
+    - text: Most people who buy electric cars have high incomes.
+      trap: restates_premise
+      why: This is an intermediate step.
+    - text: The tax credit should be rejected because it would increase the cost of the program for the government.
+      trap: not_present
+      why: The argument makes no recommendation about rejecting it.
+    - text: The credit would go only to buyers of electric cars.
+      trap: restates_premise
+      why: This is a premise.
+  tldr: The credit would mostly help the wealthy.
+  steps:
+    - label: Why test
+      body: Why would it help the wealthy? Because buyers are mostly wealthy and only buyers get it.
+    - label: Check
+      body: Prices and buyers are the reasons; the claim about who benefits is the point.
+  takeaway: Don't add a recommendation the argument doesn't make.
+  siblings: [lsat-lr-1019]
+
+- id: lsat-lr-1023
+  type: main_conclusion
+  kps: [kp-lsat-why-test, kp-lsat-concession]
+  difficulty: 5
+  stimulus: >-
+    Editorial: No doubt the mayor's opponents will say that her housing plan is
+    too expensive. And the plan is costly. But the city already spends more on
+    emergency shelters each year than the plan would cost, and the plan would
+    sharply reduce the need for those shelters. The plan is, in fact, the
+    cheaper option.
+  prompt: Which one of the following most accurately expresses the main conclusion of the editorial?
+  options:
+    - text: The mayor's housing plan is the cheaper option.
+      correct: true
+      why: >-
+        "In fact" introduces it, and the comparison with shelter spending supports it.
+    - text: The mayor's housing plan is costly.
+      trap: restates_premise
+      why: This is conceded.
+    - text: The mayor's opponents will say the plan is too expensive.
+      trap: wrong_viewpoint
+      why: This predicts the opponents' view.
+    - text: The plan would sharply reduce the need for emergency shelters, which are often full on the coldest winter nights.
+      trap: restates_premise
+      why: This is evidence.
+    - text: The city should close its emergency shelters.
+      trap: not_present
+      why: The editorial says nothing of the kind.
+  tldr: Despite its cost, the plan is cheaper than the status quo.
+  steps:
+    - label: Concession
+      body: The plan is costly.
+    - label: Reply
+      body: Shelters cost more and the plan reduces them.
+    - label: Main
+      body: The plan is actually cheaper.
+  takeaway: A conclusion can directly answer an anticipated objection.
+  siblings: [lsat-lr-1018]
+
+- id: lsat-lr-1024
+  type: main_conclusion
+  kps: [kp-lsat-why-test]
+  difficulty: 3
+  stimulus: >-
+    The ancient text was probably composed by several authors rather than one.
+    Its early chapters use a vocabulary that differs sharply from that of its
+    later chapters, and its later chapters refer to events that occurred more
+    than a century after the early chapters were written.
+  prompt: Which one of the following most accurately expresses the main conclusion?
+  options:
+    - text: The ancient text was probably composed by several authors.
+      correct: true
+      why: The differences in vocabulary and timing support it.
+    - text: The text's early chapters use a different vocabulary from its later chapters, with fewer words borrowed from neighboring languages.
+      trap: restates_premise
+      why: This is evidence.
+    - text: The later chapters refer to events more than a century later.
+      trap: restates_premise
+      why: This is evidence.
+    - text: The text was certainly written by several authors.
+      trap: too_strong
+      why: The argument says "probably."
+    - text: The text's early chapters are more reliable than its later chapters.
+      trap: not_present
+      why: Reliability isn't discussed.
+  tldr: Multiple authors, probably.
+  steps:
+    - label: Why test
+      body: Why several authors? Because of the vocabulary and timing gaps.
+    - label: Degree
+      body: Keep "probably."
+  takeaway: The correct answer matches the conclusion's certainty level.
+  siblings: [lsat-lr-1022]
+
+- id: lsat-lr-1025
+  type: main_conclusion
+  kps: [kp-lsat-opposing-view, kp-lsat-why-test]
+  difficulty: 4
+  stimulus: >-
+    Many parents worry that video games make children aggressive. Yet studies
+    that follow children over years find that those who play violent games
+    are no more aggressive as teenagers than other children. Parents'
+    concerns, though understandable, are not supported by the evidence.
+  prompt: Which one of the following most accurately expresses the main conclusion?
+  options:
+    - text: Parents' concerns that video games make children aggressive aren't supported by the evidence.
+      correct: true
+      why: The long-term studies support this verdict on the parents' worry.
+    - text: Video games make children aggressive.
+      trap: wrong_viewpoint
+      why: This is the parents' worry.
+    - text: Children who play violent games are no more aggressive as teenagers than other children are, even when their parents set no limits.
+      trap: restates_premise
+      why: This is the evidence.
+    - text: Parents' concerns about video games are understandable.
+      trap: half_right
+      why: This is a side remark, not the main point.
+    - text: Video games improve children's behavior.
+      trap: too_strong
+      why: The evidence shows no effect, not improvement.
+  tldr: The evidence doesn't support the worry.
+  steps:
+    - label: Worry
+      body: Games cause aggression.
+    - label: Evidence
+      body: Long-term studies find no difference.
+    - label: Main
+      body: The worry isn't supported.
+  takeaway: Side remarks like "though understandable" aren't the main conclusion.
+  siblings: [lsat-lr-1021]
+
+- id: lsat-lr-1026
+  type: main_conclusion
+  kps: [kp-lsat-why-test, kp-lsat-intermediate]
+  difficulty: 4
+  stimulus: >-
+    Most of the region's bird species depend on old-growth forest. Logging has
+    cut the area of old-growth forest by half in twenty years. If logging
+    continues at this pace, many of those species will disappear from the
+    region. The logging permits should not be renewed.
+  prompt: Which one of the following most accurately expresses the main conclusion?
+  options:
+    - text: The logging permits should not be renewed.
+      correct: true
+      why: The facts and the prediction support this recommendation.
+    - text: If logging continues at this pace, many bird species will disappear from the region.
+      trap: restates_premise
+      why: This is an intermediate conclusion supporting the recommendation.
+    - text: Logging has cut the area of old-growth forest by half in twenty years, mostly in the valleys where the oldest trees grow.
+      trap: restates_premise
+      why: This is evidence.
+    - text: Most of the region's bird species depend on old-growth forest.
+      trap: restates_premise
+      why: This is evidence.
+    - text: All logging in the region should be banned permanently.
+      trap: too_strong
+      why: The argument concerns renewing the permits.
+  tldr: Don't renew the permits.
+  steps:
+    - label: Chain
+      body: Birds need old growth, old growth is shrinking, so birds will vanish, so don't renew permits.
+    - label: Main
+      body: The recommendation.
+  takeaway: A prediction drawn from evidence often serves as an intermediate step toward a recommendation.
+  siblings: [lsat-lr-1020]
+
+- id: lsat-lr-1027
+  type: main_conclusion
+  kps: [kp-lsat-why-test]
+  difficulty: 2
+  stimulus: >-
+    Leah will probably win the election for class president. She has the
+    endorsement of every club leader, and in the last two elections, the
+    candidate with the most club endorsements won.
+  prompt: The main conclusion of the argument is that
+  options:
+    - text: Leah will probably win the election for class president
+      correct: true
+      why: The endorsements and past pattern support this prediction.
+    - text: Leah has the endorsement of every club leader, including the leaders of the two largest clubs at the school
+      trap: restates_premise
+      why: This is evidence.
+    - text: in the last two elections, the candidate with the most club endorsements won
+      trap: restates_premise
+      why: This is evidence.
+    - text: club endorsements always decide elections
+      trap: too_strong
+      why: The argument relies on two past elections, not "always."
+    - text: Leah is the best candidate for class president
+      trap: not_present
+      why: The argument predicts she'll win, not that she's best.
+  tldr: A prediction supported by endorsements and history.
+  steps:
+    - label: Why test
+      body: Why will she win? Because of endorsements and the past pattern.
+    - label: Check
+      body: The endorsements and the past pattern are evidence; the prediction is the point.
+  takeaway: Predictions are conclusions when the other claims explain why they'll come true.
+  siblings: [lsat-lr-1024]
+
+- id: lsat-lr-1028
+  type: main_conclusion
+  kps: [kp-lsat-opposing-view, kp-lsat-why-test]
+  difficulty: 5
+  stimulus: >-
+    Some critics argue that translations can never capture the meaning of a
+    poem, since a poem's meaning is bound up with the sounds of its original
+    language. But if that were so, readers of a poem in its own language would
+    disagree less about its meaning than they do. The critics' argument proves
+    too much.
+  prompt: Which one of the following most accurately expresses the main conclusion of the argument?
+  options:
+    - text: The critics' argument that translations can never capture a poem's meaning proves too much.
+      correct: true
+      why: The point about disagreement among native readers supports this verdict on the critics' argument.
+    - text: Translations can never capture the meaning of a poem.
+      trap: wrong_viewpoint
+      why: This is the critics' conclusion.
+    - text: A poem's meaning is bound up with the sounds of its original language, which no translation can reproduce exactly.
+      trap: wrong_viewpoint
+      why: This is the critics' premise.
+    - text: Readers of a poem in its own language disagree about its meaning.
+      trap: restates_premise
+      why: This is evidence the author uses.
+    - text: Translations capture the meaning of poems perfectly.
+      trap: too_strong
+      why: The author faults the critics' reasoning but doesn't make this claim.
+  tldr: The critics' reasoning proves too much.
+  steps:
+    - label: Opposing argument
+      body: Meaning depends on sound, so translations fail.
+    - label: Reply
+      body: Native readers disagree too, so the argument goes too far.
+    - label: Main
+      body: Their argument proves too much.
+  takeaway: The conclusion can be a verdict on an argument, not on a claim about the world.
+  siblings: [lsat-lr-1025]

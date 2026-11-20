@@ -1,0 +1,845 @@
+# LSAT Logical Reasoning: Point at Issue questions. Original items written for ApexPrep.
+# The correct option is listed first; the build shuffles answer order.
+
+- id: lsat-lr-1080
+  type: point_at_issue
+  kps: [kp-lsat-point-at-issue]
+  difficulty: 2
+  stimulus: >-
+    Nadia: The city should build a new library downtown. The current one is too
+    small for the number of people who use it. Felix: The current library is
+    crowded, but a new building isn't the answer. Expanding the hours of the
+    existing library would spread out the crowds at far less cost.
+  prompt: Nadia and Felix disagree over whether
+  options:
+    - text: the city should build a new downtown library
+      correct: true
+      why: Nadia says it should; Felix says a new building isn't the answer.
+    - text: the current library is crowded
+      trap: wrong_viewpoint
+      why: Both agree that it is.
+    - text: expanding the library's hours would cost less than a new building, given that staff would need to work evenings and weekends
+      trap: half_right
+      why: Only Felix discusses the cost of expanded hours.
+    - text: many people use the library
+      trap: wrong_viewpoint
+      why: Both accept this.
+    - text: the library should offer more programs
+      trap: not_present
+      why: Neither mentions programs.
+  tldr: Nadia wants a new building; Felix says no.
+  steps:
+    - label: Nadia
+      body: Build a new library.
+    - label: Felix
+      body: Agrees it's crowded; rejects a new building.
+    - label: Issue
+      body: Both speak to it, and they differ.
+  takeaway: The point at issue is a claim both speakers address and take opposite sides on.
+
+- id: lsat-lr-1081
+  type: point_at_issue
+  kps: [kp-lsat-point-at-issue]
+  difficulty: 3
+  stimulus: >-
+    Omar: The new tax on sugary drinks is working. Sales of those drinks fell by
+    a fifth in the first year. Grace: Sales fell, yes, but people just started
+    buying sugary drinks in the next town over. The amount people actually
+    drink hasn't changed, so the tax isn't working.
+  prompt: The dialogue provides the most support for the claim that Omar and Grace disagree about whether
+  options:
+    - text: the tax on sugary drinks is working
+      correct: true
+      why: Omar says it is; Grace says it isn't.
+    - text: sales of sugary drinks in the city fell in the first year
+      trap: wrong_viewpoint
+      why: Grace concedes that sales fell.
+    - text: people buy sugary drinks in the next town over, where prices are lower because there is no tax
+      trap: half_right
+      why: Only Grace makes this claim.
+    - text: sugary drinks are harmful to health
+      trap: not_present
+      why: Neither discusses health.
+    - text: the tax should be repealed
+      trap: not_present
+      why: Neither makes a recommendation.
+  tldr: Working versus not working.
+  steps:
+    - label: Agreement
+      body: Sales in the city fell.
+    - label: Disagreement
+      body: Whether the tax works.
+  takeaway: Find what's conceded first; the issue is usually what's left.
+
+- id: lsat-lr-1082
+  type: point_at_issue
+  kps: [kp-lsat-point-at-issue]
+  difficulty: 3
+  stimulus: >-
+    Hal: Teenagers should be allowed to vote at sixteen. They work, pay taxes
+    and are affected by government decisions. Iris: Sixteen-year-olds may pay
+    taxes, but most lack the experience needed to weigh political choices
+    wisely, so the voting age should stay at eighteen.
+  prompt: Hal and Iris disagree over whether
+  options:
+    - text: sixteen-year-olds should be allowed to vote
+      correct: true
+      why: Hal says yes; Iris says the age should stay at eighteen.
+    - text: some sixteen-year-olds pay taxes
+      trap: wrong_viewpoint
+      why: Iris concedes this.
+    - text: most sixteen-year-olds lack the experience needed to weigh political choices wisely, as most adults do not
+      trap: half_right
+      why: Only Iris makes this claim; Hal doesn't address experience.
+    - text: government decisions affect sixteen-year-olds
+      trap: half_right
+      why: Only Hal makes this claim, and Iris doesn't deny it.
+    - text: the voting age should be lowered to fourteen
+      trap: not_present
+      why: Neither proposes fourteen.
+  tldr: Lower the voting age or keep it.
+  steps:
+    - label: Hal
+      body: Lower it to sixteen.
+    - label: Iris
+      body: Keep it at eighteen.
+  takeaway: A claim only one speaker addresses can't be the point at issue.
+
+- id: lsat-lr-1083
+  type: point_at_issue
+  kps: [kp-lsat-point-at-issue, kp-lsat-agreement]
+  difficulty: 4
+  stimulus: >-
+    Rita: The museum's new wing is a failure. It cost twice its budget and
+    attendance has barely changed. Sam: It did run over budget, and that was
+    a mistake. But attendance isn't the right measure. The wing lets the
+    museum show works that sat in storage for decades.
+  prompt: Rita and Sam would most likely agree that
+  options:
+    - text: the new wing cost more than it was supposed to
+      correct: true
+      why: Rita says it cost twice its budget; Sam concedes it ran over budget.
+    - text: the new wing is a failure
+      trap: wrong_viewpoint
+      why: Sam disputes this by rejecting attendance as the measure.
+    - text: attendance is the right measure of the wing's success
+      trap: wrong_viewpoint
+      why: Sam rejects this.
+    - text: the wing lets the museum show works that sat in storage for decades, including several paintings by famous artists
+      trap: half_right
+      why: Only Sam makes this claim.
+    - text: the museum should build another wing
+      trap: not_present
+      why: Neither suggests this.
+  tldr: Both accept that the wing went over budget.
+  steps:
+    - label: Rita
+      body: Over budget; attendance flat; failure.
+    - label: Sam
+      body: Over budget, yes; attendance is the wrong measure.
+    - label: Agreement
+      body: Over budget.
+  takeaway: Agreement questions ask for the claim both speakers accept.
+
+- id: lsat-lr-1084
+  type: point_at_issue
+  kps: [kp-lsat-point-at-issue]
+  difficulty: 4
+  stimulus: >-
+    Kofi: Homework in elementary school does little to improve learning, so
+    schools should stop assigning it. Lena: The research shows homework does
+    little for test scores in elementary school. But it builds habits of
+    independent work that pay off in later grades, so schools should keep it.
+  prompt: Kofi and Lena disagree over whether
+  options:
+    - text: elementary schools should keep assigning homework
+      correct: true
+      why: Kofi says stop; Lena says keep it.
+    - text: homework does little for elementary students' test scores
+      trap: wrong_viewpoint
+      why: Lena concedes this, and Kofi's claim is consistent with it.
+    - text: homework builds habits of independent work that pay off in later grades, especially in high school and college
+      trap: half_right
+      why: Only Lena raises this.
+    - text: research on homework is reliable
+      trap: not_present
+      why: Neither questions the research.
+    - text: high schools should assign more homework
+      trap: not_present
+      why: Neither discusses high schools.
+  tldr: Stop homework versus keep it.
+  steps:
+    - label: Common ground
+      body: Little effect on test scores.
+    - label: Issue
+      body: Whether to keep assigning it.
+  takeaway: Speakers can agree on the facts and still disagree on what to do.
+  siblings: [lsat-lr-1080]
+
+- id: lsat-lr-1085
+  type: point_at_issue
+  kps: [kp-lsat-point-at-issue]
+  difficulty: 5
+  stimulus: >-
+    Dana: The novel's ending is a betrayal of its main character. After four
+    hundred pages of struggling for independence, she simply gives up. Eli:
+    She does give up. But that isn't a betrayal of her character; the novel has
+    been showing all along that her independence was never as secure as she
+    believed.
+  prompt: Dana and Eli disagree over whether
+  options:
+    - text: the novel's ending betrays its main character
+      correct: true
+      why: Dana says it does; Eli denies it.
+    - text: the main character gives up at the end of the novel
+      trap: wrong_viewpoint
+      why: Eli explicitly agrees.
+    - text: the novel shows that the character's independence was never secure, through hints the author plants in early chapters
+      trap: half_right
+      why: Only Eli makes this claim.
+    - text: the novel is too long
+      trap: not_present
+      why: Dana mentions its length only to describe the character's struggle.
+    - text: the novel's author is skilled
+      trap: not_present
+      why: Neither evaluates the author's skill directly.
+  tldr: Betrayal or not.
+  steps:
+    - label: Shared
+      body: She gives up.
+    - label: Disputed
+      body: Whether that betrays the character.
+  takeaway: When a speaker begins "She does X, but...", X is common ground.
+  siblings: [lsat-lr-1081]
+
+- id: lsat-lr-1086
+  type: point_at_issue
+  kps: [kp-lsat-point-at-issue]
+  difficulty: 3
+  stimulus: >-
+    Pia: Our company should give every employee a four-day workweek. Workers
+    who have tried it report less stress and get as much done. Quinn: That
+    may work for office staff, but our customer-service team must cover the
+    phones five days a week. A four-day week for everyone isn't workable.
+  prompt: Pia and Quinn disagree over whether
+  options:
+    - text: every employee at the company should get a four-day workweek
+      correct: true
+      why: Pia proposes it for everyone; Quinn says it isn't workable for everyone.
+    - text: workers on four-day weeks report less stress
+      trap: half_right
+      why: Only Pia makes this claim, and Quinn doesn't dispute it.
+    - text: the customer-service team must cover the phones five days a week, including on weekends during the holiday season
+      trap: half_right
+      why: Only Quinn makes this claim.
+    - text: a four-day week might work for office staff
+      trap: wrong_viewpoint
+      why: Quinn concedes this, and Pia would agree.
+    - text: the company should hire more customer-service staff
+      trap: not_present
+      why: Neither suggests hiring.
+  tldr: Everyone on four days, or not.
+  steps:
+    - label: Pia
+      body: Four days for everyone.
+    - label: Quinn
+      body: Not workable for everyone.
+  takeaway: Watch scope words like "every"; the dispute may be about the scope, not the idea.
+  siblings: [lsat-lr-1082]
+
+- id: lsat-lr-1087
+  type: point_at_issue
+  kps: [kp-lsat-point-at-issue]
+  difficulty: 4
+  stimulus: >-
+    Tomás: The fossil shows that this dinosaur could fly. Its forelimbs carry
+    long feathers like those of modern flying birds. Uma: Long feathers alone
+    don't show flight. Many birds today have long feathers and can't fly. The
+    fossil's shoulder joint, which matters more, couldn't support flapping.
+  prompt: Tomás and Uma disagree over whether
+  options:
+    - text: the fossil shows that this dinosaur could fly
+      correct: true
+      why: Tomás says it does; Uma says the evidence points the other way.
+    - text: the dinosaur's forelimbs carry long feathers
+      trap: wrong_viewpoint
+      why: Uma doesn't deny the feathers.
+    - text: many modern birds have long feathers but can't fly, such as ostriches and emus, which run instead
+      trap: half_right
+      why: Only Uma makes this claim.
+    - text: the dinosaur was an ancestor of modern birds
+      trap: not_present
+      why: Ancestry isn't discussed.
+    - text: the fossil is authentic
+      trap: not_present
+      why: Neither questions its authenticity.
+  tldr: Could it fly, according to the fossil?
+  steps:
+    - label: Tomás
+      body: Feathers mean flight.
+    - label: Uma
+      body: Feathers aren't enough; the shoulder says no.
+  takeaway: A speaker who challenges the evidence is disputing the conclusion drawn from it.
+  siblings: [lsat-lr-1085]
+
+- id: lsat-lr-1088
+  type: point_at_issue
+  kps: [kp-lsat-point-at-issue, kp-lsat-agreement]
+  difficulty: 3
+  stimulus: >-
+    Jo: The city's bus system is too slow, and riders are abandoning it. The
+    city should add dedicated bus lanes. Kim: Bus lanes would help, but the
+    real problem is that buses come too rarely. The city should run buses
+    more often before spending money on lanes.
+  prompt: Jo and Kim would most likely agree that
+  options:
+    - text: dedicated bus lanes would improve the bus system
+      correct: true
+      why: Jo proposes them, and Kim says they would help.
+    - text: the city should add bus lanes before anything else
+      trap: wrong_viewpoint
+      why: Kim says frequency should come first.
+    - text: buses come too rarely, and that is the bus system's biggest problem, more than slow travel times
+      trap: half_right
+      why: Only Kim makes this claim.
+    - text: the bus system is too expensive to ride
+      trap: not_present
+      why: Fares aren't discussed.
+    - text: the city should spend nothing on buses
+      trap: contradicts
+      why: Both want the city to invest in buses.
+  tldr: Both think bus lanes would help.
+  steps:
+    - label: Jo
+      body: Add bus lanes.
+    - label: Kim
+      body: Lanes would help, but frequency first.
+    - label: Agreement
+      body: Lanes help.
+  takeaway: A speaker who says "X would help, but..." agrees that X would help.
+  siblings: [lsat-lr-1083]
+
+- id: lsat-lr-1089
+  type: point_at_issue
+  kps: [kp-lsat-point-at-issue]
+  difficulty: 5
+  stimulus: >-
+    Philosopher A: A promise made to someone who has died no longer binds us,
+    since there is no one left to whom we owe it. Philosopher B: We still owe
+    it to the person as she was. Breaking a deathbed promise wrongs her, even
+    if she can no longer know.
+  prompt: The dialogue most strongly supports the claim that the philosophers disagree over whether
+  options:
+    - text: a promise to someone who has since died can still bind the promiser
+      correct: true
+      why: A says it no longer binds; B says it still does.
+    - text: the dead can know whether promises to them are kept
+      trap: wrong_viewpoint
+      why: B grants they can't know, and A doesn't claim they can.
+    - text: deathbed promises are more binding than other promises, since they are often a person's last wish
+      trap: not_present
+      why: Neither compares them with other promises.
+    - text: people should make fewer promises
+      trap: not_present
+      why: Neither says this.
+    - text: promises create obligations to the living
+      trap: not_present
+      why: Neither disputes this.
+  tldr: Does a promise survive the promisee's death?
+  steps:
+    - label: A
+      body: No one to owe, so not binding.
+    - label: B
+      body: Still owed to her, so binding.
+  takeaway: Restate each speaker's conclusion, then find the claim they answer differently.
+  siblings: [lsat-lr-1087]
+
+- id: lsat-lr-1090
+  type: point_at_issue
+  kps: [kp-lsat-point-at-issue]
+  difficulty: 3
+  stimulus: >-
+    Vera: The town's new recycling program is too complicated. Residents have
+    to sort their waste into six bins, and many give up and throw everything
+    in the trash. Will: Six bins is a lot, but recycling rates have actually
+    risen since the program began, so residents are clearly managing.
+  prompt: Vera and Will disagree over whether
+  options:
+    - text: residents are managing the new recycling program
+      correct: true
+      why: Vera says many give up; Will says they're managing.
+    - text: the program requires residents to sort into six bins
+      trap: wrong_viewpoint
+      why: Both accept this.
+    - text: recycling rates have risen since the program began, as reported by the town's sanitation department
+      trap: half_right
+      why: Only Will makes this claim.
+    - text: the program should require more bins
+      trap: not_present
+      why: Neither proposes this.
+    - text: recycling is good for the environment
+      trap: not_present
+      why: Neither discusses this.
+  tldr: Are residents coping with the program?
+  steps:
+    - label: Vera
+      body: Too complicated; many give up.
+    - label: Will
+      body: Rates rose; they're managing.
+  takeaway: The issue can be an implicit claim, here whether residents are coping.
+  siblings: [lsat-lr-1086]
+
+- id: lsat-lr-1091
+  type: point_at_issue
+  kps: [kp-lsat-point-at-issue]
+  difficulty: 4
+  stimulus: >-
+    Nora: Social media has made teenagers lonelier. Surveys show that teenagers
+    who spend more time on social media report more loneliness. Paul: Those
+    surveys don't show that social media causes loneliness. Lonely teenagers
+    may simply turn to social media more.
+  prompt: Nora and Paul disagree over whether
+  options:
+    - text: the surveys show that social media has made teenagers lonelier
+      correct: true
+      why: Nora draws that conclusion from the surveys; Paul says they don't show it.
+    - text: teenagers who spend more time on social media report more loneliness
+      trap: wrong_viewpoint
+      why: Paul accepts the survey finding.
+    - text: lonely teenagers turn to social media more than other teenagers do, especially late at night
+      trap: half_right
+      why: Paul offers this only as a possibility, and Nora doesn't address it.
+    - text: teenagers should spend less time on social media
+      trap: not_present
+      why: Neither makes a recommendation.
+    - text: surveys are a reliable way to measure loneliness
+      trap: not_present
+      why: Paul doesn't dispute the measurement.
+  tldr: Whether the surveys show causation.
+  steps:
+    - label: Nora
+      body: Correlation shows causation.
+    - label: Paul
+      body: It could be the reverse.
+  takeaway: Disputes about what evidence shows are common points at issue.
+  siblings: [lsat-lr-1089]
+
+- id: lsat-lr-1092
+  type: point_at_issue
+  kps: [kp-lsat-point-at-issue]
+  difficulty: 2
+  stimulus: >-
+    Ari: We should drive to the coast this weekend. The weather will be
+    perfect. Bea: The weather will be perfect, but traffic will be terrible
+    because of the holiday. We should wait until next weekend.
+  prompt: Ari and Bea disagree over whether
+  options:
+    - text: they should drive to the coast this weekend
+      correct: true
+      why: Ari says this weekend; Bea says wait.
+    - text: the weather will be perfect this weekend
+      trap: wrong_viewpoint
+      why: Bea agrees.
+    - text: traffic will be terrible this weekend because of the holiday, especially on Saturday morning
+      trap: half_right
+      why: Only Bea addresses traffic.
+    - text: the coast is worth visiting
+      trap: wrong_viewpoint
+      why: Both seem to want to go.
+    - text: next weekend's weather will be good
+      trap: not_present
+      why: Neither discusses next weekend's weather.
+  tldr: This weekend or next.
+  steps:
+    - label: Agreement
+      body: Weather will be perfect.
+    - label: Disagreement
+      body: Whether to go this weekend.
+  takeaway: Separate the shared facts from the disputed decision.
+  siblings: [lsat-lr-1080]
+
+- id: lsat-lr-1093
+  type: point_at_issue
+  kps: [kp-lsat-point-at-issue]
+  difficulty: 4
+  stimulus: >-
+    Economist 1: Rent control protects tenants from sudden price increases, so
+    it makes housing more affordable. Economist 2: Rent control helps current
+    tenants, but by discouraging new construction it makes housing scarcer and
+    pricier for everyone else. Overall, it makes housing less affordable.
+  prompt: The economists disagree over whether
+  options:
+    - text: rent control makes housing more affordable overall
+      correct: true
+      why: The first says it does; the second says overall it makes housing less affordable.
+    - text: rent control helps current tenants
+      trap: wrong_viewpoint
+      why: The second economist concedes it does.
+    - text: rent control discourages new construction, since developers expect lower returns on rental buildings
+      trap: half_right
+      why: Only the second economist makes this claim.
+    - text: tenants face sudden price increases without rent control
+      trap: half_right
+      why: Only the first economist makes this claim, and the second doesn't deny it.
+    - text: governments should build public housing
+      trap: not_present
+      why: Neither mentions public housing.
+  tldr: Overall affordability is the issue.
+  steps:
+    - label: Shared
+      body: Current tenants benefit.
+    - label: Disputed
+      body: Overall affordability.
+  takeaway: Look for words like "overall" that separate a conceded part from the disputed whole.
+  siblings: [lsat-lr-1084]
+
+- id: lsat-lr-1094
+  type: point_at_issue
+  kps: [kp-lsat-point-at-issue]
+  difficulty: 3
+  stimulus: >-
+    Carla: Students should be allowed to use phones in class. Phones let them
+    look things up instantly. Dev: Looking things up is useful, but phones in
+    class mostly lead to distraction. Students should leave them in their
+    lockers.
+  prompt: Carla and Dev disagree over whether
+  options:
+    - text: students should be allowed to use phones in class
+      correct: true
+      why: Carla says yes; Dev says leave them in lockers.
+    - text: looking things up is useful
+      trap: wrong_viewpoint
+      why: Dev concedes this.
+    - text: phones in class mostly lead to distraction, especially through games and messages from friends
+      trap: half_right
+      why: Only Dev makes this claim.
+    - text: students should have lockers
+      trap: not_present
+      why: Lockers are only a place to leave phones.
+    - text: teachers should use phones in class
+      trap: not_present
+      why: Neither discusses teachers.
+  tldr: >-
+    Phones in class: yes or no.
+  steps:
+    - label: Carla
+      body: Allow phones.
+    - label: Dev
+      body: Keep them in lockers.
+  takeaway: The conceded benefit isn't the issue; the conclusion is.
+  siblings: [lsat-lr-1090]
+
+- id: lsat-lr-1095
+  type: point_at_issue
+  kps: [kp-lsat-point-at-issue, kp-lsat-agreement]
+  difficulty: 4
+  stimulus: >-
+    Mateo: The play's revival is a success. Every performance has sold out.
+    Ines: Selling out doesn't make it a success. The production is clumsy and
+    the actors are miscast. Still, I'm glad audiences are discovering the
+    play, which deserves to be better known.
+  prompt: Mateo and Ines would most likely agree that
+  options:
+    - text: the revival's performances have been well attended
+      correct: true
+      why: Mateo says they've sold out, and Ines accepts that and says audiences are discovering the play.
+    - text: the revival is a success
+      trap: wrong_viewpoint
+      why: Ines denies this.
+    - text: the actors in the revival are miscast, and the director should have chosen more experienced performers
+      trap: half_right
+      why: Only Ines makes this claim.
+    - text: selling out makes a production successful
+      trap: wrong_viewpoint
+      why: Ines rejects this.
+    - text: the play deserves to be better known
+      trap: half_right
+      why: Only Ines says this; Mateo doesn't address it.
+  tldr: Both accept that audiences are filling the theater.
+  steps:
+    - label: Mateo
+      body: Sold out, so a success.
+    - label: Ines
+      body: Sold out isn't success, but audiences are coming.
+  takeaway: Agreement answers often state the fact both speakers rely on, not either one's conclusion.
+  siblings: [lsat-lr-1088]
+
+- id: lsat-lr-1096
+  type: point_at_issue
+  kps: [kp-lsat-point-at-issue]
+  difficulty: 5
+  stimulus: >-
+    Ken: Wild animals shouldn't be kept as pets, because they suffer when
+    deprived of their natural habitats. Lia: Some wild animals do suffer as
+    pets. But others, such as certain parrots, thrive with attentive owners.
+    So a blanket ban on keeping wild animals as pets goes too far.
+  prompt: Ken and Lia disagree over whether
+  options:
+    - text: every kind of wild animal suffers when kept as a pet
+      correct: true
+      why: Ken's reason implies all wild animals suffer as pets; Lia says some thrive.
+    - text: some wild animals suffer when kept as pets
+      trap: wrong_viewpoint
+      why: Lia concedes this.
+    - text: parrots require attentive owners, who spend several hours a day with them
+      trap: half_right
+      why: Only Lia mentions parrots.
+    - text: animal suffering matters morally
+      trap: wrong_viewpoint
+      why: Both seem to accept this.
+    - text: pet owners should be licensed
+      trap: not_present
+      why: Licensing isn't discussed.
+  tldr: All wild animals suffer, or only some.
+  steps:
+    - label: Ken
+      body: Wild animals suffer as pets (all of them, by implication).
+    - label: Lia
+      body: Some thrive.
+  takeaway: The disagreement can be over a premise's scope rather than the conclusion.
+  siblings: [lsat-lr-1093]
+
+- id: lsat-lr-1097
+  type: point_at_issue
+  kps: [kp-lsat-point-at-issue]
+  difficulty: 3
+  stimulus: >-
+    Yuki: The factory's closing will devastate the town. It's the largest
+    employer here. Zane: It's the largest employer, but most of its workers
+    live in the neighboring city. The town itself will barely feel the loss.
+  prompt: Yuki and Zane disagree over whether
+  options:
+    - text: the factory's closing will devastate the town
+      correct: true
+      why: Yuki says it will; Zane says the town will barely feel it.
+    - text: the factory is the town's largest employer
+      trap: wrong_viewpoint
+      why: Zane agrees.
+    - text: most of the factory's workers live in the neighboring city, which is about twenty miles away
+      trap: half_right
+      why: Only Zane makes this claim.
+    - text: the factory should stay open
+      trap: not_present
+      why: Neither argues for keeping it open.
+    - text: the neighboring city will be affected
+      trap: not_present
+      why: Neither discusses the neighboring city's fate.
+  tldr: Devastating or barely felt.
+  steps:
+    - label: Shared
+      body: It's the largest employer.
+    - label: Disputed
+      body: The effect on the town.
+  takeaway: Agreement on a fact doesn't mean agreement on its consequences.
+  siblings: [lsat-lr-1092]
+
+- id: lsat-lr-1098
+  type: point_at_issue
+  kps: [kp-lsat-point-at-issue]
+  difficulty: 4
+  stimulus: >-
+    Dr. Aziz: The new drug should be approved. In trials, it relieved migraines
+    better than any existing treatment. Dr. Bloom: Its effectiveness is
+    impressive. But the trials lasted only three months, and migraine
+    patients take these drugs for years. Approval should wait for longer
+    studies.
+  prompt: Dr. Aziz and Dr. Bloom disagree over whether
+  options:
+    - text: the drug should be approved now
+      correct: true
+      why: Aziz wants approval; Bloom wants to wait.
+    - text: the drug relieved migraines well in trials
+      trap: wrong_viewpoint
+      why: Bloom calls its effectiveness impressive.
+    - text: migraine patients take these drugs for years, often starting in their teens
+      trap: half_right
+      why: Only Bloom makes this claim.
+    - text: the trials were well designed
+      trap: not_present
+      why: Neither discusses the design beyond its length.
+    - text: the drug has serious side effects
+      trap: not_present
+      why: Neither mentions side effects.
+  tldr: Approve now or wait.
+  steps:
+    - label: Shared
+      body: The drug worked in trials.
+    - label: Disputed
+      body: Timing of approval.
+  takeaway: Watch for disagreements about timing ("now" versus "after more study").
+  siblings: [lsat-lr-1094]
+
+- id: lsat-lr-1099
+  type: point_at_issue
+  kps: [kp-lsat-point-at-issue]
+  difficulty: 5
+  stimulus: >-
+    Historian 1: The treaty was a diplomatic triumph. It ended a war that had
+    lasted a decade. Historian 2: Ending the war mattered. But the treaty's
+    harsh terms bred resentment that led to a second war within a generation.
+    A treaty that sows a new war is no triumph.
+  prompt: The historians disagree over whether
+  options:
+    - text: the treaty was a diplomatic triumph
+      correct: true
+      why: The first calls it a triumph; the second denies it.
+    - text: the treaty ended a war that had lasted a decade
+      trap: wrong_viewpoint
+      why: The second historian accepts that it ended the war.
+    - text: the treaty's harsh terms bred resentment that led to a second war, fought by many of the same countries
+      trap: half_right
+      why: Only the second historian makes this claim.
+    - text: ending the war mattered
+      trap: wrong_viewpoint
+      why: Both would accept this.
+    - text: diplomats today should study the treaty
+      trap: not_present
+      why: Neither says this.
+  tldr: Triumph or not.
+  steps:
+    - label: Shared
+      body: It ended the war; that mattered.
+    - label: Disputed
+      body: Whether it was a triumph.
+  takeaway: An evaluative label ("triumph," "success") is often the point at issue.
+  siblings: [lsat-lr-1095]
+
+- id: lsat-lr-1100
+  type: point_at_issue
+  kps: [kp-lsat-point-at-issue]
+  difficulty: 3
+  stimulus: >-
+    Gus: Our store should stop selling books. Online retailers have taken most
+    of the market. Hana: Online retailers have taken most of the market, but
+    our customers still buy gift books from us around the holidays. We should
+    keep a small selection.
+  prompt: Gus and Hana disagree over whether
+  options:
+    - text: the store should stop selling books
+      correct: true
+      why: Gus says stop; Hana says keep a small selection.
+    - text: online retailers have taken most of the book market
+      trap: wrong_viewpoint
+      why: Hana agrees.
+    - text: the store's customers buy gift books around the holidays, mostly cookbooks and children's books
+      trap: half_right
+      why: Only Hana makes this claim.
+    - text: the store should sell books online
+      trap: not_present
+      why: Neither proposes this.
+    - text: the store should expand its book selection
+      trap: not_present
+      why: Hana wants a small selection, not an expansion.
+  tldr: Stop selling books or keep a few.
+  steps:
+    - label: Shared
+      body: Online retailers dominate.
+    - label: Disputed
+      body: Whether to keep books.
+  takeaway: Partial disagreement ("keep a small selection") still counts as disagreement over "stop selling."
+  siblings: [lsat-lr-1097]
+
+- id: lsat-lr-1101
+  type: point_at_issue
+  kps: [kp-lsat-point-at-issue]
+  difficulty: 4
+  stimulus: >-
+    Mina: Chess should count as a sport. It requires training, strategy and
+    intense competition. Noel: Training, strategy and competition are found in
+    debate and spelling bees too, and no one calls those sports. A sport must
+    involve physical skill.
+  prompt: Mina and Noel disagree over whether
+  options:
+    - text: chess should count as a sport
+      correct: true
+      why: Mina says it should; Noel says sports require physical skill, which by implication chess lacks.
+    - text: chess requires training and strategy
+      trap: wrong_viewpoint
+      why: Noel doesn't deny this.
+    - text: debate and spelling bees are not sports, though they are competitive activities
+      trap: half_right
+      why: Only Noel raises them, and Mina doesn't address them.
+    - text: chess requires physical skill
+      trap: not_present
+      why: Mina doesn't claim chess requires physical skill.
+    - text: chess is more difficult than other games
+      trap: not_present
+      why: Neither compares difficulty.
+  tldr: Is chess a sport?
+  steps:
+    - label: Mina
+      body: It has the features of a sport.
+    - label: Noel
+      body: Those features aren't enough; physical skill is needed.
+  takeaway: Definitional disputes are a common form of point at issue.
+  siblings: [lsat-lr-1099]
+
+- id: lsat-lr-1102
+  type: point_at_issue
+  kps: [kp-lsat-point-at-issue, kp-lsat-agreement]
+  difficulty: 4
+  stimulus: >-
+    Ola: The river cleanup succeeded. Fish have returned to stretches where
+    none lived ten years ago. Ben: Fish have returned, but the river still
+    fails federal water-quality standards. The cleanup isn't finished.
+  prompt: Ola and Ben would most likely agree that
+  options:
+    - text: fish have returned to parts of the river
+      correct: true
+      why: Ola says so, and Ben concedes it.
+    - text: the cleanup succeeded
+      trap: wrong_viewpoint
+      why: Ben says the cleanup isn't finished.
+    - text: the river fails federal water-quality standards, mostly because of runoff from upstream farms
+      trap: half_right
+      why: Only Ben makes this claim.
+    - text: the cleanup should be stopped
+      trap: not_present
+      why: Neither says this.
+    - text: federal standards are too strict
+      trap: not_present
+      why: Neither says this.
+  tldr: Both accept that fish have returned.
+  steps:
+    - label: Ola
+      body: Fish returned; success.
+    - label: Ben
+      body: Fish returned, but not done.
+  takeaway: >-
+    "X, but Y" concedes X; that's often the agreement answer.
+  siblings: [lsat-lr-1095]
+
+- id: lsat-lr-1103
+  type: point_at_issue
+  kps: [kp-lsat-point-at-issue]
+  difficulty: 3
+  stimulus: >-
+    Sofia: The mayor's decision to close the downtown street to cars has
+    hurt local businesses. Several shops have reported lower sales. Theo:
+    Some shops have lower sales, but more have reported higher sales since the
+    street became pedestrian-only. Overall, businesses have benefited.
+  prompt: Sofia and Theo disagree over whether
+  options:
+    - text: closing the street to cars has hurt local businesses overall
+      correct: true
+      why: Sofia says it has hurt them; Theo says businesses have benefited overall.
+    - text: several shops have reported lower sales
+      trap: wrong_viewpoint
+      why: Theo concedes some shops have lower sales.
+    - text: more shops have reported higher sales than lower sales, according to the downtown business association
+      trap: half_right
+      why: Only Theo makes this claim.
+    - text: the street should reopen to cars
+      trap: not_present
+      why: Neither proposes this.
+    - text: pedestrians spend more money than drivers
+      trap: not_present
+      why: Neither makes this comparison.
+  tldr: Hurt or helped overall.
+  steps:
+    - label: Shared
+      body: Some shops lost sales.
+    - label: Disputed
+      body: The overall effect.
+  takeaway: A dispute about the whole can sit on top of agreement about some parts.
+  siblings: [lsat-lr-1100]

@@ -1,0 +1,852 @@
+# LSAT Logical Reasoning: Role questions. Original items written for ApexPrep.
+# The correct option is listed first; the build shuffles answer order.
+
+- id: lsat-lr-1030
+  type: role
+  kps: [kp-lsat-intermediate, kp-lsat-why-test]
+  difficulty: 3
+  stimulus: >-
+    The town should not approve the new shopping mall. The mall would draw
+    customers away from the shops on Main Street, many of which already
+    struggle to stay open. If those shops close, the town center will lose the
+    character that attracts tourists.
+  prompt: The claim that the mall would draw customers away from the shops on Main Street plays which one of the following roles in the argument?
+  options:
+    - text: It's a premise offered in support of the argument's main conclusion.
+      correct: true
+      why: It's a reason the town shouldn't approve the mall.
+    - text: It is the argument's main conclusion.
+      trap: half_right
+      why: The main conclusion is that the town shouldn't approve the mall.
+    - text: It is a claim the argument sets out to refute, using evidence about the town's tourist trade and the shops on Main Street.
+      trap: wrong_viewpoint
+      why: The argument endorses this claim.
+    - text: It is an example offered to illustrate a general principle.
+      trap: not_present
+      why: No general principle is stated.
+    - text: It is a concession to opponents of the argument.
+      trap: wrong_direction
+      why: It supports the argument rather than conceding anything.
+  tldr: It's a reason for rejecting the mall.
+  steps:
+    - label: Conclusion
+      body: Don't approve the mall.
+    - label: Role
+      body: The claim explains why, so it's a premise.
+  takeaway: Locate the main conclusion first; then ask whether the claim supports it.
+
+- id: lsat-lr-1031
+  type: role
+  kps: [kp-lsat-opposing-view]
+  difficulty: 3
+  stimulus: >-
+    Some people claim that children today read less than children did a
+    generation ago. But surveys show that children today read just as many
+    books as their parents did at their age, and they also read a great deal
+    online. So the claim is false.
+  prompt: The claim that children today read less than children a generation ago figures in the argument in which one of the following ways?
+  options:
+    - text: It is the claim that the argument concludes is false.
+      correct: true
+      why: The argument introduces it to reject it.
+    - text: It's a premise that supports the argument's conclusion.
+      trap: wrong_direction
+      why: The argument rejects it rather than relying on it.
+    - text: It is the argument's main conclusion, which the surveys of children and their parents are offered to support.
+      trap: wrong_viewpoint
+      why: The conclusion is that this claim is false.
+    - text: It is an assumption the argument depends on.
+      trap: wrong_direction
+      why: The argument rejects it.
+    - text: It's evidence that children read a great deal online.
+      trap: distortion
+      why: It says the opposite of what the survey evidence shows.
+  tldr: It's the view the argument rejects.
+  steps:
+    - label: Signal
+      body: >-
+        "Some people claim," then "but" introduces evidence against it.
+    - label: Role
+      body: The rejected claim.
+  takeaway: Claims attributed to others are usually what the argument opposes.
+
+- id: lsat-lr-1032
+  type: role
+  kps: [kp-lsat-intermediate]
+  difficulty: 4
+  stimulus: >-
+    Because the factory has cut its emissions in half, the river's water
+    quality will improve. And improved water quality will bring back the fish
+    that once made the river popular with anglers. So the town's fishing
+    businesses can expect a revival.
+  prompt: The claim that the river's water quality will improve plays which one of the following roles in the argument?
+  options:
+    - text: It is an intermediate conclusion that is then used to support the main conclusion.
+      correct: true
+      why: It's drawn from the emissions cut and then supports the claim about fish and fishing businesses.
+    - text: It is the main conclusion of the argument, which the other claims about fish and anglers are offered to support.
+      trap: half_right
+      why: The main conclusion is the revival of fishing businesses.
+    - text: It's a premise that the argument doesn't support.
+      trap: half_right
+      why: The argument supports it with the emissions cut.
+    - text: It is a concession the argument makes to an opposing view.
+      trap: not_present
+      why: No opposing view appears.
+    - text: It is evidence offered against the argument's conclusion.
+      trap: wrong_direction
+      why: It supports the conclusion.
+  tldr: >-
+    Supported by one claim, supporting another: intermediate conclusion.
+  steps:
+    - label: Chain
+      body: Emissions cut, so water improves, so fish return, so businesses revive.
+    - label: Role
+      body: It's both supported and supporting.
+  takeaway: A claim that is both supported and supporting is an intermediate conclusion.
+
+- id: lsat-lr-1033
+  type: role
+  kps: [kp-lsat-concession]
+  difficulty: 3
+  stimulus: >-
+    The new policy of grading on a curve has real drawbacks: it can pit
+    students against one another. Nevertheless, the school should keep it.
+    Without a curve, grades vary widely from teacher to teacher, which is
+    unfair to students who happen to get strict teachers.
+  prompt: The statement that grading on a curve can pit students against one another serves in the argument as
+  options:
+    - text: an acknowledged drawback that the argument concludes is outweighed
+      correct: true
+      why: The argument admits this drawback and then says the policy should be kept anyway.
+    - text: the main reason the school should keep the policy, along with the unfairness of grades that vary from teacher to teacher
+      trap: wrong_direction
+      why: It's a drawback, not a reason to keep the policy.
+    - text: the conclusion of the argument
+      trap: half_right
+      why: The conclusion is that the school should keep the policy.
+    - text: evidence that grades vary from teacher to teacher
+      trap: distortion
+      why: It concerns competition, not variation among teachers.
+    - text: an example of a general principle the argument endorses
+      trap: not_present
+      why: No such principle is offered.
+  tldr: A conceded drawback, outweighed.
+  steps:
+    - label: Signal
+      body: >-
+        "Nevertheless" follows the drawback and introduces the conclusion.
+    - label: Role
+      body: A concession.
+  takeaway: Claims followed by "nevertheless" or "even so" are usually concessions.
+
+- id: lsat-lr-1034
+  type: role
+  kps: [kp-lsat-intermediate, kp-lsat-why-test]
+  difficulty: 4
+  stimulus: >-
+    Critic: The film's director deserves the award for best direction. The
+    film's performances are uniformly excellent, and performances of that
+    quality are a sign of skilled direction. Moreover, the director managed a
+    cast of hundreds on a modest budget, a feat few could match.
+  prompt: The claim that performances of that quality are a sign of skilled direction plays which one of the following roles in the critic's argument?
+  options:
+    - text: It links one of the critic's observations to the conclusion about the director.
+      correct: true
+      why: It connects the excellent performances to the claim that the director deserves the award.
+    - text: It is the critic's main conclusion.
+      trap: half_right
+      why: The main conclusion is that the director deserves the award.
+    - text: It is a claim the critic attributes to others and then rejects, after noting that the film's budget was modest.
+      trap: wrong_viewpoint
+      why: The critic endorses it.
+    - text: It's a consideration that weakens the critic's conclusion.
+      trap: wrong_direction
+      why: It supports the conclusion.
+    - text: It is an illustration of how the director managed a large cast.
+      trap: distortion
+      why: The cast-management point is a separate reason.
+  tldr: It bridges "excellent performances" to "skilled director."
+  steps:
+    - label: Premise
+      body: Performances are excellent.
+    - label: Bridge
+      body: Excellent performances signal skilled direction.
+    - label: Conclusion
+      body: The director deserves the award.
+  takeaway: Some premises work as bridges, linking evidence to the conclusion.
+  siblings: [lsat-lr-1030]
+
+- id: lsat-lr-1035
+  type: role
+  kps: [kp-lsat-opposing-view, kp-lsat-counterexample]
+  difficulty: 4
+  stimulus: >-
+    Economist: It's widely held that raising taxes always slows economic
+    growth. Yet in the decade after our country raised its top income tax rate,
+    the economy grew faster than in the decade before. So the widely held view
+    is, at the very least, too simple.
+  prompt: The statement about the decade after the tax increase plays which one of the following roles in the economist's argument?
+  options:
+    - text: It is offered as a counterexample to a general claim.
+      correct: true
+      why: Faster growth after a tax rise conflicts with "raising taxes always slows growth."
+    - text: It is the main conclusion of the economist's argument, which the widely held view is offered to support.
+      trap: half_right
+      why: The conclusion is that the widely held view is too simple.
+    - text: It is evidence that supports the widely held view.
+      trap: wrong_direction
+      why: It cuts against that view.
+    - text: It is a general principle from which the conclusion is derived.
+      trap: distortion
+      why: It's a single case, not a general principle.
+    - text: It shows that raising taxes speeds up growth.
+      trap: too_strong
+      why: The economist uses it only to challenge "always," not to show taxes cause growth.
+  tldr: A case that conflicts with "always."
+  steps:
+    - label: General claim
+      body: Raising taxes always slows growth.
+    - label: Case
+      body: A tax increase followed by faster growth.
+    - label: Role
+      body: A counterexample.
+  takeaway: A single case is enough to challenge an "always" claim.
+  siblings: [lsat-lr-1031]
+
+- id: lsat-lr-1036
+  type: role
+  kps: [kp-lsat-intermediate]
+  difficulty: 3
+  stimulus: >-
+    The company's new phone will not sell well. Its battery life is much
+    shorter than that of competing phones, and battery life is the feature
+    customers in this market care about most.
+  prompt: The claim that the company's new phone will not sell well plays which one of the following roles?
+  options:
+    - text: It's the conclusion the other two claims support.
+      correct: true
+      why: The battery facts are offered as reasons for this prediction.
+    - text: It's a premise supporting the claim about battery life.
+      trap: wrong_direction
+      why: The battery claims support the prediction, not the reverse.
+    - text: It is an intermediate conclusion that supports another conclusion about which features customers care most about.
+      trap: not_present
+      why: Nothing further is drawn from it.
+    - text: It is a claim the argument rejects.
+      trap: wrong_direction
+      why: The argument asserts it.
+    - text: It's background with no role in the reasoning.
+      trap: not_present
+      why: It's the point of the argument.
+  tldr: It's the conclusion.
+  steps:
+    - label: Why test
+      body: Why won't it sell? Because of battery life.
+    - label: Role
+      body: The conclusion.
+  takeaway: A prediction supported by other claims is the conclusion.
+
+- id: lsat-lr-1037
+  type: role
+  kps: [kp-lsat-intermediate, kp-lsat-concession]
+  difficulty: 5
+  stimulus: >-
+    Admittedly, remote work can leave employees feeling isolated. But for our
+    firm, it has more benefits than costs: it has let us hire talented people
+    who live far from our office, and our employees report being more
+    productive at home. Therefore, the firm should keep its remote-work policy.
+  prompt: The claim that remote work has more benefits than costs for the firm plays which one of the following roles in the argument?
+  options:
+    - text: It is supported by the claims about hiring and productivity, and it in turn supports the recommendation.
+      correct: true
+      why: >-
+        It's an intermediate conclusion: it rests on the benefits listed and supports keeping the policy.
+    - text: It is the argument's main conclusion.
+      trap: half_right
+      why: The main conclusion is the recommendation to keep the policy.
+    - text: It is a concession the argument makes to opponents of remote work, who worry that employees will feel isolated.
+      trap: wrong_viewpoint
+      why: The concession is about isolation; this claim favors remote work.
+    - text: It's a premise for which no support is given.
+      trap: half_right
+      why: The hiring and productivity claims support it.
+    - text: It is evidence that remote work causes isolation.
+      trap: contradicts
+      why: It weighs in favor of remote work.
+  tldr: An intermediate conclusion between the benefits and the recommendation.
+  steps:
+    - label: Concession
+      body: Isolation.
+    - label: Chain
+      body: Hiring and productivity, so benefits exceed costs, so keep the policy.
+  takeaway: A claim with "because" reasons behind it and a "therefore" after it is an intermediate conclusion.
+  siblings: [lsat-lr-1032]
+
+- id: lsat-lr-1038
+  type: role
+  kps: [kp-lsat-opposing-view]
+  difficulty: 4
+  stimulus: >-
+    Some critics argue that the new subway line was a waste of money, since
+    ridership in its first year was below projections. But first-year
+    ridership on new transit lines is almost always low, because people take
+    time to change their commuting habits. The critics' argument therefore
+    rests on a misleading comparison.
+  prompt: The claim that first-year ridership on new transit lines is almost always low functions in the argument as
+  options:
+    - text: a reason offered against the critics' interpretation of the ridership figures
+      correct: true
+      why: It explains why low first-year ridership doesn't show waste, undercutting the critics.
+    - text: the critics' main evidence
+      trap: wrong_viewpoint
+      why: The critics rely on below-projection ridership, not on this general pattern.
+    - text: the argument's main conclusion
+      trap: half_right
+      why: The conclusion is that the critics' argument rests on a misleading comparison.
+    - text: a claim that the argument attributes to the critics
+      trap: wrong_viewpoint
+      why: The author offers it against them.
+    - text: a prediction that the line's ridership will remain low, as it was in the first year, for at least several more years
+      trap: distortion
+      why: It implies ridership will grow, not stay low.
+  tldr: It undercuts the critics' reading of the data.
+  steps:
+    - label: Critics
+      body: Low first-year ridership shows waste.
+    - label: Author
+      body: Low first years are normal, so the comparison misleads.
+  takeaway: Premises that explain away the opponent's evidence work against the opponent's conclusion.
+  siblings: [lsat-lr-1035]
+
+- id: lsat-lr-1039
+  type: role
+  kps: [kp-lsat-intermediate]
+  difficulty: 3
+  stimulus: >-
+    The bridge must be repaired this year. Inspectors found serious cracks in
+    its supports, and cracks like these grow quickly once winter freezing
+    begins. Delaying repairs could make the bridge unsafe by spring.
+  prompt: The statement that cracks like these grow quickly once winter freezing begins serves in the argument as
+  options:
+    - text: support for the claim that delay could make the bridge unsafe
+      correct: true
+      why: Fast-growing cracks explain why waiting is risky.
+    - text: the main conclusion
+      trap: half_right
+      why: The main conclusion is that the bridge must be repaired this year.
+    - text: a concession to those who want to delay
+      trap: wrong_direction
+      why: It argues against delay.
+    - text: evidence that the inspectors made a mistake about the cracks, which they found in the bridge's supports
+      trap: not_present
+      why: Nothing suggests the inspectors erred.
+    - text: a description of how the bridge will be repaired
+      trap: out_of_scope
+      why: Repair methods aren't discussed.
+  tldr: It supports the claim that delay is dangerous.
+  steps:
+    - label: Structure
+      body: Conclusion first, then cracks found, then cracks grow in winter, so delay is risky.
+    - label: Role
+      body: Support.
+  takeaway: Identify which claim a premise supports most directly.
+  siblings: [lsat-lr-1036]
+
+- id: lsat-lr-1040
+  type: role
+  kps: [kp-lsat-counterexample]
+  difficulty: 4
+  stimulus: >-
+    Philosopher: It's sometimes said that an action is right only if it
+    produces the best consequences. But consider a doctor who could save five
+    patients by secretly taking the organs of one healthy visitor. That would
+    produce better consequences, yet almost everyone agrees it would be wrong.
+  prompt: The example of the doctor plays which one of the following roles in the philosopher's argument?
+  options:
+    - text: It's a case intended to show that a stated view about right action is mistaken.
+      correct: true
+      why: The example produces the best consequences but is wrong, which conflicts with the view.
+    - text: It illustrates the view that right actions produce the best consequences, as most people would agree on reflection.
+      trap: wrong_direction
+      why: It's used against that view.
+    - text: It is the argument's main conclusion.
+      trap: half_right
+      why: It's evidence for rejecting the view.
+    - text: It shows that doctors often face hard choices.
+      trap: out_of_scope
+      why: The example is about a theory of right action, not medical practice.
+    - text: It is offered as a general principle.
+      trap: distortion
+      why: It's a specific hypothetical case.
+  tldr: A counterexample to the consequences-only view.
+  steps:
+    - label: View
+      body: Right only if best consequences.
+    - label: Case
+      body: Best consequences but wrong.
+  takeaway: Hypotheticals that "almost everyone agrees" about are usually counterexamples.
+  siblings: [lsat-lr-1035]
+
+- id: lsat-lr-1041
+  type: role
+  kps: [kp-lsat-concession, kp-lsat-intermediate]
+  difficulty: 4
+  stimulus: >-
+    The proposed dam would provide clean electricity for thousands of homes.
+    Even so, it should not be built. It would flood a valley that is home to
+    several endangered species, and no amount of electricity could replace
+    them once they are gone.
+  prompt: The statement that the dam would provide clean electricity for thousands of homes plays which one of the following roles?
+  options:
+    - text: It's a benefit acknowledged by the argument, which concludes that the dam should not be built anyway.
+      correct: true
+      why: >-
+        "Even so" shows it's conceded and then outweighed.
+    - text: It's the main reason the argument gives for building the dam.
+      trap: wrong_direction
+      why: The argument opposes building the dam.
+    - text: It is the argument's main conclusion.
+      trap: half_right
+      why: The conclusion is that the dam shouldn't be built.
+    - text: It is evidence that the endangered species would survive the flooding of the valley, since they could move elsewhere.
+      trap: not_present
+      why: It says nothing about the species.
+    - text: It is a claim the argument shows to be false.
+      trap: contradicts
+      why: The argument accepts it.
+  tldr: A conceded benefit, outweighed.
+  steps:
+    - label: Signal
+      body: >-
+        "Even so" follows it.
+    - label: Role
+      body: A concession.
+  takeaway: A concession can be a benefit of the very thing the argument opposes.
+  siblings: [lsat-lr-1033]
+
+- id: lsat-lr-1042
+  type: role
+  kps: [kp-lsat-intermediate]
+  difficulty: 5
+  stimulus: >-
+    Scientist: Our new drug lowered blood pressure in laboratory rats. Since
+    the mechanism by which it works is the same in rats and humans, it will
+    probably lower blood pressure in humans too. Therefore, the drug deserves
+    a human clinical trial.
+  prompt: The claim that the drug will probably lower blood pressure in humans figures in the argument in which one of the following ways?
+  options:
+    - text: It is drawn from the rat results and the shared mechanism, and it supports the call for a trial.
+      correct: true
+      why: It's an intermediate conclusion between the evidence and the recommendation.
+    - text: It is the scientist's main conclusion.
+      trap: half_right
+      why: The main conclusion is that the drug deserves a trial.
+    - text: It is a premise the argument offers without support, relying on the reader to accept it.
+      trap: half_right
+      why: It's supported by the rat study and the shared mechanism.
+    - text: It's a hypothesis that the argument rejects.
+      trap: wrong_direction
+      why: The argument endorses it.
+    - text: It is evidence that the drug is safe.
+      trap: distortion
+      why: The claim concerns effectiveness, not safety.
+  tldr: Intermediate conclusion between evidence and recommendation.
+  steps:
+    - label: Chain
+      body: Rats plus shared mechanism, so works in humans, so deserves a trial.
+    - label: Role
+      body: Middle link.
+  takeaway: >-
+    Look for "since... it will probably... therefore": the middle claim is intermediate.
+  siblings: [lsat-lr-1037]
+
+- id: lsat-lr-1043
+  type: role
+  kps: [kp-lsat-opposing-view]
+  difficulty: 3
+  stimulus: >-
+    Several commentators have claimed that the senator's victory shows that
+    voters strongly support her proposed tax cuts. But exit polls found that
+    most of her voters cited her record on healthcare, not taxes, as their
+    main reason for voting for her.
+  prompt: The claim that the senator's victory shows strong support for her tax cuts plays which one of the following roles?
+  options:
+    - text: It's a view the argument presents and then challenges.
+      correct: true
+      why: The exit poll evidence is offered against it.
+    - text: It's the argument's main conclusion.
+      trap: wrong_viewpoint
+      why: The argument challenges it.
+    - text: It's evidence the exit polls rely on to show that the senator's voters care about healthcare.
+      trap: distortion
+      why: The exit polls are evidence against it, not based on it.
+    - text: It's a premise supporting the argument's conclusion about healthcare.
+      trap: wrong_direction
+      why: The argument opposes it.
+    - text: It's a prediction about future elections, in which the senator's tax cuts will matter more to voters than they did this time.
+      trap: not_present
+      why: It's an interpretation of this election.
+  tldr: The commentators' view, which the author challenges.
+  steps:
+    - label: Signal
+      body: "Several commentators have claimed... But."
+    - label: Role
+      body: The challenged view.
+  takeaway: The view introduced before "but" is usually under attack.
+  siblings: [lsat-lr-1038]
+
+- id: lsat-lr-1044
+  type: role
+  kps: [kp-lsat-intermediate, kp-lsat-why-test]
+  difficulty: 4
+  stimulus: >-
+    Most visitors to the national park come to see its waterfalls. A drought
+    has reduced the waterfalls to a trickle this year. So the park's visitor
+    numbers will likely fall, and the nearby towns, which depend on tourist
+    spending, should prepare for a difficult season.
+  prompt: The claim that the park's visitor numbers will likely fall plays which one of the following roles?
+  options:
+    - text: It's a conclusion drawn from the facts about the waterfalls, used to support the advice to the towns.
+      correct: true
+      why: It follows from the waterfall facts and in turn supports the recommendation.
+    - text: It's the argument's main conclusion.
+      trap: half_right
+      why: The main conclusion is the advice to the towns.
+    - text: It's a premise that no other claim in the argument supports, offered as a known fact about visitors.
+      trap: half_right
+      why: It's supported by the drought and visitor facts.
+    - text: It's evidence that the towns depend on tourist spending.
+      trap: distortion
+      why: The towns' dependence is a separate premise.
+    - text: It's a claim the argument rejects.
+      trap: wrong_direction
+      why: The argument endorses it.
+  tldr: An intermediate prediction.
+  steps:
+    - label: Chain
+      body: Waterfalls draw visitors; drought shrinks them; so visitors fall; so towns should prepare.
+    - label: Role
+      body: The claim is supported by the waterfall facts and supports the advice, so it sits in the middle.
+  takeaway: A prediction can be an intermediate step toward advice.
+  siblings: [lsat-lr-1042]
+
+- id: lsat-lr-1045
+  type: role
+  kps: [kp-lsat-intermediate]
+  difficulty: 3
+  stimulus: >-
+    The school board should not cut the music program. Students in the program
+    have higher attendance than other students, and attendance is one of the
+    strongest predictors of graduation.
+  prompt: The statement that attendance is one of the strongest predictors of graduation serves in the argument as
+  options:
+    - text: a premise that, with the claim about attendance, supports the conclusion
+      correct: true
+      why: Together with higher attendance in the program, it gives a reason to keep the program.
+    - text: the main conclusion of the argument
+      trap: half_right
+      why: The conclusion is that the board shouldn't cut the program.
+    - text: an objection to the argument's conclusion
+      trap: wrong_direction
+      why: It supports the conclusion.
+    - text: a description of what the music program teaches students, including practice habits that also help in other classes
+      trap: out_of_scope
+      why: It's about graduation, not the program's content.
+    - text: a claim the argument shows to be false
+      trap: contradicts
+      why: The argument relies on it.
+  tldr: A premise linking attendance to graduation.
+  steps:
+    - label: Structure
+      body: Keep the program; its students attend more; attendance predicts graduation.
+    - label: Role
+      body: A supporting premise.
+  takeaway: Premises often work in pairs, one about the case and one general.
+  siblings: [lsat-lr-1034]
+
+- id: lsat-lr-1046
+  type: role
+  kps: [kp-lsat-counterexample, kp-lsat-opposing-view]
+  difficulty: 5
+  stimulus: >-
+    Linguist: Some theorists claim that a language cannot survive without a
+    community of native speakers. Hebrew, however, had no native speakers for
+    centuries, used only in prayer and scholarship, and it became the native
+    language of millions in the twentieth century. So these theorists
+    overstate their case.
+  prompt: The linguist's reference to Hebrew serves which one of the following purposes in the argument?
+  options:
+    - text: It's a case offered to show that a theoretical claim is too strong.
+      correct: true
+      why: Hebrew survived without native speakers, conflicting with the theorists' claim.
+    - text: It supports the theorists' claim about native speakers by showing how hard it is to revive a language.
+      trap: wrong_direction
+      why: It's used against the theorists.
+    - text: It is the linguist's main conclusion.
+      trap: half_right
+      why: The conclusion is that the theorists overstate their case.
+    - text: It shows that every language can be revived.
+      trap: too_strong
+      why: One case shows the claim is too strong, not that all revivals succeed.
+    - text: It explains why prayer and scholarship preserve languages.
+      trap: out_of_scope
+      why: The argument doesn't explain how they do so.
+  tldr: A counterexample to "can't survive without native speakers."
+  steps:
+    - label: Claim
+      body: No native speakers, no survival.
+    - label: Case
+      body: Hebrew survived without them.
+  takeaway: Counterexamples show a claim is overstated; they rarely prove the opposite.
+  siblings: [lsat-lr-1040]
+
+- id: lsat-lr-1047
+  type: role
+  kps: [kp-lsat-intermediate]
+  difficulty: 4
+  stimulus: >-
+    The detective concluded that the butler could not have taken the jewels.
+    The jewels disappeared between 9 and 10 p.m., and the butler was serving
+    dinner to twelve guests throughout that hour. The detective's conclusion is
+    therefore correct.
+  prompt: The claim that the butler was serving dinner throughout that hour plays which one of the following roles in the argument?
+  options:
+    - text: It's evidence offered to support the claim that the detective's conclusion is correct.
+      correct: true
+      why: It shows the butler couldn't have taken the jewels, which backs the detective.
+    - text: It's the argument's main conclusion.
+      trap: half_right
+      why: The main conclusion is that the detective's conclusion is correct.
+    - text: It is the detective's conclusion, which the argument goes on to evaluate by considering when the jewels went missing.
+      trap: distortion
+      why: The detective's conclusion is that the butler didn't take the jewels.
+    - text: It's a claim the argument questions.
+      trap: wrong_direction
+      why: The argument relies on it.
+    - text: It's an alternative explanation for the disappearance.
+      trap: not_present
+      why: It explains nothing about how the jewels vanished.
+  tldr: Evidence for the alibi, which backs the conclusion.
+  steps:
+    - label: Main
+      body: The detective is right.
+    - label: Role
+      body: The alibi fact supports it.
+  takeaway: Distinguish a reported conclusion (the detective's) from the argument's own conclusion.
+  siblings: [lsat-lr-1045]
+
+- id: lsat-lr-1048
+  type: role
+  kps: [kp-lsat-concession]
+  difficulty: 3
+  stimulus: >-
+    It's true that the new grocery store's prices are slightly higher than
+    those of the old one. But the new store is much closer to most residents,
+    stocks fresher produce and stays open later. So most residents are better
+    off with the new store.
+  prompt: The claim that the new store's prices are slightly higher plays which one of the following roles?
+  options:
+    - text: It's a disadvantage of the new store that the argument grants but judges outweighed.
+      correct: true
+      why: >-
+        "It's true that... But" marks a concession followed by the reasons it's outweighed.
+    - text: It's a reason given for the conclusion that most residents are better off.
+      trap: wrong_direction
+      why: Higher prices count against the new store.
+    - text: It's the main conclusion.
+      trap: half_right
+      why: The conclusion is that residents are better off.
+    - text: It's a claim that the argument shows to be false by comparing prices at the two stores.
+      trap: contradicts
+      why: The argument accepts it.
+    - text: It's an example of fresher produce.
+      trap: distortion
+      why: Price and produce are separate points.
+  tldr: A conceded disadvantage.
+  steps:
+    - label: Signal
+      body: "It's true that... But."
+    - label: Role
+      body: Concession.
+  takeaway: >-
+    "It's true that" usually introduces a concession.
+  siblings: [lsat-lr-1041]
+
+- id: lsat-lr-1049
+  type: role
+  kps: [kp-lsat-intermediate, kp-lsat-opposing-view]
+  difficulty: 5
+  stimulus: >-
+    Some argue that the city's crime rate fell because of its new policing
+    strategy. But crime fell just as much in neighboring cities that kept their
+    old strategies. This suggests that the decline had some other cause, and
+    so the city should not expand the strategy on the strength of the decline.
+  prompt: The claim that the decline had some other cause plays which one of the following roles?
+  options:
+    - text: It's an intermediate conclusion that supports the recommendation not to expand the strategy.
+      correct: true
+      why: It's drawn from the neighboring cities' data and then supports the recommendation.
+    - text: It's the main conclusion of the argument.
+      trap: half_right
+      why: The main conclusion is that the city shouldn't expand the strategy because of the decline.
+    - text: It's the view the argument opposes, which credits the city's new policing strategy with the drop in crime.
+      trap: wrong_viewpoint
+      why: The opposed view is that the strategy caused the decline.
+    - text: It's a premise offered without support.
+      trap: half_right
+      why: The neighboring-city evidence supports it.
+    - text: It's evidence that the new strategy worked.
+      trap: contradicts
+      why: It points away from the strategy.
+  tldr: Intermediate conclusion supporting the recommendation.
+  steps:
+    - label: Opposing view
+      body: The strategy caused the decline.
+    - label: Chain
+      body: Neighbors fell too, so another cause, so don't expand on that basis.
+  takeaway: >-
+    "This suggests... and so..." often marks an intermediate then a main conclusion.
+  siblings: [lsat-lr-1044]
+
+- id: lsat-lr-1050
+  type: role
+  kps: [kp-lsat-intermediate]
+  difficulty: 3
+  stimulus: >-
+    Ana should take the job offer from the smaller firm. The larger firm pays
+    more, but the smaller firm would let her lead projects right away, and
+    leading projects is the fastest way to build the experience she needs for
+    the career she wants.
+  prompt: The claim that the larger firm pays more plays which one of the following roles?
+  options:
+    - text: It's a consideration that weighs against the conclusion but is judged outweighed.
+      correct: true
+      why: Higher pay favors the other firm, and the argument says the smaller firm is still better.
+    - text: It's the main conclusion of the argument.
+      trap: half_right
+      why: The conclusion is that Ana should take the smaller firm's offer.
+    - text: It's a reason for Ana to take the smaller firm's offer, since higher pay often comes with longer hours and less freedom.
+      trap: wrong_direction
+      why: Higher pay at the larger firm is a reason against the smaller firm.
+    - text: It's evidence that leading projects builds experience.
+      trap: distortion
+      why: Pay is unrelated to that claim.
+    - text: It's a claim the argument rejects as false.
+      trap: contradicts
+      why: The argument accepts it.
+  tldr: A point against the conclusion, outweighed.
+  steps:
+    - label: Signal
+      body: >-
+        "but" follows it.
+    - label: Role
+      body: An opposing consideration.
+  takeaway: Considerations against the conclusion can appear even without words like "admittedly."
+
+- id: lsat-lr-1051
+  type: role
+  kps: [kp-lsat-intermediate, kp-lsat-why-test]
+  difficulty: 4
+  stimulus: >-
+    Many birds that migrate at night use the stars to navigate. Bright city
+    lights obscure the stars. So migrating birds that pass over cities are
+    likely to become disoriented, which is why cities on migration routes
+    should dim their lights during migration season.
+  prompt: The claim that migrating birds that pass over cities are likely to become disoriented serves in the argument as
+  options:
+    - text: an intermediate conclusion supporting the recommendation about dimming lights
+      correct: true
+      why: It follows from the claims about stars and lights and supports the call to dim.
+    - text: the argument's main conclusion
+      trap: half_right
+      why: The main conclusion is that cities should dim their lights.
+    - text: a premise that the argument does not support, though it is consistent with what is known about how birds navigate
+      trap: half_right
+      why: The claims about stars and lights support it.
+    - text: a claim the argument rejects
+      trap: wrong_direction
+      why: The argument relies on it.
+    - text: background information irrelevant to the conclusion
+      trap: not_present
+      why: It's central to the reasoning.
+  tldr: Intermediate conclusion.
+  steps:
+    - label: Chain
+      body: Stars guide birds; lights hide stars; so birds get lost; so dim the lights.
+    - label: Role
+      body: The claim rests on the star and light facts and supports the dimming advice.
+  takeaway: >-
+    "Which is why" introduces the main conclusion after an intermediate one.
+  siblings: [lsat-lr-1049]
+
+- id: lsat-lr-1052
+  type: role
+  kps: [kp-lsat-opposing-view]
+  difficulty: 4
+  stimulus: >-
+    Professor: Students often say they learn best by rereading their notes.
+    Yet studies show that students who quiz themselves remember far more than
+    those who reread. So students' sense of how they learn best can be
+    mistaken.
+  prompt: The claim that students often say they learn best by rereading their notes plays which one of the following roles in the professor's argument?
+  options:
+    - text: It reports a belief that the professor uses evidence to show can be mistaken.
+      correct: true
+      why: The studies on self-quizzing show this belief can be wrong.
+    - text: It's the professor's main conclusion.
+      trap: wrong_viewpoint
+      why: The conclusion is that students' sense of how they learn can be mistaken.
+    - text: It's evidence that rereading is the most effective study method for most students in most subjects.
+      trap: wrong_direction
+      why: The professor's evidence points the other way.
+    - text: It's a premise that supports the studies' findings.
+      trap: distortion
+      why: The studies are independent evidence.
+    - text: It's a recommendation about how students should study.
+      trap: not_present
+      why: It reports what students say, not what they should do.
+  tldr: A reported belief the evidence undermines.
+  steps:
+    - label: Belief
+      body: Rereading works best.
+    - label: Evidence
+      body: Self-quizzing works better.
+    - label: Conclusion
+      body: Students' self-judgments can be wrong.
+  takeaway: A reported belief is often the target of the argument's evidence.
+  siblings: [lsat-lr-1043]
+
+- id: lsat-lr-1053
+  type: role
+  kps: [kp-lsat-intermediate]
+  difficulty: 3
+  stimulus: >-
+    The restaurant should add vegetarian dishes to its menu. A growing number
+    of diners in the city are vegetarian, and groups that include even one
+    vegetarian tend to choose restaurants that offer vegetarian options.
+  prompt: The claim that groups that include even one vegetarian tend to choose restaurants with vegetarian options plays which one of the following roles?
+  options:
+    - text: It helps explain why the growth in vegetarian diners matters to the restaurant.
+      correct: true
+      why: It shows that even a few vegetarians affect where whole groups eat, supporting the recommendation.
+    - text: It's the main conclusion.
+      trap: half_right
+      why: The main conclusion is that the restaurant should add vegetarian dishes.
+    - text: It's a concession to people who oppose changing the menu, many of whom worry that regular customers will be put off.
+      trap: wrong_direction
+      why: It supports the change.
+    - text: It's evidence that most diners are vegetarian.
+      trap: distortion
+      why: It concerns how groups choose, not how many diners are vegetarian.
+    - text: It's a claim the argument rejects.
+      trap: contradicts
+      why: The argument relies on it.
+  tldr: It explains why vegetarian diners matter.
+  steps:
+    - label: Structure
+      body: Add dishes; more vegetarians; groups follow vegetarians.
+    - label: Role
+      body: A premise strengthening the link.
+  takeaway: A premise can explain why another premise matters to the conclusion.
+  siblings: [lsat-lr-1045]

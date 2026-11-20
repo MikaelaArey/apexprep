@@ -1,0 +1,663 @@
+# LSAT Logical Reasoning: Method of Reasoning questions. Original items written for ApexPrep.
+# The correct option is listed first; the build shuffles answer order.
+
+- id: lsat-lr-1060
+  type: method
+  kps: [kp-lsat-method, kp-lsat-counterexample]
+  difficulty: 3
+  stimulus: >-
+    Rahul: Every successful restaurant in this town has a well-known chef.
+    Priya: Not so. The Corner Diner has been packed every night for twenty
+    years, and its cook is unknown outside the kitchen.
+  prompt: Priya responds to Rahul's claim by
+  options:
+    - text: offering a counterexample to his general claim
+      correct: true
+      why: The Corner Diner is a successful restaurant without a well-known chef.
+    - text: questioning whether the restaurants he has in mind are really successful, since some of them may be popular only with tourists
+      trap: not_present
+      why: She doesn't dispute which restaurants are successful.
+    - text: arguing that well-known chefs make restaurants less successful
+      trap: too_strong
+      why: She shows only that a well-known chef isn't necessary.
+    - text: pointing out that he has used a key term ambiguously
+      trap: not_present
+      why: She doesn't discuss the meaning of any term.
+    - text: attacking his credibility rather than his claim
+      trap: not_present
+      why: She addresses the claim directly.
+  tldr: One successful restaurant without a famous chef refutes "every."
+  steps:
+    - label: Claim
+      body: Every successful restaurant has a famous chef.
+    - label: Response
+      body: Here's one that doesn't.
+  takeaway: A single counterexample is enough to refute an "every" claim.
+
+- id: lsat-lr-1061
+  type: method
+  kps: [kp-lsat-method, kp-lsat-analogy]
+  difficulty: 3
+  stimulus: >-
+    We would never let someone perform surgery just because she had read
+    books about it. Yet many states let people teach high school after taking
+    only courses about teaching, with no supervised practice. Teaching, like
+    surgery, is a skill that must be learned by doing.
+  prompt: The argument proceeds by
+  options:
+    - text: drawing an analogy between two practices to suggest that one is being handled badly
+      correct: true
+      why: It compares teaching to surgery to criticize how teachers are prepared.
+    - text: citing statistics to show that teachers without practice perform poorly
+      trap: not_present
+      why: No statistics are cited.
+    - text: arguing that surgeons should be trained the way teachers are
+      trap: wrong_direction
+      why: It suggests teachers should be trained more like surgeons.
+    - text: appealing to the authority of experts in education who have studied how new teachers perform in their first year
+      trap: not_present
+      why: No experts are cited.
+    - text: defining what it means to be a skilled teacher
+      trap: not_present
+      why: The argument offers no definition.
+  tldr: It compares teaching to surgery.
+  steps:
+    - label: Structure
+      body: We'd never accept X for surgery, yet we accept it for teaching; both are learned by doing.
+    - label: Method
+      body: Argument by analogy.
+  takeaway: >-
+    "Like X, Y..." is the signature of an analogy.
+
+- id: lsat-lr-1062
+  type: method
+  kps: [kp-lsat-method]
+  difficulty: 4
+  stimulus: >-
+    Either the power outage was caused by the storm, or it was caused by a
+    failure at the substation. But the substation's monitors recorded no
+    failure, and the monitors have never missed one. So the storm caused the
+    outage.
+  prompt: The argument proceeds by
+  options:
+    - text: ruling out one of two possible explanations, leaving the other as the cause
+      correct: true
+      why: The substation explanation is eliminated, so the storm remains.
+    - text: drawing a general conclusion from many particular cases
+      trap: not_present
+      why: It reasons about one outage.
+    - text: showing that the storm was strong enough to cause an outage, based on the wind speeds recorded during the storm
+      trap: not_present
+      why: It never discusses the storm's strength.
+    - text: questioning the reliability of the substation's monitors
+      trap: wrong_direction
+      why: It relies on the monitors being reliable.
+    - text: appealing to the testimony of witnesses
+      trap: not_present
+      why: No witnesses appear.
+  tldr: Eliminate one option, keep the other.
+  steps:
+    - label: Setup
+      body: Storm or substation.
+    - label: Method
+      body: Rule out the substation.
+  takeaway: >-
+    "Either A or B; not B; so A" is a process of elimination.
+
+- id: lsat-lr-1063
+  type: method
+  kps: [kp-lsat-method, kp-lsat-opposing-view]
+  difficulty: 4
+  stimulus: >-
+    Lee: The city should lower the speed limit on residential streets to 20
+    miles per hour, since slower speeds save lives. Mara: But by that
+    reasoning, we should lower it to 5 miles per hour, since that would save
+    even more lives. Clearly that would be absurd.
+  prompt: Mara responds to Lee by
+  options:
+    - text: arguing that his reasoning, if accepted, would support an absurd conclusion
+      correct: true
+      why: She extends his reasoning to 5 miles per hour to show it proves too much.
+    - text: providing evidence that slower speeds don't save lives
+      trap: not_present
+      why: She doesn't dispute that slower speeds save lives.
+    - text: proposing a speed limit she considers more reasonable than his, based on traffic studies from other cities
+      trap: not_present
+      why: She proposes no limit.
+    - text: questioning Lee's motives for supporting the change
+      trap: not_present
+      why: She doesn't mention motives.
+    - text: agreeing with Lee's conclusion but not his reasoning
+      trap: wrong_direction
+      why: She challenges his conclusion by attacking his reasoning.
+  tldr: She shows his reasoning leads to an absurd result.
+  steps:
+    - label: Lee
+      body: Lower the limit because slower saves lives.
+    - label: Mara
+      body: Then 5 mph too, which is absurd.
+  takeaway: >-
+    "By that reasoning, we'd also have to..." signals a reductio: showing an argument proves too much.
+
+- id: lsat-lr-1064
+  type: method
+  kps: [kp-lsat-method]
+  difficulty: 3
+  stimulus: >-
+    In each of the past five years, the town's spring festival drew larger
+    crowds than the year before. Each year, the town also spent more on
+    advertising. This year the town plans to spend even more on advertising,
+    so this year's festival will probably draw the largest crowd yet.
+  prompt: The argument proceeds by
+  options:
+    - text: inferring that a pattern linking two trends will continue
+      correct: true
+      why: It assumes the link between advertising and crowd size will hold again this year.
+    - text: showing that advertising is the only cause of larger crowds, ruling out the weather and the festival's program
+      trap: too_strong
+      why: It doesn't rule out other causes.
+    - text: comparing the town's festival to festivals in other towns
+      trap: not_present
+      why: No other towns are mentioned.
+    - text: rejecting a prediction made by festival organizers
+      trap: not_present
+      why: No one else's prediction appears.
+    - text: arguing that the town spends too much on advertising
+      trap: not_present
+      why: The argument doesn't judge the spending.
+  tldr: It projects a past pattern forward.
+  steps:
+    - label: Pattern
+      body: More advertising, bigger crowds, five years running.
+    - label: Method
+      body: Expect the pattern to continue.
+  takeaway: Predictions from past patterns assume the pattern's conditions persist.
+
+- id: lsat-lr-1065
+  type: method
+  kps: [kp-lsat-method, kp-lsat-source-attack]
+  difficulty: 4
+  stimulus: >-
+    Commentator: The report concluding that the new pesticide is safe was paid
+    for by the company that makes the pesticide. But that fact alone does not
+    show the report is wrong. Its findings should be judged by its methods and
+    data, which other scientists can examine.
+  prompt: The commentator's argument proceeds by
+  options:
+    - text: cautioning against rejecting a conclusion just because of who funded the research behind it
+      correct: true
+      why: The commentator says the funding doesn't by itself show the report is wrong.
+    - text: arguing that the pesticide is safe
+      trap: too_strong
+      why: The commentator doesn't endorse the report's conclusion.
+    - text: showing that the report's methods were flawed, as independent scientists who examined its data have found
+      trap: contradicts
+      why: The commentator doesn't evaluate the methods.
+    - text: attacking the company that made the pesticide
+      trap: wrong_direction
+      why: The commentator defends the report against a funding-based dismissal.
+    - text: claiming that all industry-funded research is reliable
+      trap: too_strong
+      why: The commentator says only that funding alone isn't enough to reject it.
+  tldr: Judge research by its methods, not its funder.
+  steps:
+    - label: Point
+      body: Funding source alone doesn't make the report wrong.
+    - label: Method
+      body: Warns against a source-based dismissal.
+  takeaway: Rejecting a claim because of its source, without examining it, is a classic flaw; arguments that point this out are common.
+
+- id: lsat-lr-1066
+  type: method
+  kps: [kp-lsat-method, kp-lsat-counterexample]
+  difficulty: 5
+  stimulus: >-
+    Theorist: Art is anything that is displayed in a gallery. Critic: Then a
+    fire extinguisher hanging on a gallery wall is art. And a painting hidden
+    in an attic for a century was not art during all that time, even if it is
+    a masterpiece.
+  prompt: The critic responds to the theorist by
+  options:
+    - text: pointing to cases where the theorist's definition gives clearly wrong results
+      correct: true
+      why: The extinguisher would count as art and the hidden masterpiece wouldn't, both clearly wrong.
+    - text: offering a better definition of art
+      trap: not_present
+      why: The critic proposes no definition.
+    - text: arguing that galleries display too many works that are not art, such as fire extinguishers and signs
+      trap: distortion
+      why: The extinguisher example tests the definition; it isn't a complaint about galleries.
+    - text: questioning the theorist's expertise
+      trap: not_present
+      why: The critic doesn't address the theorist's credentials.
+    - text: agreeing that most art is displayed in galleries
+      trap: not_present
+      why: The critic doesn't make that concession.
+  tldr: Cases that the definition misclassifies.
+  steps:
+    - label: Definition
+      body: Art = displayed in a gallery.
+    - label: Response
+      body: One non-art case it includes; one art case it excludes.
+  takeaway: Definitions are tested by cases they wrongly include or exclude.
+  siblings: [lsat-lr-1060]
+
+- id: lsat-lr-1067
+  type: method
+  kps: [kp-lsat-method]
+  difficulty: 3
+  stimulus: >-
+    Those who oppose the new park say it will be too expensive to maintain.
+    But they made the same prediction about the riverside trail ten years ago,
+    and the trail has cost the city very little to maintain. So their
+    prediction about the park should not be taken seriously.
+  prompt: The argument proceeds by
+  options:
+    - text: casting doubt on a prediction by pointing to a similar prediction that proved wrong
+      correct: true
+      why: The trail prediction was wrong, so the argument doubts the park prediction.
+    - text: showing that the park will cost less to maintain than the trail
+      trap: not_present
+      why: The argument doesn't compare the costs.
+    - text: offering evidence about the park's actual maintenance costs, based on estimates prepared by the parks department
+      trap: not_present
+      why: No such evidence is given.
+    - text: arguing that the trail should be closed
+      trap: out_of_scope
+      why: The trail's future isn't discussed.
+    - text: appealing to the popularity of the trail
+      trap: not_present
+      why: Popularity isn't mentioned.
+  tldr: Their past prediction failed, so doubt this one.
+  steps:
+    - label: Prediction
+      body: The park will be too expensive.
+    - label: Method
+      body: Point to their wrong prediction about the trail.
+  takeaway: A track-record argument doubts a prediction by citing a similar failed prediction.
+
+- id: lsat-lr-1068
+  type: method
+  kps: [kp-lsat-method]
+  difficulty: 4
+  stimulus: >-
+    If the defendant had been at the party, at least one of the twenty guests
+    would remember seeing him. Investigators interviewed every guest, and none
+    remembers seeing him. So the defendant was not at the party.
+  prompt: The argument proceeds by
+  options:
+    - text: showing that something expected to follow from a hypothesis didn't occur
+      correct: true
+      why: If he'd been there, someone would remember; no one does, so he wasn't.
+    - text: drawing an analogy between the defendant and the guests
+      trap: not_present
+      why: No analogy is drawn.
+    - text: relying on the testimony of a single witness
+      trap: contradicts
+      why: It relies on all twenty guests.
+    - text: arguing that the guests' memories are unreliable, since most of them had been drinking for several hours
+      trap: wrong_direction
+      why: It relies on their memories.
+    - text: inferring the defendant's guilt from his absence
+      trap: not_present
+      why: The argument concludes nothing about guilt.
+  tldr: The expected consequence didn't happen, so the hypothesis is false.
+  steps:
+    - label: Conditional
+      body: If he was there, someone remembers.
+    - label: Method
+      body: No one remembers, so he wasn't there.
+  takeaway: >-
+    "If H, then E; not E; so not H" tests a hypothesis by its consequences.
+  siblings: [lsat-lr-1062]
+
+- id: lsat-lr-1069
+  type: method
+  kps: [kp-lsat-method, kp-lsat-analogy]
+  difficulty: 4
+  stimulus: >-
+    Senator: My opponent says we cannot afford to repair the state's bridges.
+    But a family that skips repairs on its roof to save money ends up paying
+    far more when the roof collapses. The state is no different.
+  prompt: The senator's argument proceeds by
+  options:
+    - text: using a familiar situation to argue that a cost-saving decision would be costlier in the end
+      correct: true
+      why: The roof analogy suggests skipping bridge repairs will cost more later.
+    - text: questioning the opponent's figures on repair costs
+      trap: not_present
+      why: No figures are discussed.
+    - text: showing that the bridges are unsafe
+      trap: not_present
+      why: The senator doesn't discuss their condition.
+    - text: arguing that the state should spend less on other programs to pay for the bridge repairs it needs
+      trap: not_present
+      why: No other programs are mentioned.
+    - text: attacking the opponent's character
+      trap: not_present
+      why: The senator addresses the opponent's claim, not his character.
+  tldr: An analogy to a household roof.
+  steps:
+    - label: Claim answered
+      body: We can't afford repairs.
+    - label: Method
+      body: An analogy showing that skipping repairs costs more.
+  takeaway: Analogies to everyday situations are a common method; identify what's being compared and why.
+  siblings: [lsat-lr-1061]
+
+- id: lsat-lr-1070
+  type: method
+  kps: [kp-lsat-method]
+  difficulty: 3
+  stimulus: >-
+    Ninety percent of the patients who took the new sleep medication in the
+    trial fell asleep faster than before. So the medication will probably help
+    most people with insomnia.
+  prompt: The argument proceeds by
+  options:
+    - text: drawing a general conclusion from results observed in a sample
+      correct: true
+      why: It generalizes from the trial patients to people with insomnia.
+    - text: ruling out other explanations for the patients' improvement, such as the attention they received from staff
+      trap: not_present
+      why: No alternatives are ruled out.
+    - text: relying on the testimony of experts
+      trap: not_present
+      why: No experts are cited.
+    - text: comparing the new medication with an older one
+      trap: not_present
+      why: No comparison is made.
+    - text: arguing from a general principle to a particular case
+      trap: wrong_direction
+      why: It goes from particular results to a general claim.
+  tldr: A generalization from a sample.
+  steps:
+    - label: Evidence
+      body: 90% in the trial improved.
+    - label: Method
+      body: Generalize to most people with insomnia.
+  takeaway: Generalizing from a sample is a method; its strength depends on how representative the sample is.
+
+- id: lsat-lr-1071
+  type: method
+  kps: [kp-lsat-method, kp-lsat-opposing-view]
+  difficulty: 5
+  stimulus: >-
+    Ruiz: The mayor's plan failed, since unemployment rose after it took effect.
+    Chen: Unemployment rose across the whole country that year, and it rose less
+    in our city than almost anywhere else. If anything, the plan seems to have
+    softened the blow.
+  prompt: Chen responds to Ruiz by
+  options:
+    - text: putting the evidence Ruiz cites into a wider context that suggests a different conclusion
+      correct: true
+      why: Chen accepts that unemployment rose but shows it rose less here than nationally, which suggests the plan helped.
+    - text: denying that unemployment rose in the city
+      trap: contradicts
+      why: Chen accepts that it rose.
+    - text: arguing that unemployment is not a good measure of a plan's success, since many unemployed people find work within months
+      trap: not_present
+      why: Chen still uses unemployment as the measure.
+    - text: questioning Ruiz's motives
+      trap: not_present
+      why: Motives aren't discussed.
+    - text: proposing a new plan to reduce unemployment
+      trap: not_present
+      why: Chen proposes nothing.
+  tldr: A wider comparison reverses the meaning of Ruiz's evidence.
+  steps:
+    - label: Ruiz
+      body: Unemployment rose, so the plan failed.
+    - label: Chen
+      body: It rose less here than elsewhere, so the plan may have helped.
+  takeaway: Responding with a comparison group is a common way to reinterpret evidence.
+  siblings: [lsat-lr-1063]
+
+- id: lsat-lr-1072
+  type: method
+  kps: [kp-lsat-method]
+  difficulty: 4
+  stimulus: >-
+    Some say the old factory building should be torn down because it is an
+    eyesore. But being an eyesore is not enough reason to destroy a building.
+    The old train station was once considered an eyesore, and after it was
+    restored, it became the city's most admired landmark.
+  prompt: The argument proceeds by
+  options:
+    - text: citing a case in which a building once considered ugly was later valued
+      correct: true
+      why: The train station example shows that looking like an eyesore now doesn't settle the building's worth.
+    - text: denying that the factory is an eyesore
+      trap: not_present
+      why: The argument doesn't dispute that.
+    - text: arguing that every old building should be preserved, however poor its condition and however little it is used
+      trap: too_strong
+      why: The argument concerns this reason for tearing down the factory, not all buildings.
+    - text: showing that restoring the factory would be inexpensive
+      trap: not_present
+      why: Cost isn't mentioned.
+    - text: appealing to the opinions of architects
+      trap: not_present
+      why: No architects are cited.
+  tldr: A precedent shows appearance isn't decisive.
+  steps:
+    - label: Claim answered
+      body: Tear it down because it's an eyesore.
+    - label: Method
+      body: >-
+        A precedent: an eyesore that became beloved.
+  takeaway: Precedents can show that a reason isn't decisive without denying it's true.
+  siblings: [lsat-lr-1067]
+
+- id: lsat-lr-1073
+  type: method
+  kps: [kp-lsat-method]
+  difficulty: 3
+  stimulus: >-
+    Because all mammals are warm-blooded and the platypus is a mammal, the
+    platypus must be warm-blooded, even though it lays eggs as many
+    cold-blooded animals do.
+  prompt: The argument proceeds by
+  options:
+    - text: applying a general claim about a category to one of its members
+      correct: true
+      why: From all mammals being warm-blooded and the platypus being a mammal, it concludes the platypus is warm-blooded.
+    - text: drawing a general conclusion from a few examples
+      trap: wrong_direction
+      why: It reasons from a general claim to a particular case.
+    - text: comparing the platypus with animals that lay eggs
+      trap: half_right
+      why: It mentions egg-laying only to set it aside.
+    - text: arguing that the platypus is not really a mammal, given that it lays eggs as many reptiles and birds do
+      trap: contradicts
+      why: It relies on the platypus being a mammal.
+    - text: questioning whether all mammals are warm-blooded
+      trap: wrong_direction
+      why: It relies on that claim.
+  tldr: General rule applied to a member of the category.
+  steps:
+    - label: Premises
+      body: All mammals are warm-blooded; the platypus is a mammal.
+    - label: Method
+      body: Apply the rule to the platypus.
+  takeaway: Deduction from a category to its members is a basic method.
+  siblings: [lsat-lr-1070]
+
+- id: lsat-lr-1074
+  type: method
+  kps: [kp-lsat-method, kp-lsat-counterexample]
+  difficulty: 4
+  stimulus: >-
+    Ivan: Since people who exercise regularly live longer, exercise must
+    lengthen life. Zoe: That doesn't follow. People who are already healthy
+    are better able to exercise regularly, so their health could explain both
+    the exercise and the longer life.
+  prompt: Zoe responds to Ivan by
+  options:
+    - text: proposing that a third factor could explain the correlation he cites
+      correct: true
+      why: She suggests prior health causes both exercise and longevity.
+    - text: denying that people who exercise regularly live longer
+      trap: contradicts
+      why: She accepts the correlation.
+    - text: arguing that exercise shortens life
+      trap: too_strong
+      why: She only says the inference doesn't follow.
+    - text: providing a counterexample to his claim, such as a lifelong athlete who died young of heart disease
+      trap: not_present
+      why: She offers an alternative explanation, not a counterexample.
+    - text: questioning the reliability of his data
+      trap: not_present
+      why: She doesn't dispute the data.
+  tldr: A third factor could explain both.
+  steps:
+    - label: Ivan
+      body: Correlation, so causation.
+    - label: Zoe
+      body: Health could cause both.
+  takeaway: Pointing to a common cause is a standard response to a causal inference from correlation.
+  siblings: [lsat-lr-1071]
+
+- id: lsat-lr-1075
+  type: method
+  kps: [kp-lsat-method]
+  difficulty: 5
+  stimulus: >-
+    The theory that the comet's tail is made mostly of dust predicts that the
+    tail will reflect sunlight across all colors equally. But measurements show
+    that the tail glows strongly in a few specific colors, as gases do when
+    energized by sunlight. So the tail must contain substantial gas.
+  prompt: The argument proceeds by
+  options:
+    - text: showing that observations conflict with what one theory predicts and fit an alternative
+      correct: true
+      why: The dust theory predicts even reflection; the observed colors fit gas instead.
+    - text: arguing that the comet's tail contains no dust
+      trap: too_strong
+      why: It concludes the tail contains substantial gas, not that it lacks dust.
+    - text: appealing to the authority of astronomers who first proposed the dust theory, and who later revised it
+      trap: not_present
+      why: No authorities are cited.
+    - text: drawing an analogy between comets and stars
+      trap: not_present
+      why: Stars aren't mentioned.
+    - text: generalizing from one comet to all comets
+      trap: not_present
+      why: The conclusion concerns this comet only.
+  tldr: The data contradict one theory's prediction and fit another.
+  steps:
+    - label: Prediction
+      body: >-
+        Dust theory: even reflection.
+    - label: Data
+      body: Strong specific colors, like glowing gas.
+    - label: Method
+      body: Test and replace.
+  takeaway: Testing a theory by its predictions is a common method in science passages.
+  siblings: [lsat-lr-1068]
+
+- id: lsat-lr-1076
+  type: method
+  kps: [kp-lsat-method, kp-lsat-opposing-view]
+  difficulty: 4
+  stimulus: >-
+    Opponents of the bike-share program argue that it will be used mostly by
+    tourists. But even if that is true, tourists spend money in local shops,
+    and the program would make it easier for them to reach neighborhoods
+    outside downtown. So the objection, even if correct, does not count
+    against the program.
+  prompt: The argument responds to the opponents' objection by
+  options:
+    - text: granting it for the sake of argument and showing it doesn't undermine the program
+      correct: true
+      why: >-
+        "Even if that is true" grants the claim; the rest shows tourist use benefits local businesses.
+    - text: denying that tourists will be the main users, citing surveys of residents who plan to use the program
+      trap: contradicts
+      why: The argument doesn't deny it.
+    - text: showing that the objection rests on false data
+      trap: not_present
+      why: No data are challenged.
+    - text: attacking the opponents' motives
+      trap: not_present
+      why: Motives aren't discussed.
+    - text: arguing that tourists should pay more to use the program
+      trap: not_present
+      why: Pricing isn't discussed.
+  tldr: Even if true, the objection doesn't hurt.
+  steps:
+    - label: Signal
+      body: "Even if that is true."
+    - label: Method
+      body: Grant the premise and deny that it matters.
+  takeaway: Granting an objection and showing it's harmless is a distinct method from refuting it.
+  siblings: [lsat-lr-1065]
+
+- id: lsat-lr-1077
+  type: method
+  kps: [kp-lsat-method]
+  difficulty: 3
+  stimulus: >-
+    Jaya must be the one who left the window open. Only three people were in
+    the room this afternoon: Jaya, Omar and Beth. Omar was in a meeting the
+    whole time, and Beth says she never went near the window.
+  prompt: The argument proceeds by
+  options:
+    - text: trying to eliminate every possibility except one
+      correct: true
+      why: Omar and Beth are ruled out, leaving Jaya.
+    - text: drawing on Jaya's admission that she opened the window to let in some air before she went out to lunch
+      trap: not_present
+      why: Jaya admits nothing.
+    - text: generalizing from past behavior
+      trap: not_present
+      why: No past behavior is mentioned.
+    - text: appealing to physical evidence
+      trap: not_present
+      why: No physical evidence is cited.
+    - text: arguing that the window should have been closed
+      trap: out_of_scope
+      why: The argument is about who left it open.
+  tldr: Process of elimination.
+  steps:
+    - label: Options
+      body: Jaya, Omar, Beth.
+    - label: Method
+      body: Rule out Omar and Beth.
+  takeaway: Elimination arguments are only as strong as their eliminations (Beth's word is weak).
+  siblings: [lsat-lr-1062]
+
+- id: lsat-lr-1078
+  type: method
+  kps: [kp-lsat-method, kp-lsat-analogy]
+  difficulty: 5
+  stimulus: >-
+    Professor: Students sometimes say they need not learn arithmetic because
+    calculators exist. But we still teach children to swim, even though boats
+    exist. Some skills are worth having because we cannot always count on the
+    tools that make them unnecessary.
+  prompt: The professor's argument proceeds by
+  options:
+    - text: rebutting a line of reasoning by showing that it would justify a parallel conclusion we reject
+      correct: true
+      why: The same reasoning would say we needn't learn to swim because boats exist, which we reject.
+    - text: arguing that calculators are unreliable
+      trap: not_present
+      why: The professor never says this.
+    - text: showing that most students cannot do arithmetic
+      trap: not_present
+      why: No such evidence appears.
+    - text: proposing that students learn to swim instead of arithmetic
+      trap: distortion
+      why: Swimming is the comparison case, not a proposal.
+    - text: defining what makes a skill worth having, and then showing that arithmetic meets the definition in most everyday situations
+      trap: half_right
+      why: The last sentence offers a principle, but the method is the parallel case.
+  tldr: Parallel reasoning about swimming and boats shows the students' reasoning fails.
+  steps:
+    - label: Claim answered
+      body: No arithmetic because calculators exist.
+    - label: Method
+      body: The same logic would mean no swimming because boats exist.
+  takeaway: A parallel argument with an unacceptable conclusion shows the original reasoning is flawed.
+  siblings: [lsat-lr-1069]
