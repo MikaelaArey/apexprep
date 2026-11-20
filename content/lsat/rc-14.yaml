@@ -1,0 +1,722 @@
+# LSAT Reading Comprehension: original passages for ApexPrep. Not official LSAC content.
+# The correct option is listed first; the build shuffles answer order.
+
+- passage:
+    id: lsat-rc-p40
+    title: Governing the commons
+    domain: social science
+    paragraphs:
+      - >-
+        In a famous 1968 essay, the ecologist Garrett Hardin described what he
+        called the tragedy of the commons. When a resource such as a pasture is
+        open to all, each herder gains the full benefit of adding another
+        animal but bears only a small share of the cost of overgrazing. Each
+        therefore keeps adding animals until the pasture is ruined. Hardin
+        concluded that shared resources must either be divided into private
+        property or regulated by a central authority.
+      - >-
+        The political scientist Elinor Ostrom, who in 2009 became the first
+        woman to receive the Nobel Prize in economics, challenged this
+        conclusion with evidence. Studying communities around the world, from
+        alpine pastures to irrigation systems and fisheries, she found many
+        that had managed shared resources successfully for generations without
+        either privatization or central control.
+      - >-
+        These communities, Ostrom argued, shared certain features. The
+        boundaries of the resource and the group entitled to use it were
+        clearly defined. Users helped make the rules and could adapt them to
+        local conditions. Monitoring was carried out by users themselves or by
+        people accountable to them, and penalties for breaking the rules began
+        small and grew with repeated violations. Disputes could be settled
+        quickly and cheaply.
+      - >-
+        Ostrom did not claim that communities always succeed. Many fail, and
+        her features describe conditions under which success is more likely,
+        not a guarantee. Her point was that Hardin's tragedy describes a
+        resource open to everyone with no rules at all, a situation less common
+        than he supposed. Between private property and central regulation lies
+        a range of arrangements that people have devised for themselves.
+  items:
+    - id: lsat-rc-0270
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: Which one of the following most accurately expresses the main point of the passage?
+      options:
+        - text: Ostrom showed that communities can manage shared resources without privatization or central control, contrary to Hardin.
+          correct: true
+          why: The passage presents Hardin's conclusion and Ostrom's evidence and features against it.
+        - text: Shared resources must be divided into private property or regulated by a central authority, as Hardin argued.
+          trap: wrong_viewpoint
+          why: This is Hardin's view, which Ostrom challenged.
+        - text: Communities always succeed in managing shared resources.
+          trap: too_strong
+          why: Ostrom said many fail.
+        - text: Ostrom won the Nobel Prize in 2009.
+          trap: too_narrow
+          why: This is a detail.
+        - text: Penalties should be large from the start.
+          trap: contradicts
+          why: Successful communities used graduated penalties.
+      tldr: Self-governed commons can work.
+      steps:
+        - label: Map
+          body: P1 Hardin; P2 Ostrom's evidence; P3 features; P4 qualification.
+        - label: Main point
+          body: A middle path exists.
+      takeaway: Main points in "challenge" passages state the challenger's conclusion.
+
+    - id: lsat-rc-0271
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, in the communities Ostrom studied, penalties for breaking the rules
+      options:
+        - text: began small and grew with repeated violations
+          correct: true
+          why: P3 states this.
+        - text: were set by a central government authority, which also monitored compliance with the rules
+          trap: contradicts
+          why: Users or people accountable to them monitored.
+        - text: were always severe
+          trap: contradicts
+          why: They began small.
+        - text: didn't exist
+          trap: contradicts
+          why: The passage describes penalties.
+        - text: were decided by outside experts
+          trap: not_present
+          why: Users helped make the rules.
+      tldr: Graduated penalties.
+      steps:
+        - label: Locate
+          body: P3.
+        - label: Match
+          body: Small, then growing.
+      takeaway: Details in a list are often tested individually.
+
+    - id: lsat-rc-0272
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The last paragraph serves primarily to
+      options:
+        - text: qualify Ostrom's findings and clarify how they relate to Hardin's argument
+          correct: true
+          why: It says success isn't guaranteed and that Hardin's case describes a rarer situation.
+        - text: concede that Hardin was entirely right about shared resources, despite the evidence Ostrom gathered
+          trap: contradicts
+          why: It limits Hardin's argument.
+        - text: list the features of successful communities
+          trap: distortion
+          why: That's P3.
+        - text: describe Ostrom's career
+          trap: not_present
+          why: Her career isn't the focus.
+        - text: argue for privatization
+          trap: contradicts
+          why: The paragraph describes alternatives to it.
+      tldr: Qualify and clarify.
+      steps:
+        - label: P4
+          body: Not guaranteed; Hardin's case is narrower; a middle range exists.
+        - label: Role
+          body: Qualification and synthesis.
+      takeaway: >-
+        "Did not claim that" signals a qualification.
+
+    - id: lsat-rc-0273
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-viewpoints]
+      difficulty: 4
+      prompt: Ostrom would most likely regard Hardin's tragedy as accurately describing a resource that
+      options:
+        - text: anyone can use and that has no rules governing its use
+          correct: true
+          why: P4 says the tragedy describes a resource open to everyone with no rules at all.
+        - text: is managed by a well-defined group of users who make and enforce their own rules
+          trap: contradicts
+          why: Ostrom found such resources can be managed successfully.
+        - text: is privately owned
+          trap: not_present
+          why: Private property is one of Hardin's solutions.
+        - text: is regulated by a central authority
+          trap: not_present
+          why: Central regulation is Hardin's other solution.
+        - text: is located in the Alps
+          trap: distortion
+          why: Alpine pastures were among Ostrom's successful cases.
+      tldr: Open to all, no rules.
+      steps:
+        - label: Locate
+          body: P4.
+        - label: Match
+          body: Open access without rules.
+      takeaway: A challenger often narrows rather than rejects the original theory.
+
+    - id: lsat-rc-0274
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: The passage suggests that, according to Ostrom, a fishery would be more likely to be managed successfully if
+      options:
+        - text: the fishers themselves helped make and adapt the rules
+          correct: true
+          why: P3 lists user participation in rule-making as a feature of success.
+        - text: anyone who wished could fish there, with no limits on how many boats or how many fish
+          trap: wrong_direction
+          why: That describes Hardin's tragedy.
+        - text: rules were set far away and never changed
+          trap: wrong_direction
+          why: Successful rules were local and adaptable.
+        - text: penalties were severe from the first violation
+          trap: wrong_direction
+          why: Penalties were graduated.
+        - text: disputes took years to settle
+          trap: wrong_direction
+          why: Disputes were settled quickly and cheaply.
+      tldr: User-made, adaptable rules.
+      steps:
+        - label: Features
+          body: Clear boundaries; user rules; monitoring; graduated penalties; quick disputes.
+        - label: Apply
+          body: User participation.
+      takeaway: Apply a list of conditions to a new case.
+
+    - id: lsat-rc-0275
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The author's attitude toward Ostrom's work is best described as
+      options:
+        - text: respectful, presenting it as a well-supported challenge to Hardin
+          correct: true
+          why: The author presents her evidence and conclusions favorably and carefully.
+        - text: skeptical, since many of the communities she studied eventually failed to manage their resources
+          trap: distortion
+          why: The author notes failures as Ostrom's own qualification, not as doubt.
+        - text: hostile
+          trap: not_present
+          why: No hostility appears.
+        - text: dismissive
+          trap: not_present
+          why: The author treats it seriously.
+        - text: indifferent
+          trap: distortion
+          why: The author develops it at length.
+      tldr: Respectful.
+      steps:
+        - label: Evidence
+          body: "Challenged this conclusion with evidence."
+        - label: Tone
+          body: Respectful.
+      takeaway: >-
+        "With evidence" signals the author finds the challenge well founded.
+
+    - id: lsat-rc-0276
+      type: rc_application
+      kps: [kp-rc-analogy]
+      difficulty: 5
+      prompt: Which one of the following arrangements best fits the features Ostrom identified?
+      options:
+        - text: Neighbors share a well, agree on watering limits, take turns checking use and fine repeat violators more each time.
+          correct: true
+          why: It has a defined group, user-made rules, user monitoring and graduated penalties.
+        - text: A national agency sets watering limits for every town and sends inspectors who impose large fines on first offenses.
+          trap: wrong_direction
+          why: This is central control with harsh penalties.
+        - text: Anyone may draw as much water as they like from the well.
+          trap: wrong_direction
+          why: This is open access with no rules.
+        - text: The well is sold to the highest bidder.
+          trap: wrong_direction
+          why: This is privatization.
+        - text: Neighbors argue about the well in court for years.
+          trap: wrong_direction
+          why: Disputes should be settled quickly and cheaply.
+      tldr: Local rules, local monitoring, graduated fines.
+      steps:
+        - label: Features
+          body: Defined group; user rules; user monitoring; graduated penalties.
+        - label: Match
+          body: The neighbors' well agreement.
+      takeaway: Check each feature against the scenario.
+
+- passage:
+    id: lsat-rc-p41
+    title: Composing in real time
+    domain: humanities
+    paragraphs:
+      - >-
+        Jazz improvisation is sometimes described as spontaneous creation, as
+        though a soloist invents music from nothing in the moment of
+        performance. Musicians themselves often describe it differently. An
+        improviser, they say, draws on a vast store of phrases, patterns and
+        harmonic knowledge built up through years of practice, listening and
+        imitation of other players.
+      - >-
+        On this account, improvisation resembles conversation more than
+        invention from nothing. A fluent speaker does not plan each sentence in
+        advance, yet she draws on words, grammar and familiar expressions she
+        has absorbed over a lifetime. What is new in a conversation is the
+        particular combination, shaped by what others have just said. In the
+        same way, an improvising musician responds to the other players and to
+        the moment, recombining what she knows into something that has not
+        been played before.
+      - >-
+        Some critics have taken this account as a deflation. If improvisers
+        rely on memorized patterns, they ask, is improvisation really creative,
+        or merely skilled rearrangement? The question assumes that creativity
+        requires making something from nothing. But almost no creative work
+        meets that standard. Composers who write music on paper also build on
+        conventions and models, and a novelist works with words and forms she
+        did not invent.
+      - >-
+        What distinguishes improvisation is not that it draws on less, but that
+        its choices must be made in real time and cannot be revised. A composer
+        can cross out a passage and try again; an improviser cannot. The art
+        lies partly in making choices under that constraint that sound
+        inevitable, and in turning an unexpected note, played by mistake or by
+        another musician, into the start of something new.
+  items:
+    - id: lsat-rc-0277
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: Which one of the following most accurately expresses the main point of the passage?
+      options:
+        - text: Improvisation draws on absorbed knowledge like all creative work, and stands apart because its choices are made in real time.
+          correct: true
+          why: The passage revises the "from nothing" picture, answers the critics and identifies what's distinctive.
+        - text: Improvisation isn't creative, because improvisers rely on memorized patterns that they learned from other players.
+          trap: wrong_viewpoint
+          why: That's the critics' worry, which the author rejects.
+        - text: Jazz musicians invent music from nothing.
+          trap: contradicts
+          why: The passage rejects this picture.
+        - text: Composers are more creative than improvisers.
+          trap: not_present
+          why: No such ranking is made.
+        - text: Conversation is a kind of music.
+          trap: distortion
+          why: Conversation is an analogy, not a claim of identity.
+      tldr: Same raw materials, different constraint.
+      steps:
+        - label: Map
+          body: P1 musicians' account; P2 analogy; P3 objection answered; P4 what's distinctive.
+        - label: Main point
+          body: Combine P3 and P4.
+      takeaway: Passages that answer an objection often end by stating what's distinctive.
+
+    - id: lsat-rc-0278
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, musicians describe improvisation as drawing on
+      options:
+        - text: phrases, patterns and harmonic knowledge built up over years
+          correct: true
+          why: P1 says this.
+        - text: written scores memorized before each performance, so that the solo can be played exactly as planned
+          trap: contradicts
+          why: Improvisation isn't a memorized score.
+        - text: nothing but inspiration
+          trap: wrong_viewpoint
+          why: This is the view musicians reject.
+        - text: instructions from the audience
+          trap: not_present
+          why: The audience isn't mentioned.
+        - text: random choices
+          trap: not_present
+          why: Randomness isn't mentioned.
+      tldr: A store of patterns and knowledge.
+      steps:
+        - label: Locate
+          body: P1, last sentence.
+        - label: Match
+          body: Phrases, patterns, harmony.
+      takeaway: Distinguish the common view from the musicians' own account.
+
+    - id: lsat-rc-0279
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The comparison with conversation in the second paragraph serves to
+      options:
+        - text: show how something new can arise in the moment from knowledge absorbed earlier
+          correct: true
+          why: Speakers combine familiar words freshly, as improvisers combine familiar patterns.
+        - text: argue that improvisers should plan each phrase in advance, as careful speakers plan what they will say
+          trap: contradicts
+          why: The point is that fluent speakers don't plan each sentence.
+        - text: prove that music is a language
+          trap: too_strong
+          why: It's an analogy, not a proof.
+        - text: support the critics' objection
+          trap: wrong_direction
+          why: It supports the musicians' account.
+        - text: explain how composers work
+          trap: distortion
+          why: Composers come in P3 and P4.
+      tldr: New combinations from old materials.
+      steps:
+        - label: Locate
+          body: P2.
+        - label: Role
+          body: An analogy clarifying the account.
+      takeaway: Analogies usually clarify the view just stated.
+
+    - id: lsat-rc-0280
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: The author's response to the critics in the third paragraph relies on the claim that
+      options:
+        - text: almost no creative work meets the standard of creating something from nothing
+          correct: true
+          why: The author argues that if this standard disqualified improvisation, it would disqualify nearly all art.
+        - text: memorized patterns are always more creative than new inventions, since they have been tested by other musicians
+          trap: not_present
+          why: The author doesn't rank them.
+        - text: improvisers never use memorized patterns
+          trap: contradicts
+          why: The author accepts that they do.
+        - text: novelists invent new words
+          trap: contradicts
+          why: The author says novelists use words they didn't invent.
+        - text: composers don't use conventions
+          trap: contradicts
+          why: The author says they do.
+      tldr: The standard would rule out almost everything.
+      steps:
+        - label: Locate
+          body: P3, "But almost no creative work meets that standard."
+        - label: Role
+          body: The key premise of the reply.
+      takeaway: Replies that expose a standard as too demanding rely on its broad consequences.
+
+    - id: lsat-rc-0281
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-extreme-language]
+      difficulty: 4
+      prompt: The author would most likely agree that a composer writing on paper
+      options:
+        - text: can revise choices in a way that an improviser can't
+          correct: true
+          why: P4 says a composer can cross out a passage and try again.
+        - text: is more creative than an improviser, since the composer can take as long as needed to choose each note
+          trap: not_present
+          why: The author doesn't rank them.
+        - text: invents music from nothing
+          trap: contradicts
+          why: Composers build on conventions and models.
+        - text: never makes mistakes
+          trap: not_present
+          why: The point is about revising, not mistakes.
+        - text: performs in real time
+          trap: contradicts
+          why: That's the improviser's situation.
+      tldr: Composers can revise.
+      steps:
+        - label: Locate
+          body: P4.
+        - label: Match
+          body: Cross out and try again.
+      takeaway: The contrast in the last paragraph often answers comparison questions.
+
+    - id: lsat-rc-0282
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The author's attitude toward the critics' question in the third paragraph is best described as
+      options:
+        - text: dismissive of its underlying assumption
+          correct: true
+          why: The author says the question assumes a standard almost no creative work meets.
+        - text: sympathetic, since the author agrees that rearranging patterns is not truly creative work
+          trap: wrong_direction
+          why: The author rejects the critics' assumption.
+        - text: neutral
+          trap: distortion
+          why: The author argues against the critics.
+        - text: amused
+          trap: not_present
+          why: No amusement appears.
+        - text: confused
+          trap: not_present
+          why: The author's reply is clear.
+      tldr: The assumption is rejected.
+      steps:
+        - label: Evidence
+          body: "The question assumes... But almost no creative work meets that standard."
+        - label: Tone
+          body: Rejects the premise.
+      takeaway: Attacking an assumption signals disagreement with the question itself.
+
+    - id: lsat-rc-0283
+      type: rc_application
+      kps: [kp-rc-analogy]
+      difficulty: 5
+      prompt: Which one of the following best illustrates the skill described in the last sentence of the passage?
+      options:
+        - text: A comedian who flubs a line works the stumble into a new joke that the audience takes as intended.
+          correct: true
+          why: Like the improviser, the comedian turns an unexpected moment into something new in real time.
+        - text: A comedian rehearses the same routine for months until every line can be delivered exactly as written.
+          trap: wrong_direction
+          why: This lacks real-time adaptation.
+        - text: A comedian edits a recorded special before it airs.
+          trap: wrong_direction
+          why: Editing is revision, which improvisers can't do.
+        - text: A comedian writes jokes in a notebook.
+          trap: not_present
+          why: Writing isn't real-time performance.
+        - text: A comedian cancels a show after a mistake.
+          trap: wrong_direction
+          why: This abandons rather than uses the mistake.
+      tldr: Turning a slip into something new, on the spot.
+      steps:
+        - label: Skill
+          body: Make an unexpected note the start of something new.
+        - label: Match
+          body: The comedian's recovered stumble.
+      takeaway: Application answers should share the real-time, no-revision constraint.
+
+- passage:
+    id: lsat-rc-p42
+    title: The evolution of resistance
+    domain: natural science
+    paragraphs:
+      - >-
+        When antibiotics came into wide use in the 1940s, they transformed
+        medicine. Infections that had routinely killed people became easily
+        treatable. Almost from the start, however, some bacteria survived
+        treatment, and over the following decades resistance to many
+        antibiotics spread.
+      - >-
+        Resistance arises through natural selection. In any large population
+        of bacteria, a few cells may carry genetic differences that let them
+        survive a particular drug. When the drug is applied, susceptible cells
+        die and resistant ones multiply, so that the population as a whole
+        becomes resistant. Bacteria can also acquire resistance genes from
+        other bacteria, even from different species, through the exchange of
+        small pieces of genetic material, which speeds the spread of resistance
+        considerably.
+      - >-
+        Because selection requires exposure to the drug, the overuse of
+        antibiotics accelerates resistance. Antibiotics are often prescribed
+        for infections they cannot treat, such as those caused by viruses, and
+        in many countries large amounts are given to livestock to promote
+        growth. Each unnecessary use offers resistant bacteria an advantage
+        without any medical benefit in return.
+      - >-
+        Developing new antibiotics is one response, but it faces an obstacle
+        that is economic as much as scientific. A new antibiotic that works
+        against resistant bacteria is most valuable if it is used sparingly,
+        held in reserve so that resistance to it develops slowly. Yet a drug
+        that is used sparingly earns its maker little money. Some have proposed
+        that governments pay companies for developing such drugs, rather than
+        rewarding them by the number of doses sold.
+  items:
+    - id: lsat-rc-0284
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: Which one of the following most accurately expresses the main point of the passage?
+      options:
+        - text: Resistance spreads by selection sped by overuse, and developing new drugs faces an economic obstacle because they should be used sparingly.
+          correct: true
+          why: The passage explains the mechanism, the role of overuse and the economic problem.
+        - text: Antibiotics have stopped working against all bacteria, so medicine has returned to the conditions of the 1930s.
+          trap: too_strong
+          why: Resistance has spread to many antibiotics, not all.
+        - text: Bacteria never exchange genetic material.
+          trap: contradicts
+          why: The passage says they do.
+        - text: Antibiotics should be given to livestock.
+          trap: contradicts
+          why: The passage treats this as unnecessary use.
+        - text: Antibiotics came into wide use in the 1940s.
+          trap: too_narrow
+          why: This is background.
+      tldr: Mechanism, overuse and the economics of new drugs.
+      steps:
+        - label: Map
+          body: P1 history; P2 selection; P3 overuse; P4 economics.
+        - label: Main point
+          body: Combine cause and obstacle.
+      takeaway: Main points in explanatory passages combine causes with their implications.
+
+    - id: lsat-rc-0285
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, bacteria can acquire resistance genes by
+      options:
+        - text: exchanging small pieces of genetic material with other bacteria
+          correct: true
+          why: P2 states this.
+        - text: absorbing antibiotics into their cells and storing them until the drug is used up
+          trap: not_present
+          why: No such mechanism is described.
+        - text: infecting viruses
+          trap: not_present
+          why: Viruses aren't described as a source of resistance genes.
+        - text: dying and reviving
+          trap: not_present
+          why: Nothing like this is described.
+        - text: eating livestock feed
+          trap: distortion
+          why: Livestock use is discussed as overuse, not as a gene source.
+      tldr: Exchange with other bacteria.
+      steps:
+        - label: Locate
+          body: P2, last sentence.
+        - label: Match
+          body: Small pieces of genetic material.
+      takeaway: Mechanism details are usually stated once; find them.
+
+    - id: lsat-rc-0286
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The author mentions antibiotics prescribed for viral infections in order to
+      options:
+        - text: give an example of use that encourages resistance without medical benefit
+          correct: true
+          why: Antibiotics can't treat viruses, so such use only aids resistant bacteria.
+        - text: argue that viruses are more dangerous than bacteria and deserve more attention from researchers
+          trap: not_present
+          why: No comparison is made.
+        - text: explain how viruses become resistant
+          trap: not_present
+          why: Viral resistance isn't discussed.
+        - text: show that antibiotics cure viral infections
+          trap: contradicts
+          why: The passage says they can't.
+        - text: describe the economics of new drugs
+          trap: distortion
+          why: Economics comes in P4.
+      tldr: Useless use that still selects for resistance.
+      steps:
+        - label: Locate
+          body: P3.
+        - label: Role
+          body: An example of unnecessary use.
+      takeaway: Examples usually illustrate the claim just before them.
+
+    - id: lsat-rc-0287
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: It can be inferred from the passage that a new antibiotic would remain effective longest if it were
+      options:
+        - text: used only when other drugs had failed
+          correct: true
+          why: Sparing use limits exposure, which slows selection for resistance.
+        - text: given widely to livestock to promote growth, so that bacteria encountered it early and often
+          trap: wrong_direction
+          why: Widespread exposure speeds resistance.
+        - text: prescribed for viral infections
+          trap: wrong_direction
+          why: Unnecessary use speeds resistance.
+        - text: sold in large quantities
+          trap: wrong_direction
+          why: Heavy use speeds resistance.
+        - text: made by many companies
+          trap: not_present
+          why: The number of makers isn't linked to resistance.
+      tldr: Used sparingly.
+      steps:
+        - label: Logic
+          body: Exposure drives selection.
+        - label: Apply
+          body: Least exposure, slowest resistance.
+      takeaway: Apply a stated mechanism to predict an outcome.
+
+    - id: lsat-rc-0288
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-viewpoints]
+      difficulty: 4
+      prompt: The proposal described in the last sentence is meant to address which one of the following problems?
+      options:
+        - text: Drugs that should be used sparingly earn their makers too little to justify developing them.
+          correct: true
+          why: Paying for development rather than doses rewards companies without encouraging overuse.
+        - text: Bacteria exchange resistance genes too quickly, especially in hospitals where many patients take antibiotics.
+          trap: not_present
+          why: The proposal addresses economics, not gene exchange.
+        - text: Livestock farmers use too many antibiotics.
+          trap: not_present
+          why: The proposal concerns new drug development.
+        - text: Doctors prescribe antibiotics for viruses.
+          trap: not_present
+          why: The proposal doesn't target prescribing.
+        - text: Antibiotics are too cheap.
+          trap: not_present
+          why: Price isn't the problem described.
+      tldr: The economics of reserve drugs.
+      steps:
+        - label: Problem
+          body: Sparing use means little revenue.
+        - label: Proposal
+          body: Pay for development, not doses.
+      takeaway: A proposal at the end of a paragraph addresses the problem just described.
+
+    - id: lsat-rc-0289
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The author's attitude toward the overuse of antibiotics is best described as
+      options:
+        - text: critical
+          correct: true
+          why: The author says each unnecessary use aids resistance without benefit.
+        - text: approving, since widespread use in livestock promotes growth and lowers the cost of food
+          trap: wrong_direction
+          why: The author calls such use unnecessary.
+        - text: neutral
+          trap: distortion
+          why: The author's language is clearly critical.
+        - text: amused
+          trap: not_present
+          why: No amusement appears.
+        - text: uncertain
+          trap: distortion
+          why: The author is clear.
+      tldr: Critical.
+      steps:
+        - label: Evidence
+          body: "Without any medical benefit in return."
+        - label: Tone
+          body: Critical.
+      takeaway: Phrases like "unnecessary" and "without benefit" signal criticism.
+
+    - id: lsat-rc-0290
+      type: rc_application
+      kps: [kp-rc-analogy]
+      difficulty: 5
+      prompt: Which one of the following situations is most analogous to the economic obstacle described in the last paragraph?
+      options:
+        - text: A fire extinguisher maker earns most when extinguishers are used up, but the public is safest when they're kept ready and rarely used.
+          correct: true
+          why: As with reserve antibiotics, the product is most valuable when used sparingly, but sparing use earns little.
+        - text: A bakery earns more money when it sells more bread, and customers benefit when they buy more bread because it is fresh.
+          trap: not_present
+          why: There's no conflict between value and sales.
+        - text: A toy company makes toys that break easily.
+          trap: not_present
+          why: This doesn't match the reserve-use problem.
+        - text: A farmer grows more crops when it rains.
+          trap: not_present
+          why: This isn't about sparing use.
+        - text: A shop raises prices during a shortage.
+          trap: not_present
+          why: This isn't the same conflict.
+      tldr: Most valuable when least used, so least profitable.
+      steps:
+        - label: Obstacle
+          body: Value depends on sparing use; profit depends on volume.
+        - label: Match
+          body: Extinguishers kept in reserve.
+      takeaway: Match the conflict between social value and sales volume.

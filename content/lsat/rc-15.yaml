@@ -1,0 +1,715 @@
+# LSAT Reading Comprehension: original passages for ApexPrep. Not official LSAC content.
+# The correct option is listed first; the build shuffles answer order.
+
+- passage:
+    id: lsat-rc-p43
+    title: Repairing harm
+    domain: law
+    paragraphs:
+      - >-
+        Conventional criminal justice treats a crime chiefly as an offense
+        against the state. The prosecution acts on the public's behalf, and the
+        central question is what punishment the offender deserves. Victims may
+        testify, but they are largely spectators to a process that is not
+        organized around their needs.
+      - >-
+        Restorative justice starts from a different premise: that a crime is,
+        first of all, a harm to particular people and relationships. In a
+        typical restorative process, the offender, the victim and members of
+        the community meet, with a trained facilitator, to discuss what
+        happened, how it affected those involved and what the offender can do
+        to repair the harm. Agreements may include apologies, restitution or
+        community service.
+      - >-
+        Supporters point to studies in which victims who took part in such
+        meetings reported greater satisfaction and less fear than victims whose
+        cases went through ordinary courts, and some studies have found modest
+        reductions in reoffending. Critics raise several concerns. Participation
+        must be voluntary, so the offenders who take part may be those already
+        inclined to change, which makes comparisons with other offenders hard
+        to interpret. Some victims may feel pressured to forgive. And for grave
+        crimes, a negotiated agreement may seem to fall short of what justice
+        requires.
+      - >-
+        Many advocates now present restorative practices not as a replacement
+        for conventional justice but as a complement to it, used alongside or
+        after sentencing, or for minor offenses where prosecution would do more
+        harm than good. In that more modest form, the approach asks a question
+        that conventional justice often neglects: not only what the offender
+        deserves, but what those he harmed need.
+  items:
+    - id: lsat-rc-0291
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: Which one of the following most accurately expresses the main point of the passage?
+      options:
+        - text: Restorative justice centers the harm to victims; despite criticism, it is now often offered as a complement to conventional justice.
+          correct: true
+          why: The passage contrasts the two models, weighs the evidence and ends with the complementary role.
+        - text: Restorative justice should replace conventional criminal justice for all crimes, including the most serious ones.
+          trap: contradicts
+          why: The passage says advocates now present it as a complement.
+        - text: Victims are never satisfied with restorative processes.
+          trap: contradicts
+          why: Studies report greater satisfaction.
+        - text: Conventional justice ignores punishment.
+          trap: contradicts
+          why: Punishment is its central question.
+        - text: Restorative meetings include a facilitator.
+          trap: too_narrow
+          why: This is a detail.
+      tldr: A victim-centered complement.
+      steps:
+        - label: Map
+          body: P1 conventional; P2 restorative; P3 evidence and critics; P4 complement.
+        - label: Main point
+          body: Its distinctive focus and modest role.
+      takeaway: Passages often end with a moderated version of the view they describe.
+
+    - id: lsat-rc-0292
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, agreements reached in restorative processes may include
+      options:
+        - text: restitution
+          correct: true
+          why: P2 lists apologies, restitution and community service.
+        - text: prison sentences imposed by the facilitator, which the offender agrees to serve in full
+          trap: not_present
+          why: Facilitators don't impose prison sentences.
+        - text: fines paid to the state
+          trap: not_present
+          why: State fines aren't listed.
+        - text: dismissal of all charges
+          trap: not_present
+          why: This isn't listed.
+        - text: a public trial
+          trap: not_present
+          why: Trials aren't part of the agreements.
+      tldr: Restitution, among others.
+      steps:
+        - label: Locate
+          body: P2, last sentence.
+        - label: Match
+          body: One item on the list.
+      takeaway: Check list items exactly.
+
+    - id: lsat-rc-0293
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The critics' point that "the offenders who take part may be those already inclined to change" serves to
+      options:
+        - text: suggest that lower reoffending among participants may not show the process caused it
+          correct: true
+          why: Self-selection makes comparisons with other offenders hard to interpret.
+        - text: argue that restorative justice increases reoffending, since offenders who take part learn to manipulate the process
+          trap: not_present
+          why: The critics don't claim this.
+        - text: show that victims feel pressured
+          trap: distortion
+          why: That's a separate concern.
+        - text: support the claims of supporters
+          trap: wrong_direction
+          why: It challenges those claims.
+        - text: describe how facilitators are trained
+          trap: not_present
+          why: Training isn't discussed.
+      tldr: Self-selection muddies the comparison.
+      steps:
+        - label: Locate
+          body: P3, the first criticism.
+        - label: Role
+          body: A methodological objection.
+      takeaway: Self-selection is a common objection to voluntary programs' results.
+
+    - id: lsat-rc-0294
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: It can be inferred from the passage that conventional justice, as described in the first paragraph, tends to give victims
+      options:
+        - text: a limited role in a process not built around their needs
+          correct: true
+          why: P1 calls victims largely spectators to a process not organized around them.
+        - text: control over the punishment the offender receives, including the power to reduce it
+          trap: contradicts
+          why: The prosecution acts for the public, not the victim.
+        - text: no opportunity to testify
+          trap: contradicts
+          why: Victims may testify.
+        - text: restitution in every case
+          trap: not_present
+          why: Restitution is mentioned as part of restorative agreements.
+        - text: meetings with the offender
+          trap: distortion
+          why: That's a restorative feature.
+      tldr: Spectators.
+      steps:
+        - label: Locate
+          body: P1, last sentence.
+        - label: Match
+          body: A limited role.
+      takeaway: Don't turn "largely spectators" into "no role at all."
+
+    - id: lsat-rc-0295
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-viewpoints]
+      difficulty: 4
+      prompt: The critics described in the third paragraph would most likely be most concerned about using restorative justice for
+      options:
+        - text: a grave violent crime in which the victim's family is pressed to accept an agreement
+          correct: true
+          why: >-
+            It raises two of their concerns: pressure to forgive and agreements that fall short for grave crimes.
+        - text: a minor vandalism case in which the offender willingly apologizes and repairs the damage
+          trap: wrong_direction
+          why: This is the kind of case advocates now favor.
+        - text: a case in which the victim declines to take part
+          trap: not_present
+          why: Participation must be voluntary, so the process wouldn't proceed.
+        - text: a case after sentencing
+          trap: too_weak
+          why: Using it after sentencing addresses their concern about falling short.
+        - text: a case with a trained facilitator
+          trap: not_present
+          why: A facilitator is standard.
+      tldr: Grave crime plus pressure.
+      steps:
+        - label: Concerns
+          body: Self-selection; pressure to forgive; grave crimes.
+        - label: Apply
+          body: The case that triggers the most concerns.
+      takeaway: Pick the scenario that triggers the group's stated concerns most directly.
+
+    - id: lsat-rc-0296
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The author's attitude toward restorative justice in its "more modest form" is best described as
+      options:
+        - text: favorable
+          correct: true
+          why: The author says it asks a question conventional justice often neglects.
+        - text: hostile, since the author regards the critics' concerns about pressure and self-selection as decisive
+          trap: wrong_direction
+          why: The author ends on a positive note.
+        - text: indifferent
+          trap: distortion
+          why: The author evaluates it.
+        - text: unreservedly enthusiastic about replacing courts
+          trap: too_strong
+          why: The author favors the complementary form.
+        - text: confused
+          trap: not_present
+          why: The author is clear.
+      tldr: Favorable to the modest version.
+      steps:
+        - label: Evidence
+          body: "Asks a question that conventional justice often neglects."
+        - label: Tone
+          body: Favorable.
+      takeaway: The author's last sentence often reveals their view.
+
+    - id: lsat-rc-0297
+      type: rc_application
+      kps: [kp-rc-analogy]
+      difficulty: 5
+      prompt: Which one of the following practices is most analogous to restorative justice as the passage describes it?
+      options:
+        - text: A school brings a student who damaged a classmate's project together with the classmate to agree on how to make amends.
+          correct: true
+          why: It centers the harmed person and arranges repair through a meeting.
+        - text: A school suspends a student who damaged a classmate's project, without consulting the classmate about what she needs.
+          trap: wrong_direction
+          why: This mirrors conventional, punishment-centered justice.
+        - text: A school installs cameras to deter damage.
+          trap: not_present
+          why: Deterrence isn't the model.
+        - text: A school ignores the damage.
+          trap: not_present
+          why: No response is made.
+        - text: A school reports the damage to the police.
+          trap: wrong_direction
+          why: This hands the matter to the state.
+      tldr: A meeting to repair harm.
+      steps:
+        - label: Model
+          body: Offender, victim, community; discuss harm; agree on repair.
+        - label: Match
+          body: The school meeting.
+      takeaway: Match the model's defining features.
+
+- passage:
+    id: lsat-rc-p44
+    title: What prizes do to books
+    domain: humanities
+    paragraphs:
+      - Passage A
+      - >-
+        Literary prizes are often mocked as popularity contests or marketing
+        devices, but they do something valuable: they direct attention. In any
+        year, thousands of novels are published, and most readers have neither
+        the time nor the information to sort through them. A prize jury of
+        serious readers, choosing a short list after reading widely, offers a
+        guide that no advertising campaign can match. Writers who would
+        otherwise go unread find an audience, and the conversation about
+        literature gains a shared set of books to discuss.
+      - Passage B
+      - >-
+        Prizes direct attention, but they also narrow it. Because a few
+        well-publicized awards drive a large share of sales, publishers and
+        writers learn what juries tend to reward, and books shaped to fit that
+        taste multiply. Meanwhile, work that fits no familiar category, or that
+        takes longer to be appreciated, is overlooked twice: first by the jury
+        and then by readers who follow the jury's lead. A system meant to help
+        readers find good books may end up teaching them that only certain
+        kinds of books are worth finding.
+  items:
+    - id: lsat-rc-0298
+      type: rc_comparative
+      kps: [kp-rc-comparative]
+      difficulty: 3
+      prompt: Both passages agree that literary prizes
+      options:
+        - text: direct readers' attention toward particular books
+          correct: true
+          why: Passage A says they direct attention; passage B begins by granting this.
+        - text: are mere marketing devices with no value for readers, since juries choose books for commercial reasons
+          trap: wrong_viewpoint
+          why: Passage A rejects this, and passage B doesn't claim it.
+        - text: narrow the range of books readers consider
+          trap: half_right
+          why: Only passage B says this.
+        - text: help unknown writers find an audience
+          trap: half_right
+          why: Only passage A makes this claim.
+        - text: should be abolished
+          trap: not_present
+          why: Neither passage says this.
+      tldr: Both say prizes direct attention.
+      steps:
+        - label: Passage A
+          body: They direct attention.
+        - label: Passage B
+          body: "Prizes direct attention, but..."
+      takeaway: >-
+        "X, but Y" in the second passage concedes X.
+
+    - id: lsat-rc-0299
+      type: rc_comparative
+      kps: [kp-rc-comparative]
+      difficulty: 3
+      prompt: The authors would most likely disagree about whether
+      options:
+        - text: prizes on balance improve the range of books readers come to know
+          correct: true
+          why: Passage A says they bring overlooked writers an audience; passage B says they narrow what readers find.
+        - text: thousands of novels are published each year, far more than most readers could ever sort through on their own
+          trap: not_present
+          why: Passage B doesn't dispute this.
+        - text: prizes affect sales
+          trap: not_present
+          why: Passage B assumes they do, and passage A implies it.
+        - text: juries read widely
+          trap: not_present
+          why: Passage B doesn't dispute this.
+        - text: readers should ignore prizes entirely
+          trap: not_present
+          why: Neither passage says this.
+      tldr: Widen or narrow?
+      steps:
+        - label: Passage A
+          body: Unread writers find audiences.
+        - label: Passage B
+          body: Readers learn only some books matter.
+      takeaway: Disagreements often concern the overall effect.
+
+    - id: lsat-rc-0300
+      type: rc_function
+      kps: [kp-rc-function, kp-rc-comparative]
+      difficulty: 3
+      prompt: In passage B, the phrase "overlooked twice" serves to
+      options:
+        - text: describe how an unusual book can be missed first by the jury and then by readers
+          correct: true
+          why: The sentence explains both stages of neglect.
+        - text: suggest that juries read each book twice before reaching a decision on the short list
+          trap: distortion
+          why: The phrase concerns being overlooked, not reread.
+        - text: support passage A's argument
+          trap: wrong_direction
+          why: It's part of passage B's critique.
+        - text: show that prizes increase sales
+          trap: distortion
+          why: It describes neglect, not sales.
+        - text: criticize readers for not reading enough
+          trap: not_present
+          why: Readers aren't blamed.
+      tldr: Missed by the jury, then by readers.
+      steps:
+        - label: Locate
+          body: Passage B, middle.
+        - label: Role
+          body: Two stages of neglect.
+      takeaway: Phrases are often explained by the words that immediately follow.
+
+    - id: lsat-rc-0301
+      type: rc_comparative
+      kps: [kp-rc-comparative]
+      difficulty: 4
+      prompt: The author of passage B would most likely respond to passage A's claim that a jury's short list "offers a guide that no advertising campaign can match" by noting that
+      options:
+        - text: the guide's influence can teach writers and publishers to produce books that fit what juries reward
+          correct: true
+          why: Passage B argues prizes' influence shapes what gets written and narrows it.
+        - text: advertising campaigns are more reliable guides than juries, since publishers know their own books best
+          trap: not_present
+          why: Passage B doesn't defend advertising.
+        - text: juries rarely read the books they judge
+          trap: not_present
+          why: Passage B doesn't make this claim.
+        - text: readers have plenty of time to sort through all books
+          trap: not_present
+          why: Passage B doesn't dispute readers' limits.
+        - text: prizes have no influence on sales
+          trap: contradicts
+          why: Passage B says prizes drive a large share of sales.
+      tldr: The guide's influence reshapes what's written.
+      steps:
+        - label: Passage A's claim
+          body: Prizes are an unmatched guide.
+        - label: Passage B's reply
+          body: That influence narrows the field.
+      takeaway: The second passage's reply often turns the first passage's strength into a weakness.
+
+    - id: lsat-rc-0302
+      type: rc_attitude
+      kps: [kp-rc-tone, kp-rc-comparative]
+      difficulty: 3
+      prompt: The author of passage A regards those who mock literary prizes as
+      options:
+        - text: overlooking something valuable that prizes do
+          correct: true
+          why: Passage A says prizes are mocked but do something valuable.
+        - text: entirely correct that prizes are popularity contests, though wrong to think readers are misled by them
+          trap: contradicts
+          why: Passage A disputes the mockery.
+        - text: experts whose views should be followed
+          trap: wrong_direction
+          why: Passage A argues against them.
+        - text: dishonest
+          trap: too_strong
+          why: Passage A doesn't accuse them of dishonesty.
+        - text: irrelevant to the debate
+          trap: distortion
+          why: Passage A responds to them directly.
+      tldr: They miss the value.
+      steps:
+        - label: Evidence
+          body: "Often mocked... but they do something valuable."
+        - label: Tone
+          body: Disagreement.
+      takeaway: >-
+        "Often mocked, but" introduces a defense.
+
+    - id: lsat-rc-0303
+      type: rc_comparative
+      kps: [kp-rc-comparative, kp-rc-structure]
+      difficulty: 4
+      prompt: Which one of the following most accurately describes the relationship between the passages?
+      options:
+        - text: Passage B grants the benefit passage A identifies and argues it has a hidden cost.
+          correct: true
+          why: Passage B concedes prizes direct attention, then argues they narrow it.
+        - text: Passage B denies that prizes affect what readers choose to read, citing studies of book sales after awards are announced
+          trap: contradicts
+          why: Passage B says they drive a large share of sales.
+        - text: Passage A responds to passage B's argument.
+          trap: not_present
+          why: Passage A doesn't address passage B.
+        - text: Both passages call for more prizes.
+          trap: not_present
+          why: Neither does.
+        - text: The passages discuss different kinds of prizes.
+          trap: not_present
+          why: Both discuss literary prizes.
+      tldr: A conceded benefit with a hidden cost.
+      steps:
+        - label: Passage A
+          body: Prizes direct attention usefully.
+        - label: Passage B
+          body: Granted, but they narrow it.
+      takeaway: Watch for the concession at the start of the second passage.
+
+    - id: lsat-rc-0304
+      type: rc_application
+      kps: [kp-rc-analogy, kp-rc-comparative]
+      difficulty: 5
+      prompt: Which one of the following is most analogous to the concern raised in passage B?
+      options:
+        - text: A popular restaurant guide leads chefs to cook the dishes its critics praise, so unusual cuisines get fewer diners.
+          correct: true
+          why: Like prizes, the guide's influence shapes what's produced and narrows what people seek out.
+        - text: A restaurant guide helps diners find good restaurants they would not otherwise have discovered, especially in unfamiliar cities.
+          trap: wrong_viewpoint
+          why: This mirrors passage A's view.
+        - text: A restaurant closes because of a bad review.
+          trap: too_narrow
+          why: This lacks the systemic narrowing.
+        - text: Diners ignore restaurant guides.
+          trap: not_present
+          why: The concern depends on influence.
+        - text: A guide reviews every restaurant equally.
+          trap: not_present
+          why: This lacks the narrowing effect.
+      tldr: Influence that narrows production and taste.
+      steps:
+        - label: Concern
+          body: Producers chase what judges reward; unusual work is overlooked.
+        - label: Match
+          body: The restaurant guide.
+      takeaway: >-
+        Match both parts: producers adapting and audiences following.
+
+- passage:
+    id: lsat-rc-p45
+    title: When reefs turn white
+    domain: natural science
+    paragraphs:
+      - >-
+        Reef-building corals depend on a partnership. Inside their tissues live
+        microscopic algae that, through photosynthesis, supply the coral with
+        much of the food it needs. The algae also give many corals their color.
+        In return, the coral provides the algae with shelter and with nutrients
+        from its waste.
+      - >-
+        When water becomes too warm for too long, this partnership breaks down.
+        The stressed algae begin to produce harmful byproducts, and the coral
+        expels them. Without its algae, the coral's white skeleton shows
+        through its transparent tissue, a condition known as bleaching. A
+        bleached coral is not dead, but it is starving, and if conditions do not
+        improve within weeks, it may die.
+      - >-
+        Mass bleaching events, in which corals across large areas bleach at
+        once, were rarely recorded before the 1980s. Since then, they have
+        become more frequent as ocean temperatures have risen. Reefs that once
+        had years to recover between events now face them in quick succession,
+        and a reef that bleaches repeatedly may shift toward dominance by
+        seaweed and other organisms that do not build reefs.
+      - >-
+        Not all corals respond alike. Some species, and some populations of the
+        same species, tolerate heat better than others, in part because they
+        host different types of algae. Researchers have explored whether such
+        tolerance could be encouraged, for example by breeding heat-tolerant
+        corals for reef restoration. Such efforts may help some reefs, but most
+        researchers regard them as a supplement to, not a substitute for,
+        limiting the warming that drives bleaching.
+  items:
+    - id: lsat-rc-0305
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: Which one of the following most accurately expresses the main point of the passage?
+      options:
+        - text: Warming breaks the coral-algae partnership, bleaching grows more frequent, and heat-tolerant corals can only supplement limiting warming.
+          correct: true
+          why: The passage explains the mechanism, the trend and the limits of the proposed response.
+        - text: Bleached corals are dead and can't recover, which is why reefs have shifted toward seaweed in recent decades.
+          trap: contradicts
+          why: Bleached corals are starving, not dead, and may recover.
+        - text: Breeding heat-tolerant corals will solve the problem of bleaching.
+          trap: contradicts
+          why: Researchers regard breeding as a supplement only.
+        - text: Algae give corals their color.
+          trap: too_narrow
+          why: This is a detail.
+        - text: Mass bleaching was common before the 1980s.
+          trap: contradicts
+          why: It was rarely recorded before then.
+      tldr: Mechanism, trend and limits of a fix.
+      steps:
+        - label: Map
+          body: P1 partnership; P2 bleaching; P3 trend; P4 variation and response.
+        - label: Main point
+          body: All three strands.
+      takeaway: Science passages often move from mechanism to trend to response.
+
+    - id: lsat-rc-0306
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, in return for food the coral provides its algae with
+      options:
+        - text: shelter and nutrients from its waste
+          correct: true
+          why: P1 states this.
+        - text: sunlight that the coral collects through its transparent tissue and passes along to them
+          trap: not_present
+          why: Nothing like this is said.
+        - text: color
+          trap: reversal
+          why: The algae give corals their color.
+        - text: protection from seaweed
+          trap: not_present
+          why: Seaweed isn't part of the partnership.
+        - text: heat tolerance
+          trap: not_present
+          why: Heat tolerance isn't provided by the coral.
+      tldr: Shelter and nutrients.
+      steps:
+        - label: Locate
+          body: P1, last sentence.
+        - label: Match
+          body: Shelter and waste nutrients.
+      takeaway: Partnership questions test which side gives what.
+
+    - id: lsat-rc-0307
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The statement that "a bleached coral is not dead, but it is starving" serves primarily to
+      options:
+        - text: clarify that bleaching can be survived, while showing why it is dangerous
+          correct: true
+          why: It distinguishes bleaching from death and explains the risk if conditions don't improve.
+        - text: argue that bleaching is harmless, since corals can survive for long periods without their algae
+          trap: contradicts
+          why: The passage says the coral may die if conditions don't improve.
+        - text: describe how algae photosynthesize
+          trap: distortion
+          why: Photosynthesis is described in P1.
+        - text: explain why seaweed spreads
+          trap: distortion
+          why: Seaweed comes in P3.
+        - text: show that corals don't need food
+          trap: contradicts
+          why: The coral is starving.
+      tldr: Alive but at risk.
+      steps:
+        - label: Locate
+          body: P2, last sentence.
+        - label: Role
+          body: A clarification with a warning.
+      takeaway: >-
+        "Not X, but Y" statements often correct a likely misunderstanding.
+
+    - id: lsat-rc-0308
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: It can be inferred from the passage that the main reason more frequent bleaching is especially damaging is that
+      options:
+        - text: reefs have less time to recover between events
+          correct: true
+          why: P3 says reefs that once had years to recover now face events in quick succession.
+        - text: each bleaching event is more severe than any event in the past, killing corals within a few days
+          trap: not_present
+          why: The passage stresses frequency, not severity.
+        - text: algae become more colorful
+          trap: not_present
+          why: Color isn't the issue.
+        - text: corals stop building skeletons
+          trap: not_present
+          why: This isn't stated.
+        - text: seaweed causes bleaching
+          trap: reversal
+          why: Seaweed takes over after repeated bleaching.
+      tldr: Less recovery time.
+      steps:
+        - label: Locate
+          body: P3.
+        - label: Infer
+          body: Frequency removes recovery time.
+      takeaway: Look for the mechanism that links a trend to its harm.
+
+    - id: lsat-rc-0309
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-extreme-language]
+      difficulty: 4
+      prompt: Which one of the following is most strongly supported by the passage?
+      options:
+        - text: The type of algae a coral hosts can affect how well it tolerates heat.
+          correct: true
+          why: P4 says heat tolerance varies partly because corals host different types of algae.
+        - text: All corals bleach at exactly the same temperature, whatever species they belong to or where they live.
+          trap: contradicts
+          why: Not all corals respond alike.
+        - text: Breeding heat-tolerant corals will make limiting warming unnecessary.
+          trap: contradicts
+          why: Researchers regard it as a supplement only.
+        - text: Bleaching is caused by seaweed.
+          trap: contradicts
+          why: It is caused by heat stress.
+        - text: Algae harm corals in normal conditions.
+          trap: contradicts
+          why: In normal conditions they feed the coral.
+      tldr: Algae type affects heat tolerance.
+      steps:
+        - label: Locate
+          body: P4.
+        - label: Match
+          body: "In part because they host different types of algae."
+      takeaway: >-
+        "In part because" supports a modest causal claim.
+
+    - id: lsat-rc-0310
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The passage presents efforts to breed heat-tolerant corals as
+      options:
+        - text: possibly helpful but insufficient by themselves
+          correct: true
+          why: The passage says they may help some reefs but are a supplement, not a substitute.
+        - text: a complete solution to bleaching that will let reefs survive whatever temperatures the oceans reach
+          trap: too_strong
+          why: They are a supplement only.
+        - text: useless
+          trap: too_strong
+          why: They may help some reefs.
+        - text: harmful
+          trap: not_present
+          why: No harm is suggested.
+        - text: unrelated to bleaching
+          trap: contradicts
+          why: They aim to reduce bleaching's effects.
+      tldr: Helpful, not sufficient.
+      steps:
+        - label: Evidence
+          body: "May help some reefs... a supplement to, not a substitute for."
+        - label: Tone
+          body: Qualified.
+      takeaway: >-
+        "Supplement, not substitute" signals limited value.
+
+    - id: lsat-rc-0311
+      type: rc_application
+      kps: [kp-rc-analogy]
+      difficulty: 5
+      prompt: Which one of the following is most analogous to the researchers' view described in the last sentence?
+      options:
+        - text: Sandbags may protect some homes from a flood, but they can't replace repairing the failing levee that causes it.
+          correct: true
+          why: Like breeding tolerant corals, sandbags help locally but don't address the underlying cause.
+        - text: Repairing a failing levee is useless, so homeowners should rely entirely on sandbags.
+          trap: wrong_direction
+          why: This reverses the view.
+        - text: A flood is caused by rain.
+          trap: not_present
+          why: This states a cause but not the supplement-substitute relation.
+        - text: Homes near rivers should be abandoned.
+          trap: not_present
+          why: Abandonment isn't the point.
+        - text: Sandbags are expensive.
+          trap: not_present
+          why: Cost isn't the point.
+      tldr: A local aid, not a fix for the cause.
+      steps:
+        - label: View
+          body: Helpful supplement; address the cause.
+        - label: Match
+          body: Sandbags versus the levee.
+      takeaway: Match the relation between a local remedy and an underlying cause.
