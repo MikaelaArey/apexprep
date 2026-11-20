@@ -1,0 +1,943 @@
+# LSAT Logical Reasoning: Evaluate, Parallel Reasoning and Parallel Flaw questions.
+# Original items written for ApexPrep. The correct option is listed first; the build
+# shuffles answer order.
+
+- id: lsat-lr-1200
+  type: evaluate
+  kps: [kp-lsat-evaluate]
+  difficulty: 3
+  stimulus: >-
+    Since the city began offering free night buses, fewer drunk-driving arrests
+    have been made on weekend nights. So the free buses have reduced drunk
+    driving.
+  prompt: Which one of the following would be most useful to know in evaluating the argument?
+  options:
+    - text: Whether the police reduced their weekend-night patrols during the same period
+      correct: true
+      why: If patrols fell, fewer arrests may reflect less enforcement; if not, the buses look more likely to have helped.
+    - text: Whether the free buses run on weekday nights as well as weekends, and how many riders they carry on those nights
+      trap: true_irrelevant
+      why: Weekday service doesn't bear on the weekend-night arrest data.
+    - text: Whether the buses are paid for by the city or by the state
+      trap: out_of_scope
+      why: Funding doesn't affect whether the buses reduced drunk driving.
+    - text: Whether drunk driving is illegal in neighboring cities
+      trap: out_of_scope
+      why: Other cities' laws don't bear on this argument.
+    - text: Whether the buses are popular with riders
+      trap: too_weak
+      why: Popularity alone doesn't decide whether drunk driving fell.
+  tldr: Arrests depend on patrols as well as on drunk driving.
+  steps:
+    - label: Argument
+      body: Fewer arrests, so less drunk driving.
+    - label: Evaluate
+      body: Ask the question whose answer could strengthen or weaken the link.
+  takeaway: The best evaluate answer tests the argument's key assumption from both sides.
+
+- id: lsat-lr-1201
+  type: evaluate
+  kps: [kp-lsat-evaluate, kp-lsat-sampling]
+  difficulty: 3
+  stimulus: >-
+    A survey of the members of the town's gardening club found that most of
+    them favor banning gas-powered leaf blowers. So most town residents favor
+    the ban.
+  prompt: The answer to which one of the following questions would be most useful in evaluating the argument?
+  options:
+    - text: Do gardening club members' views on leaf blowers tend to match those of other residents?
+      correct: true
+      why: If they match, the survey generalizes; if not, it doesn't.
+    - text: How many members does the gardening club have, and how long has it been meeting in the town's library?
+      trap: too_weak
+      why: Size matters less than whether the members represent residents.
+    - text: Are electric leaf blowers more expensive than gas-powered ones?
+      trap: out_of_scope
+      why: Price doesn't bear on the survey's reliability.
+    - text: Do neighboring towns ban gas-powered leaf blowers?
+      trap: out_of_scope
+      why: Other towns' rules don't test this argument.
+    - text: Who first proposed the ban?
+      trap: out_of_scope
+      why: The proposer doesn't affect what residents think.
+  tldr: Do gardeners' views represent the town?
+  steps:
+    - label: Gap
+      body: A club of gardeners may differ from residents generally.
+    - label: Evaluate
+      body: Ask whether they're representative.
+  takeaway: For survey arguments, ask whether the sample represents the population.
+  siblings: [lsat-lr-1200]
+
+- id: lsat-lr-1202
+  type: evaluate
+  kps: [kp-lsat-evaluate]
+  difficulty: 4
+  stimulus: >-
+    To reduce shoplifting, the store plans to install security cameras at
+    every exit. The manager predicts the cameras will cut shoplifting losses
+    by half.
+  prompt: Which one of the following would it be most useful to determine in evaluating the manager's prediction?
+  options:
+    - text: Whether most of the store's shoplifting losses come from shoplifters who leave through the exits
+      correct: true
+      why: If losses come mostly from employee theft or other routes, exit cameras won't help much.
+    - text: Whether the cameras record in color, and whether their footage is stored for more than a month
+      trap: too_weak
+      why: Recording details matter little to the main question.
+    - text: Whether other stores in the chain have cameras
+      trap: out_of_scope
+      why: Other stores don't test this prediction.
+    - text: Whether the store's employees support the cameras
+      trap: out_of_scope
+      why: Employee support doesn't bear on losses.
+    - text: Whether the cameras were bought on sale
+      trap: out_of_scope
+      why: Price is irrelevant.
+  tldr: Do losses actually pass through the exits?
+  steps:
+    - label: Plan
+      body: Cameras at exits cut losses.
+    - label: Evaluate
+      body: Is the problem actually at the exits?
+  takeaway: Evaluate plans by asking whether the plan reaches the real source of the problem.
+  siblings: [lsat-lr-1200]
+
+- id: lsat-lr-1203
+  type: evaluate
+  kps: [kp-lsat-evaluate, kp-lsat-reverse-causation]
+  difficulty: 4
+  stimulus: >-
+    Students who take music lessons have higher grades in math than students
+    who don't. So taking music lessons improves students' math skills.
+  prompt: Which one of the following would be most useful to know in evaluating the argument?
+  options:
+    - text: Whether students' math grades rise after they begin taking music lessons
+      correct: true
+      why: A rise after starting supports causation; no change suggests the students were already strong.
+    - text: Whether music lessons are more expensive than math tutoring, which some parents choose instead
+      trap: out_of_scope
+      why: Cost doesn't test the causal claim.
+    - text: Whether most music teachers studied math
+      trap: out_of_scope
+      why: Teachers' backgrounds don't test the claim.
+    - text: Whether music lessons are offered at every school
+      trap: out_of_scope
+      why: Availability doesn't bear on causation.
+    - text: Whether students enjoy music lessons
+      trap: too_weak
+      why: Enjoyment doesn't settle the causal question.
+  tldr: Do grades rise after lessons begin?
+  steps:
+    - label: Argument
+      body: Correlation, so causation.
+    - label: Evaluate
+      body: Check timing to test the direction.
+  takeaway: Before-and-after data within the same students tests causal direction.
+  siblings: [lsat-lr-1202]
+
+- id: lsat-lr-1204
+  type: evaluate
+  kps: [kp-lsat-evaluate, kp-lsat-numbers-proportions]
+  difficulty: 4
+  stimulus: >-
+    The number of people treated for heatstroke at the city's hospitals was
+    higher this summer than last summer. So this summer was more dangerous for
+    heat-related illness than last summer.
+  prompt: The answer to which one of the following questions would be most useful in evaluating the argument?
+  options:
+    - text: Did the city's population or number of summer visitors change much between the two summers?
+      correct: true
+      why: More people could explain more cases without the summer being more dangerous for each person.
+    - text: Do the city's hospitals have air-conditioned waiting rooms, and how long do patients usually wait there?
+      trap: out_of_scope
+      why: Waiting rooms don't bear on the risk of heatstroke.
+    - text: Is heatstroke more common among older people?
+      trap: true_irrelevant
+      why: Age patterns don't test the comparison between summers.
+    - text: Did the city open cooling centers this summer?
+      trap: too_weak
+      why: Cooling centers might matter, but the more basic question is how many people were at risk.
+    - text: How long do heatstroke patients stay in the hospital?
+      trap: out_of_scope
+      why: Length of stay doesn't test the claim.
+  tldr: Did the number of people at risk change?
+  steps:
+    - label: Argument
+      body: More cases, so more dangerous.
+    - label: Evaluate
+      body: Check the population at risk.
+  takeaway: When an argument uses counts, ask whether the base changed.
+  siblings: [lsat-lr-1201]
+
+- id: lsat-lr-1205
+  type: evaluate
+  kps: [kp-lsat-evaluate, kp-lsat-analogy]
+  difficulty: 3
+  stimulus: >-
+    A neighboring city cut its downtown traffic by a quarter after it began
+    charging drivers a fee to enter downtown at rush hour. So our city would
+    cut its downtown traffic by a similar amount with the same fee.
+  prompt: Which one of the following would be most useful to know in evaluating the argument?
+  options:
+    - text: Whether our city's drivers have as many alternatives to driving downtown as the other city's drivers do
+      correct: true
+      why: The fee works by pushing drivers to alternatives; without them, traffic might not fall.
+    - text: Whether the other city's fee was introduced by its mayor or by its city council, and how close the vote was
+      trap: out_of_scope
+      why: Who introduced the fee doesn't affect how well it would work here.
+    - text: Whether the fee was popular in the other city
+      trap: too_weak
+      why: Popularity doesn't settle effectiveness.
+    - text: Whether our city's downtown has more restaurants than the other city's
+      trap: irrelevant_comparison
+      why: Restaurants aren't the relevant difference.
+    - text: Whether the fee's revenue was spent on parks
+      trap: out_of_scope
+      why: How revenue is spent doesn't affect traffic.
+  tldr: Do our drivers have alternatives?
+  steps:
+    - label: Argument
+      body: It worked there, so it will work here.
+    - label: Evaluate
+      body: Ask about the difference that matters most.
+  takeaway: Evaluate an analogy by asking about the most relevant difference.
+  siblings: [lsat-lr-1203]
+
+- id: lsat-lr-1206
+  type: evaluate
+  kps: [kp-lsat-evaluate]
+  difficulty: 5
+  stimulus: >-
+    Historian: Records from the monastery show far fewer births recorded in the
+    village during the decade of the famine than in the decades before and
+    after. This confirms that the famine sharply reduced the birth rate.
+  prompt: Which one of the following would it be most useful to determine in evaluating the historian's argument?
+  options:
+    - text: Whether the monastery kept records during the famine as thoroughly as in other decades
+      correct: true
+      why: If record-keeping lapsed, the gap reflects missing records rather than fewer births.
+    - text: Whether the famine also affected neighboring villages, some of which were larger than this one
+      trap: too_weak
+      why: Other villages don't test whether this village's records are reliable.
+    - text: Whether the monastery was founded before the famine
+      trap: true_irrelevant
+      why: Founding date doesn't matter if records exist for the periods.
+    - text: Whether the village's main crop was wheat
+      trap: out_of_scope
+      why: The crop doesn't test the birth claim.
+    - text: Whether the monks were literate
+      trap: true_irrelevant
+      why: They kept records, so literacy is given.
+  tldr: Were the records kept just as carefully during the famine?
+  steps:
+    - label: Argument
+      body: Fewer recorded births, so fewer births.
+    - label: Evaluate
+      body: Check whether recording changed.
+  takeaway: When evidence is a record, ask whether the recording process stayed the same.
+  siblings: [lsat-lr-1204]
+
+- id: lsat-lr-1207
+  type: evaluate
+  kps: [kp-lsat-evaluate]
+  difficulty: 3
+  stimulus: >-
+    The new fertilizer is cheaper than the one the farm uses now. So the farm
+    should switch to the new fertilizer.
+  prompt: The answer to which one of the following questions would be most useful in evaluating the argument?
+  options:
+    - text: Does the new fertilizer produce yields at least as good as the current one?
+      correct: true
+      why: If yields drop, the savings could be outweighed; if not, switching looks sensible.
+    - text: Is the new fertilizer sold by a company that also sells seeds, tools and other farm supplies?
+      trap: out_of_scope
+      why: What else the company sells doesn't matter.
+    - text: How long has the farm used its current fertilizer?
+      trap: too_weak
+      why: Habit doesn't settle whether to switch.
+    - text: Do other farms in the region use the new fertilizer?
+      trap: too_weak
+      why: Others' choices don't settle whether it suits this farm.
+    - text: Is the farm's land flat?
+      trap: out_of_scope
+      why: Terrain isn't relevant to the cost comparison.
+  tldr: Does cheaper mean worse?
+  steps:
+    - label: Argument
+      body: Cheaper, so switch.
+    - label: Evaluate
+      body: Ask whether quality holds.
+  takeaway: Cost arguments are tested by asking whether the cheaper option is just as good.
+  siblings: [lsat-lr-1205]
+
+- id: lsat-lr-1208
+  type: evaluate
+  kps: [kp-lsat-evaluate, kp-lsat-rival-cause]
+  difficulty: 4
+  stimulus: >-
+    After the school replaced its fluorescent lights with natural-light lamps,
+    teachers reported that students were more attentive. The principal
+    concluded that the new lamps improved students' attention.
+  prompt: Which one of the following would be most useful to know in evaluating the principal's conclusion?
+  options:
+    - text: Whether teachers knew about the new lamps and expected them to help
+      correct: true
+      why: If teachers expected improvement, their reports might reflect expectation rather than real change.
+    - text: Whether the new lamps use less electricity than fluorescent lights, and how much the school will save
+      trap: out_of_scope
+      why: Energy use doesn't test the claim.
+    - text: Whether students prefer the new lamps
+      trap: too_weak
+      why: Preference doesn't show attention changed.
+    - text: Whether other schools have installed natural-light lamps
+      trap: out_of_scope
+      why: Other schools don't test this result.
+    - text: Whether the lamps were installed over the summer
+      trap: too_weak
+      why: The timing alone doesn't settle much.
+  tldr: Were teachers primed to see improvement?
+  steps:
+    - label: Evidence
+      body: Teachers' reports.
+    - label: Evaluate
+      body: Check for expectation bias.
+  takeaway: When evidence is a judgment, ask whether the judges were biased.
+  siblings: [lsat-lr-1206]
+
+- id: lsat-lr-1209
+  type: evaluate
+  kps: [kp-lsat-evaluate]
+  difficulty: 4
+  stimulus: >-
+    The company's profits rose after it moved its customer service to an
+    overseas call center. So the move was good for the company.
+  prompt: The answer to which one of the following questions would be most useful in evaluating the argument?
+  options:
+    - text: Did customer satisfaction or repeat business fall after the move?
+      correct: true
+      why: Falling satisfaction could hurt the company later even if profits rose for now.
+    - text: Is the overseas call center in a country where many of the company's products are manufactured?
+      trap: out_of_scope
+      why: Manufacturing location doesn't bear on whether the move was good.
+    - text: How many employees work at the overseas center?
+      trap: too_weak
+      why: Staff numbers don't settle whether the move helped.
+    - text: Do competitors have overseas call centers?
+      trap: out_of_scope
+      why: Competitors don't test this claim.
+    - text: How long have the company's founders run it?
+      trap: out_of_scope
+      why: Leadership tenure is irrelevant.
+  tldr: Did the move cost goodwill that profits don't yet show?
+  steps:
+    - label: Argument
+      body: Profits rose, so the move was good.
+    - label: Evaluate
+      body: Check for hidden costs.
+  takeaway: Short-term gains are tested by asking about longer-term costs.
+  siblings: [lsat-lr-1207]
+
+- id: lsat-lr-1210
+  type: evaluate
+  kps: [kp-lsat-evaluate, kp-lsat-reverse-causation]
+  difficulty: 5
+  stimulus: >-
+    Countries with more vacation days per worker have higher productivity per
+    hour worked. So giving workers more vacation days raises their hourly
+    productivity.
+  prompt: Which one of the following would be most useful to know in evaluating the argument?
+  options:
+    - text: Whether countries tend to add vacation days after productivity has already risen
+      correct: true
+      why: If vacation follows productivity, the causation may run the other way.
+    - text: Whether workers in those countries prefer longer vacations to higher pay, as surveys in several countries suggest
+      trap: too_weak
+      why: Preferences don't test the causal direction.
+    - text: Whether vacation days are paid in those countries
+      trap: too_weak
+      why: Pay doesn't settle the causal question.
+    - text: Whether the countries are in the same region
+      trap: too_weak
+      why: Region alone doesn't test the claim.
+    - text: Whether productivity is measured in the same currency
+      trap: too_weak
+      why: Measurement details matter less than causal direction.
+  tldr: Does vacation follow productivity rather than cause it?
+  steps:
+    - label: Argument
+      body: Correlation across countries, so causation.
+    - label: Evaluate
+      body: Check the direction.
+  takeaway: Cross-country correlations call for checking which change came first.
+  siblings: [lsat-lr-1203]
+
+- id: lsat-lr-1300
+  type: parallel_reasoning
+  kps: [kp-lsat-parallel-structure]
+  difficulty: 3
+  stimulus: >-
+    Every member of the choir can read music. Paolo can't read music. So Paolo
+    isn't a member of the choir.
+  prompt: Which one of the following arguments is most similar in its reasoning to the argument above?
+  options:
+    - text: Every car in the lot has a permit. This van has no permit. So this van isn't in the lot.
+      correct: true
+      why: All X have Y; this lacks Y; so it isn't X, the same valid pattern.
+    - text: Every car in the lot has a permit. This van has a permit. So this van is in the lot.
+      trap: reversal
+      why: Having the trait doesn't place it in the group.
+    - text: Some members of the choir read music. Paolo reads music. So Paolo is in the choir.
+      trap: not_present
+      why: A "some" premise and an invalid inference differ from the original.
+    - text: Every car in the lot has a permit, and permits cost fifty dollars. So the lot's cars cost their owners at least fifty dollars each.
+      trap: not_present
+      why: This draws a different kind of conclusion.
+    - text: No one who can't read music is in the choir. Paolo is in the choir. So Paolo can read music, and he probably sings well.
+      trap: half_right
+      why: The first inference is valid but the structure differs, and it adds an unsupported claim.
+  tldr: All X are Y; not Y; so not X.
+  steps:
+    - label: Pattern
+      body: All X → Y; a lacks Y; so a isn't X.
+    - label: Match
+      body: Find the same valid contrapositive move.
+  takeaway: Translate the stimulus into a pattern, then match the pattern, not the topic.
+
+- id: lsat-lr-1301
+  type: parallel_reasoning
+  kps: [kp-lsat-parallel-structure]
+  difficulty: 4
+  stimulus: >-
+    If it rains, the game will be canceled. If the game is canceled, the team
+    will practice indoors. It is raining. So the team will practice indoors.
+  prompt: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+  options:
+    - text: If the shipment arrives, the store will restock. If the store restocks, it will hold a sale. The shipment arrived. So the store will hold a sale.
+      correct: true
+      why: P → Q, Q → R, P, so R; the same chain.
+    - text: If the shipment arrives, the store will restock. The store restocked. So the shipment arrived.
+      trap: reversal
+      why: This affirms the consequent, which the original doesn't.
+    - text: If the shipment arrives, the store will restock. If the store restocks, it will hold a sale. The store held a sale. So the shipment arrived.
+      trap: reversal
+      why: This reasons backward from the result.
+    - text: If the shipment arrives, the store will restock. The shipment didn't arrive. So the store won't restock, and it will lose customers to other stores.
+      trap: reversal
+      why: This denies the antecedent.
+    - text: The store always restocks on Mondays. Today is Monday. So the store is restocking.
+      trap: half_right
+      why: This is valid but has one rule, not a chain of two.
+  tldr: P → Q → R; P; so R.
+  steps:
+    - label: Pattern
+      body: Two linked conditionals, triggered.
+    - label: Match
+      body: Same chain, triggered the same way.
+  takeaway: Count the links and check the direction of each.
+  siblings: [lsat-lr-1300]
+
+- id: lsat-lr-1302
+  type: parallel_reasoning
+  kps: [kp-lsat-parallel-structure]
+  difficulty: 4
+  stimulus: >-
+    Either the meeting will be held on Tuesday or it will be held on Thursday.
+    The room is booked on Tuesday, and the meeting can't be held when the room
+    is booked. So the meeting will be held on Thursday.
+  prompt: Which one of the following arguments is most similar in its reasoning to the argument above?
+  options:
+    - text: Either Ana will drive or she'll take the train. Her car is in the shop, and she can't drive without it. So she'll take the train.
+      correct: true
+      why: Two options; one ruled out by a fact and a rule; so the other. The same structure.
+    - text: Either Ana will drive or she'll take the train. She'll take the train. So she won't drive.
+      trap: not_present
+      why: This infers that one option excludes the other, a different move.
+    - text: Ana will take the train if her car is in the shop. Her car is in the shop. So she'll take the train.
+      trap: half_right
+      why: Valid, but a simple conditional rather than elimination between two options.
+    - text: Ana usually takes the train, and the train is usually on time, so she'll probably arrive on time today.
+      trap: not_present
+      why: This is a probabilistic generalization, not elimination.
+    - text: Either Ana will drive or she'll take the train. Her car is new. So she'll drive.
+      trap: not_present
+      why: Nothing rules out the train; the conclusion doesn't follow.
+  tldr: A or B; not A; so B.
+  steps:
+    - label: Pattern
+      body: Two options; one eliminated; the other remains.
+    - label: Match
+      body: Same elimination.
+  takeaway: Disjunctive arguments match when one option is ruled out and the other concluded.
+  siblings: [lsat-lr-1301]
+
+- id: lsat-lr-1303
+  type: parallel_reasoning
+  kps: [kp-lsat-parallel-structure, kp-lsat-quantifiers]
+  difficulty: 5
+  stimulus: >-
+    Most of the novels on the prize list were published by small presses.
+    Every novel published by a small press last year had a print run under
+    5,000 copies. All the novels on the prize list were published last year.
+    So most of the novels on the prize list had print runs under 5,000.
+  prompt: Which one of the following arguments is most similar in its reasoning to the argument above?
+  options:
+    - text: Most of the trees in the grove are oaks. Every oak planted before 1950 is protected. All trees in the grove were planted before 1950. So most trees in the grove are protected.
+      correct: true
+      why: Most X are Y; every Y with condition C is Z; all X meet C; so most X are Z. The same structure.
+    - text: Most of the trees in the grove are oaks. Some oaks are protected. So some trees in the grove are protected.
+      trap: not_present
+      why: This uses "some" and an invalid inference.
+    - text: Every tree in the grove is an oak, and every oak is protected. So every tree in the grove is protected.
+      trap: half_right
+      why: Valid but uses "every" throughout, not "most."
+    - text: Most protected trees in the region are oaks. Most trees in the grove are oaks. So most trees in the grove are protected.
+      trap: reversal
+      why: This reverses a premise and is invalid.
+    - text: Most trees in the grove were planted before 1950, and older trees are usually protected. So the grove is probably protected land.
+      trap: not_present
+      why: This uses "usually" and draws a different kind of conclusion.
+  tldr: Most X are Y; all Y meeting C are Z; all X meet C; so most X are Z.
+  steps:
+    - label: Pattern
+      body: A "most" premise, a conditional "every," a condition all X meet.
+    - label: Match
+      body: Every element must line up.
+  takeaway: In complex parallels, match each premise's quantifier and condition.
+  siblings: [lsat-lr-1302]
+
+- id: lsat-lr-1304
+  type: parallel_reasoning
+  kps: [kp-lsat-parallel-structure, kp-lsat-contrapositive]
+  difficulty: 3
+  stimulus: >-
+    The bridge will open only if it passes inspection. The bridge did not pass
+    inspection. So the bridge will not open.
+  prompt: Which one of the following arguments is most similar in its reasoning to the argument above?
+  options:
+    - text: Kim will be promoted only if she finishes the project. She didn't finish the project. So she won't be promoted.
+      correct: true
+      why: X only if Y; not Y; so not X. The same valid pattern.
+    - text: Kim will be promoted if she finishes the project. She didn't finish the project. So she won't be promoted.
+      trap: reversal
+      why: >-
+        "If" makes finishing sufficient, so denying it is invalid.
+    - text: Kim will be promoted only if she finishes the project. She finished the project. So she'll be promoted.
+      trap: reversal
+      why: A necessary condition being met doesn't guarantee the result.
+    - text: Kim finished the project, and finishing projects usually leads to promotions at her company, especially for staff with several years of service. So she'll probably be promoted.
+      trap: not_present
+      why: This is a probabilistic argument.
+    - text: Kim will be promoted only if she finishes the project. She was promoted. So she finished the project, probably on time.
+      trap: half_right
+      why: The first inference is valid but runs a different direction, and "on time" is unsupported.
+  tldr: X only if Y; not Y; so not X.
+  steps:
+    - label: Pattern
+      body: Necessary condition denied.
+    - label: Match
+      body: Same "only if" and the same denial.
+  takeaway: >-
+    "Only if" marks the necessary condition; match how it's used.
+  siblings: [lsat-lr-1300]
+
+- id: lsat-lr-1305
+  type: parallel_reasoning
+  kps: [kp-lsat-parallel-structure]
+  difficulty: 4
+  stimulus: >-
+    No reptile is warm-blooded. Every mammal is warm-blooded. So no mammal is a
+    reptile.
+  prompt: Which one of the following arguments is most similar in its reasoning to the argument above?
+  options:
+    - text: No metal in the box is magnetic. Every coin in the box is magnetic. So no coin in the box is metal.
+      correct: true
+      why: No A is C; every B is C; so no B is A. The same valid pattern.
+    - text: No metal in the box is magnetic. Some coins in the box are magnetic. So some coins aren't metal.
+      trap: half_right
+      why: Valid, but a "some" conclusion with a different structure.
+    - text: Every coin is metal. Every metal conducts electricity. So every coin conducts electricity.
+      trap: not_present
+      why: This is a chain of "every," not a "no" pattern.
+    - text: No metal is magnetic. No coin is magnetic. So every coin is metal.
+      trap: not_present
+      why: Two negatives don't support this; the reasoning is invalid.
+    - text: Some metals are magnetic. Every coin is magnetic. So some coins are metal.
+      trap: not_present
+      why: This is invalid and uses different quantifiers.
+  tldr: No A is C; all B are C; so no B is A.
+  steps:
+    - label: Pattern
+      body: A group excluded from a trait; another group has the trait; so they don't overlap.
+    - label: Match
+      body: Coins have the trait metal in the box lacks, so no coin is that metal.
+  takeaway: Match the exact quantifiers ("no," "every") in each premise.
+  siblings: [lsat-lr-1303]
+
+- id: lsat-lr-1306
+  type: parallel_reasoning
+  kps: [kp-lsat-parallel-structure]
+  difficulty: 4
+  stimulus: >-
+    Whenever the factory's main boiler fails, production stops. Production has
+    not stopped this week. So the main boiler hasn't failed this week.
+  prompt: Which one of the following arguments is most similar in its reasoning to the argument above?
+  options:
+    - text: Whenever the river floods, the ferry stops running. The ferry has run every day this month. So the river hasn't flooded this month.
+      correct: true
+      why: P always brings Q; no Q; so no P. The same pattern.
+    - text: Whenever the river floods, the ferry stops running. The ferry stopped running yesterday. So the river flooded yesterday.
+      trap: reversal
+      why: This affirms the consequent.
+    - text: Whenever the river floods, the ferry stops running. The river didn't flood this month. So the ferry ran every day.
+      trap: reversal
+      why: This denies the antecedent.
+    - text: The ferry usually stops when the river floods, so a flood probably caused yesterday's stoppage, though repairs might have.
+      trap: not_present
+      why: This is probabilistic and reasons from effect to cause.
+    - text: The river floods every spring, and the ferry stops when it floods. So the ferry will stop next spring.
+      trap: half_right
+      why: Valid, but it affirms the antecedent rather than denying the consequent.
+  tldr: P → Q; not Q; so not P.
+  steps:
+    - label: Pattern
+      body: Denying the consequent.
+    - label: Match
+      body: Same direction, same denial.
+  takeaway: Distinguish denying the consequent (valid) from denying the antecedent (invalid).
+  siblings: [lsat-lr-1304]
+
+- id: lsat-lr-1307
+  type: parallel_reasoning
+  kps: [kp-lsat-parallel-structure, kp-lsat-analogy]
+  difficulty: 5
+  stimulus: >-
+    A guest who breaks a host's vase should offer to replace it, even if the
+    host says not to worry. Similarly, a borrower who damages a borrowed book
+    should offer to replace it, even if the lender says it doesn't matter.
+  prompt: Which one of the following is most similar in its reasoning to the argument above?
+  options:
+    - text: A tenant who stains a landlord's carpet should offer to pay for cleaning it, even if the landlord shrugs it off. Likewise, a renter who scratches a rental car should offer to pay for the repair, even if the agent waves it away.
+      correct: true
+      why: Both cases apply the same principle about offering to make good damage despite reassurance.
+    - text: A guest who breaks a vase should replace it. So a host who breaks a guest's umbrella should replace it too.
+      trap: half_right
+      why: Similar topic, but it drops the "even if told not to worry" element.
+    - text: Lenders should not lend books they value highly, since borrowers may damage them.
+      trap: not_present
+      why: This gives advice to lenders, not an analogy about responsibility.
+    - text: A guest who breaks a vase should apologize. Apologies are always appropriate after an accident, and they help preserve friendships over time.
+      trap: not_present
+      why: This argues from a general rule, not by analogy between two cases.
+    - text: Replacing a broken vase is expensive, so guests should be careful in other people's homes.
+      trap: not_present
+      why: This reasons from cost to caution.
+  tldr: The same principle applied to two parallel cases.
+  steps:
+    - label: Pattern
+      body: >-
+        Case 1: make good damage despite reassurance. Case 2: the same, by analogy.
+    - label: Match
+      body: Two parallel cases with the same principle.
+  takeaway: In analogy-based parallels, match both cases and the principle that links them.
+  siblings: [lsat-lr-1305]
+
+- id: lsat-lr-1308
+  type: parallel_reasoning
+  kps: [kp-lsat-parallel-structure]
+  difficulty: 3
+  stimulus: >-
+    Some students in the class speak Spanish. Every student who speaks Spanish
+    passed the language exam. So some students in the class passed the
+    language exam.
+  prompt: Which one of the following arguments is most similar in its reasoning to the argument above?
+  options:
+    - text: Some dogs at the shelter are puppies. Every puppy at the shelter has been vaccinated. So some dogs at the shelter have been vaccinated.
+      correct: true
+      why: Some X are Y; all Y are Z; so some X are Z. The same pattern.
+    - text: Some dogs at the shelter are puppies. Some puppies have been vaccinated. So some dogs at the shelter have been vaccinated.
+      trap: not_present
+      why: Two "some" premises don't support the conclusion.
+    - text: Every dog at the shelter is a puppy, and every puppy at the shelter has been vaccinated. So every dog at the shelter has been vaccinated.
+      trap: half_right
+      why: Valid but uses "every" rather than "some."
+    - text: Some dogs at the shelter have been vaccinated. So some of them are puppies.
+      trap: reversal
+      why: This reverses the inference.
+    - text: Most dogs at the shelter are puppies, and puppies are usually vaccinated, so most dogs there are probably vaccinated.
+      trap: not_present
+      why: This is probabilistic.
+  tldr: Some X are Y; all Y are Z; so some X are Z.
+  steps:
+    - label: Pattern
+      body: A "some" premise linked through an "every."
+    - label: Match
+      body: Puppies link the shelter dogs to vaccination, just as Spanish speakers link the class to passing.
+  takeaway: A "some" plus an "every" sharing a middle term yields a valid "some."
+  siblings: [lsat-lr-1306]
+
+- id: lsat-lr-1309
+  type: parallel_reasoning
+  kps: [kp-lsat-parallel-structure]
+  difficulty: 4
+  stimulus: >-
+    The cake recipe calls for either butter or oil. Using oil makes the cake
+    too dense. So the recipe should be made with butter.
+  prompt: Which one of the following arguments is most similar in its reasoning to the argument above?
+  options:
+    - text: The team can take the bus or the van to the game. The van is too small for the whole team. So the team should take the bus.
+      correct: true
+      why: Two options; one has a disqualifying drawback; so choose the other.
+    - text: The team can take the bus or the van. The bus is cheaper. So the team should take the bus, and it should leave early.
+      trap: half_right
+      why: It prefers an option for an advantage, not by ruling out the other, and adds an extra claim.
+    - text: The team always takes the bus, and the bus has never been late. So it should take the bus.
+      trap: not_present
+      why: This argues from past experience.
+    - text: The team can take the bus or the van. The van is red. So the team should take the bus.
+      trap: not_present
+      why: Being red isn't a disqualifying drawback.
+    - text: If the team takes the van, it will arrive late. So the team shouldn't take the van.
+      trap: half_right
+      why: This rules out one option but doesn't conclude in favor of an alternative.
+  tldr: Two options; one disqualified; choose the other.
+  steps:
+    - label: Pattern
+      body: Choice between two; a drawback eliminates one.
+    - label: Match
+      body: Bus or van; the van is ruled out by a real drawback; so the bus.
+  takeaway: Match both the elimination and the recommendation that follows.
+  siblings: [lsat-lr-1302]
+
+- id: lsat-lr-1310
+  type: parallel_flaw
+  kps: [kp-lsat-parallel-structure, kp-lsat-necessary-vs-sufficient]
+  difficulty: 3
+  stimulus: >-
+    Anyone who wins the lottery is lucky. Mia is lucky. So Mia must have won
+    the lottery.
+  prompt: Which one of the following arguments contains flawed reasoning most similar to that in the argument above?
+  options:
+    - text: Anyone who runs a marathon is fit. Omar is fit. So Omar must have run a marathon.
+      correct: true
+      why: All X are Y; a is Y; so a is X. The same error of affirming the consequent.
+    - text: Anyone who runs a marathon is fit. Omar ran a marathon. So Omar is fit.
+      trap: not_present
+      why: This argument is valid.
+    - text: Anyone who runs a marathon is fit. Omar isn't fit. So Omar didn't run a marathon.
+      trap: not_present
+      why: This argument is valid.
+    - text: Some marathon runners are fit. Omar is a marathon runner. So Omar is fit, and he will win his next race.
+      trap: not_present
+      why: This is a different flaw, from "some" to a particular case.
+    - text: Omar is fit because he runs every day, and running every day makes people fit.
+      trap: not_present
+      why: This isn't the same structure or flaw.
+  tldr: All X are Y; a is Y; so a is X (invalid).
+  steps:
+    - label: Flaw
+      body: Treats a trait of winners as proof of winning.
+    - label: Match
+      body: Same invalid reversal.
+  takeaway: For parallel flaw, the answer must have the same error, not just the same topic.
+
+- id: lsat-lr-1311
+  type: parallel_flaw
+  kps: [kp-lsat-parallel-structure, kp-lsat-flaw-hasty]
+  difficulty: 3
+  stimulus: >-
+    The two apples I bought from the market were sour. So all the apples at
+    the market are sour.
+  prompt: Which one of the following arguments contains a flaw most similar to the flaw in the argument above?
+  options:
+    - text: The two books I read by this author were dull. So all of her books are dull.
+      correct: true
+      why: >-
+        A conclusion about all from two cases: the same hasty generalization.
+    - text: The apples at the market are sour because they were picked too early, as the grower admitted.
+      trap: not_present
+      why: This gives a causal explanation, not a generalization from a tiny sample.
+    - text: Most apples at the market are sour, so the next one I buy will probably be sour.
+      trap: not_present
+      why: This reasons from a general claim to a likely case.
+    - text: The market sells only sour apples, so it will never sell a sweet one.
+      trap: not_present
+      why: This is circular, not a hasty generalization.
+    - text: My neighbor says the market's apples are sour, so they must be.
+      trap: not_present
+      why: This is an appeal to testimony.
+  tldr: Two cases, conclusion about all.
+  steps:
+    - label: Flaw
+      body: Hasty generalization from two cases.
+    - label: Match
+      body: Same tiny sample, same sweeping conclusion.
+  takeaway: Name the flaw first, then find it in the options.
+  siblings: [lsat-lr-1310]
+
+- id: lsat-lr-1312
+  type: parallel_flaw
+  kps: [kp-lsat-parallel-structure, kp-lsat-part-whole]
+  difficulty: 4
+  stimulus: >-
+    Each brick in the wall is light enough for a child to lift. So the wall is
+    light enough for a child to lift.
+  prompt: Which one of the following arguments contains flawed reasoning most similar to that in the argument above?
+  options:
+    - text: Each page of the manuscript can be read in a minute. So the whole manuscript can be read in a minute.
+      correct: true
+      why: It attributes a property of each part to the whole, the same flaw.
+    - text: The wall is heavy, so each brick in it must be heavy.
+      trap: reversal
+      why: This moves from whole to part, the reverse flaw.
+    - text: The bricks were made in a factory that makes strong bricks, so these bricks are strong.
+      trap: not_present
+      why: This reasons from source, not from part to whole.
+    - text: Some bricks in the wall are cracked, so the wall should be repaired soon.
+      trap: not_present
+      why: This isn't a part-to-whole flaw.
+    - text: Every wall in the building is made of brick, so the building is made of brick.
+      trap: not_present
+      why: For material composition this inference can be reasonable, so it isn't the same flaw.
+  tldr: >-
+    Part to whole: light bricks, light wall.
+  steps:
+    - label: Flaw
+      body: Composition.
+    - label: Match
+      body: Another part-to-whole inference that fails.
+  takeaway: >-
+    Check direction: part-to-whole (composition) and whole-to-part (division) are different flaws.
+  siblings: [lsat-lr-1311]
+
+- id: lsat-lr-1313
+  type: parallel_flaw
+  kps: [kp-lsat-parallel-structure, kp-lsat-flaw-false-choice]
+  difficulty: 4
+  stimulus: >-
+    Either we hire Ravi or the project will fail. We can't afford Ravi. So the
+    project will fail.
+  prompt: Which one of the following arguments contains a flaw most similar to the flaw in the argument above?
+  options:
+    - text: Either we buy a new car or we'll miss work. We can't afford a new car. So we'll miss work.
+      correct: true
+      why: It assumes only two options when others exist, the same false choice.
+    - text: Either we buy a new car or we fix the old one. We'll fix the old one. So we won't buy a new car.
+      trap: not_present
+      why: This infers exclusivity, a different issue.
+    - text: If we buy a new car, we'll go into debt. We bought a new car. So we're in debt.
+      trap: not_present
+      why: This is valid reasoning.
+    - text: We missed work because the car broke down. So the car caused us to miss work.
+      trap: not_present
+      why: This is a different structure.
+    - text: Everyone says we should buy a new car, so we should.
+      trap: not_present
+      why: This is an appeal to popularity.
+  tldr: A false dilemma, then elimination.
+  steps:
+    - label: Flaw
+      body: Only two options assumed.
+    - label: Match
+      body: Same false choice.
+  takeaway: Parallel flaw answers repeat the specific error, here a false dilemma.
+  siblings: [lsat-lr-1312]
+
+- id: lsat-lr-1314
+  type: parallel_flaw
+  kps: [kp-lsat-parallel-structure, kp-lsat-flaw-post-hoc]
+  difficulty: 4
+  stimulus: >-
+    The day after Lee started wearing his lucky socks, his team won. So the
+    socks caused the win.
+  prompt: Which one of the following arguments contains flawed reasoning most similar to that in the argument above?
+  options:
+    - text: Soon after the new mayor took office, the city's unemployment fell. So the mayor's arrival caused the drop.
+      correct: true
+      why: It infers causation from one event following another, the same post hoc error.
+    - text: The team wins whenever Lee plays, so Lee is the team's best player.
+      trap: not_present
+      why: This draws a conclusion about skill from a pattern, a different structure.
+    - text: Lee wore the socks, and the team won. So the socks were blue.
+      trap: not_present
+      why: This doesn't follow at all, but it isn't a causal claim.
+    - text: Every time it rains, the streets get wet. It rained, so the streets are wet.
+      trap: not_present
+      why: This is valid reasoning.
+    - text: Most people who wear lucky charms believe they work, so they work.
+      trap: not_present
+      why: This is an appeal to popularity.
+  tldr: B followed A, so A caused B.
+  steps:
+    - label: Flaw
+      body: Post hoc.
+    - label: Match
+      body: Same move from sequence to cause.
+  takeaway: Look for the same move from timing to causation.
+  siblings: [lsat-lr-1313]
+
+- id: lsat-lr-1315
+  type: parallel_flaw
+  kps: [kp-lsat-parallel-structure, kp-lsat-quantifiers]
+  difficulty: 5
+  stimulus: >-
+    Some of the town's teachers are poets. Some of the town's poets have won
+    awards. So some of the town's teachers have won awards.
+  prompt: Which one of the following arguments contains flawed reasoning most similar to that in the argument above?
+  options:
+    - text: Some doctors at the clinic are runners. Some of the clinic's runners have run marathons. So some of the clinic's doctors have run marathons.
+      correct: true
+      why: Two "some" premises linked by a middle term, with an invalid "some" conclusion. The same flaw.
+    - text: All doctors at the clinic are runners, and all runners there have run marathons. So all the clinic's doctors have run marathons.
+      trap: not_present
+      why: This argument is valid.
+    - text: Some doctors at the clinic are runners. All runners at the clinic have run marathons. So some doctors have run marathons.
+      trap: not_present
+      why: This argument is valid.
+    - text: Most doctors at the clinic are runners, so the clinic must encourage exercise.
+      trap: not_present
+      why: This is a different kind of inference.
+    - text: No doctor at the clinic smokes. Some runners smoke. So some runners aren't doctors at the clinic.
+      trap: not_present
+      why: This argument is valid.
+  tldr: Some A are B; some B are C; so some A are C (invalid).
+  steps:
+    - label: Flaw
+      body: Two "some" premises don't guarantee overlap.
+    - label: Match
+      body: Same pattern.
+  takeaway: Wrong answers in parallel flaw are often valid versions of the same topic; reject them.
+  siblings: [lsat-lr-1314]
+
+- id: lsat-lr-1316
+  type: parallel_flaw
+  kps: [kp-lsat-parallel-structure, kp-lsat-flaw-authority]
+  difficulty: 3
+  stimulus: >-
+    A famous chef says this brand of running shoes is the best on the market.
+    So these running shoes must be the best.
+  prompt: Which one of the following arguments contains a flaw most similar to the flaw in the argument above?
+  options:
+    - text: A well-known actor says this investment fund will outperform the market. So the fund will outperform the market.
+      correct: true
+      why: It relies on someone famous for something else, the same misplaced appeal to authority.
+    - text: A well-known economist says interest rates will rise. So interest rates will probably rise.
+      trap: not_present
+      why: An economist is a relevant expert, and "probably" is cautious.
+    - text: Many runners prefer these shoes, so they must be the best.
+      trap: not_present
+      why: This is an appeal to popularity.
+    - text: These shoes cost more than any others, so they must be the best.
+      trap: not_present
+      why: This reasons from price.
+    - text: The chef's restaurant is excellent, so the chef must be a good cook.
+      trap: not_present
+      why: This inference is reasonable.
+  tldr: Authority outside the expert's field.
+  steps:
+    - label: Flaw
+      body: A chef judging running shoes.
+    - label: Match
+      body: An actor judging investments.
+  takeaway: Match the type of authority mismatch.
+  siblings: [lsat-lr-1315]

@@ -1,0 +1,1273 @@
+# LSAT Logical Reasoning: inference questions (most strongly supported, must be true,
+# must be false). Original items written for ApexPrep.
+# The correct option is listed first; the build shuffles answer order.
+
+- id: lsat-lr-1150
+  type: most_strongly_supported
+  kps: [kp-lsat-inference-caution]
+  difficulty: 2
+  stimulus: >-
+    Visitors to the coastal park rose sharply after a highway exit was built
+    near its entrance. Before the exit was built, reaching the park required a
+    forty-minute drive on winding local roads.
+  prompt: The statements above, if true, most strongly support which one of the following?
+  options:
+    - text: Easier access was probably one reason more people began visiting the park.
+      correct: true
+      why: Visits jumped right after a much quicker route opened, which strongly suggests access mattered.
+    - text: The park is now the most visited park in the state, ahead of several larger parks inland.
+      trap: unsupported
+      why: Nothing compares it with other parks.
+    - text: Every visitor to the park now uses the highway exit.
+      trap: too_strong
+      why: Some visitors could still use local roads.
+    - text: The local roads to the park have been closed.
+      trap: unsupported
+      why: Nothing says they closed.
+    - text: The park's beaches are cleaner than they used to be.
+      trap: out_of_scope
+      why: Cleanliness isn't mentioned.
+  tldr: Easier access likely helped attendance.
+  steps:
+    - label: Facts
+      body: A faster route opened, and visits rose sharply.
+    - label: Inference
+      body: Choose the cautious claim the facts make likely.
+  takeaway: Most-strongly-supported answers are modest claims the facts make likely, not certain.
+
+- id: lsat-lr-1151
+  type: most_strongly_supported
+  kps: [kp-lsat-inference-caution]
+  difficulty: 3
+  stimulus: >-
+    Of the forty restaurants that opened in the city last year, thirty closed
+    within the year. Of the ten that survived, eight had owners with previous
+    experience running a restaurant. Only twelve of the forty had such owners.
+  prompt: Which one of the following is most strongly supported by the information above?
+  options:
+    - text: Restaurants with experienced owners were more likely to survive the year than those without.
+      correct: true
+      why: Eight of twelve experienced-owner restaurants survived, versus two of twenty-eight others.
+    - text: Experience is the only factor that determines whether a restaurant survives.
+      trap: too_strong
+      why: Two restaurants without experienced owners survived, and other factors could matter.
+    - text: Most of the restaurants with experienced owners closed within the year, as the others did.
+      trap: contradicts
+      why: Eight of twelve experienced-owner restaurants survived.
+    - text: The city has too many restaurants.
+      trap: unsupported
+      why: Nothing supports a claim about the total number.
+    - text: Restaurants without experienced owners will all close within two years.
+      trap: too_strong
+      why: Nothing supports a prediction about all of them.
+  tldr: 8 of 12 versus 2 of 28.
+  steps:
+    - label: Rates
+      body: Experienced owners 8/12 survived; others 2/28.
+    - label: Inference
+      body: Experience goes with survival.
+  takeaway: Turn counts into rates before comparing groups.
+
+- id: lsat-lr-1152
+  type: most_strongly_supported
+  kps: [kp-lsat-inference-caution]
+  difficulty: 3
+  stimulus: >-
+    The orchid species grows only in cloud forests above 2,000 meters. Over the
+    past century, the lower boundary of the region's cloud forests has moved
+    uphill by about 300 meters.
+  prompt: If the statements above are true, which one of the following is most strongly supported?
+  options:
+    - text: The area where the orchid can grow in the region has probably shrunk.
+      correct: true
+      why: Its habitat begins higher than it used to, so the band of suitable land is likely smaller.
+    - text: The orchid will become extinct within the next century, unless it is moved to botanical gardens.
+      trap: too_strong
+      why: Nothing supports a specific prediction of extinction.
+    - text: The orchid now grows at lower elevations than it once did.
+      trap: contradicts
+      why: Its forests moved uphill, not down.
+    - text: The cloud forests moved uphill because of human activity.
+      trap: unsupported
+      why: The cause isn't given.
+    - text: Every plant species in the cloud forests has declined.
+      trap: too_strong
+      why: Nothing covers every species.
+  tldr: Its habitat has likely shrunk.
+  steps:
+    - label: Facts
+      body: The orchid needs cloud forest; the forest's lower edge rose.
+    - label: Inference
+      body: Less suitable habitat, likely.
+  takeaway: Look for what the facts make likely without adding causes or predictions.
+
+- id: lsat-lr-1153
+  type: must_be_true
+  kps: [kp-lsat-contrapositive]
+  difficulty: 3
+  stimulus: >-
+    Every employee who works in the lab must complete safety training. No one
+    who has completed safety training is permitted to skip the annual
+    refresher course. Dana works in the lab.
+  prompt: If the statements above are true, which one of the following must also be true?
+  options:
+    - text: Dana isn't permitted to skip the annual refresher course.
+      correct: true
+      why: Lab employees complete training, and trained people can't skip the refresher.
+    - text: Dana has already taken the refresher course this year, along with everyone else in her department.
+      trap: unsupported
+      why: Not being permitted to skip doesn't mean she's taken it yet.
+    - text: Everyone who takes the refresher course works in the lab.
+      trap: reversal
+      why: Others might take it too.
+    - text: Dana teaches the safety training.
+      trap: unsupported
+      why: Nothing says she teaches it.
+    - text: Some lab employees skip the refresher course.
+      trap: contradicts
+      why: No one who has completed training may skip it.
+  tldr: Lab → training → can't skip.
+  steps:
+    - label: Chain
+      body: Lab → training → may not skip.
+    - label: Apply
+      body: Dana is in the lab.
+  takeaway: Chain conditionals, then apply them to the individual.
+
+- id: lsat-lr-1154
+  type: most_strongly_supported
+  kps: [kp-lsat-inference-caution]
+  difficulty: 4
+  stimulus: >-
+    Researchers gave volunteers either a sugary drink or a sugar-free drink
+    with the same taste, without telling them which. Both groups then reported
+    feeling more energetic. Only the group given sugar showed a rise in blood
+    glucose.
+  prompt: The findings most strongly support which one of the following?
+  options:
+    - text: The feeling of more energy didn't depend on a rise in blood glucose.
+      correct: true
+      why: The sugar-free group felt more energetic without any glucose rise.
+    - text: Sugar has no effect on the body, apart from its taste and the calories it adds to the diet.
+      trap: contradicts
+      why: Sugar raised blood glucose.
+    - text: Sugar-free drinks are healthier than sugary drinks.
+      trap: unsupported
+      why: Health isn't measured.
+    - text: The volunteers could tell which drink they had.
+      trap: contradicts
+      why: The drinks tasted the same, and volunteers weren't told.
+    - text: Feeling energetic always comes from expectation, never from sugar.
+      trap: too_strong
+      why: The study doesn't rule out any effect of sugar on energy.
+  tldr: Energy rose without glucose in one group.
+  steps:
+    - label: Facts
+      body: Both groups felt energetic; only one had a glucose rise.
+    - label: Inference
+      body: The feeling didn't require glucose.
+  takeaway: When an effect appears in both groups, the factor that differs can't be necessary for it.
+
+- id: lsat-lr-1155
+  type: must_be_false
+  kps: [kp-lsat-must-be-false]
+  difficulty: 3
+  stimulus: >-
+    All of the novels on the summer reading list were published after 2000.
+    None of the books published after 2000 that the library owns are
+    available in large print.
+  prompt: If the statements above are true, which one of the following must be false?
+  options:
+    - text: The library owns a large-print copy of a novel from the summer reading list.
+      correct: true
+      why: Listed novels are post-2000, and none of the library's post-2000 books are in large print.
+    - text: Some novels on the summer reading list aren't owned by the library.
+      trap: unsupported
+      why: This could be true; nothing says the library owns them all.
+    - text: The library owns large-print books published before 2000, including several classic novels.
+      trap: unsupported
+      why: This could be true; the restriction covers only post-2000 books.
+    - text: A novel on the summer reading list was published in 2005.
+      trap: unsupported
+      why: This fits the premises.
+    - text: Some large-print books are novels.
+      trap: unsupported
+      why: This could be true of books published earlier.
+  tldr: Listed novels are post-2000, and no post-2000 library book is large print.
+  steps:
+    - label: Chain
+      body: List → post-2000; library + post-2000 → not large print.
+    - label: Contradiction
+      body: A large-print library copy of a listed novel is impossible.
+  takeaway: Must-be-false answers directly contradict a chain of the premises.
+
+- id: lsat-lr-1156
+  type: most_strongly_supported
+  kps: [kp-lsat-inference-caution]
+  difficulty: 3
+  stimulus: >-
+    In the city, apartments within a ten-minute walk of a subway station rent
+    for about 20 percent more than similar apartments farther away. A new
+    subway line will open next year with several stations in a neighborhood
+    that now has none.
+  prompt: The statements above most strongly support which one of the following?
+  options:
+    - text: Rents for some apartments in that neighborhood are likely to rise after the line opens.
+      correct: true
+      why: Apartments that will be near new stations may come to command the premium.
+    - text: Every apartment in the neighborhood will rent for 20 percent more, regardless of how far it is from a new station.
+      trap: too_strong
+      why: Only apartments near stations show the premium.
+    - text: The new subway line was built to raise rents.
+      trap: unsupported
+      why: The purpose isn't given.
+    - text: Residents of the neighborhood oppose the new line.
+      trap: unsupported
+      why: Opinions aren't mentioned.
+    - text: Rents near existing stations will fall.
+      trap: unsupported
+      why: Nothing suggests this.
+  tldr: Some rents will likely rise near new stations.
+  steps:
+    - label: Pattern
+      body: Station proximity carries a premium.
+    - label: Inference
+      body: New stations, likely new premiums nearby.
+  takeaway: Extend a pattern cautiously; avoid "every" and exact numbers.
+
+- id: lsat-lr-1157
+  type: most_strongly_supported
+  kps: [kp-lsat-inference-caution]
+  difficulty: 4
+  stimulus: >-
+    Ancient letters found at the site were written on papyrus, which was
+    produced only in Egypt at the time. The site is hundreds of kilometers
+    from Egypt, and no papyrus plants grow in the area.
+  prompt: Which one of the following is most strongly supported by the information above?
+  options:
+    - text: People at the site obtained papyrus from Egypt, directly or through trade.
+      correct: true
+      why: Papyrus came only from Egypt, so whatever reached the site came from there somehow.
+    - text: The letters were written by Egyptians who lived at the site, as officials or merchants.
+      trap: unsupported
+      why: Locals could have written on imported papyrus.
+    - text: The site was part of the Egyptian empire.
+      trap: unsupported
+      why: Trade doesn't require political control.
+    - text: Papyrus was the only writing material used at the site.
+      trap: too_strong
+      why: Other materials could have been used too.
+    - text: Papyrus plants once grew near the site.
+      trap: contradicts
+      why: Papyrus was produced only in Egypt at the time.
+  tldr: The papyrus must have come from Egypt somehow.
+  steps:
+    - label: Facts
+      body: Only Egypt produced papyrus; the site is far away; no plants nearby.
+    - label: Inference
+      body: It arrived from Egypt.
+  takeaway: The supported answer often states the minimum the facts require.
+
+- id: lsat-lr-1158
+  type: most_strongly_supported
+  kps: [kp-lsat-inference-caution, kp-lsat-numbers-proportions]
+  difficulty: 4
+  stimulus: >-
+    Last year, the share of the town's households with solar panels rose from
+    5 percent to 8 percent. Over the same period, the number of households in
+    the town stayed about the same.
+  prompt: The statements above most strongly support which one of the following?
+  options:
+    - text: More households in the town had solar panels at the end of the year than at the start.
+      correct: true
+      why: A higher share of a steady number means more households with panels.
+    - text: Solar panels became less expensive last year, making them affordable for many more families.
+      trap: unsupported
+      why: The cause isn't given.
+    - text: Most households in the town will have solar panels within a decade.
+      trap: too_strong
+      why: Nothing supports that projection.
+    - text: The town's electricity use fell last year.
+      trap: unsupported
+      why: Electricity use isn't mentioned.
+    - text: Every new solar installation was on a new house.
+      trap: contradicts
+      why: The number of households stayed the same.
+  tldr: A bigger share of a steady total is a bigger count.
+  steps:
+    - label: Facts
+      body: Share up; total steady.
+    - label: Inference
+      body: Count up.
+  takeaway: With the total fixed, shares and counts move together.
+
+- id: lsat-lr-1159
+  type: must_be_true
+  kps: [kp-lsat-quantifiers]
+  difficulty: 4
+  stimulus: >-
+    Most of the members of the hiking club are also members of the cycling
+    club. Every member of the cycling club owns a bicycle.
+  prompt: If the statements above are true, which one of the following must also be true?
+  options:
+    - text: Most members of the hiking club own a bicycle.
+      correct: true
+      why: Most hikers are cyclists, and all cyclists own bicycles.
+    - text: Most bicycle owners are members of the hiking club, especially those who ride on mountain trails.
+      trap: reversal
+      why: Many bicycle owners could belong to neither club.
+    - text: Every member of the hiking club owns a bicycle.
+      trap: too_strong
+      why: Only most are cyclists.
+    - text: Some members of the cycling club don't hike.
+      trap: unsupported
+      why: All cyclists could be hikers.
+    - text: No one who doesn't own a bicycle is in the hiking club.
+      trap: too_strong
+      why: Hikers outside the cycling club might not own bicycles.
+  tldr: Most hikers → cyclists → bicycle owners.
+  steps:
+    - label: Chain
+      body: Most hikers are cyclists; all cyclists own bikes.
+    - label: Result
+      body: Most hikers own bikes.
+  takeaway: >-
+    "Most A are B" plus "all B are C" gives "most A are C."
+
+- id: lsat-lr-1160
+  type: most_strongly_supported
+  kps: [kp-lsat-inference-caution]
+  difficulty: 3
+  stimulus: >-
+    When the store moved its candy from the checkout lines to a back aisle,
+    candy sales fell by half. Sales of other snacks in the store didn't
+    change.
+  prompt: The information above most strongly supports which one of the following?
+  options:
+    - text: Many candy purchases at the store were made on impulse while customers waited in line.
+      correct: true
+      why: Moving candy away from the lines cut sales sharply, suggesting placement drove many purchases.
+    - text: The store's customers dislike candy, especially the brands the store carries.
+      trap: contradicts
+      why: Half of the sales remained, and the drop came from a move, not taste.
+    - text: Moving the candy was a mistake.
+      trap: unsupported
+      why: The store might have had good reasons; profit isn't discussed.
+    - text: Customers bought other snacks instead of candy.
+      trap: contradicts
+      why: Sales of other snacks didn't change.
+    - text: All candy sales at stores depend on placement.
+      trap: too_strong
+      why: The information is about one store and half its candy sales.
+  tldr: Placement at checkout drove many candy sales.
+  steps:
+    - label: Facts
+      body: Moving candy halved sales; other snacks steady.
+    - label: Inference
+      body: Many sales were impulse buys at checkout.
+  takeaway: An effect that follows a single change supports a modest causal inference.
+
+- id: lsat-lr-1161
+  type: must_be_false
+  kps: [kp-lsat-must-be-false, kp-lsat-contrapositive]
+  difficulty: 4
+  stimulus: >-
+    The theater will stage the new play only if it receives the arts grant. If
+    the theater receives the arts grant, it will hire a new director.
+  prompt: If the statements above are true, which one of the following must be false?
+  options:
+    - text: The theater stages the new play but doesn't hire a new director.
+      correct: true
+      why: Staging the play requires the grant, and the grant leads to a new director.
+    - text: The theater receives the grant but doesn't stage the new play.
+      trap: unsupported
+      why: The grant is required for the play but doesn't force it.
+    - text: The theater hires a new director but doesn't receive the grant.
+      trap: unsupported
+      why: It could hire a director for other reasons.
+    - text: The theater doesn't receive the grant and doesn't stage the new play, though it stages two older plays instead.
+      trap: unsupported
+      why: This fits the premises.
+    - text: The theater receives the grant and hires a new director.
+      trap: unsupported
+      why: This fits the premises.
+  tldr: Play → grant → new director.
+  steps:
+    - label: Chain
+      body: Play → grant → director.
+    - label: Contradiction
+      body: Play without director is impossible.
+  takeaway: >-
+    "Only if" points to the necessary condition: play → grant.
+
+- id: lsat-lr-1162
+  type: most_strongly_supported
+  kps: [kp-lsat-inference-caution]
+  difficulty: 4
+  stimulus: >-
+    A study of fossil teeth found that the region's early horses had short,
+    low-crowned teeth suited to soft leaves. Later horses in the same region
+    had tall, high-crowned teeth that resist wear from tough, gritty grasses.
+    Pollen records show that grasslands replaced forests there during the
+    same period.
+  prompt: Which one of the following is most strongly supported by the information above?
+  options:
+    - text: The change in horses' teeth was probably related to the shift from forest to grassland.
+      correct: true
+      why: Teeth suited to grass appeared as grasslands spread, which strongly suggests a connection.
+    - text: Early horses couldn't eat grass at all, even when other food was scarce.
+      trap: too_strong
+      why: Their teeth suited leaves, but nothing rules out eating some grass.
+    - text: Horses caused the forests to disappear.
+      trap: unsupported
+      why: Nothing indicates the horses caused the change.
+    - text: All mammals in the region developed high-crowned teeth, including those that ate insects or meat.
+      trap: too_strong
+      why: Only horses are discussed.
+    - text: Modern horses eat mainly leaves.
+      trap: contradicts
+      why: Later horses' teeth suited grasses, not leaves.
+  tldr: The teeth likely tracked the change in vegetation.
+  steps:
+    - label: Facts
+      body: Leaf teeth to grass teeth as forest gave way to grassland.
+    - label: Inference
+      body: The shift in vegetation likely drove the change in teeth.
+  takeaway: Two changes that line up in time and fit together support a cautious link.
+
+- id: lsat-lr-1163
+  type: must_be_true
+  kps: [kp-lsat-contrapositive]
+  difficulty: 3
+  stimulus: >-
+    If the river rises above the levee, the low-lying farms will flood. The
+    low-lying farms did not flood this spring.
+  prompt: If the statements above are true, which one of the following must also be true?
+  options:
+    - text: The river didn't rise above the levee this spring.
+      correct: true
+      why: By the contrapositive, no flood means the river didn't top the levee.
+    - text: The levee was repaired this spring, after cracks were found during a winter inspection.
+      trap: unsupported
+      why: Nothing about repairs is stated.
+    - text: The river will rise above the levee next spring.
+      trap: unsupported
+      why: Nothing predicts next year.
+    - text: The farms are protected from all floods.
+      trap: too_strong
+      why: Only this spring's result is known.
+    - text: The river rose this spring.
+      trap: unsupported
+      why: It might not have risen at all.
+  tldr: No flood → no overtopping.
+  steps:
+    - label: Rule
+      body: River over levee → floods.
+    - label: Contrapositive
+      body: No flood → river didn't top the levee.
+  takeaway: Denying the result lets you deny the condition.
+  siblings: [lsat-lr-1153]
+
+- id: lsat-lr-1164
+  type: most_strongly_supported
+  kps: [kp-lsat-inference-caution]
+  difficulty: 3
+  stimulus: >-
+    The company's customer surveys show that customers who contact support by
+    chat rate their experience higher than those who call. Chat agents can
+    help several customers at once, while phone agents help one at a time.
+    The company's chat wait times are much shorter than its phone wait times.
+  prompt: The information above most strongly supports which one of the following?
+  options:
+    - text: Shorter waits may be one reason chat customers rate their experience more highly.
+      correct: true
+      why: Chat customers wait less and rate higher, so shorter waits plausibly contribute.
+    - text: Phone agents are less skilled than chat agents, and they receive less training when they are hired.
+      trap: unsupported
+      why: Skill isn't mentioned.
+    - text: The company should eliminate phone support.
+      trap: unsupported
+      why: The information doesn't support a recommendation.
+    - text: Every chat customer is satisfied.
+      trap: too_strong
+      why: Higher average ratings don't mean everyone is satisfied.
+    - text: Customers who call have harder problems.
+      trap: unsupported
+      why: Problem difficulty isn't mentioned.
+  tldr: Shorter waits plausibly help chat ratings.
+  steps:
+    - label: Facts
+      body: Chat ratings higher; chat waits shorter.
+    - label: Inference
+      body: Waits may contribute ("may be one reason").
+  takeaway: Hedged words like "may" and "one reason" often mark the supported answer.
+
+- id: lsat-lr-1165
+  type: must_be_false
+  kps: [kp-lsat-must-be-false, kp-lsat-quantifiers]
+  difficulty: 4
+  stimulus: >-
+    Every student in the advanced math class also takes physics. No student
+    who takes physics has a free period in the afternoon.
+  prompt: If the statements above are true, which one of the following must be false?
+  options:
+    - text: A student in the advanced math class has a free afternoon period.
+      correct: true
+      why: Advanced math students take physics, and physics students have no free afternoon period.
+    - text: Some physics students aren't in the advanced math class.
+      trap: unsupported
+      why: This could be true.
+    - text: Some students with free afternoon periods take chemistry, which is offered only in the morning.
+      trap: unsupported
+      why: This could be true.
+    - text: Every physics student is in the advanced math class.
+      trap: unsupported
+      why: This could be true, though it isn't required.
+    - text: No student in the advanced math class takes chemistry.
+      trap: unsupported
+      why: Chemistry isn't addressed.
+  tldr: Math → physics → no free afternoon.
+  steps:
+    - label: Chain
+      body: Math → physics → no free afternoon.
+    - label: Impossible
+      body: A math student with a free afternoon.
+  takeaway: Find what the chain forbids; that's the must-be-false answer.
+  siblings: [lsat-lr-1155]
+
+- id: lsat-lr-1166
+  type: most_strongly_supported
+  kps: [kp-lsat-inference-caution]
+  difficulty: 5
+  stimulus: >-
+    Linguist: In languages that have been written for many centuries, spelling
+    tends to lag behind pronunciation, because spelling conventions change
+    more slowly than speech. English has been written for over a thousand
+    years, and its spelling is notoriously inconsistent with its pronunciation.
+  prompt: The linguist's statements most strongly support which one of the following?
+  options:
+    - text: Part of English spelling's mismatch with pronunciation may come from changes in speech that spelling didn't follow.
+      correct: true
+      why: English fits the pattern of a long-written language whose speech changed faster than its spelling.
+    - text: English spelling should be reformed to match pronunciation, as several other languages have done.
+      trap: unsupported
+      why: The linguist makes no recommendation.
+    - text: Languages written for only a short time have perfectly consistent spelling.
+      trap: too_strong
+      why: Spelling "tends" to lag over centuries; this doesn't make newer spelling perfect.
+    - text: English pronunciation hasn't changed in a thousand years.
+      trap: contradicts
+      why: The point is that pronunciation changes faster than spelling.
+    - text: Every inconsistency in English spelling comes from changes in pronunciation.
+      trap: too_strong
+      why: There could be other sources, such as borrowed words.
+  tldr: Some of the mismatch likely reflects speech outpacing spelling.
+  steps:
+    - label: Pattern
+      body: Long-written languages develop spelling lag.
+    - label: Case
+      body: English is long-written and inconsistent.
+    - label: Inference
+      body: The lag likely explains part of it.
+  takeaway: General tendencies support modest claims about cases that fit them.
+
+- id: lsat-lr-1167
+  type: most_strongly_supported
+  kps: [kp-lsat-inference-caution]
+  difficulty: 3
+  stimulus: >-
+    The bakery sells out of its croissants by 9 a.m. every weekday. On
+    weekends, it bakes twice as many and still sells out by 10 a.m.
+  prompt: Which one of the following is most strongly supported by the statements above?
+  options:
+    - text: The bakery could probably sell more croissants than it now bakes.
+      correct: true
+      why: Selling out early every day suggests demand exceeds supply.
+    - text: The bakery's croissants are the best in the city, according to a local food magazine.
+      trap: unsupported
+      why: Quality rankings aren't mentioned.
+    - text: The bakery loses money on croissants.
+      trap: unsupported
+      why: Profit isn't mentioned.
+    - text: The bakery bakes fewer croissants on weekends than on weekdays.
+      trap: contradicts
+      why: It bakes twice as many on weekends.
+    - text: Every customer who wants a croissant after 10 a.m. goes to another bakery.
+      trap: too_strong
+      why: Nothing says what all late customers do.
+  tldr: Demand seems to exceed supply.
+  steps:
+    - label: Facts
+      body: Sells out early every day.
+    - label: Inference
+      body: Unmet demand, probably.
+  takeaway: Selling out consistently suggests unmet demand, but "probably," not "certainly."
+
+- id: lsat-lr-1168
+  type: must_be_true
+  kps: [kp-lsat-quantifiers]
+  difficulty: 5
+  stimulus: >-
+    No one who has won the county fair's pie contest has entered the state
+    contest. Some people who have entered the state contest are professional
+    bakers.
+  prompt: If the statements above are true, which one of the following must also be true?
+  options:
+    - text: Some professional bakers haven't won the county fair's pie contest.
+      correct: true
+      why: The professional bakers who entered the state contest can't have won the county contest.
+    - text: No professional baker has won the county fair's pie contest, since professionals are barred from entering it.
+      trap: too_strong
+      why: Professional bakers who never entered the state contest could have won the county contest.
+    - text: Every state contest entrant is a professional baker.
+      trap: too_strong
+      why: Only some are.
+    - text: Some county contest winners are professional bakers.
+      trap: unsupported
+      why: This could be true but isn't required.
+    - text: Professional bakers are barred from the county contest.
+      trap: unsupported
+      why: No such rule is stated.
+  tldr: The state-entering professionals aren't county winners.
+  steps:
+    - label: Premises
+      body: County winner → not state entrant; some state entrants are professionals.
+    - label: Result
+      body: Those professionals aren't county winners.
+  takeaway: Combine a "some" with an "all/no" through their shared term.
+  siblings: [lsat-lr-1159]
+
+- id: lsat-lr-1169
+  type: most_strongly_supported
+  kps: [kp-lsat-inference-caution]
+  difficulty: 4
+  stimulus: >-
+    In a city survey, residents who lived near the new light-rail line were
+    more likely than other residents to say that they had stopped owning a
+    car. Before the line opened, car ownership rates in the two groups were
+    similar.
+  prompt: The survey results most strongly support which one of the following?
+  options:
+    - text: The light-rail line may have made it easier for some nearby residents to live without a car.
+      correct: true
+      why: Similar starting rates and a later difference near the line point to the line as a likely factor.
+    - text: Everyone who lives near the line has given up their car, according to the survey's results.
+      trap: too_strong
+      why: The residents were only "more likely."
+    - text: The city should build more light-rail lines.
+      trap: unsupported
+      why: No recommendation is supported by the facts alone.
+    - text: Car ownership in the city rose overall.
+      trap: unsupported
+      why: Overall trends aren't given.
+    - text: Residents far from the line all bought new cars.
+      trap: too_strong
+      why: Nothing supports a claim about all distant residents.
+  tldr: The line likely helped some residents drop their cars.
+  steps:
+    - label: Facts
+      body: Similar before; more car-free near the line after.
+    - label: Inference
+      body: The line plausibly contributed.
+  takeaway: A shared baseline makes a later difference more telling, but keep the claim modest.
+
+- id: lsat-lr-1170
+  type: must_be_false
+  kps: [kp-lsat-must-be-false]
+  difficulty: 3
+  stimulus: >-
+    The gallery displays only works by living artists. Lina Ortiz died in
+    2019.
+  prompt: If the statements above are true, which one of the following must be false?
+  options:
+    - text: The gallery is currently displaying a work by Lina Ortiz.
+      correct: true
+      why: She is no longer living, and the gallery displays only works by living artists.
+    - text: The gallery displayed Lina Ortiz's work before 2019, when she was still painting.
+      trap: unsupported
+      why: This could be true; she was living then.
+    - text: A museum is displaying Lina Ortiz's work.
+      trap: unsupported
+      why: The rule covers only the gallery.
+    - text: The gallery displays work by some sculptors.
+      trap: unsupported
+      why: This could be true.
+    - text: Lina Ortiz's work is for sale elsewhere.
+      trap: unsupported
+      why: This could be true.
+  tldr: Living artists only; she has died.
+  steps:
+    - label: Rule
+      body: Displayed → artist living.
+    - label: Impossible
+      body: Ortiz's work on display now.
+  takeaway: >-
+    Watch time: the rule is about the present display.
+  siblings: [lsat-lr-1161]
+
+- id: lsat-lr-1171
+  type: most_strongly_supported
+  kps: [kp-lsat-inference-caution]
+  difficulty: 4
+  stimulus: >-
+    In one region, farms that plant strips of wildflowers along their fields
+    report fewer crop pests than farms that don't. The wildflowers attract
+    insects that eat crop pests. Farms with wildflower strips use no more
+    pesticide than other farms.
+  prompt: Which one of the following is most strongly supported by the information above?
+  options:
+    - text: The wildflower strips may help control crop pests on the farms that plant them.
+      correct: true
+      why: Fewer pests, a plausible mechanism and no extra pesticide all point to the strips helping.
+    - text: Wildflower strips eliminate the need for pesticides, even during years with severe outbreaks.
+      trap: too_strong
+      why: Farms with strips still use pesticide.
+    - text: Farms without wildflower strips use more pesticide than farms with them.
+      trap: unsupported
+      why: Farms with strips use no more pesticide, but that doesn't mean other farms use more.
+    - text: Wildflowers increase crop yields.
+      trap: unsupported
+      why: Yields aren't mentioned.
+    - text: All insects attracted to wildflowers eat crop pests.
+      trap: too_strong
+      why: Some insects attracted might not.
+  tldr: The strips plausibly help control pests.
+  steps:
+    - label: Facts
+      body: Fewer pests; predator mechanism; pesticide use not higher.
+    - label: Inference
+      body: The strips probably help.
+  takeaway: Ruling out an obvious alternative (more pesticide) strengthens a modest inference.
+
+- id: lsat-lr-1172
+  type: must_be_true
+  kps: [kp-lsat-contrapositive, kp-lsat-necessary-vs-sufficient]
+  difficulty: 4
+  stimulus: >-
+    A candidate will be interviewed only if she submits a portfolio. Every
+    candidate who is interviewed receives feedback. Rosa received no feedback.
+  prompt: If the statements above are true, which one of the following must also be true?
+  options:
+    - text: Rosa wasn't interviewed.
+      correct: true
+      why: Everyone interviewed gets feedback; Rosa got none, so she wasn't interviewed.
+    - text: Rosa didn't submit a portfolio, perhaps because she missed the deadline.
+      trap: unsupported
+      why: She might have submitted one and still not been interviewed.
+    - text: Every candidate who submits a portfolio is interviewed.
+      trap: reversal
+      why: A portfolio is required for an interview, not a guarantee of one.
+    - text: Rosa will be interviewed later.
+      trap: unsupported
+      why: Nothing supports this.
+    - text: Some candidates who were interviewed received no feedback.
+      trap: contradicts
+      why: Everyone interviewed receives feedback.
+  tldr: No feedback → not interviewed; nothing about the portfolio follows.
+  steps:
+    - label: Rules
+      body: Interview → portfolio; interview → feedback.
+    - label: Apply
+      body: No feedback → no interview; portfolio unknown.
+  takeaway: Don't run a necessary condition backward.
+  siblings: [lsat-lr-1163]
+
+- id: lsat-lr-1173
+  type: most_strongly_supported
+  kps: [kp-lsat-inference-caution]
+  difficulty: 3
+  stimulus: >-
+    Music students who practiced in short daily sessions improved more over a
+    semester than students who practiced the same total number of hours in a
+    few long weekly sessions.
+  prompt: The statement above most strongly supports which one of the following?
+  options:
+    - text: Spreading practice into short daily sessions may be more effective than concentrating it into a few long ones.
+      correct: true
+      why: Equal total hours, better results with daily sessions; that suggests the schedule mattered.
+    - text: Long practice sessions harm students' skills, according to the music teachers who ran the study.
+      trap: too_strong
+      why: Long-session students still improved, just less.
+    - text: Students should practice for at least an hour a day.
+      trap: unsupported
+      why: Session length in minutes isn't given.
+    - text: Students who practice daily enjoy music more.
+      trap: unsupported
+      why: Enjoyment isn't measured.
+    - text: Total practice time doesn't matter.
+      trap: unsupported
+      why: Total time was held equal, so its effect wasn't tested.
+  tldr: Spacing practice seems to help.
+  steps:
+    - label: Facts
+      body: Same hours, different schedules, different gains.
+    - label: Inference
+      body: The schedule may matter.
+  takeaway: When one factor is held constant, the result speaks to the other factor.
+
+- id: lsat-lr-1174
+  type: most_strongly_supported
+  kps: [kp-lsat-inference-caution]
+  difficulty: 5
+  stimulus: >-
+    Historian: Medieval accounts describe the town's market as drawing traders
+    from distant cities. Yet excavations of the market area have found coins
+    almost exclusively from the town itself, and almost no goods made far
+    away.
+  prompt: The historian's statements most strongly support which one of the following?
+  options:
+    - text: The medieval accounts may have exaggerated how far the market's traders came from.
+      correct: true
+      why: The physical evidence fits a mostly local market, which gives reason to doubt the accounts' claims.
+    - text: The medieval accounts were deliberately falsified, probably by the town's rulers to attract more trade.
+      trap: too_strong
+      why: Exaggeration or error is enough; deliberate falsification isn't supported.
+    - text: The town never traded with distant cities.
+      trap: too_strong
+      why: >-
+        "Almost" no distant goods allows some trade.
+    - text: Coins from distant cities were melted down.
+      trap: unsupported
+      why: Nothing suggests this.
+    - text: The excavations were poorly conducted.
+      trap: unsupported
+      why: The historian doesn't question the digs.
+  tldr: The written accounts may overstate distant trade.
+  steps:
+    - label: Conflict
+      body: Texts say distant traders; finds say mostly local.
+    - label: Inference
+      body: The texts may exaggerate.
+  takeaway: When evidence conflicts, the supported answer usually doubts one side modestly.
+
+- id: lsat-lr-1175
+  type: most_strongly_supported
+  kps: [kp-lsat-inference-caution, kp-lsat-numbers-proportions]
+  difficulty: 4
+  stimulus: >-
+    Last year, the hospital's emergency room treated 10 percent more patients
+    than the year before. The number of emergency-room staff stayed the same,
+    and the average time each patient spent with a doctor fell.
+  prompt: Which one of the following is most strongly supported by the information above?
+  options:
+    - text: Each emergency-room doctor probably saw more patients last year than the year before.
+      correct: true
+      why: More patients with the same staff likely means more patients per doctor.
+    - text: The quality of care in the emergency room declined, according to patient surveys conducted last year.
+      trap: unsupported
+      why: Less time with a doctor doesn't by itself show worse care, and no surveys are given.
+    - text: The hospital should hire more doctors.
+      trap: unsupported
+      why: No recommendation is supported.
+    - text: Patients' illnesses were less serious last year.
+      trap: unsupported
+      why: Severity isn't given.
+    - text: Every patient waited longer to be seen.
+      trap: too_strong
+      why: Waiting times aren't given, and "every" overreaches.
+  tldr: Same staff, more patients, so more per doctor.
+  steps:
+    - label: Facts
+      body: Patients up 10%; staff unchanged.
+    - label: Inference
+      body: Load per doctor rose, probably.
+  takeaway: Look for a ratio the facts directly imply.
+
+- id: lsat-lr-1176
+  type: must_be_true
+  kps: [kp-lsat-quantifiers]
+  difficulty: 3
+  stimulus: >-
+    All of the paintings in the auction were painted before 1950. Some of the
+    paintings in the auction are landscapes.
+  prompt: If the statements above are true, which one of the following must also be true?
+  options:
+    - text: Some landscapes were painted before 1950.
+      correct: true
+      why: The auction's landscapes were all painted before 1950.
+    - text: All landscapes were painted before 1950, including those by modern painters.
+      trap: too_strong
+      why: Landscapes outside the auction could be later.
+    - text: Most of the paintings in the auction are landscapes.
+      trap: too_strong
+      why: Only some are.
+    - text: No painting in the auction is a portrait.
+      trap: unsupported
+      why: Portraits could be included.
+    - text: Some paintings painted after 1950 are in the auction.
+      trap: contradicts
+      why: All the auction's paintings are from before 1950.
+  tldr: Auction landscapes are pre-1950.
+  steps:
+    - label: Combine
+      body: Some auction paintings are landscapes; all auction paintings are pre-1950.
+    - label: Result
+      body: The auction landscapes were painted before 1950, so some landscapes were.
+  takeaway: A "some" claim inherits the properties of every member of its group.
+  siblings: [lsat-lr-1168]
+
+- id: lsat-lr-1177
+  type: most_strongly_supported
+  kps: [kp-lsat-inference-caution]
+  difficulty: 3
+  stimulus: >-
+    A city tested two designs for its parking signs. Drivers shown the new
+    design identified the correct parking hours faster and made fewer mistakes
+    than drivers shown the old design. Both groups were drawn at random from
+    the same pool of licensed drivers.
+  prompt: The results of the test most strongly support which one of the following?
+  options:
+    - text: The new design is probably easier for drivers to read correctly than the old one.
+      correct: true
+      why: Random groups did better with the new design, so the design likely explains the difference.
+    - text: The old signs caused most parking tickets in the city, according to the city's records.
+      trap: unsupported
+      why: Tickets aren't discussed.
+    - text: Every driver will read the new signs correctly.
+      trap: too_strong
+      why: Fewer mistakes isn't no mistakes.
+    - text: The new signs cost less to produce.
+      trap: unsupported
+      why: Cost isn't mentioned.
+    - text: Drivers prefer the new design.
+      trap: unsupported
+      why: Preference wasn't measured.
+  tldr: Random groups did better with the new design.
+  steps:
+    - label: Facts
+      body: Random assignment; faster, fewer errors with the new design.
+    - label: Inference
+      body: The design likely caused the difference.
+  takeaway: Random assignment lets you infer that the tested factor probably made the difference.
+
+- id: lsat-lr-1178
+  type: most_strongly_supported
+  kps: [kp-lsat-inference-caution]
+  difficulty: 4
+  stimulus: >-
+    Oak trees in the park that grow near the paved paths have shallower roots
+    than oaks of the same age elsewhere in the park. Pavement keeps rainwater
+    from soaking deep into the ground beneath it.
+  prompt: Which one of the following is most strongly supported by the information above?
+  options:
+    - text: The oaks near the paths may grow shallower roots because water there stays near the surface.
+      correct: true
+      why: The pavement keeps water from soaking in, which plausibly explains the shallow roots.
+    - text: The oaks near the paths are less healthy than the others, and several have already lost large branches.
+      trap: unsupported
+      why: Health isn't mentioned.
+    - text: Pavement kills oak trees.
+      trap: too_strong
+      why: The trees are alive with shallower roots.
+    - text: All trees near pavement have shallow roots.
+      trap: too_strong
+      why: Only oaks in this park are described.
+    - text: The oaks near the paths are younger than the others.
+      trap: contradicts
+      why: The comparison is between oaks of the same age.
+  tldr: Shallow water likely means shallow roots.
+  steps:
+    - label: Facts
+      body: Shallower roots near pavement; pavement limits deep water.
+    - label: Inference
+      body: A plausible link, stated modestly.
+  takeaway: When the stimulus gives a mechanism, the supported answer usually connects it cautiously.
+
+- id: lsat-lr-1179
+  type: must_be_false
+  kps: [kp-lsat-must-be-false, kp-lsat-contrapositive]
+  difficulty: 5
+  stimulus: >-
+    Whenever the factory runs its night shift, the warehouse must stay open
+    until midnight. The warehouse stays open until midnight only if a security
+    guard is on duty. Last Tuesday, no security guard was on duty.
+  prompt: If the statements above are true, which one of the following must be false?
+  options:
+    - text: The factory ran its night shift last Tuesday.
+      correct: true
+      why: A night shift needs the warehouse open late, which needs a guard, and there was none.
+    - text: The warehouse closed early last Tuesday, before most of the day shift had finished loading the trucks.
+      trap: unsupported
+      why: This fits the premises.
+    - text: A security guard was on duty last Wednesday.
+      trap: unsupported
+      why: Wednesday isn't addressed.
+    - text: The factory ran only a day shift last Tuesday.
+      trap: unsupported
+      why: This fits the premises.
+    - text: The warehouse sometimes stays open past midnight.
+      trap: unsupported
+      why: This could be true on other days.
+  tldr: Night shift → warehouse open → guard; no guard → no night shift.
+  steps:
+    - label: Chain
+      body: Night shift → open late → guard.
+    - label: Apply
+      body: No guard, so no night shift.
+  takeaway: Chain conditionals, then apply the contrapositive to find what's impossible.
+  siblings: [lsat-lr-1170]
+
+- id: lsat-lr-1180
+  type: most_strongly_supported
+  kps: [kp-lsat-inference-caution]
+  difficulty: 3
+  stimulus: >-
+    Every winter, the town's ice rink draws large crowds on weekends. This
+    winter was unusually warm, and the rink, which relies on natural ice, was
+    open on only six weekends instead of the usual twelve.
+  prompt: The statements above most strongly support which one of the following?
+  options:
+    - text: The rink probably drew fewer total visitors this winter than in a typical winter.
+      correct: true
+      why: Half as many open weekends makes a smaller total likely.
+    - text: The town will build an indoor rink next year, with ice that can be maintained in any weather.
+      trap: unsupported
+      why: No plans are mentioned.
+    - text: No one skated in the town this winter.
+      trap: contradicts
+      why: The rink was open six weekends.
+    - text: Warm winters will become more common.
+      trap: unsupported
+      why: Nothing predicts future winters.
+    - text: The rink lost money this winter.
+      trap: unsupported
+      why: Finances aren't mentioned.
+  tldr: Fewer open weekends, likely fewer visitors.
+  steps:
+    - label: Facts
+      body: Six weekends instead of twelve.
+    - label: Inference
+      body: Probably fewer visitors.
+  takeaway: The best inference is often the most direct consequence of the facts.
+
+- id: lsat-lr-1181
+  type: most_strongly_supported
+  kps: [kp-lsat-inference-caution]
+  difficulty: 4
+  stimulus: >-
+    Sociologist: In surveys, people consistently underestimate how much time
+    they spend on their phones, compared with what tracking apps record. The
+    gap is largest among people who say they use their phones "only a little."
+  prompt: The sociologist's statements most strongly support which one of the following?
+  options:
+    - text: People's own estimates of their phone use are not a reliable measure of it.
+      correct: true
+      why: Estimates consistently fall short of recorded use, so they're unreliable.
+    - text: People who say they use their phones only a little actually use them more than anyone else does.
+      trap: too_strong
+      why: Their gap is largest, but their actual use isn't compared with others'.
+    - text: Tracking apps overestimate phone use.
+      trap: contradicts
+      why: The sociologist treats the apps as the accurate measure.
+    - text: People should use their phones less.
+      trap: unsupported
+      why: No recommendation follows.
+    - text: Everyone lies about phone use on purpose.
+      trap: too_strong
+      why: Underestimating needn't be deliberate.
+  tldr: Self-reports undercount phone use.
+  steps:
+    - label: Facts
+      body: Estimates fall short of recorded use.
+    - label: Inference
+      body: Self-reports aren't reliable.
+  takeaway: Don't confuse "largest gap" with "largest amount."
+
+- id: lsat-lr-1182
+  type: must_be_true
+  kps: [kp-lsat-quantifiers]
+  difficulty: 4
+  stimulus: >-
+    None of the restaurants on Harbor Street are open on Mondays. Every
+    restaurant that serves brunch is open on Mondays.
+  prompt: If the statements above are true, which one of the following must also be true?
+  options:
+    - text: No restaurant on Harbor Street serves brunch.
+      correct: true
+      why: Brunch restaurants are open Mondays, and Harbor Street restaurants aren't.
+    - text: Every restaurant open on Mondays serves brunch, including some that open only for dinner.
+      trap: reversal
+      why: Restaurants could be open Mondays without serving brunch.
+    - text: Some restaurants on Harbor Street serve dinner.
+      trap: unsupported
+      why: Dinner isn't addressed.
+    - text: Some brunch restaurants are on Harbor Street.
+      trap: contradicts
+      why: Brunch restaurants are open Mondays; Harbor Street ones aren't.
+    - text: Harbor Street restaurants are open on weekends.
+      trap: unsupported
+      why: Weekends aren't addressed.
+  tldr: Brunch → open Monday; Harbor Street → closed Monday.
+  steps:
+    - label: Chain
+      body: Brunch → open Mondays; Harbor Street → not open Mondays.
+    - label: Result
+      body: Harbor Street → no brunch.
+  takeaway: Two rules that disagree on a shared trait keep their groups apart.
+  siblings: [lsat-lr-1176]
+
+- id: lsat-lr-1183
+  type: most_strongly_supported
+  kps: [kp-lsat-inference-caution]
+  difficulty: 4
+  stimulus: >-
+    When the town replaced its old water pipes, which were made of lead, the
+    level of lead in residents' tap water fell sharply. The water entering the
+    pipes from the reservoir had always contained almost no lead.
+  prompt: Which one of the following is most strongly supported by the information above?
+  options:
+    - text: Most of the lead in residents' tap water had come from the old pipes.
+      correct: true
+      why: The source water had almost no lead, and replacing the pipes cut lead sharply.
+    - text: Residents' health improved after the pipes were replaced, according to the town's health department.
+      trap: unsupported
+      why: Health isn't mentioned.
+    - text: The reservoir's water contains no lead at all.
+      trap: too_strong
+      why: It contains almost no lead.
+    - text: Every town with lead pipes has unsafe tap water.
+      trap: too_strong
+      why: Other towns aren't described.
+    - text: The new pipes were expensive.
+      trap: unsupported
+      why: Cost isn't mentioned.
+  tldr: The lead came mainly from the pipes.
+  steps:
+    - label: Facts
+      body: Source nearly lead-free; new pipes, lead fell.
+    - label: Inference
+      body: The old pipes were the main source.
+  takeaway: Eliminating one source and seeing the effect drop supports that source as the main cause.
+
+- id: lsat-lr-1184
+  type: must_be_false
+  kps: [kp-lsat-must-be-false, kp-lsat-quantifiers]
+  difficulty: 4
+  stimulus: >-
+    Most of the students in the seminar have read the assigned novel. Every
+    student who has read the novel wrote a response paper.
+  prompt: If the statements above are true, which one of the following must be false?
+  options:
+    - text: Most of the students in the seminar didn't write a response paper.
+      correct: true
+      why: Most students read the novel, and all of those wrote papers, so most wrote papers.
+    - text: Some students in the seminar didn't read the novel, though they attended every class.
+      trap: unsupported
+      why: This could be true; "most" leaves room for some.
+    - text: Some students who wrote response papers didn't read the novel.
+      trap: unsupported
+      why: This could be true.
+    - text: Every student in the seminar wrote a response paper.
+      trap: unsupported
+      why: This could be true.
+    - text: The novel was assigned in other seminars too.
+      trap: unsupported
+      why: Other seminars aren't addressed.
+  tldr: Most read, all readers wrote, so most wrote.
+  steps:
+    - label: Chain
+      body: Most read → wrote.
+    - label: Impossible
+      body: Most didn't write.
+  takeaway: Derive what must be true, then find the option that denies it.
+  siblings: [lsat-lr-1179]
+
+- id: lsat-lr-1185
+  type: most_strongly_supported
+  kps: [kp-lsat-inference-caution]
+  difficulty: 5
+  stimulus: >-
+    Ecologist: On islands where rats were removed, seabird nesting increased
+    within a few years. On similar islands where rats remained, nesting stayed
+    low. Rats are known to eat seabird eggs.
+  prompt: The ecologist's statements most strongly support which one of the following?
+  options:
+    - text: Rats were probably keeping seabird nesting low on the islands where they were later removed.
+      correct: true
+      why: Removal led to recovery while similar islands with rats didn't recover, and rats eat eggs.
+    - text: Rats are the only threat to seabirds on islands, so removing them protects seabirds completely.
+      trap: too_strong
+      why: Other threats could exist.
+    - text: Seabird populations worldwide are declining.
+      trap: unsupported
+      why: Global trends aren't mentioned.
+    - text: Rats should be removed from every island.
+      trap: unsupported
+      why: No recommendation follows.
+    - text: Seabirds avoid islands with rats entirely.
+      trap: too_strong
+      why: Nesting stayed low, not absent.
+  tldr: Rats likely suppressed nesting.
+  steps:
+    - label: Facts
+      body: Rats removed, nesting rose; rats remained, nesting stayed low.
+    - label: Inference
+      body: Rats likely suppressed nesting.
+  takeaway: A comparison with a control supports a causal inference, stated modestly.
+
+- id: lsat-lr-1186
+  type: most_strongly_supported
+  kps: [kp-lsat-inference-caution]
+  difficulty: 3
+  stimulus: >-
+    The company introduced a four-day workweek in its Denver office but not
+    its Austin office. Over the next year, Denver's employee turnover fell by
+    half, while Austin's stayed the same.
+  prompt: Which one of the following is most strongly supported by the information above?
+  options:
+    - text: The four-day week may have helped Denver keep more employees.
+      correct: true
+      why: Turnover fell where the policy began and stayed put where it didn't.
+    - text: Austin employees are less satisfied than Denver employees, according to the company's annual survey.
+      trap: unsupported
+      why: No survey is mentioned.
+    - text: The company will introduce a four-day week in Austin.
+      trap: unsupported
+      why: No plans are mentioned.
+    - text: Denver's productivity rose.
+      trap: unsupported
+      why: Productivity isn't measured.
+    - text: The four-day week is the only reason for Denver's lower turnover.
+      trap: too_strong
+      why: Other differences between offices could contribute.
+  tldr: The policy plausibly cut turnover.
+  steps:
+    - label: Facts
+      body: Policy in Denver only; Denver turnover halved.
+    - label: Inference
+      body: "May have helped."
+  takeaway: A comparison office makes a modest causal inference reasonable.
+
+- id: lsat-lr-1187
+  type: must_be_true
+  kps: [kp-lsat-contrapositive]
+  difficulty: 4
+  stimulus: >-
+    If the committee approves the budget, the new gym will be built. If the
+    new gym is built, the old pool will be closed. The old pool will remain
+    open.
+  prompt: If the statements above are true, which one of the following must also be true?
+  options:
+    - text: The committee won't approve the budget.
+      correct: true
+      why: Approval → gym → pool closes; the pool stays open, so no approval.
+    - text: The new gym will be built somewhere other than the old pool's site, perhaps next to the library.
+      trap: contradicts
+      why: The pool stays open, so the gym won't be built at all.
+    - text: The committee opposes building a gym.
+      trap: unsupported
+      why: Not approving the budget doesn't show opposition to the gym.
+    - text: The old pool will be renovated.
+      trap: unsupported
+      why: Renovation isn't mentioned.
+    - text: The new gym will be built.
+      trap: contradicts
+      why: If it were built, the pool would close.
+  tldr: Pool open → no gym → no approval.
+  steps:
+    - label: Chain
+      body: Approve → gym → pool closes.
+    - label: Contrapositive
+      body: Pool open → no gym → no approval.
+  takeaway: Chain contrapositives backward from the denied result.
+  siblings: [lsat-lr-1172]
