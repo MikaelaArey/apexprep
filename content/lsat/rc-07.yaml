@@ -342,10 +342,10 @@
           why: It complicates the findings without rejecting them.
         - text: describe how sleep experiments are conducted
           trap: distortion
-          why: That's in P2.
+          why: The second paragraph does that, not this one.
         - text: summarize the emerging view
           trap: distortion
-          why: That's in P4.
+          why: The fourth paragraph does that, not this one.
         - text: recount the history of sleep research
           trap: not_present
           why: History is P1's topic.

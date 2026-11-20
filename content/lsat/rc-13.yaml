@@ -74,7 +74,7 @@
       options:
         - text: seemed to offer an objective standard
           correct: true
-          why: P2 says this directly.
+          why: The second paragraph states this directly.
         - text: allowed them to use whatever ornament they liked, as long as it pleased the building's users
           trap: contradicts
           why: The slogan was used to strip away ornament.
@@ -113,7 +113,7 @@
           why: It undermines that claim.
         - text: describe Sullivan's buildings
           trap: distortion
-          why: Sullivan's buildings come in P4.
+          why: Sullivan's buildings are covered in the fourth paragraph, not here.
         - text: define ornament
           trap: not_present
           why: Ornament isn't defined here.
@@ -168,10 +168,10 @@
           why: The paragraph suggests Sullivan didn't hold this view.
         - text: summarize the critics' objections
           trap: distortion
-          why: Those were in P3.
+          why: That happens in the third paragraph, not here.
         - text: explain why the slogan seemed objective
           trap: distortion
-          why: That was in P2.
+          why: That happens in the second paragraph, not here.
         - text: praise functionalist architecture
           trap: not_present
           why: No praise appears.
@@ -316,7 +316,7 @@
       options:
         - text: a use's commercial character doesn't by itself make it unfair
           correct: true
-          why: P3 states this.
+          why: The third paragraph states this directly.
         - text: parodies must not borrow the most memorable parts of the original, since that would harm its market
           trap: contradicts
           why: The passage notes parodies often borrow these parts.
@@ -351,13 +351,13 @@
           why: No such argument is made.
         - text: describe the 1994 case
           trap: distortion
-          why: The case comes in P3.
+          why: The case is covered in the third paragraph, not here.
         - text: list the fair-use factors
           trap: distortion
           why: The factors are listed in P1.
         - text: summarize commentators' worries
           trap: distortion
-          why: Those come in P4.
+          why: That happens in the fourth paragraph, not here.
       tldr: Parody's problem.
       steps:
         - label: P2
@@ -533,7 +533,7 @@
           why: Neither disputes this.
         - text: elephants are mammals
           trap: not_present
-          why: Not at issue.
+          why: Neither passage questions this, so it can't be the point of disagreement.
       tldr: Worth the money?
       steps:
         - label: Passage A

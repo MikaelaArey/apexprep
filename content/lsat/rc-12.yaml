@@ -343,7 +343,7 @@
           why: Deaths aren't discussed.
         - text: describe the antenna experiments
           trap: distortion
-          why: Those come in P3.
+          why: That happens in the third paragraph, not here.
         - text: show that the trip takes many weeks
           trap: not_present
           why: Duration isn't the point.
@@ -546,7 +546,7 @@
       options:
         - text: renters without legal protection against rent increases
           correct: true
-          why: P3 states this.
+          why: The third paragraph states this directly.
         - text: homeowners in neighborhoods with rising property values, who face higher property taxes
           trap: not_present
           why: Homeowners aren't singled out.
@@ -582,13 +582,13 @@
           why: It describes a method; it doesn't reach a finding.
         - text: report the results of several studies
           trap: distortion
-          why: Results come in P3.
+          why: Results are covered in the third paragraph, not here.
         - text: recommend rent regulation
           trap: not_present
           why: No recommendation is made.
         - text: define gentrification
           trap: distortion
-          why: That's in P1.
+          why: The first paragraph does that, not this one.
       tldr: The comparison needed.
       steps:
         - label: P2

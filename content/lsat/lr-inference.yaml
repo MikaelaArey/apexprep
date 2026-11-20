@@ -621,7 +621,7 @@
       why: Professional bakers who never entered the state contest could have won the county contest.
     - text: Every state contest entrant is a professional baker.
       trap: too_strong
-      why: Only some are.
+      why: The premise says only some entrants are professional bakers.
     - text: Some county contest winners are professional bakers.
       trap: unsupported
       why: This could be true but isn't required.
@@ -890,7 +890,7 @@
       why: Landscapes outside the auction could be later.
     - text: Most of the paintings in the auction are landscapes.
       trap: too_strong
-      why: Only some are.
+      why: The premise says only some of the paintings are landscapes.
     - text: No painting in the auction is a portrait.
       trap: unsupported
       why: Portraits could be included.

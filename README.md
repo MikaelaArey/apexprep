@@ -59,7 +59,7 @@ publishable key in `.env.local` (see `.env.example`).
 
 ## Questions
 
-The bank has 1,037 MCAT questions and 256 LSAT questions. All are original
+The bank has 1,037 MCAT questions and 1,008 LSAT questions (662 Logical Reasoning, 346 Reading Comprehension across 50 passages). All are original
 practice items written for ApexPrep, not official AAMC or LSAC content. Every
 item still needs review by a top scorer before it's marked `status: live`.
 

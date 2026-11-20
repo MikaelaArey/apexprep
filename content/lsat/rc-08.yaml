@@ -231,7 +231,7 @@
           why: Painting is used as evidence, not as history.
         - text: It summarizes the passage's main point.
           trap: distortion
-          why: The general lesson comes in P4.
+          why: The general lesson is covered in the fourth paragraph, not here.
       tldr: Evaluation and refutation.
       steps:
         - label: P3
@@ -315,7 +315,7 @@
       options:
         - text: unusually dangerous even when carried out carefully
           correct: true
-          why: P2 states this.
+          why: The second paragraph states this directly.
         - text: carried out carelessly by people who failed to take reasonable precautions against harm
           trap: distortion
           why: Careless conduct falls under ordinary fault-based liability.
@@ -379,10 +379,10 @@
           why: Neither justification is rejected.
         - text: define strict liability
           trap: distortion
-          why: That's P1.
+          why: The first paragraph does that, not this one.
         - text: give examples of dangerous activities
           trap: distortion
-          why: Examples are in P2.
+          why: Examples are covered in the second paragraph, not here.
         - text: summarize court decisions
           trap: not_present
           why: No decisions are summarized.
@@ -555,7 +555,7 @@
       options:
         - text: often develop abnormal songs
           correct: true
-          why: P1 states this.
+          why: The first paragraph states this directly.
         - text: develop songs identical to those of their species, because the basic song is inherited genetically
           trap: contradicts
           why: The passage says they often develop abnormal songs.
@@ -593,10 +593,10 @@
           why: It supports the other view.
         - text: explain why females prefer local songs
           trap: distortion
-          why: Female preference is in P4.
+          why: Female preference is covered in the fourth paragraph, not here.
         - text: describe the white-crowned sparrow
           trap: distortion
-          why: The sparrow is in P2.
+          why: The sparrow is covered in the second paragraph, not here.
       tldr: Drift, like accents.
       steps:
         - label: Locate

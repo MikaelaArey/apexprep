@@ -350,7 +350,7 @@
           why: No policy position is taken.
         - text: summarize the findings of the New Jersey study
           trap: distortion
-          why: Those come in P3.
+          why: That happens in the third paragraph, not here.
         - text: criticize economists for avoiding experiments
           trap: distortion
           why: The passage says experiments usually aren't possible.
@@ -587,13 +587,13 @@
           why: It supports the claim that oral and printed traditions overlapped.
         - text: explain why the collectors' notes on singers remain valuable to scholars today
           trap: distortion
-          why: That point comes in P4.
+          why: That point is covered in the fourth paragraph, not here.
         - text: argue that printed songs were better than oral ones
           trap: not_present
           why: No comparison of quality is made.
         - text: describe how schools taught folk songs
           trap: not_present
-          why: Schools come in P3.
+          why: Schools are covered in the third paragraph, not here.
         - text: support the collectors' view of authenticity
           trap: wrong_direction
           why: It undercuts their view.

@@ -439,7 +439,7 @@
       why: Ari says this weekend; Bea says wait.
     - text: the weather will be perfect this weekend
       trap: wrong_viewpoint
-      why: Bea agrees.
+      why: Bea agrees that the weather will be perfect.
     - text: traffic will be terrible this weekend because of the holiday, especially on Saturday morning
       trap: half_right
       why: Only Bea addresses traffic.
@@ -614,7 +614,7 @@
       why: Yuki says it will; Zane says the town will barely feel it.
     - text: the factory is the town's largest employer
       trap: wrong_viewpoint
-      why: Zane agrees.
+      why: Zane agrees that the factory is the largest employer.
     - text: most of the factory's workers live in the neighboring city, which is about twenty miles away
       trap: half_right
       why: Only Zane makes this claim.
@@ -720,7 +720,7 @@
       why: Gus says stop; Hana says keep a small selection.
     - text: online retailers have taken most of the book market
       trap: wrong_viewpoint
-      why: Hana agrees.
+      why: Hana agrees that online retailers have taken most of the market.
     - text: the store's customers buy gift books around the holidays, mostly cookbooks and children's books
       trap: half_right
       why: Only Hana makes this claim.

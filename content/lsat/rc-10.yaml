@@ -317,7 +317,7 @@
       options:
         - text: antibiotics have killed off many of the gut's other bacteria
           correct: true
-          why: P2 states this.
+          why: The second paragraph states this directly.
         - text: a patient receives a fecal transplant from a donor whose stool contains unrecognized harmful microbes
           trap: not_present
           why: The passage describes transplant risks generally, not as the usual cause.

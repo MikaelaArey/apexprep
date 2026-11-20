@@ -579,16 +579,16 @@
           why: It describes the sediment records that matched the predicted cycles.
         - text: present a challenge to the theory, which later sediment records raised about the timing of ice ages
           trap: distortion
-          why: The challenge comes in P4.
+          why: The challenge is covered in the fourth paragraph, not here.
         - text: describe the three orbital changes
           trap: distortion
-          why: That's P2.
+          why: The second paragraph does that, not this one.
         - text: introduce Milankovitch
           trap: distortion
-          why: That's P1.
+          why: The first paragraph does that, not this one.
         - text: argue that ice ages are caused by feedbacks
           trap: distortion
-          why: Feedbacks are in P4.
+          why: Feedbacks are covered in the fourth paragraph, not here.
       tldr: Confirmation.
       steps:
         - label: P3

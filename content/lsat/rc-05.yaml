@@ -77,7 +77,7 @@
       options:
         - text: events that happen often are, in general, easy to recall
           correct: true
-          why: P2 states this directly.
+          why: The second paragraph states this directly.
         - text: people pay close attention to the news, which reports events roughly in proportion to how often they happen
           trap: contradicts
           why: The passage says news coverage overrepresents dramatic events.
@@ -356,7 +356,7 @@
           why: Methods of fluent translation aren't described.
         - text: state the author's own conclusion
           trap: distortion
-          why: That comes in P4.
+          why: That happens in the fourth paragraph, not here.
         - text: define the term "foreignizing"
           trap: distortion
           why: The term is defined in P2.

@@ -74,7 +74,7 @@
       options:
         - text: began small and grew with repeated violations
           correct: true
-          why: P3 states this.
+          why: The third paragraph states this directly.
         - text: were set by a central government authority, which also monitored compliance with the rules
           trap: contradicts
           why: Users or people accountable to them monitored.
@@ -109,7 +109,7 @@
           why: It limits Hardin's argument.
         - text: list the features of successful communities
           trap: distortion
-          why: That's P3.
+          why: The third paragraph does that, not this one.
         - text: describe Ostrom's career
           trap: not_present
           why: Her career isn't the focus.
@@ -316,7 +316,7 @@
       options:
         - text: phrases, patterns and harmonic knowledge built up over years
           correct: true
-          why: P1 says this.
+          why: The first paragraph states this directly.
         - text: written scores memorized before each performance, so that the solo can be played exactly as planned
           trap: contradicts
           why: Improvisation isn't a memorized score.
@@ -555,7 +555,7 @@
       options:
         - text: exchanging small pieces of genetic material with other bacteria
           correct: true
-          why: P2 states this.
+          why: The second paragraph states this directly.
         - text: absorbing antibiotics into their cells and storing them until the drug is used up
           trap: not_present
           why: No such mechanism is described.
@@ -596,7 +596,7 @@
           why: The passage says they can't.
         - text: describe the economics of new drugs
           trap: distortion
-          why: Economics comes in P4.
+          why: Economics are covered in the fourth paragraph, not here.
       tldr: Useless use that still selects for resistance.
       steps:
         - label: Locate

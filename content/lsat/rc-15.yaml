@@ -432,7 +432,7 @@
           why: Passage A doesn't address passage B.
         - text: Both passages call for more prizes.
           trap: not_present
-          why: Neither does.
+          why: Neither passage calls for more prizes.
         - text: The passages discuss different kinds of prizes.
           trap: not_present
           why: Both discuss literary prizes.
@@ -545,7 +545,7 @@
       options:
         - text: shelter and nutrients from its waste
           correct: true
-          why: P1 states this.
+          why: The first paragraph states this directly.
         - text: sunlight that the coral collects through its transparent tissue and passes along to them
           trap: not_present
           why: Nothing like this is said.
@@ -583,7 +583,7 @@
           why: Photosynthesis is described in P1.
         - text: explain why seaweed spreads
           trap: distortion
-          why: Seaweed comes in P3.
+          why: Seaweed is covered in the third paragraph, not here.
         - text: show that corals don't need food
           trap: contradicts
           why: The coral is starving.

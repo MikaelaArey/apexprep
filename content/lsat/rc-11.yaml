@@ -75,7 +75,7 @@
       options:
         - text: change jobs without moving
           correct: true
-          why: P2 says this directly.
+          why: The second paragraph states this directly.
         - text: earn higher wages than workers outside clusters, which more than makes up for the higher rents they pay
           trap: not_present
           why: Wages aren't compared.
@@ -313,7 +313,7 @@
       options:
         - text: gave voice to people who left few written records
           correct: true
-          why: P1 states this.
+          why: The first paragraph states this directly.
         - text: was more accurate than any written source, since it came directly from people who lived through events
           trap: contradicts
           why: Oral historians accepted that memory is fallible.
@@ -351,10 +351,10 @@
           why: It answers the skeptics.
         - text: explain how oral history began
           trap: distortion
-          why: Origins are in P1.
+          why: Origins are covered in the first paragraph, not here.
         - text: describe how memory works
           trap: distortion
-          why: Memory's workings are in P2.
+          why: Memory's workings are covered in the second paragraph, not here.
       tldr: Documents have biases too.
       steps:
         - label: Locate
@@ -590,13 +590,13 @@
           why: The new mechanism differs from his.
         - text: list Wegener's original evidence
           trap: distortion
-          why: That's P1.
+          why: The first paragraph does that, not this one.
         - text: explain why geologists rejected the theory
           trap: distortion
-          why: That's P2.
+          why: The second paragraph does that, not this one.
         - text: judge the critics
           trap: distortion
-          why: That's P4.
+          why: The fourth paragraph does that, not this one.
       tldr: The new mechanism.
       steps:
         - label: P3

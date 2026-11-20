@@ -27,8 +27,65 @@ questions.
 
 There are 40 passages: 26 CARS passages and 14 science passages built around
 experiments, with tables. All of their data are invented, although the
-phenomena are real. The LSAT bank has 256 questions. LSAT work is paused while
-the MCAT is the focus.
+phenomena are real.
+
+## The LSAT bank (1,008 questions)
+
+| Source | LR | RC | Total |
+|---|---:|---:|---:|
+| Written by hand, through October 2026 | 124 | 38 | 162 |
+| Formal logic (`scripts/item-models/lsat-logic.mjs`) | 94 | — | 94 |
+| Written by hand, November 2026 | 444 | 308 | 752 |
+| **Total** | **662** | **346** | **1,008** |
+
+The split follows the scored test: two Logical Reasoning sections and one
+Reading Comprehension section, so about two-thirds LR. LSAC's format change in
+August 2027 reorders the sections but keeps the same question types and counts.
+There are no Logic Games, which left the LSAT in August 2024.
+
+LR question types, by count: Flaw 100, Strengthen 70, Weaken 65, Necessary
+Assumption 55, Must Be True 49, Principle 45, Sufficient Assumption 40,
+Paradox 40, Main Conclusion 30, Most Strongly Supported 25, Point at Issue 25,
+Role 25, Must Be False 21, Parallel Reasoning 20, Parallel Flaw 20, Method 20,
+Evaluate 12. The mix roughly follows how often each type appears on recent
+tests, with Flaw, Strengthen, Assumption and Inference the most common.
+
+RC has 50 passages with 5 to 8 questions each. Ten are comparative pairs
+(Passage A and Passage B), as on the real test. Domains rotate among law,
+natural science, social science and the humanities.
+
+### How the November 2026 LSAT questions were checked
+
+Claude (an AI) wrote and checked them. A human expert has not reviewed them.
+
+- **One defensible answer.** Each question was re-read for a second answer
+  that could be argued for. The ones found and fixed while writing: "too broad"
+  Principle options that would still justify the conclusion (10 replaced), Flaw
+  options that named a real second flaw (4), a Weaken option that actually
+  strengthened, an argument in a Sufficient Assumption question that was already
+  valid without any assumption, and two parallel arguments whose structure
+  didn't quite match.
+- **Answer length.** Test-wise students learn to pick the longest option. The
+  build now reports how often the key is the strictly longest or shortest option
+  among hand-written questions. The new LSAT questions were rebalanced so the
+  key is the longest option about 15% of the time, close to the 20% you'd
+  expect by chance. Older hand-written questions are still at 72% (MCAT) and
+  83% (LSAT); see "Still to do."
+- **Overlap.** One new Paradox question repeated the shape of two older ones
+  (brighter streetlights, more crime reported) and was replaced. No near
+  duplicates are flagged by the build.
+- **Real-world claims in RC passages.** These were kept to well-established
+  points and hedged where the science is unsettled. An expert should still check
+  them first: the zebra-stripe and horsefly studies, the deuterium ratio of
+  comet 67P, Card and Krueger's New Jersey minimum-wage study, the 2014
+  European "right to be forgotten" ruling, Kelo v. City of New London (2005),
+  Campbell v. Acuff-Rose (1994, parody as fair use), fecal transplants for
+  recurrent C. difficile, Milankovitch cycles and the 100,000-year problem,
+  Wegener and continental drift, monarch butterfly navigation, mycorrhizal
+  networks and the "mother tree" debate, Ostrom's work on the commons, Venuti on
+  foreignizing translation, Booth on unreliable narrators, Sullivan's "form
+  follows function," coral bleaching, periodical cicadas, and Australia's
+  compulsory voting.
 
 ## How each kind was checked
 
@@ -125,6 +182,11 @@ separates strong students from weak ones.
 
 ## Before launch: what an expert should check first
 
+For the LSAT, a 170+ scorer should first check the Principle, Parallel and
+Sufficient Assumption questions, where a second defensible answer is most likely,
+then the RC passages listed above.
+
+
 1. **CARS passages that make real historical claims.** These include Kafka and
    Brod, Fermat's margin note, Lamb and Coleridge, Mercator and Peters, Ariès,
    Modern Hebrew and default organ-donor consent. Each claim should be checked
@@ -141,3 +203,16 @@ The review steps in [CONTENT.md](CONTENT.md#review-before-live) still apply:
 1. A top scorer (515+ on the MCAT) checks each question.
 2. A second reviewer adds a source for every factual claim.
 3. After launch, item analysis from real answers flags weak questions.
+
+## Still to do
+
+- **Answer length in older questions.** In the hand-written questions written
+  before November 2026, the key is the longest option 72% of the time in the MCAT
+  and 83% in the older LSAT questions. `npm run content` reports this as "key longest." Those
+  questions should be rebalanced the same way the new LSAT questions were.
+- **Padded wrong answers.** To balance lengths, many new wrong answers carry an
+  extra clause ("..., especially on weekends"). A reviewer should watch for
+  this becoming a tell of its own and vary it where it reads as filler.
+- **Expert review and item analysis.** Every question is still `status: review`.
+  The steps in [CONTENT.md](CONTENT.md#review-before-live) apply to the new
+  LSAT bank too.

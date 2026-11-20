@@ -1,0 +1,1190 @@
+# LSAT Reading Comprehension: original passages for ApexPrep. Not official LSAC content.
+# The correct option is listed first; the build shuffles answer order.
+
+- passage:
+    id: lsat-rc-p46
+    title: Measuring a good life
+    domain: social science
+    paragraphs:
+      - >-
+        For decades, governments have judged their countries' progress largely
+        by economic output. Gross domestic product, the total value of goods and
+        services produced, is easy to compare across years and countries, and
+        it tends to rise with many things people value, such as better health
+        and longer schooling. Yet critics have long noted that it counts some
+        harms as gains: money spent cleaning up a disaster adds to output just
+        as money spent on a new school does.
+      - >-
+        One alternative is to ask people directly how satisfied they are with
+        their lives. Large surveys now ask respondents to rate their lives on a
+        numerical scale, and researchers have found that the answers are not
+        random. They tend to be higher in wealthier countries, and within
+        countries they fall with unemployment, illness and loneliness.
+      - >-
+        Skeptics doubt that such ratings can guide policy. People may interpret
+        the scale differently, and their answers can be swayed by trivial
+        things, such as the weather on the day of the survey. Moreover, people
+        adapt: someone who gains a raise or suffers a setback may, within a few
+        years, report much the same satisfaction as before, which could make
+        the ratings insensitive to real changes in circumstances.
+      - >-
+        Defenders reply that these problems are real but manageable. With large
+        samples, small distortions tend to cancel out, and adaptation is not
+        complete for every change; people who become unemployed, for example,
+        often report lower satisfaction for years. The case for life-satisfaction
+        measures, on this view, is not that they should replace economic
+        indicators but that they capture something those indicators miss.
+  items:
+    - id: lsat-rc-0312
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: Which one of the following most accurately expresses the main point of the passage?
+      options:
+        - text: Life-satisfaction surveys have real limitations but can capture what economic output misses.
+          correct: true
+          why: The passage weighs skeptics' doubts against defenders' replies and ends with a complementary role.
+        - text: Economic output should be abandoned as a measure of progress, since it counts harms such as disasters as gains.
+          trap: too_strong
+          why: Defenders say surveys shouldn't replace economic indicators.
+        - text: Life-satisfaction ratings are random.
+          trap: contradicts
+          why: Researchers found they aren't random.
+        - text: People never adapt to changes in their lives.
+          trap: contradicts
+          why: The passage describes adaptation.
+        - text: Wealthier countries report higher satisfaction.
+          trap: too_narrow
+          why: This is one finding.
+      tldr: Imperfect but useful complement.
+      steps:
+        - label: Map
+          body: P1 GDP's flaws; P2 surveys; P3 skeptics; P4 defense.
+        - label: Main point
+          body: A complement, not a replacement.
+      takeaway: Final paragraphs that say "not X but Y" often state the main point.
+
+    - id: lsat-rc-0313
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, life-satisfaction ratings within countries tend to fall with
+      options:
+        - text: unemployment, illness and loneliness
+          correct: true
+          why: The second paragraph states this directly.
+        - text: rising incomes, longer schooling and better health, which people quickly come to take for granted
+          trap: contradicts
+          why: These are associated with higher satisfaction or with GDP.
+        - text: sunny weather
+          trap: distortion
+          why: Weather is mentioned as a distortion, not a reliable pattern.
+        - text: higher GDP
+          trap: contradicts
+          why: Ratings tend to be higher in wealthier countries.
+        - text: larger survey samples
+          trap: not_present
+          why: Sample size doesn't lower ratings.
+      tldr: Unemployment, illness, loneliness.
+      steps:
+        - label: Locate
+          body: P2, last sentence.
+        - label: Match
+          body: The listed factors.
+      takeaway: List questions reward checking the exact items.
+
+    - id: lsat-rc-0314
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The example of money spent cleaning up a disaster serves to
+      options:
+        - text: show that economic output can count harmful events as gains
+          correct: true
+          why: Cleanup spending raises output though the disaster made people worse off.
+        - text: argue that governments should spend less on schools and more on preparing for disasters
+          trap: not_present
+          why: No spending advice is given.
+        - text: illustrate how surveys measure satisfaction
+          trap: distortion
+          why: Surveys are covered in the second paragraph, not here.
+        - text: support the skeptics' doubts
+          trap: distortion
+          why: The skeptics doubt surveys, not GDP.
+        - text: show that GDP is hard to compare across countries
+          trap: contradicts
+          why: The passage says it's easy to compare.
+      tldr: Harms counted as gains.
+      steps:
+        - label: Locate
+          body: P1, last sentence.
+        - label: Role
+          body: An illustration of a flaw.
+      takeaway: Examples following "critics have long noted" illustrate the criticism.
+
+    - id: lsat-rc-0315
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: The skeptics' point about adaptation suggests that life-satisfaction ratings might
+      options:
+        - text: fail to show lasting effects of changes in people's circumstances
+          correct: true
+          why: If people return to earlier satisfaction, ratings may not register real changes.
+        - text: exaggerate the effect of small events, so that a minor setback appears to ruin a person's life for years
+          trap: wrong_direction
+          why: Adaptation would understate lasting effects.
+        - text: be identical across countries
+          trap: contradicts
+          why: Ratings differ across countries.
+        - text: depend only on the weather
+          trap: too_strong
+          why: Weather is one distortion among others.
+        - text: rise with unemployment
+          trap: contradicts
+          why: Ratings fall with unemployment.
+      tldr: Insensitive to real change.
+      steps:
+        - label: Locate
+          body: P3, last sentence.
+        - label: Infer
+          body: Adaptation could mask effects.
+      takeaway: Infer the direction of a bias from the mechanism described.
+
+    - id: lsat-rc-0316
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-viewpoints]
+      difficulty: 4
+      prompt: The defenders described in the last paragraph would most likely use which one of the following to answer the skeptics' concern about adaptation?
+      options:
+        - text: People who become unemployed often report lower satisfaction for years.
+          correct: true
+          why: The defenders cite this to show adaptation isn't complete for every change.
+        - text: Larger samples cancel out the effect of weather and other small distortions on the day of the survey.
+          trap: half_right
+          why: This answers a different concern, the trivial distortions.
+        - text: Wealthier countries report higher satisfaction.
+          trap: true_irrelevant
+          why: This doesn't address adaptation.
+        - text: GDP counts some harms as gains.
+          trap: true_irrelevant
+          why: This is a criticism of GDP, not a reply about adaptation.
+        - text: People interpret the scale differently.
+          trap: wrong_viewpoint
+          why: That's a skeptics' concern.
+      tldr: Unemployment's lasting effect.
+      steps:
+        - label: Concern
+          body: Adaptation makes ratings insensitive.
+        - label: Reply
+          body: Adaptation isn't complete; unemployment lingers.
+      takeaway: Match each defense to the specific objection it answers.
+
+    - id: lsat-rc-0317
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The passage's presentation of life-satisfaction measures is best described as
+      options:
+        - text: balanced, giving weight to both their limitations and their value
+          correct: true
+          why: The passage presents the skeptics' doubts and the defenders' replies, ending on a measured note.
+        - text: dismissive, since ratings can be swayed by trivial things such as the weather on the day of the survey
+          trap: wrong_direction
+          why: The passage presents replies to this concern.
+        - text: uncritically enthusiastic
+          trap: too_strong
+          why: Limitations are acknowledged.
+        - text: hostile toward economists
+          trap: not_present
+          why: No hostility appears.
+        - text: indifferent
+          trap: distortion
+          why: The passage weighs the issue carefully.
+      tldr: Balanced.
+      steps:
+        - label: Evidence
+          body: Skeptics and defenders both given space.
+        - label: Tone
+          body: Balanced.
+      takeaway: Passages that give both sides a hearing and end with a qualified claim are balanced.
+
+    - id: lsat-rc-0318
+      type: rc_application
+      kps: [kp-rc-analogy]
+      difficulty: 5
+      prompt: Which one of the following is most analogous to the defenders' view of life-satisfaction measures?
+      options:
+        - text: A doctor uses a patient's description of pain along with test results, because the description captures something tests miss.
+          correct: true
+          why: Like surveys alongside GDP, the self-report complements objective measures.
+        - text: A doctor relies only on a patient's description of pain and stops ordering tests, since tests can be misleading.
+          trap: too_strong
+          why: This replaces rather than complements.
+        - text: A doctor ignores what patients say about their pain.
+          trap: wrong_direction
+          why: This rejects self-reports.
+        - text: A doctor orders more tests than necessary.
+          trap: not_present
+          why: This isn't the point.
+        - text: A doctor asks patients about the weather.
+          trap: not_present
+          why: This is irrelevant.
+      tldr: A self-report alongside objective measures.
+      steps:
+        - label: View
+          body: Not a replacement; captures what others miss.
+        - label: Match
+          body: Pain reports plus tests.
+      takeaway: >-
+        "Complement, not replace" analogies need both measures used together.
+
+- passage:
+    id: lsat-rc-p47
+    title: Contracts no one should sign
+    domain: law
+    paragraphs:
+      - >-
+        The law generally enforces contracts as written. Adults are presumed
+        able to look after their own interests, and courts are reluctant to
+        rescue people from bargains that merely turned out badly. But contract
+        law has long recognized an exception for agreements that are so unfair
+        that enforcing them would be unconscionable.
+      - >-
+        Courts applying the doctrine usually look for two kinds of unfairness.
+        The first, sometimes called procedural, concerns how the agreement was
+        made: whether one party had no real choice, whether key terms were
+        buried in fine print, or whether the party now objecting could have
+        understood what he was agreeing to. The second, called substantive,
+        concerns the terms themselves: whether they are so one-sided that no
+        reasonable person would have accepted them knowingly.
+      - >-
+        Most courts require some of both. A harsh term in a contract that was
+        fairly negotiated between experienced businesses will usually be
+        enforced, since each side can be presumed to have weighed it. Likewise,
+        a form contract presented on a take-it-or-leave-it basis is not
+        unconscionable merely for that reason if its terms are reasonable. The
+        doctrine is reserved for cases in which a defective process produced a
+        result that shocks the conscience.
+      - >-
+        Critics on one side argue that the doctrine is too vague, giving judges
+        license to rewrite bargains they dislike. Critics on the other side
+        argue that it is applied too rarely, given how many consumers sign form
+        contracts they never read. Both criticisms point to the same tension:
+        the law wants to respect people's choices, but a choice made without
+        understanding or alternatives may not deserve the respect that a real
+        choice does.
+  items:
+    - id: lsat-rc-0319
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: Which one of the following most accurately expresses the main point of the passage?
+      options:
+        - text: Unconscionability lets courts refuse unfair contracts when process and terms are both defective, reflecting a tension in respecting choices.
+          correct: true
+          why: The passage defines the doctrine, explains its two parts and ends with the underlying tension.
+        - text: Courts should never enforce form contracts, since consumers rarely read them before signing.
+          trap: too_strong
+          why: Form contracts with reasonable terms are enforced.
+        - text: The doctrine of unconscionability should be abolished.
+          trap: wrong_viewpoint
+          why: Some critics say it's too vague; the author doesn't call for abolition.
+        - text: Harsh terms are always unenforceable.
+          trap: contradicts
+          why: Harsh terms between experienced businesses are usually enforced.
+        - text: Contracts are generally enforced as written.
+          trap: too_narrow
+          why: This is the background rule.
+      tldr: A narrow exception reflecting a deeper tension.
+      steps:
+        - label: Map
+          body: P1 rule and exception; P2 two kinds; P3 both required; P4 critics and tension.
+        - label: Main point
+          body: The doctrine and its tension.
+      takeaway: Main points of legal-doctrine passages describe the doctrine and its rationale.
+
+    - id: lsat-rc-0320
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, procedural unfairness concerns
+      options:
+        - text: how the agreement was made
+          correct: true
+          why: P2 says procedural unfairness concerns how the agreement was made.
+        - text: whether the contract's terms are so one-sided that no reasonable person would knowingly accept them
+          trap: wrong_viewpoint
+          why: That's substantive unfairness.
+        - text: whether the contract was signed in court
+          trap: not_present
+          why: Nothing says this.
+        - text: whether the parties are businesses
+          trap: distortion
+          why: Business status is an example in P3.
+        - text: the length of the contract
+          trap: not_present
+          why: Length isn't mentioned.
+      tldr: How it was made.
+      steps:
+        - label: Locate
+          body: P2.
+        - label: Match
+          body: Procedural concerns process.
+      takeaway: Keep paired definitions straight.
+
+    - id: lsat-rc-0321
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The example of a harsh term in a contract between experienced businesses serves to
+      options:
+        - text: show that substantive unfairness alone usually doesn't make a contract unconscionable
+          correct: true
+          why: Without procedural defects, even a harsh term is usually enforced.
+        - text: argue that businesses should never include harsh terms, since courts often refuse to enforce them
+          trap: contradicts
+          why: Such terms are usually enforced.
+        - text: illustrate procedural unfairness
+          trap: wrong_direction
+          why: The contract was fairly negotiated.
+        - text: support the critics who say the doctrine is too vague
+          trap: not_present
+          why: The critics are covered in the fourth paragraph, not here.
+        - text: define a form contract
+          trap: distortion
+          why: Form contracts are the next example.
+      tldr: Harshness alone isn't enough.
+      steps:
+        - label: Locate
+          body: P3, after "Most courts require some of both."
+        - label: Role
+          body: An illustration of the rule.
+      takeaway: Examples after a rule illustrate it.
+
+    - id: lsat-rc-0322
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: Based on the passage, a court would be most likely to find unconscionable a contract that
+      options:
+        - text: hid an extremely one-sided term in fine print that a consumer with no alternatives couldn't understand
+          correct: true
+          why: This has both procedural defects and a one-sided term.
+        - text: was negotiated at length by two large companies with lawyers and contains a term one of them later regretted
+          trap: wrong_direction
+          why: Fair negotiation between experienced parties points to enforcement.
+        - text: was a form contract with reasonable terms
+          trap: wrong_direction
+          why: The passage says such contracts aren't unconscionable for that reason alone.
+        - text: turned out badly for one party
+          trap: wrong_direction
+          why: Courts don't rescue people from bargains that merely turned out badly.
+        - text: was written in plain language
+          trap: wrong_direction
+          why: Plain language reduces procedural unfairness.
+      tldr: Both kinds of unfairness.
+      steps:
+        - label: Rule
+          body: Some of both.
+        - label: Apply
+          body: Hidden, one-sided, no alternatives.
+      takeaway: When a rule requires two elements, choose the case with both.
+
+    - id: lsat-rc-0323
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-viewpoints]
+      difficulty: 4
+      prompt: The critics who argue that the doctrine is applied too rarely would most likely emphasize that
+      options:
+        - text: many consumers sign form contracts without reading or understanding them
+          correct: true
+          why: P4 attributes this concern to them.
+        - text: judges use the doctrine to rewrite bargains they dislike, which makes contracts unpredictable for businesses
+          trap: wrong_viewpoint
+          why: That's the other group of critics.
+        - text: experienced businesses need protection
+          trap: not_present
+          why: This isn't their concern.
+        - text: contracts should never be enforced
+          trap: too_strong
+          why: They want broader application, not no enforcement.
+        - text: fine print is always unfair
+          trap: too_strong
+          why: They don't claim this.
+      tldr: Unread form contracts.
+      steps:
+        - label: Locate
+          body: P4.
+        - label: Match
+          body: The "too rarely" critics' reason.
+      takeaway: Keep two groups of critics separate.
+
+    - id: lsat-rc-0324
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The author's attitude toward the two groups of critics is best described as
+      options:
+        - text: evenhanded, seeing both as pointing to a real tension
+          correct: true
+          why: The author says both criticisms point to the same tension.
+        - text: sympathetic only to those who say the doctrine is too vague, since judges shouldn't rewrite contracts
+          trap: not_present
+          why: The author doesn't side with either group.
+        - text: sympathetic only to those who say it is applied too rarely
+          trap: not_present
+          why: The author doesn't side with either.
+        - text: dismissive of both
+          trap: wrong_direction
+          why: The author treats both as revealing something real.
+        - text: amused
+          trap: not_present
+          why: No amusement appears.
+      tldr: Evenhanded.
+      steps:
+        - label: Evidence
+          body: "Both criticisms point to the same tension."
+        - label: Tone
+          body: Evenhanded.
+      takeaway: Finding common ground in opposing critiques signals evenhandedness.
+
+    - id: lsat-rc-0325
+      type: rc_application
+      kps: [kp-rc-analogy]
+      difficulty: 5
+      prompt: Which one of the following principles best captures the tension described in the last sentence of the passage?
+      options:
+        - text: People's choices deserve respect largely to the extent that they were made with understanding and real alternatives.
+          correct: true
+          why: The tension is that a choice lacking understanding or alternatives may not merit the respect a real choice does.
+        - text: People's choices should always be respected, however they were made, since adults can look after their own interests.
+          trap: wrong_viewpoint
+          why: This ignores the tension the author describes.
+        - text: Courts should decide what choices people make.
+          trap: too_strong
+          why: The author doesn't endorse this.
+        - text: Choices made quickly are worse than choices made slowly.
+          trap: not_present
+          why: Speed isn't the issue.
+        - text: Only businesses make real choices.
+          trap: not_present
+          why: Nothing suggests this.
+      tldr: Respect tracks the quality of the choice.
+      steps:
+        - label: Tension
+          body: Respect choices, but not ones made without understanding or alternatives.
+        - label: Match
+          body: Respect in proportion to real choice.
+      takeaway: Principle questions ask for the general idea behind the author's final claim.
+
+- passage:
+    id: lsat-rc-p48
+    title: Prime-numbered summers
+    domain: natural science
+    paragraphs:
+      - >-
+        In parts of eastern North America, certain cicadas spend most of their
+        lives underground as juveniles, feeding on sap from tree roots. Then,
+        after exactly thirteen or seventeen years, depending on the population,
+        they emerge almost simultaneously, sometimes in densities of hundreds
+        per square meter. Within a few weeks they mate, lay eggs and die, and
+        the cycle begins again.
+      - >-
+        Two features of this life cycle have drawn attention. The first is the
+        synchronized mass emergence. A common explanation is predator
+        satiation: so many cicadas appear at once that birds and other
+        predators can eat only a small fraction of them, and most survive to
+        reproduce. A cicada that emerged in an off year, alone, would almost
+        certainly be eaten.
+      - >-
+        The second feature is the length of the cycles. Both thirteen and
+        seventeen are prime numbers, divisible only by themselves and one. Some
+        researchers have proposed that prime-numbered cycles help cicadas avoid
+        predators or parasites with shorter population cycles. A cicada with a
+        twelve-year cycle would coincide with any enemy whose numbers peak every
+        two, three, four or six years; a cicada with a thirteen-year cycle
+        would rarely coincide with such enemies.
+      - >-
+        This explanation is elegant, but it is difficult to test, since no
+        predator with the relevant cycle has been clearly identified. An
+        alternative proposal is that long prime cycles reduce the chance that
+        broods with different cycle lengths will emerge in the same year and
+        interbreed, producing offspring whose timing is out of step. The two
+        explanations are not mutually exclusive, and both remain hypotheses.
+  items:
+    - id: lsat-rc-0326
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: Which one of the following most accurately expresses the main point of the passage?
+      options:
+        - text: Mass emergence is commonly explained by predator satiation, while why the cycles are prime-numbered remains unsettled.
+          correct: true
+          why: The passage explains the first feature and presents the second as an open question with competing hypotheses.
+        - text: Cicadas emerge every year in small numbers, which allows them to avoid predators that would otherwise eat them all.
+          trap: contradicts
+          why: They emerge synchronously after long cycles.
+        - text: A predator with a thirteen-year cycle has been identified.
+          trap: contradicts
+          why: No such predator has been clearly identified.
+        - text: Prime numbers are divisible only by themselves and one.
+          trap: too_narrow
+          why: This is a definition used in the passage.
+        - text: Cicadas feed on tree sap.
+          trap: too_narrow
+          why: This is a detail.
+      tldr: One feature explained, one still open.
+      steps:
+        - label: Map
+          body: P1 life cycle; P2 satiation; P3 prime hypothesis; P4 testing problem and alternative.
+        - label: Main point
+          body: Explained versus unsettled.
+      takeaway: Passages about two puzzles often treat them differently; capture both.
+
+    - id: lsat-rc-0327
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, a cicada that emerged alone in an off year would
+      options:
+        - text: almost certainly be eaten
+          correct: true
+          why: The second paragraph states this directly.
+        - text: be more likely to find a mate, since it would face less competition from other males
+          trap: not_present
+          why: Mating success isn't discussed this way.
+        - text: live longer than other cicadas
+          trap: not_present
+          why: Lifespan isn't discussed.
+        - text: start a new brood
+          trap: not_present
+          why: Nothing says this.
+        - text: avoid predators
+          trap: contradicts
+          why: It would almost certainly be eaten.
+      tldr: Eaten.
+      steps:
+        - label: Locate
+          body: P2, last sentence.
+        - label: Match
+          body: Almost certainly eaten.
+      takeaway: Simple detail questions still require going back to the line.
+
+    - id: lsat-rc-0328
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The example of a cicada with a twelve-year cycle serves to
+      options:
+        - text: illustrate why a non-prime cycle would coincide more often with enemies' cycles
+          correct: true
+          why: Twelve is divisible by 2, 3, 4 and 6, so it would line up with many shorter cycles.
+        - text: describe a cicada population that actually exists in eastern North America
+          trap: not_present
+          why: It's a hypothetical.
+        - text: show that predator satiation explains the cycle length
+          trap: distortion
+          why: It illustrates the prime-number hypothesis.
+        - text: argue that thirteen-year cicadas are rare
+          trap: not_present
+          why: Rarity isn't discussed.
+        - text: explain how cicadas feed
+          trap: not_present
+          why: Feeding is covered in the first paragraph, not here.
+      tldr: A non-prime comparison.
+      steps:
+        - label: Locate
+          body: P3.
+        - label: Role
+          body: A contrast case.
+      takeaway: Hypothetical contrasts clarify why a feature matters.
+
+    - id: lsat-rc-0329
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: The passage suggests that the prime-number hypothesis is hard to test mainly because
+      options:
+        - text: no predator with a matching shorter cycle has been clearly identified
+          correct: true
+          why: P4 gives this reason.
+        - text: cicadas are too numerous to count accurately, especially during the weeks when they emerge
+          trap: not_present
+          why: Counting isn't given as the problem.
+        - text: prime numbers are hard to calculate
+          trap: not_present
+          why: Nothing suggests this.
+        - text: cicadas live underground
+          trap: distortion
+          why: This is a fact about them, not the stated testing problem.
+        - text: the alternative hypothesis is correct
+          trap: too_strong
+          why: Both remain hypotheses.
+      tldr: The enemy hasn't been found.
+      steps:
+        - label: Locate
+          body: P4, first sentence.
+        - label: Match
+          body: No identified predator.
+      takeaway: >-
+        "Difficult to test, since" introduces the reason.
+
+    - id: lsat-rc-0330
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-extreme-language]
+      difficulty: 4
+      prompt: The author would most likely agree that
+      options:
+        - text: both the predator explanation and the interbreeding explanation could be partly right
+          correct: true
+          why: The author says they are not mutually exclusive.
+        - text: the interbreeding explanation has been proven correct by studies of broods that emerge together
+          trap: too_strong
+          why: Both remain hypotheses.
+        - text: the prime-number pattern is a coincidence
+          trap: not_present
+          why: The author doesn't suggest this.
+        - text: predator satiation doesn't occur
+          trap: contradicts
+          why: It's presented as the common explanation.
+        - text: cicadas emerge at random intervals
+          trap: contradicts
+          why: They emerge after exactly 13 or 17 years.
+      tldr: Not mutually exclusive.
+      steps:
+        - label: Locate
+          body: P4, last sentence.
+        - label: Match
+          body: Both could contribute.
+      takeaway: >-
+        "Not mutually exclusive" supports answers allowing both.
+
+    - id: lsat-rc-0331
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The author's attitude toward the prime-number hypothesis is best described as
+      options:
+        - text: appreciative of its elegance but cautious about its support
+          correct: true
+          why: The author calls it elegant but hard to test.
+        - text: convinced it is false, since no predator with a matching cycle has ever been identified
+          trap: too_strong
+          why: Lack of a known predator makes it hard to test, not false.
+        - text: certain it is true
+          trap: too_strong
+          why: The author calls it a hypothesis.
+        - text: dismissive
+          trap: wrong_direction
+          why: The author takes it seriously.
+        - text: indifferent
+          trap: distortion
+          why: The author evaluates it.
+      tldr: Elegant but unproven.
+      steps:
+        - label: Evidence
+          body: "Elegant, but it is difficult to test."
+        - label: Tone
+          body: Appreciative and cautious.
+      takeaway: >-
+        "Elegant, but" signals qualified appreciation.
+
+    - id: lsat-rc-0332
+      type: rc_application
+      kps: [kp-rc-strengthen]
+      difficulty: 5
+      prompt: Which one of the following findings would most support the interbreeding explanation described in the last paragraph?
+      options:
+        - text: Where 13- and 17-year broods meet, hybrids emerging at odd intervals rarely survive to reproduce.
+          correct: true
+          why: Poor survival of out-of-step hybrids shows why reducing joint emergence would be favored.
+        - text: Birds eat more cicadas in years when cicadas emerge in large numbers than in years when only a few appear.
+          trap: true_irrelevant
+          why: This bears on predation, not interbreeding.
+        - text: Cicadas feed on many kinds of trees.
+          trap: true_irrelevant
+          why: Diet doesn't test the hypothesis.
+        - text: Some predators have three-year population cycles.
+          trap: wrong_viewpoint
+          why: This bears on the predator hypothesis.
+        - text: Cicadas die within weeks of emerging.
+          trap: restates_premise
+          why: This is stated in P1.
+      tldr: Out-of-step hybrids do poorly.
+      steps:
+        - label: Hypothesis
+          body: Prime cycles reduce mixing between broods.
+        - label: Strengthen
+          body: Show mixing is costly.
+      takeaway: Support a hypothesis by showing the harm it says organisms avoid.
+
+- passage:
+    id: lsat-rc-p49
+    title: The memoirist's license
+    domain: humanities
+    paragraphs:
+      - >-
+        Readers of memoir expect the events it describes to have happened.
+        Unlike a novel, a memoir presents itself as an account of the author's
+        own life, and the reader's trust in that claim is part of what gives
+        the form its power. When memoirists are discovered to have invented
+        episodes, readers often feel betrayed, and publishers have sometimes
+        withdrawn books as a result.
+      - >-
+        Yet no memoir can be a complete or exact record. Memoirists reconstruct
+        conversations from years ago, compress several similar events into one
+        and choose which of countless experiences to include. Even the most
+        scrupulous writer shapes the past in telling it. If memoir required
+        literal accuracy in every detail, almost no memoir would qualify.
+      - >-
+        Some writers conclude that the line between memoir and fiction is
+        arbitrary, and that a memoirist may invent freely in the service of
+        emotional truth. This conclusion does not follow. That every memoir
+        involves some shaping does not mean that all shaping is the same.
+        Reconstructing the substance of a conversation one remembers is
+        different from inventing a conversation that never took place, and
+        compressing real events is different from fabricating an event.
+      - >-
+        What readers are owed, on this view, is not perfect accuracy but good
+        faith: an honest effort to tell what happened as the author remembers
+        it, together with candor about the ways memory and art have shaped the
+        account. A memoirist who meets that standard has not betrayed the
+        reader, even if some details are wrong. One who invents the central
+        events of the story has.
+  items:
+    - id: lsat-rc-0333
+      type: rc_main_point
+      kps: [kp-rc-main-point]
+      difficulty: 3
+      prompt: Which one of the following most accurately expresses the main point of the passage?
+      options:
+        - text: Memoir can't be perfectly accurate, but it owes readers good faith, which rules out inventing events.
+          correct: true
+          why: The passage grants that all memoir shapes the past and distinguishes good-faith shaping from fabrication.
+        - text: Memoirists may invent freely in the service of emotional truth, since every memoir shapes the past anyway.
+          trap: wrong_viewpoint
+          why: The author says this conclusion doesn't follow.
+        - text: Memoirs must be accurate in every detail.
+          trap: contradicts
+          why: The author says almost no memoir would qualify.
+        - text: Publishers should withdraw any memoir with errors.
+          trap: too_strong
+          why: The author says errors don't betray readers if the memoirist acted in good faith.
+        - text: Novels are more truthful than memoirs.
+          trap: not_present
+          why: No such claim is made.
+      tldr: Good faith, not perfect accuracy.
+      steps:
+        - label: Map
+          body: P1 expectation; P2 imperfection; P3 bad inference rejected; P4 good-faith standard.
+        - label: Main point
+          body: The standard in P4.
+      takeaway: >-
+        "What readers are owed" often states the author's thesis.
+
+    - id: lsat-rc-0334
+      type: rc_detail
+      kps: [kp-rc-detail]
+      difficulty: 2
+      prompt: According to the passage, memoirists commonly
+      options:
+        - text: compress several similar events into one
+          correct: true
+          why: P2 lists this among common practices.
+        - text: invent the central events of their stories and then disclose the invention in a note at the end
+          trap: not_present
+          why: The author treats inventing central events as a betrayal, not a common practice.
+        - text: write about other people's lives
+          trap: contradicts
+          why: Memoir concerns the author's own life.
+        - text: avoid reconstructing conversations
+          trap: contradicts
+          why: They reconstruct conversations.
+        - text: include every experience
+          trap: contradicts
+          why: They choose among countless experiences.
+      tldr: Compression.
+      steps:
+        - label: Locate
+          body: P2.
+        - label: Match
+          body: One of the listed practices.
+      takeaway: Distinguish practices the author accepts from those the author condemns.
+
+    - id: lsat-rc-0335
+      type: rc_function
+      kps: [kp-rc-function]
+      difficulty: 3
+      prompt: The third paragraph functions primarily to
+      options:
+        - text: reject an inference some writers draw from the imperfection of memory
+          correct: true
+          why: It says the conclusion that invention is permitted doesn't follow and draws distinctions.
+        - text: endorse the view that memoir and fiction are the same, differing only in how they are marketed
+          trap: contradicts
+          why: The paragraph argues against this.
+        - text: describe how publishers respond to fabrication
+          trap: distortion
+          why: The first paragraph does that, not this one.
+        - text: list the ways memoirists shape the past
+          trap: distortion
+          why: The second paragraph does that, not this one.
+        - text: state the good-faith standard
+          trap: distortion
+          why: The fourth paragraph does that, not this one.
+      tldr: Rejecting a bad inference.
+      steps:
+        - label: Signal
+          body: "This conclusion does not follow."
+        - label: Role
+          body: Rebuttal with distinctions.
+      takeaway: >-
+        "Does not follow" marks a rebuttal of an inference.
+
+    - id: lsat-rc-0336
+      type: rc_inference
+      kps: [kp-rc-inference]
+      difficulty: 4
+      prompt: The author would most likely regard which one of the following as a betrayal of the reader?
+      options:
+        - text: A memoirist describes a dramatic rescue that never happened as the turning point of her life.
+          correct: true
+          why: Inventing a central event violates the good-faith standard.
+        - text: A memoirist reconstructs the gist of a conversation she remembers, though not word for word, and says so in a preface.
+          trap: wrong_direction
+          why: This is good-faith reconstruction with candor.
+        - text: A memoirist misremembers the year of a minor event.
+          trap: wrong_direction
+          why: Honest errors in details don't betray readers.
+        - text: A memoirist leaves out some experiences.
+          trap: wrong_direction
+          why: Selection is a normal part of memoir.
+        - text: A memoirist combines several similar summers into one chapter and notes it.
+          trap: wrong_direction
+          why: Candid compression is acceptable.
+      tldr: Inventing a central event.
+      steps:
+        - label: Standard
+          body: Good faith; candor; no fabricated central events.
+        - label: Apply
+          body: The invented rescue.
+      takeaway: Apply the author's line between shaping and fabricating.
+
+    - id: lsat-rc-0337
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-viewpoints]
+      difficulty: 4
+      prompt: The writers described at the beginning of the third paragraph would most likely agree that
+      options:
+        - text: a memoirist may invent episodes if they convey emotional truth
+          correct: true
+          why: They conclude a memoirist may invent freely in the service of emotional truth.
+        - text: readers are owed perfect accuracy in every memoir, including exact wording of conversations
+          trap: contradicts
+          why: They argue the line between memoir and fiction is arbitrary.
+        - text: compression is a betrayal of the reader
+          trap: not_present
+          why: They wouldn't object to compression.
+        - text: publishers should withdraw invented memoirs
+          trap: wrong_direction
+          why: They defend invention.
+        - text: memoir should not be written
+          trap: not_present
+          why: Nothing suggests this.
+      tldr: Invention for emotional truth.
+      steps:
+        - label: Locate
+          body: P3, first sentence.
+        - label: Match
+          body: Free invention for emotional truth.
+      takeaway: Attribute views to the group that holds them.
+
+    - id: lsat-rc-0338
+      type: rc_attitude
+      kps: [kp-rc-tone]
+      difficulty: 3
+      prompt: The author's attitude toward memoirists who reconstruct conversations from memory is best described as
+      options:
+        - text: accepting, provided they act in good faith
+          correct: true
+          why: The author treats reconstruction as normal shaping, distinct from invention.
+        - text: disapproving, since reconstruction is no different from inventing a conversation that never happened
+          trap: contradicts
+          why: The author draws exactly this distinction.
+        - text: hostile
+          trap: wrong_direction
+          why: No hostility appears.
+        - text: indifferent
+          trap: distortion
+          why: The author discusses the practice carefully.
+        - text: envious
+          trap: not_present
+          why: Nothing in the passage expresses envy of memoirists.
+      tldr: Accepting with conditions.
+      steps:
+        - label: Evidence
+          body: Reconstruction differs from invention; good faith is the test.
+        - label: Tone
+          body: Conditional acceptance.
+      takeaway: Authors who draw a distinction usually accept one side of it.
+
+    - id: lsat-rc-0339
+      type: rc_application
+      kps: [kp-rc-analogy]
+      difficulty: 5
+      prompt: Which one of the following is most analogous to the author's distinction in the third paragraph?
+      options:
+        - text: A documentary that trims real footage for time differs from one that stages a scene and presents it as real.
+          correct: true
+          why: Like compressing versus fabricating events, trimming shapes reality while staging invents it.
+        - text: A documentary filmed in color differs from one filmed in black and white, though both record real events.
+          trap: not_present
+          why: This difference doesn't concern shaping versus inventing.
+        - text: A documentary about animals differs from one about people.
+          trap: not_present
+          why: Subject matter isn't the point.
+        - text: A long documentary differs from a short one.
+          trap: not_present
+          why: Length isn't the point.
+        - text: A documentary that wins awards differs from one that doesn't.
+          trap: not_present
+          why: Recognition isn't the point.
+      tldr: Shaping versus inventing.
+      steps:
+        - label: Distinction
+          body: Reconstructing or compressing versus fabricating.
+        - label: Match
+          body: Trimming versus staging.
+      takeaway: Match the distinction's logic, not its subject.
+
+- passage:
+    id: lsat-rc-p50
+    title: Should voting be required?
+    domain: social science
+    paragraphs:
+      - Passage A
+      - >-
+        In Australia, which has required citizens to vote in national elections
+        since the 1920s, turnout routinely exceeds ninety percent, far higher
+        than in most democracies where voting is voluntary. Compulsory voting
+        makes elections more representative. When turnout is low, those who
+        vote tend to be older and wealthier than the population as a whole,
+        and politicians cater to them. Requiring everyone to vote forces
+        parties to compete for the whole electorate. The obligation is mild: in
+        most systems, a voter may cast a blank ballot, and the penalty for not
+        voting is a small fine.
+      - Passage B
+      - >-
+        Raising turnout by law does not make the electorate better informed.
+        People who would not otherwise vote are, on average, less interested in
+        politics and less familiar with the candidates, and requiring them to
+        vote may add noise to election results rather than wisdom. More
+        fundamentally, the freedom to participate in politics includes the
+        freedom not to. A citizen who abstains because no candidate deserves her
+        support is making a political statement, and a law that requires her
+        to show up treats that statement as an offense.
+  items:
+    - id: lsat-rc-0340
+      type: rc_comparative
+      kps: [kp-rc-comparative]
+      difficulty: 3
+      prompt: The authors of the two passages would most likely disagree about whether
+      options:
+        - text: requiring citizens to vote improves elections
+          correct: true
+          why: Passage A says it makes elections more representative; passage B says it may add noise and infringes freedom.
+        - text: Australia requires citizens to vote in national elections
+          trap: not_present
+          why: Passage B doesn't dispute this fact.
+        - text: compulsory voting raises turnout, often to more than ninety percent of eligible voters
+          trap: wrong_viewpoint
+          why: Passage B's first sentence grants that the law raises turnout.
+        - text: older people vote more than younger people
+          trap: not_present
+          why: Passage B doesn't address this.
+        - text: elections should be held more often
+          trap: not_present
+          why: Neither passage discusses this.
+      tldr: Better elections or not?
+      steps:
+        - label: Passage A
+          body: More representative.
+        - label: Passage B
+          body: Less informed, and coercive.
+      takeaway: The point at issue is each passage's verdict on the policy.
+
+    - id: lsat-rc-0341
+      type: rc_comparative
+      kps: [kp-rc-comparative]
+      difficulty: 4
+      prompt: The author of passage B would most likely respond to passage A's point that a voter "may cast a blank ballot" by arguing that
+      options:
+        - text: requiring a citizen to show up still treats principled abstention as an offense
+          correct: true
+          why: Passage B objects that the law requires her to show up, whatever she does there.
+        - text: blank ballots are counted as votes for the winning candidate in most systems that require voting
+          trap: not_present
+          why: Passage B makes no such claim.
+        - text: the fines for not voting are too small
+          trap: wrong_direction
+          why: Passage B objects to the requirement, not the size of the fine.
+        - text: turnout is higher in voluntary systems
+          trap: contradicts
+          why: Passage B doesn't dispute that compulsion raises turnout.
+        - text: older voters prefer blank ballots
+          trap: not_present
+          why: Nothing suggests this.
+      tldr: Showing up is still compelled.
+      steps:
+        - label: Passage A's point
+          body: The obligation is mild; blank ballots allowed.
+        - label: Passage B's reply
+          body: The requirement to appear is the problem.
+      takeaway: Replies often target the concession offered to soften a proposal.
+
+    - id: lsat-rc-0342
+      type: rc_function
+      kps: [kp-rc-function, kp-rc-comparative]
+      difficulty: 3
+      prompt: In passage A, the observation that low-turnout electorates tend to be "older and wealthier" serves to
+      options:
+        - text: explain why voluntary voting can make elections less representative
+          correct: true
+          why: If voters skew older and wealthier, politicians cater to them rather than to everyone.
+        - text: argue that older and wealthier citizens shouldn't be allowed to vote, since they already have more influence
+          trap: not_present
+          why: Passage A makes no such argument.
+        - text: show that compulsory voting lowers turnout
+          trap: contradicts
+          why: Passage A says it raises turnout.
+        - text: support passage B's argument about informed voters
+          trap: wrong_direction
+          why: It supports passage A's argument.
+        - text: describe Australian voters
+          trap: distortion
+          why: It describes low-turnout electorates generally.
+      tldr: Skewed electorates are unrepresentative.
+      steps:
+        - label: Locate
+          body: Passage A, middle.
+        - label: Role
+          body: The reason compulsion helps representation.
+      takeaway: Premises often explain the mechanism behind the conclusion.
+
+    - id: lsat-rc-0343
+      type: rc_inference
+      kps: [kp-rc-inference, kp-rc-comparative]
+      difficulty: 4
+      prompt: Which one of the following is a consideration raised in passage B but not addressed in passage A?
+      options:
+        - text: Abstaining can itself be a political statement.
+          correct: true
+          why: Passage B raises this; passage A doesn't discuss abstention as expression.
+        - text: Compulsory voting raises turnout.
+          trap: wrong_viewpoint
+          why: Passage A raises this.
+        - text: Politicians cater to those who vote.
+          trap: wrong_viewpoint
+          why: Passage A raises this.
+        - text: Penalties for not voting are usually small fines, which most citizens can easily afford to pay.
+          trap: wrong_viewpoint
+          why: Passage A raises this.
+        - text: Australia has required voting since the 1920s.
+          trap: wrong_viewpoint
+          why: Passage A states this.
+      tldr: Abstention as a statement.
+      steps:
+        - label: Passage B
+          body: Information; abstention as expression.
+        - label: Passage A
+          body: Silent on abstention as a message.
+      takeaway: >-
+        "Not addressed" requires checking the other passage carefully.
+
+    - id: lsat-rc-0344
+      type: rc_attitude
+      kps: [kp-rc-tone, kp-rc-comparative]
+      difficulty: 3
+      prompt: The author of passage A regards the obligation imposed by compulsory voting as
+      options:
+        - text: mild
+          correct: true
+          why: Passage A calls it mild and notes blank ballots and small fines.
+        - text: oppressive, though justified by the benefit of more representative elections
+          trap: wrong_direction
+          why: Passage A calls it mild, not oppressive.
+        - text: unenforceable
+          trap: not_present
+          why: Enforcement isn't questioned.
+        - text: unnecessary
+          trap: wrong_direction
+          why: Passage A defends the obligation.
+        - text: harmful to young voters
+          trap: not_present
+          why: Nothing suggests this.
+      tldr: Mild.
+      steps:
+        - label: Evidence
+          body: "The obligation is mild."
+        - label: Tone
+          body: Minimizing the burden.
+      takeaway: Sometimes the author states the evaluation outright.
+
+    - id: lsat-rc-0345
+      type: rc_comparative
+      kps: [kp-rc-comparative, kp-rc-structure]
+      difficulty: 4
+      prompt: Which one of the following best describes how the two passages relate?
+      options:
+        - text: Passage A defends compulsory voting as more representative, and passage B objects on grounds of voter information and freedom.
+          correct: true
+          why: Passage B offers two objections to the policy passage A defends.
+        - text: Passage B offers new evidence that compulsory voting has failed in Australia, where turnout has fallen in recent elections
+          trap: not_present
+          why: Passage B makes no claim about Australia's results.
+        - text: Passage A responds to passage B's objections.
+          trap: not_present
+          why: Passage A doesn't address passage B.
+        - text: Both passages oppose compulsory voting.
+          trap: wrong_viewpoint
+          why: Passage A supports it.
+        - text: The passages discuss different countries' elections.
+          trap: not_present
+          why: Passage B doesn't name a country.
+      tldr: Defense, then two objections.
+      steps:
+        - label: Passage A
+          body: Representation.
+        - label: Passage B
+          body: Information and freedom.
+      takeaway: Name each passage's main grounds when describing their relationship.
+
+    - id: lsat-rc-0346
+      type: rc_application
+      kps: [kp-rc-analogy, kp-rc-comparative]
+      difficulty: 5
+      prompt: Which one of the following principles would the author of passage B be most likely to endorse?
+      options:
+        - text: A right to take part in a public activity includes a right to decline to take part.
+          correct: true
+          why: Passage B says the freedom to participate includes the freedom not to.
+        - text: Citizens should be required to take part in any activity that makes government more representative, as long as the penalties are mild.
+          trap: wrong_viewpoint
+          why: This expresses passage A's position.
+        - text: Only informed citizens should be allowed to vote.
+          trap: too_strong
+          why: Passage B argues against compulsion, not for restricting the vote.
+        - text: Turnout should be as high as possible.
+          trap: wrong_viewpoint
+          why: That's closer to passage A.
+        - text: Fines are an unfair form of punishment.
+          trap: not_present
+          why: Passage B doesn't address fines generally.
+      tldr: Freedom to participate includes freedom to abstain.
+      steps:
+        - label: Passage B
+          body: "The freedom to participate... includes the freedom not to."
+        - label: Match
+          body: The general principle.
+      takeaway: Principle answers often generalize a passage's key sentence.

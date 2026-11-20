@@ -117,7 +117,7 @@
           why: The point concerns judges' disagreement, not hierarchy.
         - text: list the conditions for overruling
           trap: not_present
-          why: Those conditions come in P3.
+          why: Those conditions are covered in the third paragraph, not here.
       tldr: Disagreement is normal, so "fixing mistakes" would mean constant change.
       steps:
         - label: Locate
