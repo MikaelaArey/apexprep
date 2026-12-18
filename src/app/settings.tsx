@@ -268,7 +268,7 @@ export default function Settings() {
 
         <Group
           title="About"
-          note={`ApexPrep’s questions are original practice items, not official test content. MCAT® is a registered trademark of the AAMC and LSAT® is a registered trademark of LSAC; neither is affiliated with or endorses ApexPrep.`}>
+          note={`ApexPrep’s questions are original practice items, not official test content. MCAT® is a registered trademark of the AAMC and LSAT® is a registered trademark of LSAC; neither is affiliated with or endorses ApexPrep. © 2026 Mikaela Arey.`}>
           <Row label="Version" last>
             <T variant="callout" color="textMuted">
               {Constants.expoConfig?.version ?? '0.1.0'}
